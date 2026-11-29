@@ -132,6 +132,68 @@ def build_short(article: dict) -> str:
     return caption[:TG_CAPTION_LIMIT]
 
 
+PART_LIMIT = 3000  # знаков тела на одну часть
+
+
+def compose_body_footer(article: dict) -> tuple[str, str, str]:
+    """Возвращает (заголовок, тело, подвал со ссылками)."""
+    head = article["title"]
+    body = plain(article["body"])
+    tail = (footer(article["rubric"]) +
+            "\n\nПолная версия: " + article["url"])
+    return head, body, tail
+
+
+def fit_body(body: str, budget: int) -> str:
+    """Режем только тело, по границе абзаца или предложения."""
+    if budget <= 0:
+        return ""
+    if len(body) <= budget:
+        return body
+    cut = body[:budget]
+    for sep in ("\n\n", ". ", "! ", "? ", "\n"):
+        index = cut.rfind(sep)
+        if index > budget * 0.4:
+            return cut[:index + len(sep)].rstrip() + " …"
+    return cut.rstrip() + " …"
+
+
+def build_single(article: dict) -> str:
+    """Одно сообщение: тело обрезаем, подвал со ссылками сохраняем целиком."""
+    head, body, tail = compose_body_footer(article)
+    budget = TG_CAPTION_LIMIT - len(head) - len(tail) - 6
+    return head + "\n\n" + fit_body(body, budget) + tail
+
+
+def build_parts(article: dict, limit: int = PART_LIMIT) -> list[str]:
+    """Делит статью на части с подписями «часть i/N» и ссылками в каждой."""
+    head, body, tail = compose_body_footer(article)
+    if len(head) + len(body) + len(tail) <= limit + 900:
+        return [build_single(article)]
+
+    chunks, current = [], ""
+    for para in body.split("\n\n"):
+        if len(current) + len(para) + 2 <= limit:
+            current = (current + "\n\n" + para).strip()
+        else:
+            if current:
+                chunks.append(current)
+            current = para
+    if current:
+        chunks.append(current)
+
+    total = len(chunks)
+    parts = []
+    for i, chunk in enumerate(chunks, start=1):
+        mark = "\n\n— часть %d из %d —" % (i, total)
+        if i < total:
+            link = "\nПродолжение: " + article["url"]
+            parts.append("%s\n\n%s%s\n\n%s%s" % (head, chunk, mark, SITE_LINK, link))
+        else:
+            parts.append("%s\n\n%s%s%s" % (head, chunk, mark, tail))
+    return parts
+
+
 def collect_images(article: dict, limit: int = 3) -> list[Path]:
     found: list[Path] = []
     cover = article.get("cover")
@@ -325,22 +387,41 @@ def fit_caption(payload: str, limit: int = TG_CAPTION_LIMIT) -> str:
 
 
 def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int, list[str]]:
-    """Одно сообщение на статью: фото + подпись (полный текст, если влезает)."""
-    payload, _ = build_full(article)
+    """Три режима: фото+подпись, одно текстовое сообщение, несколько частей."""
+    head, body, tail = compose_body_footer(article)
+    total = len(head) + len(body) + len(tail)
     images = collect_images(article, limit=1)
 
-    problems = preflight(article, payload, images)
+    problems = preflight(article, head + body + tail, images)
     if problems:
         return {"ok": False, "stage": "preflight", "problems": problems}, 0, problems
 
-    if images:
-        caption = fit_caption(payload)
-        result = send_photo(token, channel, images[0], caption)
-        after = verify_sent("photo", result, 1)
-        return result, 1, after
+    # 1) короткая статья — фото и весь текст в подписи
+    if total <= TG_CAPTION_LIMIT and images:
+        result = send_photo(token, channel, images[0], head + "\n\n" + body + tail)
+        return result, 1, verify_sent("photo", result, 1)
 
-    result = send_text(token, channel, payload, preview=True)
-    return result, 0, verify_sent("text", result, 1)
+    # 2) средняя — одно сообщение целиком, картинка из предпросмотра ссылки
+    if total <= TG_TEXT_LIMIT:
+        payload = head + "\n\n" + body + tail
+        result = send_text(token, channel, payload, preview=True)
+        return result, 0, verify_sent("text", result, 1)
+
+    # 3) большая — части с подписями
+    parts = build_parts(article)
+    after: list[str] = []
+    last: dict = {}
+    for index, part in enumerate(parts, start=1):
+        if index == 1 and images:
+            caption = part[: TG_CAPTION_LIMIT - 2].rsplit("\n", 1)[0] + " …"
+            last = send_photo(token, channel, images[0], caption)
+            after += verify_sent("photo", last, 1)
+        else:
+            last = send_text(token, channel, part, preview=(index == len(parts)))
+            after += verify_sent("text", last, 1)
+        if after:
+            break
+    return last, len(images), after
 
 
 def publish_article(token: str, channel: str, article: dict) -> tuple[dict, int]:
