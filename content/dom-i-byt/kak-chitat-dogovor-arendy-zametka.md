@@ -7,7 +7,6 @@ author: Редакция «Понятно про»
 tags: аренда, договор найма, залог, жильё
 cover: kak-chitat-dogovor-arendy-zametka.jpg
 status: published
-feed_exclude: true
 kind: note
 ---
 

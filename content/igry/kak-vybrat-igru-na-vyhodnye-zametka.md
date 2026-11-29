@@ -7,7 +7,6 @@ author: Редакция «Понятно про»
 tags: игры, выбор, HowLongToBeat, Steam
 cover: kak-vybrat-igru-na-vyhodnye-zametka.jpg
 status: published
-feed_exclude: true
 kind: note
 ---
 
