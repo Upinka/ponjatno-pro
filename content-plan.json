@@ -229,8 +229,11 @@
       "title": "Новогодний бюджет: сколько отложить и как не уйти в кредит",
       "rubric": "rabota-i-dohod",
       "angle": "план расходов на праздники и подарки",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-11-29T15:00:07",
+      "slot": "midday",
+      "day": "2026-11-29"
     },
     {
       "slug": "trinadcataja-zarplata-kuda-det",
@@ -813,5 +816,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-11-29T05:05:23"
+  "updated": "2026-11-29T15:00:07"
 }
