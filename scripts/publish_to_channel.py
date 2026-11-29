@@ -2,15 +2,16 @@
 # -*- coding: utf-8 -*-
 """Публикация статьи в Telegram-канал, откуда её заберёт @zen_sync_bot.
 
-Два режима:
-  full  (по умолчанию) — полный текст статьи одним сообщением (до 4096 знаков)
-  short — обложка + заголовок + подводка
+Каждый пост получает картинки:
+  • короткий текст (до 1024) — фото с полным текстом в подписи;
+  • длинный текст — альбом 2–3 картинки + полный текст вторым сообщением;
+  • если картинок в статье нет — генерируются карточки с тезисами.
 
-В конце любого поста: ссылка на сайт и на канал.
+В конце любого поста: ссылка на сайт, на канал и хештеги рубрики.
 
-    python publish_to_channel.py --slug <slug> --channel @name
-    python publish_to_channel.py --slug <slug> --channel -100... --mode short
+    python publish_to_channel.py --slug <slug> --channel -100...
     python publish_to_channel.py --slug <slug> --dry-run
+    python publish_to_channel.py --slug <slug> --mode short
 """
 
 from __future__ import annotations
@@ -33,7 +34,6 @@ TG_TEXT_LIMIT = 4096
 TG_CAPTION_LIMIT = 1024
 PROXIES = ["http://127.0.0.1:10809", "http://127.0.0.1:10808"]
 
-# хештеги вместо «разделов»: в канале Telegram они работают как фильтр
 RUBRIC_TAGS = {
     "rabota-i-dohod": "#работа #доход",
     "ii-instrumenty": "#ии #нейросети",
@@ -44,6 +44,9 @@ RUBRIC_TAGS = {
 }
 
 
+# --------------------------------------------------------------------------- #
+#  окружение, сеть, статьи
+# --------------------------------------------------------------------------- #
 def load_env() -> dict[str, str]:
     env: dict[str, str] = {}
     for path in ENV_FILES:
@@ -89,7 +92,8 @@ def parse_article(slug: str) -> dict:
 
 
 def plain(html: str) -> str:
-    html = html.replace("</p>", "\n\n").replace("<br>", "\n").replace("<br/>", "\n")
+    html = (html.replace("</p>", "\n\n")
+                .replace("<br>", "\n").replace("<br/>", "\n").replace("<br />", "\n"))
     text = re.sub(r"<h2[^>]*>(.*?)</h2>", r"\n\n\1\n", html, flags=re.S)
     text = re.sub(r"<h3[^>]*>(.*?)</h3>", r"\n\n\1\n", text, flags=re.S)
     text = re.sub(r"<li>(.*?)</li>", r"— \1\n", text, flags=re.S)
@@ -111,7 +115,6 @@ def footer(rubric: str = "") -> str:
 
 
 def build_full(article: dict) -> tuple[str, bool]:
-    """Полный текст одним сообщением. Возвращает (текст, усечено ли)."""
     body = plain(article["body"])
     tail = footer(article["rubric"]) + "\n\nПодробнее: " + article["url"]
     head = article["title"] + "\n\n"
@@ -128,11 +131,73 @@ def build_short(article: dict) -> str:
     return caption[:TG_CAPTION_LIMIT]
 
 
-def send_text(token: str, channel: str, text: str, preview: bool = False) -> dict:
-    data = urllib.parse.urlencode({
-        "chat_id": channel, "text": text,
-        "disable_web_page_preview": "false" if preview else "true",
-    }).encode()
+def collect_images(article: dict, limit: int = 3) -> list[Path]:
+    found: list[Path] = []
+    cover = article.get("cover")
+    if cover and Path(cover).exists():
+        found.append(Path(cover))
+    for src in re.findall(r'<img[^>]*src="([^"]+)"', article["body"]):
+        path = ROOT / "static" / "covers" / src.rsplit("/", 1)[-1]
+        if path.exists() and path not in found:
+            found.append(path)
+        if len(found) >= limit:
+            break
+    return found[:limit]
+
+
+def make_quote_card(article: dict, index: int) -> Path | None:
+    """Карточка с тремя тезисами — чтобы у статьи было 2–3 картинки."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        return None
+
+    bullets = [re.sub(r"<[^>]+>", "", h).strip()
+               for h in re.findall(r"<h2[^>]*>(.*?)</h2>", article["body"], re.S)]
+    if len(bullets) < 3:
+        return None
+
+    w, h = 1200, 630
+    img = Image.new("RGB", (w, h), (16, 24, 39))
+    d = ImageDraw.Draw(img)
+    for y in range(h):
+        t = y / h
+        d.line([(0, y), (w, y)], fill=(16 + int(20 * t), 24 + int(16 * t), 39 + int(40 * t)))
+
+    def load(paths: list[str], size: int):
+        for p in paths:
+            if Path(p).exists():
+                return ImageFont.truetype(p, size)
+        return ImageFont.load_default()
+
+    bold = [r"C:\Windows\Fonts\segoeuib.ttf", r"C:\Windows\Fonts\arialbd.ttf"]
+    reg = [r"C:\Windows\Fonts\segoeui.ttf", r"C:\Windows\Fonts\arial.ttf"]
+
+    d.text((70, 56), "ПОНЯТНО ПРО", font=load(reg, 26), fill=(148, 163, 184))
+    y = 150
+    for i, bullet in enumerate(bullets[index:index + 3], start=1):
+        d.text((70, y), "%d. %s" % (i, bullet[:58]), font=load(bold, 40), fill=(255, 255, 255))
+        y += 92
+    d.text((70, h - 60), "ponjatno-pro.ru", font=load(reg, 22), fill=(148, 163, 184))
+
+    out = ROOT / "dzen-manual" / "cards"
+    out.mkdir(parents=True, exist_ok=True)
+    safe = re.sub(r"[^\w\-]+", "_", article["title"])[:40]
+    path = out / ("%s-card-%d.jpg" % (safe, index + 1))
+    img.save(path, "JPEG", quality=88, optimize=True)
+    return path
+
+
+# --------------------------------------------------------------------------- #
+#  отправка
+# --------------------------------------------------------------------------- #
+def send_text(token: str, channel: str, text: str, preview: bool = False,
+              reply_to: int | None = None) -> dict:
+    params = {"chat_id": channel, "text": text,
+              "disable_web_page_preview": "false" if preview else "true"}
+    if reply_to:
+        params["reply_to_message_id"] = reply_to
+    data = urllib.parse.urlencode(params).encode()
     req = urllib.request.Request("https://api.telegram.org/bot%s/sendMessage" % token,
                                  data=data, method="POST")
     try:
@@ -143,7 +208,7 @@ def send_text(token: str, channel: str, text: str, preview: bool = False) -> dic
 
 
 def send_photo(token: str, channel: str, image: Path, caption: str) -> dict:
-    boundary = "----dshboundary"
+    boundary = "----dshphoto"
     parts: list[bytes] = []
     for name, value in (("chat_id", channel), ("caption", caption)):
         parts.append(("--%s\r\nContent-Disposition: form-data; name=\"%s\"\r\n\r\n%s\r\n"
@@ -162,6 +227,72 @@ def send_photo(token: str, channel: str, image: Path, caption: str) -> dict:
         return {"ok": False, "error": exc.read().decode("utf-8", "replace")}
 
 
+def send_album(token: str, channel: str, images: list[Path], caption: str = "") -> dict:
+    boundary = "----dshalbum"
+    parts: list[bytes] = [
+        ("--%s\r\nContent-Disposition: form-data; name=\"chat_id\"\r\n\r\n%s\r\n"
+         % (boundary, channel)).encode("utf-8")
+    ]
+    media = []
+    for i, _ in enumerate(images):
+        item = {"type": "photo", "media": "attach://file%d" % i}
+        if i == 0 and caption:
+            item["caption"] = caption
+        media.append(item)
+    parts.append(("--%s\r\nContent-Disposition: form-data; name=\"media\"\r\n\r\n%s\r\n"
+                  % (boundary, json.dumps(media, ensure_ascii=False))).encode("utf-8"))
+    for i, path in enumerate(images):
+        parts.append(("--%s\r\nContent-Disposition: form-data; name=\"file%d\"; filename=\"%s\"\r\n"
+                      "Content-Type: image/jpeg\r\n\r\n" % (boundary, i, path.name)).encode("utf-8"))
+        parts.append(path.read_bytes())
+        parts.append(b"\r\n")
+    parts.append(("--%s--\r\n" % boundary).encode("utf-8"))
+    req = urllib.request.Request(
+        "https://api.telegram.org/bot%s/sendMediaGroup" % token, data=b"".join(parts),
+        method="POST", headers={"Content-Type": "multipart/form-data; boundary=" + boundary})
+    try:
+        with make_opener().open(req, timeout=180) as resp:
+            return json.loads(resp.read().decode("utf-8", "replace"))
+    except urllib.error.HTTPError as exc:
+        return {"ok": False, "error": exc.read().decode("utf-8", "replace")}
+
+
+def publish_article(token: str, channel: str, article: dict) -> tuple[dict, int]:
+    """Публикует статью, гарантируя картинки. Возвращает (результат, число картинок)."""
+    payload, _ = build_full(article)
+    images = collect_images(article, limit=3)
+
+    if len(payload) > TG_CAPTION_LIMIT and len(images) < 2:
+        for index in (0, 3):
+            if len(images) >= 3:
+                break
+            card = make_quote_card(article, index)
+            if card:
+                images.append(card)
+
+    if len(payload) <= TG_CAPTION_LIMIT and images:
+        return send_photo(token, channel, images[0], payload), 1
+
+    if len(images) >= 2:
+        album = send_album(token, channel, images[:3], article["title"])
+        if not album.get("ok"):
+            return album, len(images)
+        first = album["result"][0].get("message_id")
+        return send_text(token, channel, payload, preview=False, reply_to=first), len(images)
+
+    if images:
+        photo = send_photo(token, channel, images[0], article["title"])
+        if not photo.get("ok"):
+            return photo, 1
+        return send_text(token, channel, payload, preview=False,
+                         reply_to=photo["result"].get("message_id")), 1
+
+    return send_text(token, channel, payload, preview=True), 0
+
+
+# --------------------------------------------------------------------------- #
+#  запуск
+# --------------------------------------------------------------------------- #
 def main() -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -174,39 +305,44 @@ def main() -> None:
     slug = args[args.index("--slug") + 1]
     env = load_env()
     channel = args[args.index("--channel") + 1] if "--channel" in args else env.get("TG_CHANNEL_ID", "")
-    mode = args[args.index("--mode") + 1] if "--mode" in args else ("short" if "--short" in args else "full")
+    mode = "short" if "--mode" in args and args[args.index("--mode") + 1] == "short" else "full"
     dry_run = "--dry-run" in args
 
     article = parse_article(slug)
+    payload = build_short(article) if mode == "short" else build_full(article)[0]
+    images = collect_images(article, limit=3)
+    if len(payload) > TG_CAPTION_LIMIT and len(images) < 2:
+        for index in (0, 3):
+            if len(images) >= 3:
+                break
+            card = make_quote_card(article, index)
+            if card:
+                images.append(card)
+
     print("статья:", article["title"])
     print("канал:", channel or "—")
     print("режим:", mode)
-
-    if mode == "short":
-        payload = build_short(article)
-        print("\n--- подпись (%d знаков) ---\n%s" % (len(payload), payload))
-    else:
-        payload, truncated = build_full(article)
-        print("\n--- сообщение (%d знаков%s) ---" % (len(payload), ", усечено" if truncated else ""))
-        print(payload[:1200] + ("\n…" if len(payload) > 1200 else ""))
+    print("текст: %d знаков, картинок: %d" % (len(payload), len(images)))
+    for p in images:
+        print("  картинка:", p.name)
 
     if dry_run:
+        print("\n--- начало текста ---")
+        print(payload[:800] + ("\n…" if len(payload) > 800 else ""))
         print("\n[сухой прогон] ничего не отправлено")
         return
-    if not channel:
-        print("\nНет канала: --channel @name или TG_CHANNEL_ID")
-        sys.exit(2)
 
     token = env.get("TG_BOT_TOKEN")
+    if not channel:
+        print("Нет канала: --channel @name или TG_CHANNEL_ID")
+        sys.exit(2)
     if not token:
-        print("\nНет TG_BOT_TOKEN")
+        print("Нет TG_BOT_TOKEN")
         sys.exit(2)
 
-    if mode == "short" and article["cover"] and article["cover"].exists():
-        result = send_photo(token, channel, article["cover"], payload)
-    else:
-        result = send_text(token, channel, payload, preview=True)
-    print("\nрезультат:", json.dumps(result, ensure_ascii=False)[:300])
+    result, used = publish_article(token, channel, article)
+    print("\nкартинок в посте:", used)
+    print("результат:", json.dumps(result, ensure_ascii=False)[:300])
 
 
 if __name__ == "__main__":

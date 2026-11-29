@@ -80,7 +80,8 @@ def main() -> None:
         if not token:
             print("нет TG_BOT_TOKEN")
             sys.exit(2)
-        result = pub.send_text(token, channel, text, preview=True)
+        result, used = pub.publish_article(token, channel, article)
+        print("   картинок:", used)
         if result.get("ok"):
             message_id = result["result"].get("message_id")
             sent[a.slug] = {
