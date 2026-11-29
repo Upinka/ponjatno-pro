@@ -1,0 +1,23 @@
+{
+  "counter": "114538214",
+  "days": 7,
+  "generated": "2026-11-29",
+  "top_pages": [
+    {
+      "path": "/",
+      "pageviews": 79,
+      "users": 37,
+      "bounce": 73.9,
+      "avg_seconds": 135.0
+    }
+  ],
+  "rubrics": [
+    {
+      "rubric": "index",
+      "pageviews": 79,
+      "users": 37,
+      "avg_seconds": 135,
+      "articles": 1
+    }
+  ]
+}
