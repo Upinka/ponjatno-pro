@@ -2,15 +2,15 @@
 # -*- coding: utf-8 -*-
 """Публикация статьи в Telegram-канал, откуда её заберёт @zen_sync_bot.
 
-Схема: мы постим в свой Telegram-канал → Синхробот Дзена копирует пост
-в канал Дзена (официальный путь, без cookies и взлома).
+Два режима:
+  full  (по умолчанию) — полный текст статьи одним сообщением (до 4096 знаков)
+  short — обложка + заголовок + подводка
 
-    python publish_to_channel.py --slug igry-zimy-2026-relizy-instrukciya --channel @my_channel
-    python publish_to_channel.py --slug ... --channel -1001234567890 --dry-run
+В конце любого поста: ссылка на сайт и на канал.
 
-Нужно:
-  • бот @MoyLichno_bot добавлен админом в канал (он публикует);
-  • @zen_sync_bot подключён к этому каналу (он переносит в Дзен).
+    python publish_to_channel.py --slug <slug> --channel @name
+    python publish_to_channel.py --slug <slug> --channel -100... --mode short
+    python publish_to_channel.py --slug <slug> --dry-run
 """
 
 from __future__ import annotations
@@ -27,33 +27,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ENV_FILES = [ROOT / ".env", ROOT.parent / "tg-ai" / ".env"]
-TG_LIMIT = 1024  # подпись к фото
-SITE_LINK = "https://ponjatno-pro.ru/"  # ссылка в конце каждого поста
-TG_LINK = "https://t.me/ponjatnopro"  # канал в Telegram
-PROXY_CACHE: dict[str, str | None] = {}
-PROXY_CANDIDATES = ["http://127.0.0.1:10809", "http://127.0.0.1:10808"]
-
-
-def proxy_url(env: dict[str, str]) -> str | None:
-    """Выбираем прокси: из окружения, из .env или первый живой локальный."""
-    explicit = env.get("TG_PROXY") or os.environ.get("HTTPS_PROXY")
-    if explicit:
-        return explicit
-    for url in PROXY_CANDIDATES:
-        host, port = url.split("//")[1].split(":")
-        try:
-            with socket.create_connection((host, int(port)), timeout=1):
-                return url
-        except OSError:
-            continue
-    return None
-
-
-def make_opener(proxy: str | None) -> urllib.request.OpenerDirector:
-    if proxy:
-        return urllib.request.build_opener(
-            urllib.request.ProxyHandler({"http": proxy, "https": proxy}))
-    return urllib.request.build_opener()
+SITE_LINK = "https://ponjatno-pro.ru/"
+TG_LINK = "https://t.me/ponjatnopro"
+TG_TEXT_LIMIT = 4096
+TG_CAPTION_LIMIT = 1024
+PROXIES = ["http://127.0.0.1:10809", "http://127.0.0.1:10808"]
 
 
 def load_env() -> dict[str, str]:
@@ -69,6 +47,18 @@ def load_env() -> dict[str, str]:
         if os.environ.get(key):
             env[key] = os.environ[key]
     return env
+
+
+def make_opener() -> urllib.request.OpenerDirector:
+    for url in PROXIES:
+        host, port = url.split("//")[1].split(":")
+        try:
+            with socket.create_connection((host, int(port)), timeout=1):
+                return urllib.request.build_opener(
+                    urllib.request.ProxyHandler({"http": url, "https": url}))
+        except OSError:
+            continue
+    return urllib.request.build_opener()
 
 
 def parse_article(slug: str) -> dict:
@@ -89,54 +79,72 @@ def parse_article(slug: str) -> dict:
 
 
 def plain(html: str) -> str:
+    html = html.replace("</p>", "\n\n").replace("<br>", "\n").replace("<br/>", "\n")
     text = re.sub(r"<h2[^>]*>(.*?)</h2>", r"\n\n\1\n", html, flags=re.S)
     text = re.sub(r"<h3[^>]*>(.*?)</h3>", r"\n\n\1\n", text, flags=re.S)
     text = re.sub(r"<li>(.*?)</li>", r"— \1\n", text, flags=re.S)
     text = re.sub(r"<blockquote[^>]*>(.*?)</blockquote>", r"«\1»", text, flags=re.S)
+    text = re.sub(r"<figcaption[^>]*>(.*?)</figcaption>", r"\1", text, flags=re.S)
     text = re.sub(r"<[^>]+>", "", text)
-    text = text.replace("&nbsp;", " ").replace("&amp;", "&")
-    text = text.replace("&laquo;", "«").replace("&raquo;", "»").replace("&mdash;", "—")
+    text = (text.replace("&nbsp;", " ").replace("&amp;", "&")
+                .replace("&laquo;", "«").replace("&raquo;", "»")
+                .replace("&mdash;", "—").replace("&quot;", '"'))
+    text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
 
 
-def build_caption(article: dict) -> str:
-    """Заголовок + начало текста: Дзен берёт заголовком первое предложение."""
+def footer() -> str:
+    return "\n\n🌐 Сайт: %s\n✈️ Telegram: %s" % (SITE_LINK, TG_LINK)
+
+
+def build_full(article: dict) -> tuple[str, bool]:
+    """Полный текст одним сообщением. Возвращает (текст, усечено ли)."""
     body = plain(article["body"])
-    paragraphs = [p.strip() for p in body.split("\n\n") if p.strip()]
-    start = article["lead"].strip() if article["lead"] else (paragraphs[0] if paragraphs else "")
-    caption = "%s\n\n%s\n\n🌐 Сайт: %s\n✈️ Telegram: %s" % (article["title"], start, SITE_LINK, TG_LINK)
-    return caption[:TG_LIMIT]
+    tail = footer() + "\n\nПодробнее: " + article["url"]
+    head = article["title"] + "\n\n"
+    budget = TG_TEXT_LIMIT - len(head) - len(tail) - 40
+    truncated = len(body) > budget
+    if truncated:
+        body = body[:budget].rsplit("\n", 1)[0].rstrip() + "\n\n…"
+    return head + body + tail, truncated
+
+
+def build_short(article: dict) -> str:
+    start = article["lead"].strip() or plain(article["body"]).split("\n\n")[0]
+    caption = "%s\n\n%s%s" % (article["title"], start, footer())
+    return caption[:TG_CAPTION_LIMIT]
+
+
+def send_text(token: str, channel: str, text: str, preview: bool = False) -> dict:
+    data = urllib.parse.urlencode({
+        "chat_id": channel, "text": text,
+        "disable_web_page_preview": "false" if preview else "true",
+    }).encode()
+    req = urllib.request.Request("https://api.telegram.org/bot%s/sendMessage" % token,
+                                 data=data, method="POST")
+    try:
+        with make_opener().open(req, timeout=60) as resp:
+            return json.loads(resp.read().decode("utf-8", "replace"))
+    except urllib.error.HTTPError as exc:
+        return {"ok": False, "error": exc.read().decode("utf-8", "replace")}
 
 
 def send_photo(token: str, channel: str, image: Path, caption: str) -> dict:
-    boundary = "----dsh" + str(int(Path().stat().st_mtime)) if False else "----dshboundary"
+    boundary = "----dshboundary"
     parts: list[bytes] = []
-    for name, value in (("chat_id", channel), ("caption", caption), ("parse_mode", "HTML")):
+    for name, value in (("chat_id", channel), ("caption", caption)):
         parts.append(("--%s\r\nContent-Disposition: form-data; name=\"%s\"\r\n\r\n%s\r\n"
                       % (boundary, name, value)).encode("utf-8"))
     parts.append(("--%s\r\nContent-Disposition: form-data; name=\"photo\"; filename=\"%s\"\r\n"
                   "Content-Type: image/jpeg\r\n\r\n" % (boundary, image.name)).encode("utf-8"))
     parts.append(image.read_bytes())
     parts.append(("\r\n--%s--\r\n" % boundary).encode("utf-8"))
-    body = b"".join(parts)
     req = urllib.request.Request(
-        "https://api.telegram.org/bot%s/sendPhoto" % token, data=body, method="POST",
+        "https://api.telegram.org/bot%s/sendPhoto" % token, data=b"".join(parts), method="POST",
         headers={"Content-Type": "multipart/form-data; boundary=" + boundary})
     try:
-        with urllib.request.urlopen(req, timeout=120) as resp:
-            return json.loads(resp.read().decode("utf-8", "replace"))
-    except urllib.error.HTTPError as exc:
-        return {"ok": False, "error": exc.read().decode("utf-8", "replace")}
-
-
-def send_text(token: str, channel: str, text: str) -> dict:
-    data = urllib.parse.urlencode({"chat_id": channel, "text": text,
-                                   "disable_web_page_preview": "true"}).encode()
-    req = urllib.request.Request("https://api.telegram.org/bot%s/sendMessage" % token,
-                                 data=data, method="POST")
-    try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
+        with make_opener().open(req, timeout=120) as resp:
             return json.loads(resp.read().decode("utf-8", "replace"))
     except urllib.error.HTTPError as exc:
         return {"ok": False, "error": exc.read().decode("utf-8", "replace")}
@@ -150,36 +158,43 @@ def main() -> None:
     if "--slug" not in args:
         print(__doc__)
         sys.exit(2)
+
     slug = args[args.index("--slug") + 1]
     env = load_env()
     channel = args[args.index("--channel") + 1] if "--channel" in args else env.get("TG_CHANNEL_ID", "")
+    mode = args[args.index("--mode") + 1] if "--mode" in args else ("short" if "--short" in args else "full")
     dry_run = "--dry-run" in args
 
     article = parse_article(slug)
-    caption = build_caption(article)
     print("статья:", article["title"])
     print("канал:", channel or "—")
-    print("обложка:", article["cover"])
-    print("--- подпись к посту ---")
-    print(caption)
+    print("режим:", mode)
+
+    if mode == "short":
+        payload = build_short(article)
+        print("\n--- подпись (%d знаков) ---\n%s" % (len(payload), payload))
+    else:
+        payload, truncated = build_full(article)
+        print("\n--- сообщение (%d знаков%s) ---" % (len(payload), ", усечено" if truncated else ""))
+        print(payload[:1200] + ("\n…" if len(payload) > 1200 else ""))
 
     if dry_run:
         print("\n[сухой прогон] ничего не отправлено")
         return
     if not channel:
-        print("\nНет канала: передайте --channel @name или задайте TG_CHANNEL_ID")
+        print("\nНет канала: --channel @name или TG_CHANNEL_ID")
         sys.exit(2)
 
     token = env.get("TG_BOT_TOKEN")
     if not token:
-        print("\nНет TG_BOT_TOKEN в окружении или .env")
+        print("\nНет TG_BOT_TOKEN")
         sys.exit(2)
 
-    if article["cover"] and article["cover"].exists():
-        result = send_photo(token, channel, article["cover"], caption)
+    if mode == "short" and article["cover"] and article["cover"].exists():
+        result = send_photo(token, channel, article["cover"], payload)
     else:
-        result = send_text(token, channel, caption)
-    print("\nрезультат:", json.dumps(result, ensure_ascii=False)[:400])
+        result = send_text(token, channel, payload, preview=True)
+    print("\nрезультат:", json.dumps(result, ensure_ascii=False)[:300])
 
 
 if __name__ == "__main__":
