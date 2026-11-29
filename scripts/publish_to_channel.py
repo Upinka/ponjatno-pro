@@ -33,6 +33,16 @@ TG_TEXT_LIMIT = 4096
 TG_CAPTION_LIMIT = 1024
 PROXIES = ["http://127.0.0.1:10809", "http://127.0.0.1:10808"]
 
+# хештеги вместо «разделов»: в канале Telegram они работают как фильтр
+RUBRIC_TAGS = {
+    "rabota-i-dohod": "#работа #доход",
+    "ii-instrumenty": "#ии #нейросети",
+    "dom-i-byt": "#дом #быт",
+    "karta-i-put": "#авто #дача",
+    "igry": "#игры",
+    "muzyka": "#музыка",
+}
+
 
 def load_env() -> dict[str, str]:
     env: dict[str, str] = {}
@@ -94,14 +104,16 @@ def plain(html: str) -> str:
     return text.strip()
 
 
-def footer() -> str:
-    return "\n\n🌐 Сайт: %s\n✈️ Telegram: %s" % (SITE_LINK, TG_LINK)
+def footer(rubric: str = "") -> str:
+    tags = RUBRIC_TAGS.get(rubric, "")
+    tag_line = ("\n" + tags + " #понятнопро") if tags else ""
+    return "\n\n🌐 Сайт: %s\n✈️ Telegram: %s%s" % (SITE_LINK, TG_LINK, tag_line)
 
 
 def build_full(article: dict) -> tuple[str, bool]:
     """Полный текст одним сообщением. Возвращает (текст, усечено ли)."""
     body = plain(article["body"])
-    tail = footer() + "\n\nПодробнее: " + article["url"]
+    tail = footer(article["rubric"]) + "\n\nПодробнее: " + article["url"]
     head = article["title"] + "\n\n"
     budget = TG_TEXT_LIMIT - len(head) - len(tail) - 40
     truncated = len(body) > budget
@@ -112,7 +124,7 @@ def build_full(article: dict) -> tuple[str, bool]:
 
 def build_short(article: dict) -> str:
     start = article["lead"].strip() or plain(article["body"]).split("\n\n")[0]
-    caption = "%s\n\n%s%s" % (article["title"], start, footer())
+    caption = "%s\n\n%s%s" % (article["title"], start, footer(article["rubric"]))
     return caption[:TG_CAPTION_LIMIT]
 
 
