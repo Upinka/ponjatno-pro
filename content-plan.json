@@ -229,7 +229,7 @@
       "title": "Новогодний бюджет: сколько отложить и как не уйти в кредит",
       "rubric": "rabota-i-dohod",
       "angle": "план расходов на праздники и подарки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-11-29T15:00:07",
       "slot": "midday",
@@ -264,8 +264,11 @@
       "title": "Что нового в нейросетях за месяц: 5 изменений для быта",
       "rubric": "ii-instrumenty",
       "angle": "обзор изменений без хайпа",
-      "status": "new",
-      "tag": "trend"
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-11-29T20:00:08",
+      "slot": "evening",
+      "day": "2026-11-29"
     },
     {
       "slug": "ii-agenty-chto-jeto",
@@ -816,5 +819,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-11-29T15:00:07"
+  "updated": "2026-11-29T20:14:37"
 }
