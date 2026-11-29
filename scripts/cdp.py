@@ -33,8 +33,9 @@ def tabs() -> list[dict]:
 
 
 class Tab:
-    def __init__(self, ws_url: str):
-        self.ws = websocket.create_connection(ws_url, timeout=30, suppress_origin=True)
+    def __init__(self, ws_url: str, timeout: float = 120.0):
+        self.ws_url = ws_url
+        self.ws = websocket.create_connection(ws_url, timeout=timeout, suppress_origin=True)
         self.counter = 0
 
     def call(self, method: str, **params):
@@ -55,23 +56,80 @@ class Tab:
                         awaitPromise=True)
         return res.get("result", {}).get("result", {}).get("value")
 
+    def bring_to_front(self) -> None:
+        try:
+            self.call("Page.bringToFront")
+            self.call("Page.enable")
+        except Exception:
+            pass
+
+    def wait_js(self, expression: str, timeout: float = 20.0, interval: float = 0.5):
+        """Ждёт, пока выражение вернёт истинное значение. Возвращает значение или None."""
+        deadline = time.time() + timeout
+        while time.time() < deadline:
+            try:
+                val = self.js(expression)
+            except Exception:
+                val = None
+            if val:
+                return val
+            time.sleep(interval)
+        return None
+
     def click(self, x: float, y: float) -> None:
         for kind in ("mousePressed", "mouseReleased"):
             self.call("Input.dispatchMouseEvent", type=kind, x=x, y=y,
                       button="left", clickCount=1)
 
-    def shot(self, path: Path) -> Path:
-        res = self.call("Page.captureScreenshot", format="png")
-        data = res.get("result", {}).get("data", "")
+    def shot(self, path) -> Path:
+        """Скриншот вкладки. Каждый кадр снимается через свежее соединение:
+        на долгоживущем сокете captureScreenshot иногда не отвечает (окно
+        перекрыто/свёрнуто, композитор приостановлен)."""
+        path = Path(path)
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(base64.b64decode(data))
-        return path
+        last: Exception | None = None
+        for params in ({"format": "png"},
+                       {"format": "png", "captureBeyondViewport": True},
+                       {"format": "jpeg", "quality": 90}):
+            fresh = None
+            try:
+                fresh = Tab(self.ws_url, timeout=90)
+                fresh.call("Page.bringToFront")
+                fresh.call("Page.enable")
+                time.sleep(0.3)
+                res = fresh.call("Page.captureScreenshot", **params)
+                data = res.get("result", {}).get("data", "")
+                if data:
+                    path.write_bytes(base64.b64decode(data))
+                    return path
+                last = RuntimeError("пустой captureScreenshot: %s" % str(res)[:200])
+            except Exception as exc:
+                last = exc
+            finally:
+                if fresh is not None:
+                    try:
+                        fresh.ws.close()
+                    except Exception:
+                        pass
+        raise RuntimeError("скриншот не получен: %s" % last)
 
 
 def page_tab() -> Tab:
     items = [t for t in tabs() if t.get("type") == "page"]
     if not items:
         raise SystemExit("нет открытых вкладок Chrome")
+
+    def score(t: dict) -> int:
+        url = t.get("url") or ""
+        if "dzen.ru/profile/editor" in url:
+            return 0
+        if "dzen.ru" in url:
+            return 1
+        if url.startswith("about:"):
+            return 9
+        return 5
+
+    items.sort(key=score)
     return Tab(items[0]["webSocketDebuggerUrl"])
 
 

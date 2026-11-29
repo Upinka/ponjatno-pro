@@ -1,0 +1,49 @@
+{
+ "6b095eeb2680b012bd2d1012": {
+  "ok": true,
+  "cover_file": "muzyka-plejlist.jpg",
+  "cover_id": "6b0c807d5afe6d0c9889a88c",
+  "cover_image": "pub_6b095eeb2680b012bd2d1012_6b0c807d5afe6d0c9889a88c",
+  "shot": "F:\\ProjectDeepSeek\\dzen-portal\\shots\\cover-bd2d1012.png",
+  "problems": [],
+  "title": "Почему музыка мешает думать и когда всё-таки помогает"
+ },
+ "6b095eec77e7d324ba47a62": {
+  "ok": false,
+  "cover_file": null,
+  "cover_id": null,
+  "cover_image": null,
+  "shot": null,
+  "problems": [
+   "нет обложки: файла нет в static/covers"
+  ],
+  "title": null
+ },
+ "6b095eebc77e7d324ba47a4e": {
+  "ok": true,
+  "cover_file": "avto-servis.jpg",
+  "cover_id": "6b0c80861388550080458774",
+  "cover_image": "pub_6b095eebc77e7d324ba47a4e_6b0c80861388550080458774",
+  "shot": "F:\\ProjectDeepSeek\\dzen-portal\\shots\\cover-4ba47a4e.png",
+  "problems": [],
+  "title": "Как выбрать автосервис и не переплатить: 7 проверок до записи"
+ },
+ "6b095eeec77e7d324ba47a62": {
+  "ok": true,
+  "cover_file": "gta-6-pervye-dni-chto-delat-zametka.jpg",
+  "cover_id": "6b0c80821ac1d84b0d65652e",
+  "cover_image": "pub_6b095eeec77e7d324ba47a62_6b0c80821ac1d84b0d65652e",
+  "shot": "F:\\ProjectDeepSeek\\dzen-portal\\shots\\cover-4ba47a62.png",
+  "problems": [],
+  "title": "GTA 6: что успеть в первые дни и на что не тратить время"
+ },
+ "6b095eeb2680b012bd2d101c": {
+  "ok": true,
+  "cover_file": "protechka-v-kvartire-chto-delat-instrukciya.jpg",
+  "cover_id": "6b095eecd48ca10b64a1c94b",
+  "cover_image": "pub_6b095eeb2680b012bd2d101c_6b095eecd48ca10b64a1c94b",
+  "shot": "F:\\ProjectDeepSeek\\dzen-portal\\shots\\cover-bd2d101c.png",
+  "problems": [],
+  "title": "Протечка в квартире: порядок действий за 10 минут"
+ }
+}

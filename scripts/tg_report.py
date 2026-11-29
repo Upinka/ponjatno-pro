@@ -104,17 +104,20 @@ def build_message(data: dict) -> str:
     return "\n".join(lines)
 
 
-def send(text: str, token: str, chat_id: str) -> None:
+def send(text: str, token: str, chat_id: str, chat_id_override: str | None = None) -> None:
     url = "https://api.telegram.org/bot%s/sendMessage" % token
     payload = urllib.parse.urlencode({
-        "chat_id": chat_id,
+        "chat_id": chat_id_override or chat_id,
         "text": text,
         "parse_mode": "HTML",
         "disable_web_page_preview": "true",
     }).encode("utf-8")
     req = urllib.request.Request(url, data=payload, method="POST")
+    proxy = os.environ.get("TG_PROXY", "http://127.0.0.1:10809")
+    opener = urllib.request.build_opener(
+        urllib.request.ProxyHandler({"http": proxy, "https": proxy}))
     try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
+        with opener.open(req, timeout=45) as resp:
             body = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", "replace")
@@ -124,7 +127,42 @@ def send(text: str, token: str, chat_id: str) -> None:
 
     if not body.get("ok"):
         raise SystemExit("Telegram вернул ошибку: %s" % json.dumps(body, ensure_ascii=False))
-    print("Отправлено в чат %s" % chat_id)
+    print("Отправлено в чат %s" % (chat_id_override or chat_id))
+
+
+def send_photo(path: str, caption: str, token: str, chat_id: str,
+               chat_id_override: str | None = None) -> None:
+    boundary = "----dshformboundary7MA4YWxkTrZu0gW"
+    data = Path(path).read_bytes()
+    parts = []
+    def field(name, value):
+        parts.append(("--%s\r\nContent-Disposition: form-data; name=\"%s\"\r\n\r\n%s\r\n"
+                      % (boundary, name, value)).encode("utf-8"))
+    field("chat_id", chat_id_override or chat_id)
+    field("caption", caption[:1000])
+    field("parse_mode", "HTML")
+    parts.append(("--%s\r\nContent-Disposition: form-data; name=\"photo\"; filename=\"%s\"\r\n"
+                  "Content-Type: image/png\r\n\r\n" % (boundary, Path(path).name)).encode("utf-8"))
+    parts.append(data)
+    parts.append(("\r\n--%s--\r\n" % boundary).encode("utf-8"))
+    body = b"".join(parts)
+
+    url = "https://api.telegram.org/bot%s/sendPhoto" % token
+    req = urllib.request.Request(url, data=body, method="POST", headers={
+        "Content-Type": "multipart/form-data; boundary=%s" % boundary})
+    proxy = os.environ.get("TG_PROXY", "http://127.0.0.1:10809")
+    opener = urllib.request.build_opener(
+        urllib.request.ProxyHandler({"http": proxy, "https": proxy}))
+    try:
+        with opener.open(req, timeout=60) as resp:
+            result = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        raise SystemExit("Telegram ответил %s: %s" % (exc.code, exc.read().decode("utf-8", "replace")))
+    except urllib.error.URLError as exc:
+        raise SystemExit("Не удалось связаться с Telegram: %s" % exc.reason)
+    if not result.get("ok"):
+        raise SystemExit("Telegram вернул ошибку: %s" % json.dumps(result, ensure_ascii=False))
+    print("Фото отправлено в чат %s" % (chat_id_override or chat_id))
 
 
 def main() -> None:
@@ -137,6 +175,16 @@ def main() -> None:
         text = args[idx + 1] if len(args) > idx + 1 else "ping"
     else:
         text = build_message(collect())
+
+    chat_override = None
+    if "--chat" in args:
+        i = args.index("--chat")
+        chat_override = args[i + 1] if len(args) > i + 1 else None
+
+    photo = None
+    if "--photo" in args:
+        i = args.index("--photo")
+        photo = args[i + 1] if len(args) > i + 1 else None
 
     if "--dry-run" in args:
         print(text)
@@ -151,7 +199,10 @@ def main() -> None:
         print(text)
         sys.exit(2)
 
-    send(text, token, chat_id)
+    if photo:
+        send_photo(photo, text, token, chat_id, chat_override)
+    else:
+        send(text, token, chat_id, chat_override)
 
 
 if __name__ == "__main__":
