@@ -182,6 +182,25 @@ def inline(text: str) -> str:
     return out
 
 
+
+def tables_to_lists(html_text: str) -> str:
+    """Дзен не принимает <table> — переводим таблицы в список для ленты."""
+    def repl(match: re.Match) -> str:
+        table = match.group(0)
+        items = []
+        for row in re.findall(r"<tr>(.*?)</tr>", table, re.S):
+            cells = [re.sub(r"<[^>]+>", "", c).strip()
+                     for c in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", row, re.S)]
+            cells = [c for c in cells if c]
+            if not cells:
+                continue
+            head = cells[0]
+            rest = "; ".join(cells[1:])
+            items.append("<li><b>%s</b>%s</li>" % (head, (" — " + rest) if rest else ""))
+        return "<ul>%s</ul>" % "".join(items) if items else ""
+    return re.sub(r"<table>.*?</table>", repl, html_text, flags=re.S)
+
+
 def md_to_html(md: str) -> str:
     lines = md.replace("\r\n", "\n").split("\n")
     blocks: list[str] = []
@@ -596,7 +615,7 @@ def build(clean: bool = False) -> None:
     items_xml = []
     for a in in_window:
         abs_link = base + a.url_path
-        body_html = md_to_html(a.body_md).replace("]]>", "]]&gt;")
+        body_html = tables_to_lists(md_to_html(a.body_md)).replace("]]>", "]]&gt;")
         enclosure = ""
         if a.cover:
             size = 0
