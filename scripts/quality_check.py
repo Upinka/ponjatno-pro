@@ -110,7 +110,7 @@ def check(article) -> tuple[int, list[tuple[str, str]]]:
 
     # голые утверждения без источника
     claim_hits = [c for c in UNSOURCED_CLAIM if c in low]
-    if claim_hits and "http" not in low:
+    if claim_hits and not re.search(r"https?://|\b[a-z0-9-]+\.(?:ru|com|org|net|io)\b", low):
         add("high", "утверждение без источника: " + ", ".join(claim_hits[:2]), 12)
 
     # мета-язык
@@ -138,11 +138,58 @@ def check(article) -> tuple[int, list[tuple[str, str]]]:
     if re.search(r"\[[^\]]*\]\(\s*\)", body):
         add("medium", "ссылка с пустым адресом", 6)
 
-    # источники для статей с цифрами
-    if re.search(r"\d+\s?(₽|руб|%)", body) and "http" not in low and article.kind == "article":
-        add("low", "цифры без ссылок на источники", 4)
+    # жёсткое правило: цифра без источника — не публикуем
+    has_numbers = bool(re.search(r"\d+\s?(₽|руб\.?|%|млрд|млн|тыс\.?)", body))
+    has_links = bool(re.search(r"https?://|\b[a-z0-9-]+\.(?:ru|com|org|net|io)\b", low))
+    if has_numbers and not has_links:
+        if article.kind in ("article", "instruction"):
+            add("high", "цифры без ссылки на источник — жёсткое правило", 25)
+        else:
+            add("medium", "цифры без ссылки на источник (для заметки допустимо)", 8)
 
     return max(0, score), issues
+
+
+def send_telegram(text: str) -> bool:
+    """Отправляет отчёт в Telegram через того же бота, что и публикации."""
+    import json
+    import socket
+    import urllib.parse
+    import urllib.request
+
+    env: dict[str, str] = {}
+    for path in (ROOT / ".env", ROOT.parent / "tg-ai" / ".env"):
+        if not path.exists():
+            continue
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if "=" in line and not line.strip().startswith("#"):
+                k, v = line.split("=", 1)
+                env.setdefault(k.strip(), v.strip())
+    token, chat = env.get("TG_BOT_TOKEN"), env.get("TG_CHAT_ID", "1130324960")
+    if not token:
+        print("нет TG_BOT_TOKEN — отчёт не отправлен")
+        return False
+
+    proxy = None
+    for url in ("http://127.0.0.1:10809", "http://127.0.0.1:10808"):
+        host, port = url.split("//")[1].split(":")
+        try:
+            with socket.create_connection((host, int(port)), timeout=1):
+                proxy = url
+                break
+        except OSError:
+            continue
+    opener = (urllib.request.build_opener(urllib.request.ProxyHandler({"http": proxy, "https": proxy}))
+              if proxy else urllib.request.build_opener())
+    data = urllib.parse.urlencode({"chat_id": chat, "text": text,
+                                   "parse_mode": "HTML",
+                                   "disable_web_page_preview": "true"}).encode()
+    try:
+        with opener.open("https://api.telegram.org/bot%s/sendMessage" % token, data=data, timeout=30) as resp:
+            return bool(json.loads(resp.read().decode("utf-8", "replace")).get("ok"))
+    except Exception as exc:  # noqa: BLE001
+        print("не удалось отправить: %s" % exc)
+        return False
 
 
 def main() -> None:
@@ -150,7 +197,8 @@ def main() -> None:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
     args = sys.argv[1:]
-    days = int(args[args.index("--days") + 1]) if "--days" in args else None
+    days = int(args[args.index("--days") + 1]) if "--days" in args else (
+        2 if "--telegram" in args else None)
     fail_under = int(args[args.index("--fail-under") + 1]) if "--fail-under" in args else None
 
     articles = build.load_articles()
@@ -172,6 +220,23 @@ def main() -> None:
         short = "; ".join("%s: %s" % (sev, msg) for sev, msg in issues[:4]) or "—"
         lines.append("| %d | %s | %s |" % (score, a.title[:60], short))
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    if "--telegram" in args:
+        avg = sum(r[0] for r in rows) / max(1, len(rows))
+        msg = ["<b>Качество статей</b> · " + datetime.now().strftime("%d.%m %H:%M"),
+               "Статей за период: %d, средняя оценка: %.1f" % (len(rows), avg)]
+        if rows:
+            msg.append("\n<b>Худшие три:</b>")
+            for score, a, issues in rows[:3]:
+                msg.append("\n%d/100 — %s" % (score, a.title[:70]))
+                for sev, text in issues[:3]:
+                    msg.append("  • [%s] %s" % (sev, text))
+        else:
+            msg.append("\nЗа период статей не было.")
+        sent = send_telegram("\n".join(msg))
+        print("telegram:", "отправлено" if sent else "не отправлено")
+        if not sent:
+            sys.exit(2)
 
     print("проверено статей: %d" % len(rows))
     print("средняя оценка: %.1f" % (sum(r[0] for r in rows) / max(1, len(rows))))

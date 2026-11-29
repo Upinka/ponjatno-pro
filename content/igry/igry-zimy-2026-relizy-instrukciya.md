@@ -62,3 +62,8 @@ kind: instruction
 3. Предзаказ — только осознанно.
 4. Правила возврата прочитаны.
 5. В корзине одна игра, а не пять.
+
+## Источники
+
+- [Правила возврата средств в Steam](https://store.steampowered.com/steam_refunds/) — 14 дней и менее двух часов игры.
+- [Политика возвратов PlayStation](https://www.playstation.com/ru-ru/support/store/ps-store-refund-policy/) — условия для консольных покупок.
