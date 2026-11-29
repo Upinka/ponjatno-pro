@@ -233,6 +233,39 @@ def build_series(article: dict) -> list[tuple[str, str]]:
     return captions
 
 
+
+RICH_LIMIT = 32000
+
+
+def build_rich_html(article: dict) -> str:
+    """Полная статья одним rich-сообщением: заголовок, картинка, текст, ссылки."""
+    body = article["body"]
+    body = body.replace("<p>", "<p>")
+    cover_url = ("https://ponjatno-pro.ru/static/covers/" + Path(article["cover"]).name
+                 if article.get("cover") else "")
+    head = "<h1>%s</h1>" % article["title"]
+    lead = ("<p><i>%s</i></p>" % article["lead"]) if article.get("lead") else ""
+    image = ('<img src="%s"/>' % cover_url) if cover_url else ""
+    tags = RUBRIC_TAGS.get(article["rubric"], "")
+    tail = ('<p><a href="%s">Сайт</a> · <a href="%s">Telegram</a> · '
+            '<a href="%s">Полная версия</a></p>' % (SITE_LINK, TG_LINK, article["url"]))
+    if tags:
+        tail = "<p>%s</p>" % tags + tail
+    html = head + image + lead + body + tail
+    return html[:RICH_LIMIT]
+
+
+def send_rich(token: str, channel: str, html: str) -> dict:
+    data = urllib.parse.urlencode({"chat_id": channel, "html": html}).encode()
+    req = urllib.request.Request("https://api.telegram.org/bot%s/sendRichMessage" % token,
+                                 data=data, method="POST")
+    try:
+        with make_opener().open(req, timeout=120) as resp:
+            return json.loads(resp.read().decode("utf-8", "replace"))
+    except urllib.error.HTTPError as exc:
+        return {"ok": False, "error": exc.read().decode("utf-8", "replace")}
+
+
 def collect_images(article: dict, limit: int = 3) -> list[Path]:
     found: list[Path] = []
     cover = article.get("cover")
@@ -431,25 +464,19 @@ def fit_caption(payload: str, limit: int = TG_CAPTION_LIMIT) -> str:
 
 
 def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int, list[str]]:
-    """Каждая часть — с картинкой. Короткую статью не дробим."""
+    """Один пост: фото + подпись с целыми абзацами и ссылками."""
     captions = build_series(article)
-    images = series_images(article, len(captions))
+    caption = captions[0]
+    cover = Path(article["cover"]) if article.get("cover") else None
+    images = [cover] if cover and cover.exists() else []
 
-    problems = preflight(article, captions[0] if captions else "", images)
-    if len(images) < len(captions):
-        problems.append("картинок %d, а частей %d — всем частям картинки не хватит"
-                        % (len(images), len(captions)))
+    problems = preflight(article, caption, images)
     if problems:
         return {"ok": False, "stage": "preflight", "problems": problems}, 0, problems
 
-    after: list[str] = []
-    last: dict = {}
-    for index, caption in enumerate(captions):
-        last = send_photo(token, channel, images[index], caption)
-        after += verify_sent("photo", last, 1)
-        if after:
-            break
-    return last, len(captions), after
+    result = send_photo(token, channel, images[0], caption)
+    after = verify_sent("photo", result, 1)
+    return result, 1, after
 
 
 def publish_article(token: str, channel: str, article: dict) -> tuple[dict, int]:
