@@ -387,6 +387,366 @@
       "angle": "Bandcamp, мерч, билеты, подписки",
       "status": "new",
       "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-odeyalo",
+      "title": "Как выбрать одеяло: вес, наполнитель и температура в спальне",
+      "rubric": "dom-i-byt",
+      "angle": "без переплаты за «эко» и «антибактериальное»",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "zimnee-uteplenie-okon",
+      "title": "Утепление окон на зиму: что реально работает",
+      "rubric": "dom-i-byt",
+      "angle": "ленты, плёнки и когда нужен мастер",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "plesen-v-vannoj",
+      "title": "Плесень в ванной: почему возвращается и как убрать навсегда",
+      "rubric": "dom-i-byt",
+      "angle": "влажность, вентиляция, обработка",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-plitku",
+      "title": "Как выбрать плитку для кухни: 6 параметров",
+      "rubric": "dom-i-byt",
+      "angle": "износ, уход, цена за метр",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "hranenie-ovoshhej-zimoj",
+      "title": "Хранение овощей зимой в квартире и на балконе",
+      "rubric": "dom-i-byt",
+      "angle": "температура, влажность, ошибки",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "nakip-v-chajnike",
+      "title": "Накипь в чайнике: чем убрать и почему она возвращается",
+      "rubric": "dom-i-byt",
+      "angle": "лимонная кислота, фильтры, жёсткость воды",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "novogodnie-girlandy-bezopasnost",
+      "title": "Новогодние гирлянды: как не устроить пожар",
+      "rubric": "dom-i-byt",
+      "angle": "мощность, блок питания, правила",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "remont-kraski-sten",
+      "title": "Покраска стен своими руками: что купить и как не испортить",
+      "rubric": "dom-i-byt",
+      "angle": "грунт, валики, слои",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-prosit-povyshenie",
+      "title": "Как просить повышение: разговор, к которому готовятся заранее",
+      "rubric": "rabota-i-dohod",
+      "angle": "аргументы, цифры, момент",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "novogodnjaja-podrabotka",
+      "title": "Подработка в декабре: где реально платят перед праздниками",
+      "rubric": "rabota-i-dohod",
+      "angle": "сферы, ставки, график",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "rezjume-2027",
+      "title": "Резюме в 2027: что убрать, что добавить",
+      "rubric": "rabota-i-dohod",
+      "angle": "формат, ключевые слова, ИИ",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "nalogovyj-vychet-za-obuchenie",
+      "title": "Налоговый вычет за обучение: как вернуть часть денег",
+      "rubric": "rabota-i-dohod",
+      "angle": "кто может, документы, сроки",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-najti-klientov-portfolio",
+      "title": "Как найти первых клиентов, если есть только портфолио",
+      "rubric": "rabota-i-dohod",
+      "angle": "каналы, письма, тестовые задачи",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "peregovory-o-zarplate",
+      "title": "Переговоры о зарплате: что говорить про вилку",
+      "rubric": "rabota-i-dohod",
+      "angle": "формулировки, пауза, отказ",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "podarki-kollegam-bjudzhet",
+      "title": "Подарки коллегам: как уложиться в бюджет и не попасть в неловкость",
+      "rubric": "rabota-i-dohod",
+      "angle": "суммы, формат, этикет",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "udalennaja-vakansija-proverka",
+      "title": "Как проверить удалённую вакансию на обман",
+      "rubric": "rabota-i-dohod",
+      "angle": "красные флаги, тестовые задания",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ii-dlja-planirovanija",
+      "title": "ИИ для планирования недели: что работает, а что нет",
+      "rubric": "ii-instrumenty",
+      "angle": "сценарии, ограничения, шаблоны",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-proverit-tekst-ii",
+      "title": "Как понять, что текст написан нейросетью",
+      "rubric": "ii-instrumenty",
+      "angle": "признаки, детекторы, пределы точности",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "ii-dlja-jazykov",
+      "title": "ИИ для изучения языка: где помогает, а где мешает",
+      "rubric": "ii-instrumenty",
+      "angle": "практика, ошибки, интервалы",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "nejroset-dlja-biznesa-kartinki",
+      "title": "Генерация картинок для бизнеса: права и ограничения",
+      "rubric": "ii-instrumenty",
+      "angle": "лицензии, товарные знаки, стиль",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "bezopasnyj-zapros",
+      "title": "Безопасный запрос к модели: что не стоит отправлять",
+      "rubric": "ii-instrumenty",
+      "angle": "данные, документы, рабочие тайны",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ii-perevody",
+      "title": "ИИ-переводы: когда хватит модели, а когда нужен человек",
+      "rubric": "ii-instrumenty",
+      "angle": "контекст, термины, проверка",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "servisy-dlja-vstrech",
+      "title": "Сервисы расшифровки встреч: что выбрать",
+      "rubric": "ii-instrumenty",
+      "angle": "точность, приватность, цена",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "ii-agenty-2027",
+      "title": "ИИ-агенты в 2027: что реально умеют",
+      "rubric": "ii-instrumenty",
+      "angle": "агент vs чат, примеры, риски",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "zimnjaja-doroga",
+      "title": "Зимняя дорога: 8 правил, которые спасают",
+      "rubric": "karta-i-put",
+      "angle": "дистанция, торможение, шины",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "vybor-zimnej-reziny",
+      "title": "Как выбрать зимнюю резину: шипы или липучка",
+      "rubric": "karta-i-put",
+      "angle": "климат, пробег, цена",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "dalnjaja-poezdka-zimoj",
+      "title": "Дальняя поездка зимой: что взять и как ехать",
+      "rubric": "karta-i-put",
+      "angle": "трасса, ночёвка, аварийный набор",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "chto-delat-pri-dtp",
+      "title": "Что делать при ДТП: порядок действий по шагам",
+      "rubric": "karta-i-put",
+      "angle": "европротокол, ГИБДД, страховая",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "prodazha-avto-samostojatelno",
+      "title": "Продажа машины самостоятельно: как не потерять в цене",
+      "rubric": "karta-i-put",
+      "angle": "фото, объявление, торг, безопасность",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "proverka-avto-pered-pokupkoj",
+      "title": "Проверка машины перед покупкой: 10 пунктов",
+      "rubric": "karta-i-put",
+      "angle": "кузов, документы, тест-драйв",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "avtopravila-2027",
+      "title": "Что меняется для водителей в 2027 году",
+      "rubric": "karta-i-put",
+      "angle": "штрафы, техосмотр, нововведения",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "ehkonomija-topliva",
+      "title": "Экономия топлива: что работает, а что миф",
+      "rubric": "karta-i-put",
+      "angle": "стиль езды, шины, обслуживание",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "gta-6-posle-prohozhdenija",
+      "title": "GTA 6 после финала: чем заняться в Леониде",
+      "rubric": "igry",
+      "angle": "активности, коллекции, режимы",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "igry-korotkie-sessii",
+      "title": "Игры на 20–30 минут: что выбрать для короткой сессии",
+      "rubric": "igry",
+      "angle": "жанры, прогресс, цена",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "mikrotransakcii",
+      "title": "Микротранзакции: как не потратить лишнего",
+      "rubric": "igry",
+      "angle": "баттлпассы, лутбоксы, бюджет",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "podarochnye-karty-steam",
+      "title": "Подарочные карты и распродажи: как экономить",
+      "rubric": "igry",
+      "angle": "регионы, скидки, возврат",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "igry-dlja-detej",
+      "title": "Игры для детей: на что смотреть родителям",
+      "rubric": "igry",
+      "angle": "возраст, онлайн, покупки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "vybor-konsoli-2027",
+      "title": "Какую консоль выбрать в 2027 году",
+      "rubric": "igry",
+      "angle": "эксклюзивы, цена, подписка",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "prohozhdenie-vdvoem",
+      "title": "Игры для двоих: как выбрать и не поссориться",
+      "rubric": "igry",
+      "angle": "кооп, сложность, время",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "novogodnie-plejlisty",
+      "title": "Новогодние плейлисты: как собрать, чтобы не надоело",
+      "rubric": "muzyka",
+      "angle": "структура, длительность, повторы",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "muzyka-v-doroge",
+      "title": "Музыка в дороге: что работает в дальней поездке",
+      "rubric": "muzyka",
+      "angle": "фон, усталость, безопасность",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "muzyka-dlja-sna",
+      "title": "Музыка для сна: что помогает, а что мешает",
+      "rubric": "muzyka",
+      "angle": "громкость, темп, привычка",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-kolonku",
+      "title": "Как выбрать колонку для дома: 6 параметров",
+      "rubric": "muzyka",
+      "angle": "комната, мощность, подключение",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "muzykalnye-podpiski-2027",
+      "title": "Музыкальные подписки в 2027: что изменилось",
+      "rubric": "muzyka",
+      "angle": "цены, каталоги, семейные планы",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "zapis-domashnego-koncerta",
+      "title": "Как записать домашний концерт: минимум техники",
+      "rubric": "muzyka",
+      "angle": "микрофон, свет, монтаж",
+      "status": "new",
+      "tag": "evergreen"
     }
   ],
   "updated": "2026-11-29T05:05:23"

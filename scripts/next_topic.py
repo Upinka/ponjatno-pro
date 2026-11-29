@@ -37,14 +37,24 @@ def existing_slugs() -> set[str]:
 
 def pick(plan: dict) -> dict | None:
     used = existing_slugs()
+    candidates = []
     for topic in plan["topics"]:
         if topic["status"] != "new":
             continue
         if topic["slug"] in used:
             topic["status"] = "done"
             continue
-        return topic
-    return None
+        candidates.append(topic)
+    ordered = by_priority(candidates)
+    return ordered[0] if ordered else None
+
+
+# сначала актуальные (тренд, сезон), потом вечнозелёные
+TAG_PRIORITY = {"trend": 0, "season": 0, "evergreen": 1}
+
+
+def by_priority(topics: list) -> list:
+    return sorted(topics, key=lambda x: TAG_PRIORITY.get(x.get("tag", "evergreen"), 1))
 
 
 RUBRICS = ["rabota-i-dohod", "ii-instrumenty", "dom-i-byt", "karta-i-put", "igry"]
@@ -59,6 +69,7 @@ def rubric_for_slot(slot: str, today: date) -> str:
 
 def pick_for_rubric(plan: dict, rubric: str) -> dict | None:
     used = existing_slugs()
+    candidates = []
     for topic in plan["topics"]:
         if topic["status"] != "new":
             continue
@@ -66,8 +77,9 @@ def pick_for_rubric(plan: dict, rubric: str) -> dict | None:
             topic["status"] = "done"
             continue
         if topic["rubric"] == rubric:
-            return topic
-    return None
+            candidates.append(topic)
+    ordered = by_priority(candidates)
+    return ordered[0] if ordered else None
 
 
 def main() -> None:
