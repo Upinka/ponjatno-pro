@@ -1,0 +1,122 @@
+[
+ {
+  "kind": "draft",
+  "id": "6b095eedda40f44389afa751",
+  "title": "Чит-коды GTA: полная история — от отладочных команд до награды за сюжет",
+  "published": "6b04d76aab2c62327a8caecc",
+  "reason": "дубль опубликованного: текст совпадает на 100%, опубликованная версия полнее (9967 зн. против 9494)",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ },
+ {
+  "kind": "draft",
+  "id": "6b095eee34e0bf79e48e488a",
+  "title": "3,79 млрд долларов за первые сутки: GTA 6 поставила рекорд индустрии",
+  "published": "6b04d498ff3e61654eb04e76",
+  "reason": "дубль опубликованного: тот же заголовок и факты; опубликованная версия полнее (1361 зн. против 957)",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ },
+ {
+  "kind": "draft",
+  "id": "6b095eee2680b012bd2d1026",
+  "title": "Карта Леониды: масштаб как три игры Rockstar вместе взятые",
+  "published": "6b04d5b1c98fbb1942a826f3",
+  "reason": "дубль опубликованного: тот же заголовок; опубликованная версия полнее (1516 зн. против 1044)",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ },
+ {
+  "kind": "draft",
+  "id": "6b095eecc77e7d324ba47a5d",
+  "title": "Первый патч: Rockstar починила краши, автосейв и розыск",
+  "published": "6b04d542d6e45455ebeb9770",
+  "reason": "дубль опубликованного: тот же заголовок; опубликованная версия полнее (1452 зн. против 1059)",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ },
+ {
+  "kind": "draft",
+  "id": "6b095eebc77e7d324ba47a55",
+  "title": "PC-версия: первый квартал 2027 года, но официально это не подтверждено",
+  "published": "6b04d606e9dfbb3c774480e0",
+  "reason": "дубль опубликованного: тот же заголовок; опубликованная версия полнее (1451 зн. против 1170)",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ },
+ {
+  "kind": "draft",
+  "id": "6b095ee92680b012bd2d100a",
+  "title": "99 из 100: критика называет GTA 6 новым эталоном открытого мира",
+  "published": "6b04d430a4264217cea7d8a3",
+  "reason": "дубль опубликованного: тот же заголовок; опубликованная версия полнее (1533 зн. против 1077)",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ },
+ {
+  "kind": "draft",
+  "id": "6b095ee8c77e7d324ba47a3d",
+  "title": "Онлайна нет: Rockstar настаивает, что GTA 6 — одиночная игра",
+  "published": "6b04d4eec454d13298bf7f68",
+  "reason": "дубль опубликованного: тот же заголовок; опубликованная версия полнее (1399 зн. против 1053)",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ },
+ {
+  "kind": "draft",
+  "id": "6b0a36a434e0bf79e490fc97",
+  "title": "ОСАГО и КАСКО: как не купить лишнего",
+  "published": "6b0b8c27e4adc5391a0b851c",
+  "reason": "дубль опубликованного анонса: текст совпадает на 81%, черновик не полнее (894 зн. против 921)",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ },
+ {
+  "kind": "published",
+  "id": "6b0b9708e4adc5391a0b85f4",
+  "title": "Шины: когда менять и как хранить — инструкция из 6 шагов (анонс)",
+  "draft_kept": "6b097214c77e7d324ba4fcca",
+  "reason": "старая короткая версия-анонс (819 зн.); в черновике полная статья 4491 зн. — оставляем новую, старую удаляем, чтобы не вышло два раза",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ },
+ {
+  "kind": "published",
+  "id": "6b0b82b9e4adc5391a0b8460",
+  "title": "Игры зимы 2026–2027: как собрать список и не переплатить (анонс)",
+  "draft_kept": "6b0ac3ddda40f44389b3f06d",
+  "reason": "старая версия-анонс (223 зн., только ссылка); в черновике полная инструкция 4522 зн. — оставляем новую, старую удаляем",
+  "deleted": true,
+  "ok": true,
+  "endpoint": "POST /editor-api/v2/delete-publication",
+  "status": 200,
+  "gone": true
+ }
+]
