@@ -334,7 +334,7 @@
       "title": "Как выбрать игру на выходные и не бросить через час",
       "rubric": "igry",
       "angle": "длина, жанр, порог входа",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-11-29T05:00:06",
       "slot": "morning",
@@ -389,5 +389,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-11-29T05:00:06"
+  "updated": "2026-11-29T05:05:23"
 }

@@ -312,47 +312,35 @@ def verify_sent(kind: str, result: dict, expected_images: int) -> list[str]:
     return problems
 
 
-def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int, list[str]]:
-    """Протокол: 1) проверка контента, 2) отправка, 3) контроль, 4) отчёт.
+def fit_caption(payload: str, limit: int = TG_CAPTION_LIMIT) -> str:
+    """Обрезает текст до лимита подписи по границе предложения."""
+    if len(payload) <= limit:
+        return payload
+    cut = payload[:limit - 60]
+    for sep in ("\n\n", ". ", "\n"):
+        index = cut.rfind(sep)
+        if index > limit * 0.5:
+            return payload[:index + len(sep)].rstrip() + "\n\n…"
+    return cut.rstrip() + " …"
 
-    Возвращает (результат, число картинок, список проблем). Пустой список = успех.
-    """
+
+def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int, list[str]]:
+    """Одно сообщение на статью: фото + подпись (полный текст, если влезает)."""
     payload, _ = build_full(article)
-    images = collect_images(article, limit=3)
-    if len(payload) > TG_CAPTION_LIMIT and len(images) < 2:
-        for index in (0, 3):
-            if len(images) >= 3:
-                break
-            card = make_quote_card(article, index)
-            if card:
-                images.append(card)
+    images = collect_images(article, limit=1)
 
     problems = preflight(article, payload, images)
     if problems:
         return {"ok": False, "stage": "preflight", "problems": problems}, 0, problems
 
-    if len(payload) <= TG_CAPTION_LIMIT and images:
-        result = send_photo(token, channel, images[0], payload)
+    if images:
+        caption = fit_caption(payload)
+        result = send_photo(token, channel, images[0], caption)
         after = verify_sent("photo", result, 1)
         return result, 1, after
 
-    if len(images) >= 2:
-        album = send_album(token, channel, images[:3], article["title"])
-        after = verify_sent("album", album, min(3, len(images)))
-        if after:
-            return album, len(images), after
-        first = album["result"][0].get("message_id")
-        text_result = send_text(token, channel, payload, preview=False, reply_to=first)
-        after_text = verify_sent("text", text_result, 1)
-        return text_result, len(images), after_text
-
-    photo = send_photo(token, channel, images[0], article["title"])
-    after = verify_sent("photo", photo, 1)
-    if after:
-        return photo, 1, after
-    text_result = send_text(token, channel, payload, preview=False,
-                            reply_to=photo["result"].get("message_id"))
-    return text_result, 1, verify_sent("text", text_result, 1)
+    result = send_text(token, channel, payload, preview=True)
+    return result, 0, verify_sent("text", result, 1)
 
 
 def publish_article(token: str, channel: str, article: dict) -> tuple[dict, int]:
