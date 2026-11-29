@@ -33,3 +33,17 @@ img { max-width: 100%; height: auto; display: block; }
   color: #1e40af;
   background: #dbeafe;
 }
+
+
+/* блок подписки в конце статьи */
+.cta {
+  margin: 28px 0 0;
+  padding: 20px 22px;
+  border: 1px solid #e5e7eb;
+  border-left: 4px solid #b45309;
+  border-radius: 12px;
+  background: #fffbeb;
+}
+.cta__title { margin: 0 0 6px; font-weight: 700; font-size: 18px; }
+.cta__text { margin: 0 0 10px; color: #4b5563; font-size: 15px; }
+.cta__links { margin: 0; font-size: 15px; font-weight: 600; }

@@ -498,17 +498,31 @@ def build(clean: bool = False) -> None:
             related_html = ('<aside class="related"><h2>Читайте также</h2><ul>%s</ul></aside>'
                             % "".join('<li><a href="%s">%s</a></li>' % (rel(x.url_path), ep(x.title))
                                       for x in related))
+        links = cfg.get("links", {})
+        cta_links = []
+        if links.get("telegram"):
+            cta_links.append('<a href="%s" rel="noopener">Telegram</a>' % ea(links["telegram"]))
+        if links.get("dzen"):
+            cta_links.append('<a href="%s" rel="noopener">Дзен</a>' % ea(links["dzen"]))
+        cta_html = ""
+        if cta_links:
+            cta_html = (
+                '<aside class="cta"><p class="cta__title">Разборы выходят каждый день</p>'
+                '<p class="cta__text">Три материала в день: утром — заметка, днём — инструкция, '
+                'вечером — разбор. Подпишитесь, чтобы не искать заново.</p>'
+                '<p class="cta__links">%s</p></aside>' % " · ".join(cta_links)
+            )
         content = (
             '<article class="post">\n'
             '<h1 class="post__title">%s</h1>\n'
             '<p class="post__meta">%s &middot; %s &middot; %s &middot; %d мин чтения</p>\n'
-            "%s\n%s\n%s"
+            "%s\n%s\n%s%s"
             '<p class="post__back"><a href="%s">&larr; Все статьи рубрики</a></p>\n'
             '</article>\n'
             '<script type="application/ld+json">%s</script>\n'
             % (ep(a.title), human_date(a.date), ep(rubrics[a.rubric]["title"]),
                ep(a.author or cfg["site"]["author"]), reading_time(a.body_md),
-               cover_block, body_html, related_html, rel("/%s/" % a.rubric),
+               cover_block, body_html, related_html, cta_html, rel("/%s/" % a.rubric),
                json.dumps(jsonld, ensure_ascii=False))
         )
         out = PUBLIC_DIR / a.rubric / a.slug / "index.html"

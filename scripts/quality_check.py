@@ -147,6 +147,24 @@ def check(article) -> tuple[int, list[tuple[str, str]]]:
         else:
             add("medium", "цифры без ссылки на источник (для заметки допустимо)", 8)
 
+    # глубина: конкретика, источники, ограничения, действие
+    facts = len(re.findall(
+        r"\d[\d\s.,]*\s?(₽|руб\.?|%|тыс|млн|млрд|мин|час|дн|шт|года|лет|км|мм|мАч|ГБ)", body))
+    links = len(re.findall(r"https?://|\b[a-z0-9-]+\.(?:ru|com|org|net|io)\b", low))
+    limits_words = ("не подходит", "не поможет", "ограничен", "минус", "риск",
+                    "плохо работает", "бесполезно", "не стоит")
+    action_words = ("сделайте", "проверьте", "начните", "откройте", "попросите",
+                    "проверяйте", "сравните", "замерьте", "посчитайте")
+    if article.kind != "note":
+        if facts < 5:
+            add("medium", "мало конкретики: %d фактов с единицами (нужно 5+)" % facts, 8)
+        if links < 2:
+            add("medium", "мало источников: %d ссылок (нужно 2+)" % links, 8)
+        if not any(w in low for w in limits_words):
+            add("medium", "нет блока ограничений — где способ не работает", 8)
+        if not any(w in low for w in action_words):
+            add("medium", "нет практического шага для читателя", 6)
+
     return max(0, score), issues
 
 
