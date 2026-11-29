@@ -334,8 +334,11 @@
       "title": "Как выбрать игру на выходные и не бросить через час",
       "rubric": "igry",
       "angle": "длина, жанр, порог входа",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-11-29T05:00:06",
+      "slot": "morning",
+      "day": "2026-11-29"
     },
     {
       "slug": "skolko-stoit-igrat-legalno",
@@ -386,5 +389,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-11-28T20:03:45"
+  "updated": "2026-11-29T05:00:06"
 }

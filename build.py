@@ -242,6 +242,25 @@ def md_to_html(md: str) -> str:
             blocks.append("<ol>%s</ol>" % "".join(items))
             continue
 
+        if stripped.startswith("|"):
+            flush_para()
+            rows = []
+            while i < len(lines) and lines[i].strip().startswith("|"):
+                cells = [c.strip() for c in lines[i].strip().strip("|").split("|")]
+                if not (cells and re.fullmatch(r":?-{2,}:?", cells[0] or "")):
+                    rows.append(cells)
+                i += 1
+            if rows:
+                head, body_rows = rows[0], rows[1:]
+                html = ("<table><thead><tr>" +
+                        "".join("<th>%s</th>" % inline(c) for c in head) +
+                        "</tr></thead><tbody>")
+                for r in body_rows:
+                    html += "<tr>" + "".join("<td>%s</td>" % inline(c) for c in r) + "</tr>"
+                html += "</tbody></table>"
+                blocks.append(html)
+            continue
+
         if stripped.startswith("> "):
             flush_para()
             quote = []
