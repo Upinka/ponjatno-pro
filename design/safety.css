@@ -54,3 +54,12 @@ img { max-width: 100%; height: auto; display: block; }
 .post th, .post td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; }
 .post th { background: #f9fafb; font-weight: 600; }
 .post tr:last-child td { border-bottom: none; }
+
+
+/* оглавление длинной статьи */
+.toc { margin: 0 0 26px; padding: 16px 20px; border: 1px solid #e5e7eb; border-radius: 12px; background: #f9fafb; }
+.toc__title { margin: 0 0 8px; font-weight: 700; font-size: 16px; }
+.toc ol { margin: 0; padding-left: 20px; }
+.toc li { margin: 4px 0; font-size: 15px; }
+.toc a { color: #b45309; text-decoration: none; }
+.toc a:hover { text-decoration: underline; }

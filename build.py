@@ -183,6 +183,26 @@ def inline(text: str) -> str:
 
 
 
+
+def add_toc(html_text: str) -> str:
+    """Оглавление для длинных статей: держит читателя, даёт быструю навигацию."""
+    counter = [0]
+
+    def repl(match: re.Match) -> str:
+        counter[0] += 1
+        return '<h2 id="s%d">%s</h2>' % (counter[0], match.group(1))
+
+    new_html = re.sub(r"<h2>(.*?)</h2>", repl, html_text, flags=re.S)
+    if counter[0] < 5:
+        return html_text
+    items = re.findall(r'<h2 id="(s\d+)">(.*?)</h2>', new_html, flags=re.S)
+    links = "".join('<li><a href="#%s">%s</a></li>' % (anchor, title)
+                     for anchor, title in items)
+    nav = ('<nav class="toc"><p class="toc__title">Содержание</p>'
+           '<ol>%s</ol></nav>' % links)
+    return nav + new_html
+
+
 def tables_to_lists(html_text: str) -> str:
     """Дзен не принимает <table> — переводим таблицы в список для ленты."""
     def repl(match: re.Match) -> str:
@@ -511,7 +531,7 @@ def build(clean: bool = False) -> None:
 
     # --- статьи -----------------------------------------------------------
     for a in articles:
-        body_html = md_to_html(a.body_md)
+        body_html = add_toc(md_to_html(a.body_md))
         cover_block = ""
         cover_abs = ""
         if a.cover:
