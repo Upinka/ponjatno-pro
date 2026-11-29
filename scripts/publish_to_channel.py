@@ -147,65 +147,90 @@ def compose_body_footer(article: dict) -> tuple[str, str, str]:
     return head, body, tail
 
 
-SPLIT_THRESHOLD = 2000   # выше этого — делим на части
+ONE_POST_LIMIT = 5000  # до этого объёма статью не дробим
 
 
-def fit_body_by_paragraphs(body: str, budget: int) -> tuple[str, bool]:
-    """Берём целые абзацы. Обрыва посреди фразы не бывает."""
-    if len(body) <= budget:
-        return body, False
-    kept: list[str] = []
-    for para in body.split("\n\n"):
-        candidate = "\n\n".join(kept + [para]) if kept else para
-        if len(candidate) > budget:
+def series_images(article: dict, count: int) -> list[Path]:
+    """Готовит картинки: обложка, картинки статьи, карточки тезисов. Всем частям хватит."""
+    pool: list[Path] = []
+    cover = article.get("cover")
+    if cover and Path(cover).exists():
+        pool.append(Path(cover))
+    for src in re.findall(r'<img[^>]*src="([^"]+)"', article["body"]):
+        path = ROOT / "static" / "covers" / src.rsplit("/", 1)[-1]
+        if path.exists() and path not in pool:
+            pool.append(path)
+
+    index = 0
+    while len(pool) < count:
+        card = make_quote_card(article, index)
+        if card and card not in pool:
+            pool.append(card)
+            index += 3
+        else:
             break
-        kept.append(para)
-    if not kept:
-        return body[:budget].rsplit(" ", 1)[0], True
-    return "\n\n".join(kept), True
+
+    while len(pool) < count and pool:
+        pool.append(pool[len(pool) % max(1, len(pool) - 1)] if len(pool) > 1 else pool[0])
+    return pool[:count]
 
 
-def compose_caption(article: dict, body_part: str, label: str = "") -> str:
-    """Подпись: заголовок + целые абзацы + подпись части + ссылки."""
-    head = article["title"] + ((" · " + label) if label else "")
-    tail = footer(article["rubric"]) + "\n\nПолная версия: " + article["url"]
-    budget = TG_CAPTION_LIMIT - len(head) - len(tail) - 40
-    text, cut = fit_body_by_paragraphs(body_part, budget)
-    if cut:
-        text += "\n\nДальше — по ссылке ниже."
-    return head + "\n\n" + text + tail
+def build_series(article: dict) -> list[tuple[str, str]]:
+    """Делит статью на части, каждая влезает в подпись к фото. Возвращает [(подпись, ...)].
 
-
-def build_parts(article: dict) -> list[str]:
-    """Делит статью на части с подписями «часть i из N»."""
+    Если текст умещается в одну подпись — возвращает один элемент, дробить не нужно.
+    """
     head = article["title"]
     body = plain(article["body"])
     tail = footer(article["rubric"]) + "\n\nПолная версия: " + article["url"]
-    total_len = len(head) + len(body) + len(tail)
-    if total_len <= SPLIT_THRESHOLD:
-        return [body]
+    budget = TG_CAPTION_LIMIT - len(head) - len(tail) - 60
 
+    paragraphs = [p for p in body.split("\n\n") if p.strip()]
     chunks: list[str] = []
     current = ""
-    for para in body.split("\n\n"):
-        if len(current) + len(para) + 2 <= PART_LIMIT:
-            current = (current + "\n\n" + para).strip()
+    for para in paragraphs:
+        candidate = (current + "\n\n" + para).strip() if current else para
+        if len(candidate) <= budget:
+            current = candidate
         else:
             if current:
                 chunks.append(current)
+            while len(para) > budget:
+                cut = para[:budget]
+                split_at = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+                split_at = split_at + 1 if split_at > budget * 0.4 else cut.rfind(" ")
+                if split_at <= 0:
+                    split_at = budget
+                chunks.append(para[:split_at].strip())
+                para = para[split_at:].strip()
             current = para
     if current:
         chunks.append(current)
 
+    if not chunks:
+        chunks = [body]
+
+    # статья помещается в один пост — не дробим, берём целые абзацы
+    total_len = len(head) + len(body) + len(tail)
+    if total_len <= ONE_POST_LIMIT:
+        kept: list[str] = []
+        for para in paragraphs:
+            candidate = "\n\n".join(kept + [para])
+            if len(head) + len(candidate) + len(tail) + 40 > TG_CAPTION_LIMIT:
+                break
+            kept.append(para)
+        text = "\n\n".join(kept) if kept else paragraphs[0]
+        if len(kept) < len(paragraphs):
+            text += "\n\nДальше — по ссылке ниже."
+        return [(head + "\n\n" + text + tail)]
+
     total = len(chunks)
-    parts: list[str] = []
+
+    captions = []
     for i, chunk in enumerate(chunks, start=1):
-        mark = "\n\n— часть %d из %d —" % (i, total)
-        if i < total:
-            parts.append(chunk + mark + "\n\nПродолжение: " + article["url"])
-        else:
-            parts.append(chunk + mark + tail)
-    return parts
+        mark = "часть %d из %d" % (i, total)
+        captions.append("%s · %s\n\n%s%s" % (head, mark, chunk, tail))
+    return captions
 
 
 def collect_images(article: dict, limit: int = 3) -> list[Path]:
@@ -406,43 +431,25 @@ def fit_caption(payload: str, limit: int = TG_CAPTION_LIMIT) -> str:
 
 
 def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int, list[str]]:
-    """Публикует статью: фото + подпись, при объёме больше порога — части с подписями."""
-    body = plain(article["body"])
-    total = len(article["title"]) + len(body) + 300
-    images = collect_images(article, limit=1)
+    """Каждая часть — с картинкой. Короткую статью не дробим."""
+    captions = build_series(article)
+    images = series_images(article, len(captions))
 
-    problems = preflight(article, body, images)
+    problems = preflight(article, captions[0] if captions else "", images)
+    if len(images) < len(captions):
+        problems.append("картинок %d, а частей %d — всем частям картинки не хватит"
+                        % (len(images), len(captions)))
     if problems:
         return {"ok": False, "stage": "preflight", "problems": problems}, 0, problems
 
-    # одна часть — фото и подпись с целыми абзацами
-    if total <= SPLIT_THRESHOLD:
-        caption = compose_caption(article, body)
-        if images:
-            result = send_photo(token, channel, images[0], caption)
-            return result, 1, verify_sent("photo", result, 1)
-        result = send_text(token, channel, caption, preview=True)
-        return result, 0, verify_sent("text", result, 1)
-
-    # несколько частей — каждая подписана, первая с фото
-    parts = build_parts(article)
     after: list[str] = []
     last: dict = {}
-    for index, part in enumerate(parts, start=1):
-        label = "часть %d из %d" % (index, len(parts)) if len(parts) > 1 else ""
-        if index == 1 and images:
-            caption = compose_caption(article, part, label)
-            last = send_photo(token, channel, images[0], caption)
-            after += verify_sent("photo", last, 1)
-        else:
-            text = part
-            if label and "часть " not in text:
-                text = text + "\n\n— " + label + " —"
-            last = send_text(token, channel, text, preview=(index == len(parts)))
-            after += verify_sent("text", last, 1)
+    for index, caption in enumerate(captions):
+        last = send_photo(token, channel, images[index], caption)
+        after += verify_sent("photo", last, 1)
         if after:
             break
-    return last, len(images), after
+    return last, len(captions), after
 
 
 def publish_article(token: str, channel: str, article: dict) -> tuple[dict, int]:
