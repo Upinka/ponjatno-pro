@@ -196,6 +196,7 @@ def load_json(path: Path, default):
 
 
 def atomic_write_json(path: Path, data) -> None:
+    path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
     tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")

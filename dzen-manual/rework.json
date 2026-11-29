@@ -151,18 +151,5 @@
   "checked_at": "2026-11-29T14:04:02+03:00",
   "source": "publish",
   "status": "rework"
- },
- {
-  "pubid": "6b09b8592680b012bd2f6309",
-  "title": "Как играть в GTA 6 без спойлеров: 6 правил",
-  "slug": "gta-6-bez-spojlerov",
-  "article": "content\\igry\\gta-6-bez-spojlerov.md",
-  "cover_file": "gta-6-bez-spojlerov.jpg",
-  "problems": [
-   "цифры без источника: 100%, 28 тыс, 3,7 млн, 79,99 доллар, 99,99 доллар"
-  ],
-  "checked_at": "2026-11-29T14:04:02+03:00",
-  "source": "publish",
-  "status": "rework"
  }
 ]
