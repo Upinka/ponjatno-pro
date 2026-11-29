@@ -63,7 +63,7 @@
   },
   "links": {
     "dzen": "https://dzen.ru/ponjatno-pro.ru",
-    "telegram": ""
+    "telegram": "https://t.me/ponjatnopro"
   },
   "verification": {
     "comment": "Файл подтверждения прав кладите в static/root/ — попадёт в корень сайта. Мета-тег — в meta_tags",

@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parent.parent
 ENV_FILES = [ROOT / ".env", ROOT.parent / "tg-ai" / ".env"]
 TG_LIMIT = 1024  # подпись к фото
 SITE_LINK = "https://ponjatno-pro.ru/"  # ссылка в конце каждого поста
+TG_LINK = "https://t.me/ponjatnopro"  # канал в Telegram
 PROXY_CACHE: dict[str, str | None] = {}
 PROXY_CANDIDATES = ["http://127.0.0.1:10809", "http://127.0.0.1:10808"]
 
@@ -104,7 +105,7 @@ def build_caption(article: dict) -> str:
     body = plain(article["body"])
     paragraphs = [p.strip() for p in body.split("\n\n") if p.strip()]
     start = article["lead"].strip() if article["lead"] else (paragraphs[0] if paragraphs else "")
-    caption = "%s\n\n%s\n\n🌐 Сайт: %s" % (article["title"], start, SITE_LINK)
+    caption = "%s\n\n%s\n\n🌐 Сайт: %s\n✈️ Telegram: %s" % (article["title"], start, SITE_LINK, TG_LINK)
     return caption[:TG_LIMIT]
 
 
