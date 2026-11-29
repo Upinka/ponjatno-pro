@@ -81,6 +81,7 @@ def parse_article(slug: str) -> dict:
     for a in build.load_articles():
         if a.slug == slug:
             return {
+                "obj": a,
                 "title": a.title,
                 "rubric": a.rubric,
                 "lead": a.description,
@@ -257,6 +258,103 @@ def send_album(token: str, channel: str, images: list[Path], caption: str = "") 
         return {"ok": False, "error": exc.read().decode("utf-8", "replace")}
 
 
+def preflight(article: dict, payload: str, images: list[Path]) -> list[str]:
+    """Шаги 1 и 3 протокола: есть текст, есть картинки, нет ошибок в фактах."""
+    problems: list[str] = []
+
+    # 1. текст и картинки
+    if len(payload.strip()) < 300:
+        problems.append("текст слишком короткий (%d знаков)" % len(payload.strip()))
+    if not images:
+        problems.append("нет ни одной картинки")
+
+    # 3. фактчек по стандарту глубины
+    try:
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import quality_check  # noqa: E402
+
+        obj = article.get("obj")
+        if obj is not None:
+            score, issues = quality_check.check(obj)
+            if score < 70:
+                problems.append("оценка качества %d < 70" % score)
+            for sev, msg in issues:
+                if sev == "high":
+                    problems.append("критично: " + msg)
+    except Exception as exc:  # noqa: BLE001
+        problems.append("фактчек недоступен: %s" % exc)
+
+    return problems
+
+
+def verify_sent(kind: str, result: dict, expected_images: int) -> list[str]:
+    """Шаг 2: проверяем, что вложение действительно прикрепилось."""
+    problems: list[str] = []
+    if not result.get("ok"):
+        return ["Telegram вернул ошибку: %s" % str(result.get("error"))[:200]]
+
+    payload = result.get("result")
+    if kind == "album":
+        if not isinstance(payload, list):
+            problems.append("альбом не вернул список сообщений")
+        else:
+            if len(payload) != expected_images:
+                problems.append("в альбоме %d из %d картинок" % (len(payload), expected_images))
+            for item in payload:
+                if not item.get("photo"):
+                    problems.append("в сообщении %s нет фото" % item.get("message_id"))
+    elif kind == "photo":
+        if not isinstance(payload, dict) or not payload.get("photo"):
+            problems.append("фото не прикрепилось")
+    elif kind == "text":
+        if not isinstance(payload, dict) or not (payload.get("text") or payload.get("caption")):
+            problems.append("текст не отправился")
+    return problems
+
+
+def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int, list[str]]:
+    """Протокол: 1) проверка контента, 2) отправка, 3) контроль, 4) отчёт.
+
+    Возвращает (результат, число картинок, список проблем). Пустой список = успех.
+    """
+    payload, _ = build_full(article)
+    images = collect_images(article, limit=3)
+    if len(payload) > TG_CAPTION_LIMIT and len(images) < 2:
+        for index in (0, 3):
+            if len(images) >= 3:
+                break
+            card = make_quote_card(article, index)
+            if card:
+                images.append(card)
+
+    problems = preflight(article, payload, images)
+    if problems:
+        return {"ok": False, "stage": "preflight", "problems": problems}, 0, problems
+
+    if len(payload) <= TG_CAPTION_LIMIT and images:
+        result = send_photo(token, channel, images[0], payload)
+        after = verify_sent("photo", result, 1)
+        return result, 1, after
+
+    if len(images) >= 2:
+        album = send_album(token, channel, images[:3], article["title"])
+        after = verify_sent("album", album, min(3, len(images)))
+        if after:
+            return album, len(images), after
+        first = album["result"][0].get("message_id")
+        text_result = send_text(token, channel, payload, preview=False, reply_to=first)
+        after_text = verify_sent("text", text_result, 1)
+        return text_result, len(images), after_text
+
+    photo = send_photo(token, channel, images[0], article["title"])
+    after = verify_sent("photo", photo, 1)
+    if after:
+        return photo, 1, after
+    text_result = send_text(token, channel, payload, preview=False,
+                            reply_to=photo["result"].get("message_id"))
+    return text_result, 1, verify_sent("text", text_result, 1)
+
+
 def publish_article(token: str, channel: str, article: dict) -> tuple[dict, int]:
     """Публикует статью, гарантируя картинки. Возвращает (результат, число картинок)."""
     payload, _ = build_full(article)
@@ -326,6 +424,28 @@ def main() -> None:
     for p in images:
         print("  картинка:", p.name)
 
+    if "--check" in args:
+        payload_chk, _ = build_full(article)
+        imgs = collect_images(article, limit=3)
+        if len(payload_chk) > TG_CAPTION_LIMIT and len(imgs) < 2:
+            for index in (0, 3):
+                if len(imgs) >= 3:
+                    break
+                card = make_quote_card(article, index)
+                if card:
+                    imgs.append(card)
+        problems = preflight(article, payload_chk, imgs)
+        print("ПРОВЕРКА ПЕРЕД ОТПРАВКОЙ")
+        print("  текст:", len(payload_chk), "знаков")
+        print("  картинок:", len(imgs))
+        if problems:
+            print("  проблемы:")
+            for item in problems:
+                print("    -", item)
+            sys.exit(1)
+        print("  всё в порядке, можно отправлять")
+        return
+
     if dry_run:
         print("\n--- начало текста ---")
         print(payload[:800] + ("\n…" if len(payload) > 800 else ""))
@@ -340,9 +460,15 @@ def main() -> None:
         print("Нет TG_BOT_TOKEN")
         sys.exit(2)
 
-    result, used = publish_article(token, channel, article)
+    result, used, problems = publish_checked(token, channel, article)
     print("\nкартинок в посте:", used)
-    print("результат:", json.dumps(result, ensure_ascii=False)[:300])
+    if problems:
+        print("ПРОБЛЕМЫ — публикация не подтверждена:")
+        for item in problems:
+            print("  -", item)
+        sys.exit(1)
+    print("проверка прикрепления: ок")
+    print("результат:", json.dumps(result, ensure_ascii=False)[:200])
 
 
 if __name__ == "__main__":

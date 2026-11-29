@@ -80,9 +80,14 @@ def main() -> None:
         if not token:
             print("нет TG_BOT_TOKEN")
             sys.exit(2)
-        result, used = pub.publish_article(token, channel, article)
+        result, used, problems = pub.publish_checked(token, channel, article)
         print("   картинок:", used)
-        if result.get("ok"):
+        if problems:
+            print("   ПРОБЛЕМЫ:")
+            for item in problems:
+                print("     -", item)
+            sys.exit(1)
+        if result.get("ok") and not problems:
             message_id = result["result"].get("message_id")
             sent[a.slug] = {
                 "at": datetime.now().isoformat(timespec="seconds"),
