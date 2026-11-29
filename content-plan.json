@@ -747,6 +747,70 @@
       "angle": "микрофон, свет, монтаж",
       "status": "new",
       "tag": "evergreen"
+    },
+    {
+      "slug": "kak-sobrat-pk-2027",
+      "title": "Как собрать ПК в 2027: сборка под бюджет",
+      "rubric": "igry",
+      "angle": "совместимость, узкие места, цена",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "apgrejd-pk",
+      "title": "Апгрейд компьютера: что менять первым",
+      "rubric": "igry",
+      "angle": "процессор или диск, когда пора",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "noutbuk-dlja-uchyoby",
+      "title": "Ноутбук для учёбы: на что смотреть",
+      "rubric": "igry",
+      "angle": "экран, батарея, вес",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "pk-shumit",
+      "title": "Компьютер гудит: как найти источник шума",
+      "rubric": "igry",
+      "angle": "вентиляторы, пыль, корпус",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ssd-ili-hdd",
+      "title": "SSD или HDD в 2027: что брать и почему",
+      "rubric": "igry",
+      "angle": "скорость, ресурс, цена",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "monitor-dlja-raboty",
+      "title": "Монитор для работы: 6 параметров",
+      "rubric": "igry",
+      "angle": "герцы, матрица, высота",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "pk-tormozit",
+      "title": "Компьютер тормозит: 8 причин по порядку",
+      "rubric": "igry",
+      "angle": "диагностика без переустановки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-na-pk-fps",
+      "title": "Как поднять FPS на ПК без апгрейда",
+      "rubric": "igry",
+      "angle": "настройки, драйверы, фон",
+      "status": "new",
+      "tag": "trend"
     }
   ],
   "updated": "2026-11-29T05:05:23"

@@ -104,6 +104,9 @@ def plain(html: str) -> str:
     text = (text.replace("&nbsp;", " ").replace("&amp;", "&")
                 .replace("&laquo;", "«").replace("&raquo;", "»")
                 .replace("&mdash;", "—").replace("&quot;", '"'))
+    text = text.replace("**", "").replace("__", "").replace("##", "")
+    text = re.sub(r"(?m)(?:^|\s)#{1,6}\s", " ", text)
+    text = text.replace("", "")
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n{3,}", "\n\n", text)
     return text.strip()
@@ -341,7 +344,12 @@ def preflight(article: dict, payload: str, images: list[Path]) -> list[str]:
     if not images:
         problems.append("нет ни одной картинки")
 
-    # 3. фактчек по стандарту глубины
+    # 3. чистота разметки: в канал не должны уйти **, ##, 
+    for junk in ("**", "##", "`"):
+        if junk in payload:
+            problems.append("в тексте осталась разметка: %s" % junk)
+
+    # 4. фактчек по стандарту глубины
     try:
         sys.path.insert(0, str(ROOT / "scripts"))
         import quality_check  # noqa: E402
