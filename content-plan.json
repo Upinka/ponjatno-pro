@@ -240,7 +240,7 @@
       "title": "Тринадцатая зарплата: куда деть, чтобы не растворилась",
       "rubric": "rabota-i-dohod",
       "angle": "порядок приоритетов: долги, резерв, покупки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-11-30T05:00:06",
       "slot": "morning",
@@ -820,7 +820,103 @@
       "angle": "настройки, драйверы, фон",
       "status": "new",
       "tag": "trend"
+    },
+    {
+      "slug": "podrabotka-remont-tehniki-2026",
+      "title": "Подработка в ремонте техники: 5 757 ₽ за смену и рост спроса",
+      "rubric": "rabota-i-dohod",
+      "angle": "почему отклики выросли на 66%, какие навыки нужны и где искать смены",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "ndfl-s-vkladov-2027",
+      "title": "НДФЛ с вкладов и дивидендов в 2027: шкала 13–22%",
+      "rubric": "rabota-i-dohod",
+      "angle": "что объединят в общую базу, кого затронет и как посчитать свою ставку",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "frilans-ili-najm-2027",
+      "title": "Фриланс или найм в 2027: арифметика выбора после курсов",
+      "rubric": "rabota-i-dohod",
+      "angle": "19 резюме на junior-вакансию против 14 млн фрилансеров: где деньги и где риски",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gigachat-4-avtonomnye-zadachi",
+      "title": "GigaChat 4: нейросеть, которая работает часами без вас",
+      "rubric": "ii-instrumenty",
+      "angle": "что значит агентный режим, кому он нужен и что не стоит ему доверять",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gigachat-4-37b-lokalno",
+      "title": "GigaChat 4 37B на ноутбуке: локальный ИИ без утечки данных",
+      "rubric": "ii-instrumenty",
+      "angle": "какое железо нужно, что реально запустить и зачем это бизнесу",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kandinsky-6-5-video-iz-foto",
+      "title": "Kandinsky 6.5: видео на 10 секунд из ваших фотографий",
+      "rubric": "ii-instrumenty",
+      "angle": "несколько героев в одном ролике, разрешение 2K и где попробовать",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "vznos-na-kapremont-2027",
+      "title": "Взнос на капремонт с 2027 года: на сколько вырастет",
+      "rubric": "dom-i-byt",
+      "angle": "регионы добавляют 11–15%, как проверить свой тариф и что делать",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "zhkh-plata-za-ploshhad",
+      "title": "ЖКХ по метражу: за большие квартиры платить больше",
+      "rubric": "dom-i-byt",
+      "angle": "надбавки на ремонт сетей, кого коснётся и когда ждать решения",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "teh-sbor-na-elektroniku",
+      "title": "Техсбор на электронику с декабря: подорожает ли техника",
+      "rubric": "dom-i-byt",
+      "angle": "кто платит, какие товары в списке и стоит ли спешить с покупкой",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "pensija-posle-80-let",
+      "title": "Пенсия после 80 лет: как получить удвоенную выплату",
+      "rubric": "dom-i-byt",
+      "angle": "фиксированная часть вырастает до 19 169 ₽ — условия и порядок",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "ehvakuaciya-po-novomu-2027",
+      "title": "Эвакуация по-новому: уведомление до погрузки машины",
+      "rubric": "karta-i-put",
+      "angle": "единая цифровая система, как получить уведомление и вернуть авто",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "osago-limity-vyplat-2027",
+      "title": "Лимиты ОСАГО пересмотрят: что изменится в выплатах",
+      "rubric": "karta-i-put",
+      "angle": "какие суммы обсуждают, как это влияет на полис и на ремонт",
+      "status": "new",
+      "tag": "trend"
     }
   ],
-  "updated": "2026-11-30T05:00:06"
+  "updated": "2026-11-30T08:01:42"
 }
