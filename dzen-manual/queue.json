@@ -2,7 +2,7 @@
  {
   "pubid": "6b095eeec77e7d324ba47a62",
   "title": "GTA 6: что успеть в первые дни и на что не тратить время",
-  "chars": 868,
+  "chars": 764,
   "cover_id": "6b095eee87851a5c7de172cf",
   "draft_tags": [],
   "article": "content\\igry\\gta-6-pervye-dni-chto-delat-zametka.md",
@@ -15,7 +15,7 @@
  {
   "pubid": "6b0ac3ddda40f44389b3f06d",
   "title": "Игры зимы 2026–2027: как собрать список и не переплатить — инструкция из 6 шагов",
-  "chars": 4522,
+  "chars": 4414,
   "cover_id": "6b0ac3de7b92a35b7f2f7d53",
   "draft_tags": [],
   "article": "content\\igry\\igry-zimy-2026-relizy-instrukciya.md",
@@ -28,7 +28,7 @@
  {
   "pubid": "6b09b8592680b012bd2f6309",
   "title": "Как играть в GTA 6 без спойлеров: 6 правил",
-  "chars": 7205,
+  "chars": 7211,
   "cover_id": "6b09b8599d327f0eb0469dbf",
   "draft_tags": [],
   "article": "content\\igry\\gta-6-bez-spojlerov.md",
@@ -75,7 +75,7 @@
  {
   "pubid": "6b095eeec77e7d324ba47a63",
   "title": "Как читать договор аренды: 7 пунктов, которые важны",
-  "chars": 798,
+  "chars": 787,
   "cover_id": "6b095eee9450671536b1d4a3",
   "draft_tags": [],
   "article": "content\\dom-i-byt\\kak-chitat-dogovor-arendy-zametka.md",
@@ -152,12 +152,16 @@
   "tags": "шины, протектор, зимняя резина, хранение шин",
   "cover": "shiny-kogda-menjat-instrukciya.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-11-30T23:18:00+03:00",
+  "url": "https://dzen.ru/a/awlyFMd-fTJLpPzK",
+  "slot": "2026-11-30 22:00"
  },
  {
   "pubid": "6b095eeada40f44389afa74e",
   "title": "\"7 бесплатных ИИ-сервисов: бесплатный тариф кончается раньше, чем кажется\"",
-  "chars": 758,
+  "chars": 740,
   "cover_id": "6b095eeb9d327f0eb0468418",
   "draft_tags": [],
   "article": "content\\ii-instrumenty\\besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.md",
@@ -222,7 +226,7 @@
  {
   "pubid": "6b095eee34e0bf79e48e488b",
   "title": "Винил не умер: почему пластинки растут 19 лет подряд",
-  "chars": 1623,
+  "chars": 1722,
   "cover_id": "6b095eeea422dc17e0fab339",
   "draft_tags": [],
   "article": "content\\muzyka\\muzyka-vinil-vozvrashhenie.md",
@@ -274,7 +278,7 @@
  {
   "pubid": "6b095ee8da40f44389afa748",
   "title": "Как слушать много музыки легально и платить меньше",
-  "chars": 1797,
+  "chars": 1807,
   "cover_id": "6b095ee87b92a35b7f2f4332",
   "draft_tags": [],
   "article": "content\\muzyka\\muzyka-slushat-legalno-deshevle.md",
@@ -313,7 +317,7 @@
  {
   "pubid": "6b095eeec77e7d324ba47a61",
   "title": "Самозанятость: как оформить и что это меняет",
-  "chars": 762,
+  "chars": 800,
   "cover_id": "6b095eeea0e9c15ea2718495",
   "draft_tags": [],
   "article": "content\\rabota-i-dohod\\samozanyatost-pervye-shagi-zametka.md",
