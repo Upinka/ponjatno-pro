@@ -141,5 +141,31 @@
   "checked_at": "2026-11-29T14:04:02+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b09b8592680b012bd2f6309",
+  "title": "Как играть в GTA 6 без спойлеров: 6 правил",
+  "slug": "gta-6-bez-spojlerov",
+  "article": "content\\igry\\gta-6-bez-spojlerov.md",
+  "cover_file": "gta-6-bez-spojlerov.jpg",
+  "problems": [
+   "цифры без источника: 100%, 28 тыс, 3,7 млн, 79,99 доллар, 99,99 доллар"
+  ],
+  "checked_at": "2026-11-29T22:59:54+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b095eee34e0bf79e48e488b",
+  "title": "Винил не умер: почему пластинки растут 19 лет подряд",
+  "slug": "muzyka-vinil-vozvrashhenie",
+  "article": "content\\muzyka\\muzyka-vinil-vozvrashhenie.md",
+  "cover_file": "muzyka-vinil.jpg",
+  "problems": [
+   "цифры без источника: 14%, 30 млрд, 70%"
+  ],
+  "checked_at": "2026-11-29T23:13:56+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

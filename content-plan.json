@@ -240,8 +240,11 @@
       "title": "Тринадцатая зарплата: куда деть, чтобы не растворилась",
       "rubric": "rabota-i-dohod",
       "angle": "порядок приоритетов: долги, резерв, покупки",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-11-30T05:00:06",
+      "slot": "morning",
+      "day": "2026-11-30"
     },
     {
       "slug": "pochemu-vyrosla-kvitanciya-otoplenie",
@@ -819,5 +822,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-11-29T20:14:37"
+  "updated": "2026-11-30T05:00:06"
 }

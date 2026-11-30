@@ -24,5 +24,23 @@
    "note": "удалена владельцем: опубликована без обложки и картинок",
    "detected_at": "2026-11-29T22:52:46+03:00"
   }
+ },
+ "6b095eeec77e7d324ba47a60": {
+  "pubid": "6b095eeec77e7d324ba47a60",
+  "title": "Машина не заводится в мороз: с чего начать, а не с эвакуатора",
+  "slug": "avtozimoj-progress-zametka",
+  "article": "content\\karta-i-put\\avtozimoj-progress-zametka.md",
+  "url": "https://dzen.ru/a/awle7sd-fTJLpHpg",
+  "published_at": "2026-11-29T23:22:12+03:00",
+  "slot": "2026-11-29 23:13",
+  "tags": [],
+  "chars": 743,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261129-232208-6b095eee.png",
+  "source": "resume",
+  "cover": true,
+  "cover_id": "6b0c89629029da56446a6e57",
+  "cover_image": "pub_6b095eeec77e7d324ba47a60_6b0c89629029da56446a6e57"
  }
 }

@@ -96,6 +96,26 @@ SLOT_LABELS = ("09:00", "13:00", "18:00", "22:00")
 SLOT_WINDOW_MIN = 120          # окно догоняющей публикации после начала слота
 MIN_TEXT_CHARS = 400           # правило: текст не короче 400 знаков
 
+# --- отбор материалов в очередь публикации ----------------------------------
+# Строка очереди попадает в публикацию ТОЛЬКО если её статус не входит ни в
+# DONE_STATUSES, ни в DEAD_STATUSES. Раньше здесь проверялся один
+# "published" — поэтому удалённый из Дзена материал (status="deleted") снова и
+# снова выбирался на публикацию, GET публикации отдавал 404, слот падал в
+# "error", и цикл повторялся с тем же pubid.
+DONE_STATUSES = frozenset({"published", "done"})
+DEAD_STATUSES = frozenset({
+    "deleted", "delete", "removed", "trashed", "archived", "banned",
+    "skip", "skipped", "waiting_captcha", "waiting_confirmation",
+    "scheduled", "publishing", "rework",
+})
+
+# причины, по которым строка уже не кандидат на публикацию
+R_PUBLISHED = "already_published"
+R_DELETED = "deleted_in_dzen"
+R_REWORK = "rework"
+R_NO_PUBID = "no_pubid"
+R_STATUS = "status:"          # + статус строки
+
 RUSTDESK_ID = "328 608 845"
 RUSTDESK_PASSWORD = "Ponjatno2026"
 RUSTDESK_EXE = r"F:\RustDesk\rustdesk.exe"
@@ -537,10 +557,33 @@ def find_row(pubid: str) -> dict | None:
 def load_published() -> dict:
     data = load_json(PUBLISHED, {})
     if isinstance(data, dict):
-        return data
+        # служебные ключи ("_deleted", "_comment") — не публикации
+        return {k: v for k, v in data.items() if not str(k).startswith("_")}
     if isinstance(data, list):
         return {str(e.get("pubid")): e for e in data if isinstance(e, dict) and e.get("pubid")}
     return {}
+
+
+def published_deleted() -> dict[str, dict]:
+    """Материалы, удалённые из Дзена: published.json -> "_deleted".
+
+    Владелец удаляет материалы из студии (например, ушедшие в ленту без
+    обложки). Такой pubid нельзя публиковать повторно — иначе цикл вечно
+    возвращается к мёртвому черновику.
+    """
+    data = load_json(PUBLISHED, {})
+    out: dict[str, dict] = {}
+    if isinstance(data, dict):
+        for key in ("_deleted", "deleted"):
+            block = data.get(key)
+            if isinstance(block, dict):
+                for pubid, info in block.items():
+                    out[str(pubid)] = info if isinstance(info, dict) else {}
+            elif isinstance(block, list):
+                for info in block:
+                    if isinstance(info, dict) and info.get("pubid"):
+                        out[str(info["pubid"])] = info
+    return out
 
 
 def load_rework() -> list[dict]:
@@ -550,6 +593,92 @@ def load_rework() -> list[dict]:
 
 def rework_ids() -> set[str]:
     return {str(e.get("pubid")) for e in load_rework() if isinstance(e, dict) and e.get("pubid")}
+
+
+def row_status(row: dict) -> str:
+    """Статус строки очереди в нижнем регистре (deleted/skip/published/...)."""
+    return str((row or {}).get("status") or "").strip().lower()
+
+
+def skip_reason(row: dict, published: dict | None = None, rework: set[str] | None = None,
+                deleted: dict | None = None, retry_rework: bool = False) -> str | None:
+    """Почему строку НЕЛЬЗЯ ставить в очередь публикации. None = можно.
+
+    Здесь и только здесь решается судьба строки: удалённые из Дзена,
+    помеченные skip, уже опубликованные и ждущие капчи материалы отсекаются
+    до всех проверок контента.
+    """
+    row = row or {}
+    pubid = str(row.get("pubid") or "")
+    if not pubid:
+        return R_NO_PUBID
+    published = load_published() if published is None else published
+    rework = rework_ids() if rework is None else rework
+    deleted = published_deleted() if deleted is None else deleted
+    status = row_status(row)
+
+    if status in DONE_STATUSES or pubid in published:
+        return R_PUBLISHED
+    if status in DEAD_STATUSES:
+        return R_STATUS + status
+    if pubid in deleted:
+        return R_DELETED
+    if pubid in rework and not retry_rework:
+        return R_REWORK
+    return None
+
+
+def reason_text(reason: str) -> str:
+    """Человеческая причина из skip_reason (для отчётов и dry-run)."""
+    if reason == R_PUBLISHED:
+        return "уже опубликован"
+    if reason == R_DELETED:
+        return "удалён из Дзена (published.json → _deleted)"
+    if reason == R_REWORK:
+        return "на доработке (rework.json)"
+    if reason == R_NO_PUBID:
+        return "в строке нет pubid"
+    if reason.startswith(R_STATUS):
+        return "статус очереди «%s» — материал не публикуется" % reason[len(R_STATUS):]
+    return reason
+
+
+def build_ready(rows: list[dict], live: list[dict], drafts: dict[str, dict],
+                published: dict | None = None, rework: set[str] | None = None,
+                deleted: dict | None = None,
+                retry_rework: bool = False) -> dict:
+    """Единственная функция, которая строит список готовых к публикации.
+
+    Возвращает:
+        ready   — можно публиковать (отсортировано по приоритету);
+        blocked — прошло отбор по статусу, но не прошло проверки контента
+                  (текст/обложка/дубль/цифры) — такие уходят в rework.json;
+        skipped — отсеяно по статусу/удалению/капче: НЕ публиковать и НЕ
+                  отправлять в rework.json (это не «доработка», а «нельзя»);
+        done    — уже опубликовано.
+    """
+    published = load_published() if published is None else published
+    rework = rework_ids() if rework is None else rework
+    deleted = published_deleted() if deleted is None else deleted
+    ready: list[dict] = []
+    blocked: list[tuple[dict, list[str]]] = []
+    skipped: list[tuple[dict, str]] = []
+    done: list[dict] = []
+    for row in sorted(rows or [], key=lambda r: (r.get("priority", 9),
+                                                 r.get("title") or "")):
+        reason = skip_reason(row, published, rework, deleted, retry_rework)
+        if reason == R_PUBLISHED:
+            done.append(row)
+            continue
+        if reason:
+            skipped.append((row, reason))
+            continue
+        problems = check_item(row, live, drafts, published=published, deleted=deleted)
+        if problems:
+            blocked.append((row, problems))
+        else:
+            ready.append(row)
+    return {"ready": ready, "blocked": blocked, "skipped": skipped, "done": done}
 
 
 def record_rework(row: dict, problems: list[str], source: str = "publish") -> dict:
@@ -629,14 +758,23 @@ def record_published(row: dict, url: str, screenshot: Path | None, slot: str = "
 
 def queue_remaining(rows: list[dict] | None = None) -> dict:
     rows = rows if rows is not None else load_queue()
-    pub = load_published()
-    done = {str(k) for k in pub.keys()}
+    published = load_published()
     rework = rework_ids()
-    left = [r for r in rows if r.get("pubid") not in done
-            and r.get("status") != "published"]
+    deleted = published_deleted()
+    done = {str(k) for k in published.keys()}
+    left: list[dict] = []
+    dead: list[dict] = []
+    for r in rows:
+        reason = skip_reason(r, published, rework, deleted, retry_rework=True)
+        if reason == R_PUBLISHED:
+            continue
+        if reason:
+            dead.append(r)
+            continue
+        left.append(r)
     ready = [r for r in left if r.get("pubid") not in rework]
     return {"total": len(rows), "left": len(left), "ready": len(ready),
-            "rework": len(rework), "published": len(done)}
+            "rework": len(rework), "published": len(done), "dead": len(dead)}
 
 
 # --- проверки перед публикацией ----------------------------------------------
@@ -688,11 +826,28 @@ def cover_path(row: dict) -> Path | None:
 
 
 def check_item(row: dict, published_items: list[dict],
-               drafts: dict[str, dict] | None = None) -> list[str]:
+               drafts: dict[str, dict] | None = None,
+               published: dict | None = None,
+               deleted: dict | None = None) -> list[str]:
     """Все предпубликационные проверки. Пустой список = можно публиковать."""
     problems: list[str] = []
     drafts = drafts if drafts is not None else load_drafts()
-    draft = drafts.get(row.get("pubid")) or {}
+    pubid = str((row or {}).get("pubid") or "")
+
+    # страховка: удалённый/пропущенный/ждущий капчи материал не публикуется
+    # никогда, даже если его запросили напрямую (one / schedule / resume)
+    status = row_status(row)
+    published = load_published() if published is None else published
+    deleted = published_deleted() if deleted is None else deleted
+    if status in DEAD_STATUSES:
+        problems.append("статус очереди «%s»: материал не публикуется" % status)
+    elif pubid and pubid in deleted:
+        problems.append("материал удалён из Дзена (published.json → _deleted): "
+                        "повторная публикация запрещена")
+    elif status in DONE_STATUSES or (pubid and pubid in published):
+        problems.append("материал уже опубликован")
+
+    draft = drafts.get(pubid) or {}
     text = (draft.get("text") or "").strip()
     chars = len(text) or int(row.get("chars") or 0)
     if chars < MIN_TEXT_CHARS:
@@ -1501,26 +1656,9 @@ def fetch_live_published(t: cdp.Tab) -> list[dict]:
 def collect_queue_state(t: cdp.Tab) -> dict:
     live = fetch_live_published(t)
     drafts = load_drafts()
-    published = load_published()
-    rework = rework_ids()
-    ready: list[dict] = []
-    blocked: list[tuple[dict, list[str]]] = []
-    done: list[dict] = []
-    for row in sorted(load_queue(), key=lambda r: (r.get("priority", 9),
-                                                   r.get("title") or "")):
-        pubid = str(row.get("pubid"))
-        if row.get("status") == "published" or pubid in published:
-            done.append(row)
-            continue
-        problems = check_item(row, live, drafts)
-        if pubid in rework and not problems:
-            problems = ["уже в rework.json (нужна правка материала)"]
-        if problems:
-            blocked.append((row, problems))
-        else:
-            ready.append(row)
-    return {"live": live, "drafts": drafts, "ready": ready,
-            "blocked": blocked, "done": done, "rework": rework}
+    state = build_ready(load_queue(), live, drafts)
+    return {"live": live, "drafts": drafts, **state,
+            "rework": rework_ids(), "deleted": published_deleted()}
 
 
 def print_plan(ready: list[dict], now: dt.datetime | None = None) -> list[tuple]:
@@ -1598,9 +1736,11 @@ def cmd_dry_run(args: list[str]) -> dict:
         print("  !!! не удалось получить список — проверка дублей ограничена")
 
     ready, blocked, done = state["ready"], state["blocked"], state["done"]
+    skipped = state["skipped"]
     print("\n=== Очередь (queue.json) ===")
-    print("всего: %d | уже опубликовано: %d | готовы к публикации: %d | на доработку: %d"
-          % (len(load_queue()), len(done), len(ready), len(blocked)))
+    print("всего: %d | уже опубликовано: %d | готовы к публикации: %d | "
+          "на доработку: %d | исключено: %d"
+          % (len(load_queue()), len(done), len(ready), len(blocked), len(skipped)))
 
     print("\n=== Готовы к публикации ===")
     for row in ready[:limit or len(ready)]:
@@ -1617,17 +1757,23 @@ def cmd_dry_run(args: list[str]) -> dict:
         print("  скриншот: %s" % st.get("screenshot"))
         print("  на слот не назначается: завершится командой resume/watch")
 
+    if skipped:
+        print("\n=== Исключено из очереди (не публикуется) ===")
+        for row, reason in skipped[:limit or len(skipped)]:
+            print("  %s | %s" % (row.get("pubid"), (row.get("title") or "")[:55]))
+            print("      - %s" % reason_text(reason))
+
     if blocked:
         print("\n=== На доработку (rework.json) ===")
         for row, problems in blocked[:limit or len(blocked)]:
             print("  %s | %s" % (row.get("pubid"), (row.get("title") or "")[:60]))
             for p in problems[:3]:
                 print("      - %s" % p)
-        stale = sum(1 for _, pr in blocked
-                    if pr and pr[0].startswith("уже в rework.json"))
-        if stale:
+        retry = sum(1 for row, _ in blocked
+                    if str(row.get("pubid")) in state["rework"])
+        if retry:
             print("  (%d из них отмечены в rework.json ранее; "
-                  "--retry-rework перепроверит их)" % stale)
+                  "--retry-rework перепроверит их)" % retry)
 
     print("\n=== План по слотам (МСК) ===")
     plan_ready = [r for r in ready if str(r.get("pubid")) != pending]
@@ -1647,30 +1793,29 @@ def cmd_dry_run(args: list[str]) -> dict:
               % slot_label(next_slot_times(now, 1)[0]))
     print("\nСухой прогон: ничего не опубликовано, уведомления не отправлялись.")
     return {"ok": rd["ok"], "ready": len(ready), "blocked": len(blocked),
-            "live": len(live), "pending_captcha": pending,
+            "skipped": len(skipped), "live": len(live), "pending_captcha": pending,
             "plan": [(w.isoformat(), r.get("pubid")) for w, r in plan]}
 
 
-def pick_next(t: cdp.Tab, retry_rework: bool = False) -> tuple[dict | None, list]:
-    """Первый материал, прошедший проверки. Возвращает (row, новые_проблемы)."""
+def pick_next(t: cdp.Tab, retry_rework: bool = False,
+              skipped: list | None = None) -> tuple[dict | None, list]:
+    """Первый материал, прошедший проверки. Возвращает (row, новые_проблемы).
+
+    Отбор идёт через build_ready: удалённые, skip, уже опубликованные и
+    ждущие капчи материалы в кандидаты не попадают вовсе.
+    """
     live = fetch_live_published(t)
-    drafts = load_drafts()
-    published = load_published()
-    rework = rework_ids()
+    state = build_ready(load_queue(), live, load_drafts(),
+                        retry_rework=retry_rework)
     fresh: list[tuple[dict, list[str]]] = []
-    for row in sorted(load_queue(), key=lambda r: (r.get("priority", 9),
-                                                   r.get("title") or "")):
-        pubid = str(row.get("pubid"))
-        if row.get("status") == "published" or pubid in published:
-            continue
-        if pubid in rework and not retry_rework:
-            continue
-        problems = check_item(row, live, drafts)
-        if problems:
-            record_rework(row, problems, source="publish")
-            fresh.append((row, problems))
-            continue
-        return row, fresh
+    for row, problems in state["blocked"]:
+        record_rework(row, problems, source="publish")
+        fresh.append((row, problems))
+    if skipped is not None:
+        skipped.extend(state["skipped"])
+    ready = state["ready"]
+    if ready:
+        return ready[0], fresh
     return None, fresh
 
 
@@ -1710,7 +1855,10 @@ def cmd_publish(args: list[str]) -> dict:
 
     now = now_msk()
     if slot_arg:
-        if slot_arg in SLOT_LABELS:
+        if slot_arg == "now":
+            when = now
+            force = True
+        elif slot_arg in SLOT_LABELS:
             hh, mm = slot_arg.split(":")
             when = dt.datetime.combine(now.date(), dt.time(int(hh), int(mm)), tzinfo=MSK)
         else:
@@ -1756,11 +1904,15 @@ def cmd_publish(args: list[str]) -> dict:
         notify_remote_down(rd)
         return {"status": "remote_down", "rustdesk": rd}
 
-    row, fresh = pick_next(t, retry_rework=retry_rework)
+    skipped: list[tuple[dict, str]] = []
+    row, fresh = pick_next(t, retry_rework=retry_rework, skipped=skipped)
     notify_rework(fresh)
+    if skipped:
+        log("исключено из очереди по статусу: %s" % ", ".join(
+            "%s (%s)" % (r.get("pubid"), reason_text(reason)) for r, reason in skipped[:6]))
     if not row:
         print("готовых к публикации материалов нет — все ушли в rework.json")
-        return {"status": "empty", "rework": len(fresh)}
+        return {"status": "empty", "rework": len(fresh), "skipped": len(skipped)}
 
     print("\nслот %s -> %s | %s" % (slot_label(when), row.get("pubid"),
                                     row.get("title")))
