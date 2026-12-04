@@ -115,3 +115,62 @@
 - единый вид подборки в Дзене и на сайте.
 
 Скажите — соберу раздел «Подборки»: страницы, обложки в том же стиле и ссылки в навигации.
+
+---
+
+# Автоматизация: scripts/dzen_collections.py
+
+Подборки в Дзене внутри называются **suites**. Скрипт работает через внутренний
+API Студии (fetch из контекста страницы, заголовок `x-csrf-token = window._csrfToken`).
+
+## Эндпоинты (найдены в бандле `editor-author-studio-publications-lazy-chunk`)
+
+| Метод | Путь | Назначение |
+|---|---|---|
+| GET | `/api/publishers/<publisherId>/suites/?take=N&skip=0` | список подборок с `publicationCount` |
+| POST | `/api/publishers/<publisherId>/suites` | создать: `{name, description, publicationIds, image}` |
+| POST | `/api/publishers/<publisherId>/suites/image` | обложка: multipart, поле `image` |
+| PUT | `/api/suites/<suiteId>` | `{suite:{name,description,image}, publicationIdsToAdd, publicationIdsToRemove}` |
+| GET | `/editor-api/v3/publications?publisherId=<id>&state=published&limit=N` | публикации + `publicationSuiteSets` (кто в какой подборке) |
+
+Важные детали:
+
+- **`image` обязателен** при создании. Без него сервер отдаёт `200` и
+  `{"type":"internal-error","message":"java.lang.NullPointerException"}`.
+- **Повторное добавление** уже имеющейся публикации — тоже `200` + внутренняя
+  ошибка `DataIntegrityViolationException`. Скрипт считает это «уже в подборке».
+- Тела запросов отправляются ASCII-JSON (`\uXXXX`): иначе сервер разбирает
+  кириллицу как cp1251 и название подборки сохраняется «кракозябрами».
+- Публичного поля подборок в теле `update-publication-content-and-publish` **нет** —
+  раскладка идёт отдельным `PUT /api/suites/<suiteId>` после публикации.
+
+## Команды
+
+```bash
+python scripts/dzen_collections.py list                  # id, название, материалов
+python scripts/dzen_collections.py ensure                # создать 6 подборок по рубрикам
+python scripts/dzen_collections.py create "Название" --rubric igry
+python scripts/dzen_collections.py assign <pubid>        # рубрика определится сама
+python scripts/dzen_collections.py assign <pubid> --rubric karta-i-put
+python scripts/dzen_collections.py sort-all [--dry-run]  # разложить все опубликованные
+python scripts/dzen_collections.py remove <pubid> --rubric igry
+python scripts/dzen_collections.py image <suiteId> --rubric igry
+python scripts/dzen_collections.py rename <suiteId> "Название" [--desc TEXT]
+```
+
+Рубрика материала определяется по порядку: `published.json` → `article` →
+заголовок/slug из `content/<рубрика>/` → ключевые слова в заголовке.
+
+## Интеграция с публикацией
+
+В `scripts/dzen_publish_api.py` после успешной публикации (`finalize_success`)
+вызывается `assign_to_suite()` → `dzen_collections.assign_after_publish()`.
+Любая ошибка (нет подборки, нет токена, сеть, капча) пишется в лог и **не мешает
+публикации**; в Telegram-отчёте появляется строка «Подборка: «Название»».
+
+## Файлы
+
+- `dzen-manual/collections.json` — рубрика → suiteId, ссылка, число материалов.
+- `shots/collections-capture.json` — найденные эндпоинты и реальные тела запросов.
+- `logs/collections.log` — журнал операций.
+

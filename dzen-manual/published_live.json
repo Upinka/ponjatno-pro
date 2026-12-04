@@ -1,7 +1,42 @@
 {
- "fetched_at": "2026-11-29T23:22:02+03:00",
- "count": 20,
+ "fetched_at": "2026-12-01T16:17:22+03:00",
+ "count": 25,
  "items": [
+  {
+   "pubid": "6b095eeec77e7d324ba47a61",
+   "title": "Самозанятость: как оформить и что это меняет",
+   "url": "https://dzen.ru/a/awle7sd-fTJLpHph",
+   "status": "published",
+   "publishTime": 1796073339432
+  },
+  {
+   "pubid": "6b0ac3ddda40f44389b3f06d",
+   "title": "Игры зимы 2026–2027: как собрать список и не переплатить — инструкция из 6 шагов",
+   "url": "https://dzen.ru/a/awrD3dpA9EOJs_Bt",
+   "status": "published",
+   "publishTime": 1796072527426
+  },
+  {
+   "pubid": "6b095eeec77e7d324ba47a62",
+   "title": "GTA 6: что успеть в первые дни и на что не тратить время",
+   "url": "https://dzen.ru/a/awle7sd-fTJLpHpi",
+   "status": "published",
+   "publishTime": 1796072498534
+  },
+  {
+   "pubid": "6b095eeb2680b012bd2d1012",
+   "title": "Почему музыка мешает думать и когда всё-таки помогает",
+   "url": "https://dzen.ru/a/awle6yaAsBK9LRAS",
+   "status": "published",
+   "publishTime": 1796071917420
+  },
+  {
+   "pubid": "6b097214c77e7d324ba4fcca",
+   "title": "Шины: когда менять и как хранить — инструкция из 6 шагов",
+   "url": "https://dzen.ru/a/awlyFMd-fTJLpPzK",
+   "status": "published",
+   "publishTime": 1796069868380
+  },
   {
    "pubid": "6b095eeec77e7d324ba47a60",
    "title": "Машина не заводится в мороз: с чего начать, а не с эвакуатора",
@@ -27,7 +62,7 @@
    "pubid": "6b04d606e9dfbb3c774480e0",
    "title": "PC-версия: первый квартал 2027 года, но официально это не подтверждено",
    "url": "https://dzen.ru/a/awTWBunfuzx3RIDg",
-   "status": "published",
+   "status": "banned",
    "publishTime": 1795892534347
   },
   {

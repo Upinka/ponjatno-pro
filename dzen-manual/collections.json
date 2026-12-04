@@ -1,0 +1,42 @@
+{
+ "updated_at": "2026-11-30T23:57:17",
+ "channel_id": "6b03b148397a0d2ee6fd26d9",
+ "rubrics": {
+  "rabota-i-dohod": {
+   "name": "Работа и доход",
+   "suite_id": "cc6feee6-aff7-4034-bb44-58fb69046f07",
+   "publication_count": 3,
+   "url": "https://dzen.ru/suite/cc6feee6-aff7-4034-bb44-58fb69046f07"
+  },
+  "ii-instrumenty": {
+   "name": "Нейросети и ИИ",
+   "suite_id": "0a20ebd3-4d39-4337-b700-f03cb4c4a0b0",
+   "publication_count": 2,
+   "url": "https://dzen.ru/suite/0a20ebd3-4d39-4337-b700-f03cb4c4a0b0"
+  },
+  "dom-i-byt": {
+   "name": "Дом и быт",
+   "suite_id": "4c47c1b4-99dd-4bd9-b930-5256d9c30068",
+   "publication_count": 2,
+   "url": "https://dzen.ru/suite/4c47c1b4-99dd-4bd9-b930-5256d9c30068"
+  },
+  "karta-i-put": {
+   "name": "Авто и путь",
+   "suite_id": "73cbee73-4205-4d16-b160-af51b33e41a8",
+   "publication_count": 6,
+   "url": "https://dzen.ru/suite/73cbee73-4205-4d16-b160-af51b33e41a8"
+  },
+  "igry": {
+   "name": "Игры",
+   "suite_id": "6144c0ae-501b-411d-83c7-3d07b357c61a",
+   "publication_count": 8,
+   "url": "https://dzen.ru/suite/6144c0ae-501b-411d-83c7-3d07b357c61a"
+  },
+  "muzyka": {
+   "name": "Музыка",
+   "suite_id": "994ff96f-ef39-46b2-81f5-9372ab561dcb",
+   "publication_count": 1,
+   "url": "https://dzen.ru/suite/994ff96f-ef39-46b2-81f5-9372ab561dcb"
+  }
+ }
+}

@@ -254,8 +254,11 @@
       "title": "Почему выросла квитанция за отопление и что проверить",
       "rubric": "dom-i-byt",
       "angle": "норматив, общедомовой счётчик, перерасчёт",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-05T01:49:04",
+      "slot": "evening",
+      "day": "2026-12-05"
     },
     {
       "slug": "shiny-2026-markirovka",
@@ -292,8 +295,11 @@
       "title": "Подарки без переплаты: 7 идей до 2000 рублей",
       "rubric": "dom-i-byt",
       "angle": "подарки, которые не выбрасывают",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-05T01:51:53",
+      "slot": "evening",
+      "day": "2026-12-05"
     },
     {
       "slug": "udaljonka-2026-chto-izmenilos",
@@ -544,8 +550,11 @@
       "title": "Как понять, что текст написан нейросетью",
       "rubric": "ii-instrumenty",
       "angle": "признаки, детекторы, пределы точности",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-05T01:51:47",
+      "slot": "midday",
+      "day": "2026-12-05"
     },
     {
       "slug": "ii-dlja-jazykov",
@@ -664,7 +673,7 @@
       "title": "GTA 6 после финала: чем заняться в Леониде",
       "rubric": "igry",
       "angle": "активности, коллекции, режимы",
-      "status": "new",
+      "status": "done",
       "tag": "trend"
     },
     {
@@ -924,5 +933,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-11-30T20:06:26"
+  "updated": "2026-12-05T01:51:53"
 }

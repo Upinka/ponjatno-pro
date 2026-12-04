@@ -10,7 +10,11 @@
   "tags": "GTA6, релиз, сохранения, Rockstar",
   "cover": "gta-6-pervye-dni-chto-delat-zametka.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-01T00:01:51+03:00",
+  "url": "https://dzen.ru/a/awle7sd-fTJLpHpi",
+  "slot": "2026-12-01 00:01"
  },
  {
   "pubid": "6b0ac3ddda40f44389b3f06d",
@@ -23,7 +27,11 @@
   "tags": "игры, Steam, покупки, распродажи",
   "cover": "igry-zimy-2026-relizy-instrukciya.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-01T00:02:20+03:00",
+  "url": "https://dzen.ru/a/awrD3dpA9EOJs_Bt",
+  "slot": "2026-12-01 00:02"
  },
  {
   "pubid": "6b09b8592680b012bd2f6309",
@@ -36,7 +44,11 @@
   "tags": "GTA6 спойлеры соцсети Rockstar Leonida",
   "cover": "gta-6-bez-spojlerov.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-01T06:43:13+03:00",
+  "url": "",
+  "slot": "2026-12-01 06:43"
  },
  {
   "pubid": "6b095eee34e0bf79e48e4897",
@@ -83,7 +95,11 @@
   "tags": "аренда, договор найма, залог, жильё",
   "cover": "kak-chitat-dogovor-arendy-zametka.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-01T16:17:08+03:00",
+  "url": "",
+  "slot": "2026-12-01 16:16"
  },
  {
   "pubid": "6b095eeec77e7d324ba47a60",
@@ -312,7 +328,11 @@
   "tags": "музыка, продуктивность, фокус",
   "cover": "muzyka-plejlist.jpg",
   "rubric": "muzyka",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-11-30T23:52:10+03:00",
+  "url": "https://dzen.ru/a/awle6yaAsBK9LRAS",
+  "slot": "2026-12-01 22:00"
  },
  {
   "pubid": "6b095eeec77e7d324ba47a61",
@@ -325,6 +345,10 @@
   "tags": "самозанятость, НПД, налоги, «Мой налог»",
   "cover": "samozanyatost-pervye-shagi-zametka.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-01T00:15:52+03:00",
+  "url": "https://dzen.ru/a/awle7sd-fTJLpHph",
+  "slot": "2026-12-03 08:00"
  }
 ]

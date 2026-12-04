@@ -92,7 +92,7 @@ LIST_PATH = ("/editor-api/v3/publications?state=published&pageSize=100"
 
 MSK = dt.timezone(dt.timedelta(hours=3))
 SLOT_TIMES = (dt.time(9, 0), dt.time(13, 0), dt.time(18, 0), dt.time(22, 0))
-SLOT_LABELS = ("09:00", "13:00", "18:00", "22:00")
+SLOT_LABELS = ("08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00")
 SLOT_WINDOW_MIN = 120          # окно догоняющей публикации после начала слота
 MIN_TEXT_CHARS = 400           # правило: текст не короче 400 знаков
 
@@ -443,8 +443,51 @@ def captcha_message(row: dict, signals: list[str]) -> str:
         title, rustdesk_block(), sig, WAITING_RU)
 
 
+def captcha_on_screen() -> bool:
+    """Капча действительно видна в браузере (iframe SmartCaptcha)."""
+    try:
+        pages = [x for x in cdp.tabs() if x.get("type") == "page" and "dzen.ru" in (x.get("url") or "")]
+        for page in pages:
+            tab = cdp.Tab(page["webSocketDebuggerUrl"])
+            try:
+                found = tab.js("[...document.querySelectorAll('iframe')]"
+                               ".some(f => f.src && f.src.includes('captcha'))")
+            finally:
+                try:
+                    tab.ws.close()
+                except Exception:
+                    pass
+            if found:
+                return True
+    except Exception:  # noqa: BLE001
+        return False
+    return False
+
+
 def notify_captcha(row: dict, screenshot: Path | None, link: str,
                    signals: list[str]) -> bool:
+    # не уведомляем, если капчи на экране нет
+    if not captcha_on_screen():
+        print("капча: на экране её нет — уведомление не отправляю")
+        return False
+
+    # анти-спам: про один и тот же материал — одно уведомление, пока не подтвердят
+    pubid = str(row.get("pubid") or row.get("id") or "")
+    stamp_file = MAN / "captcha_notify.json"
+    try:
+        stamps = json.loads(stamp_file.read_text(encoding="utf-8")) if stamp_file.exists() else {}
+    except Exception:  # noqa: BLE001
+        stamps = {}
+    now = time.time()
+    if pubid and now - float(stamps.get(pubid, 0)) < 86400:
+        print("капча: уведомление по %s уже отправлено недавно — не спамим" % pubid[:8])
+        return False
+    stamps[pubid] = now
+    try:
+        atomic_write_json(stamp_file, stamps)
+    except Exception:  # noqa: BLE001
+        pass
+
     text = captcha_message(row, signals)
     sent = notify(text, str(screenshot) if screenshot else None)
     if link:
@@ -1415,6 +1458,26 @@ def repair_published_cover(t: cdp.Tab, pubid: str, row: dict) -> dict:
             "action": "прикреплена и опубликована" if ok else "не подтвердилась"}
 
 
+def assign_to_suite(t: cdp.Tab, row: dict, pubid: str) -> dict:
+    """Раскладывает материал в подборку своей рубрики (scripts/dzen_collections.py).
+
+    Подборка — вспомогательный шаг: любая ошибка (нет подборки, нет прав,
+    капча, сеть) только пишется в лог и не мешает публикации.
+    """
+    try:
+        import dzen_collections  # noqa: WPS433 — ленивый импорт: модуль не обязателен
+        result = dzen_collections.assign_after_publish(t, pubid, row)
+    except Exception as exc:  # подборки не должны ломать публикацию
+        log("подборка не обновлена (не критично): %s | %s" % (pubid, exc))
+        return {"ok": False, "reason": str(exc), "suite": "", "rubric": ""}
+    if result.get("ok"):
+        log("подборка: %s -> «%s»" % (pubid, result.get("suite")))
+    else:
+        log("подборка не обновлена (не критично): %s | %s"
+            % (pubid, result.get("reason") or "причина неизвестна"))
+    return result
+
+
 def finalize_success(t: cdp.Tab, row: dict, slot: str = "", tags: list[str] | None = None,
                      source: str = "api") -> dict:
     """Фиксирует публикацию: ссылка, скриншот, published.json, очередь, Telegram.
@@ -1448,6 +1511,7 @@ def finalize_success(t: cdp.Tab, row: dict, slot: str = "", tags: list[str] | No
                      extra={"source": source, "cover": bool(cover_ok),
                             "cover_id": (cover or {}).get("id") or "",
                             "cover_image": (cover or {}).get("imageName") or ""})
+    suite = assign_to_suite(t, row, pubid)
     if slot:
         try:
             when = dt.datetime.strptime(slot, "%Y-%m-%d %H:%M").replace(tzinfo=MSK)
@@ -1459,12 +1523,15 @@ def finalize_success(t: cdp.Tab, row: dict, slot: str = "", tags: list[str] | No
     title = escape_html(row.get("title") or "")
     link_line = '<a href="%s">Читать на Дзене</a>' % escape_html(url) if url else "ссылка появится в студии"
     cover_line = "Обложка: ✅ на месте" if cover_ok else "Обложка: ⚠️ НЕ подтверждена"
+    suite_line = ("Подборка: «%s»" % suite.get("suite")) if suite.get("ok") \
+        else "Подборка: не добавлена (см. лог)"
     text = ("✅ <b>Опубликовано в Дзене</b>\n\n"
             "«%s»\n%s\n\n"
             "%s\n"
+            "%s\n"
             "Слот: %s\n"
             "Остаток очереди: <b>%d</b> (готовы к публикации: %d, на доработку: %d)") % (
-        title, link_line, cover_line, slot or "вне слотов",
+        title, link_line, cover_line, suite_line, slot or "вне слотов",
         remaining["left"], remaining["ready"], remaining["rework"])
     notify(text, str(shot) if shot else None)
     if not cover_ok:
@@ -1475,6 +1542,7 @@ def finalize_success(t: cdp.Tab, row: dict, slot: str = "", tags: list[str] | No
     log("ОПУБЛИКОВАНО %s | %s | обложка=%s | %s"
         % (pubid, url or "без ссылки", "да" if cover_ok else "НЕТ", row.get("title")))
     return {"status": "published", "pubid": pubid, "url": url, "cover_ok": cover_ok,
+            "suite": suite.get("suite") or "", "suite_ok": bool(suite.get("ok")),
             "screenshot": str(shot) if shot else "", "remaining": remaining}
 
 
@@ -1841,6 +1909,40 @@ def notify_rework(items: list[tuple[dict, list[str]]]) -> None:
     notify("\n".join(lines))
 
 
+MIN_GAP_MINUTES = 90   # пауза между публикациями (анти-спам)
+
+
+def last_published_at():
+    """Время последней успешной публикации из slots.json или журнала."""
+    data = load_json(SLOTS_STATE, {})
+    latest = None
+    for item in (data.get("slots") or {}).values():
+        if not isinstance(item, dict) or item.get("status") != "published":
+            continue
+        raw = str(item.get("at") or "")
+        try:
+            stamp = dt.datetime.fromisoformat(raw)
+        except ValueError:
+            continue
+        if latest is None or stamp > latest:
+            latest = stamp
+    log = MAN.parent / "logs" / "publish.log"
+    if log.exists():
+        for line in log.read_text(encoding="utf-8", errors="replace").splitlines()[-200:]:
+            if "ОПУБЛИКОВАНО" not in line:
+                continue
+            m = re.search(r"\[(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\]", line)
+            if not m:
+                continue
+            try:
+                stamp = dt.datetime.strptime(m.group(1), "%Y-%m-%d %H:%M:%S").replace(tzinfo=MSK)
+            except ValueError:
+                continue
+            if latest is None or stamp > latest:
+                latest = stamp
+    return latest
+
+
 def cmd_publish(args: list[str]) -> dict:
     dry = "--dry-run" in args
     force = "--force" in args
@@ -1854,6 +1956,16 @@ def cmd_publish(args: list[str]) -> dict:
         return cmd_dry_run(["--limit", "6"])
 
     now = now_msk()
+
+    # анти-спам: не чаще одной публикации в MIN_GAP_MINUTES
+    if not force:
+        last = last_published_at()
+        if last is not None:
+            gap = (now - last).total_seconds() / 60.0
+            if gap < MIN_GAP_MINUTES:
+                print("пауза: прошло %.0f мин из %d — следующая позже" % (gap, MIN_GAP_MINUTES))
+                return {"status": "throttled"}
+
     if slot_arg:
         if slot_arg == "now":
             when = now
