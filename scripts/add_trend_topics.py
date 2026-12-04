@@ -59,41 +59,64 @@ TREND_PACK_2026_12_05 = [
 ]
 
 
+def load_plan() -> dict:
+    return json.loads(PLAN.read_text(encoding="utf-8"))
+
+
 def main() -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-    plan = json.loads(PLAN.read_text(encoding="utf-8"))
-    have = {t["slug"] for t in plan["topics"]}
-
-    added = 0
-    skipped = 0
+    pack = {}
     for slug, title, rubric, angle, tag in TREND_PACK_2026_12_05:
-        if slug in have:
-            skipped += 1
-            continue
         if len(title) > 100:
             raise SystemExit("слишком длинный заголовок (%d): %s" % (len(title), slug))
-        plan["topics"].append({
-            "slug": slug,
-            "title": title,
-            "rubric": rubric,
-            "angle": angle,
-            "status": "new",
-            "tag": tag,
-        })
+        pack[slug] = {"slug": slug, "title": title, "rubric": rubric,
+                      "angle": angle, "status": "new", "tag": tag}
+
+    plan = load_plan()
+    before = [t["slug"] for t in plan["topics"]]
+    pending = [slug for slug in pack if slug not in set(before)]
+    skipped = len(pack) - len(pending)
+
+    if not pending:
+        print("добавлено тем: 0 | пропущено (уже были): %d | всего в банке: %d"
+              % (skipped, len(before)))
+        return
+
+    # снапшот: если посторонний процесс перепишет файл, будет чем откатиться
+    backup = PLAN.with_name(PLAN.name + ".bak-" + datetime.now().strftime("%Y%m%d-%H%M%S"))
+    backup.write_bytes(PLAN.read_bytes())
+
+    # читаем заново прямо перед записью: в проекте параллельно работают другие сессии,
+    # их правки (статусы, новые темы) не должны потеряться
+    fresh = load_plan()
+    have = {t["slug"] for t in fresh["topics"]}
+    added = 0
+    for slug in pending:
+        if slug in have:
+            continue
+        fresh["topics"].append(pack[slug])
         have.add(slug)
         added += 1
 
-    plan["updated"] = datetime.now().isoformat(timespec="seconds")
-    PLAN.write_text(json.dumps(plan, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    fresh["updated"] = datetime.now().isoformat(timespec="seconds")
+    PLAN.write_text(json.dumps(fresh, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    # проверка результата: файл валиден и ни одна прежняя тема не исчезла
+    check = load_plan()
+    lost = [slug for slug in before if slug not in {t["slug"] for t in check["topics"]}]
+    if lost:
+        PLAN.write_bytes(backup.read_bytes())
+        raise SystemExit("потеряны темы: %s — файл восстановлен из %s" % (lost, backup.name))
+    backup.unlink(missing_ok=True)
 
     by_rubric: dict[str, int] = {}
-    for t in plan["topics"]:
+    for t in check["topics"]:
         if t["status"] == "new":
             by_rubric[t["rubric"]] = by_rubric.get(t["rubric"], 0) + 1
 
-    print("добавлено тем:", added, "| пропущено (уже были):", skipped, "| всего в банке:", len(plan["topics"]))
+    print("добавлено тем:", added, "| пропущено (уже были):", skipped, "| всего в банке:", len(check["topics"]))
     print("осталось new по рубрикам:", by_rubric)
 
 
