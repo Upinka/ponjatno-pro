@@ -306,7 +306,7 @@
       "title": "Удалёнка в 2026: что изменилось на рынке",
       "rubric": "rabota-i-dohod",
       "angle": "ставки, требования, конкуренция",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-05T01:52:37",
       "slot": "morning",
@@ -556,7 +556,7 @@
       "title": "Как понять, что текст написан нейросетью",
       "rubric": "ii-instrumenty",
       "angle": "признаки, детекторы, пределы точности",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-05T01:51:47",
       "slot": "midday",
@@ -939,5 +939,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-05T01:52:54"
+  "updated": "2026-12-05T01:54:42"
 }
