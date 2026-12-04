@@ -532,8 +532,11 @@
       "title": "Подарки коллегам: как уложиться в бюджет и не попасть в неловкость",
       "rubric": "rabota-i-dohod",
       "angle": "суммы, формат, этикет",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-05T02:01:11",
+      "slot": "manual",
+      "day": "2026-12-05"
     },
     {
       "slug": "udalennaja-vakansija-proverka",
@@ -1035,5 +1038,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-05T01:58:49"
+  "updated": "2026-12-05T02:01:11"
 }
