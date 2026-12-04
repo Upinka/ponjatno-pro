@@ -254,7 +254,7 @@
       "title": "Почему выросла квитанция за отопление и что проверить",
       "rubric": "dom-i-byt",
       "angle": "норматив, общедомовой счётчик, перерасчёт",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-05T01:49:04",
       "slot": "evening",
@@ -306,16 +306,22 @@
       "title": "Удалёнка в 2026: что изменилось на рынке",
       "rubric": "rabota-i-dohod",
       "angle": "ставки, требования, конкуренция",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-05T01:52:37",
+      "slot": "morning",
+      "day": "2026-12-05"
     },
     {
       "slug": "holodilnik-zimoj-na-balkone",
       "title": "Холодильник зимой на балконе: почему это плохая идея",
       "rubric": "dom-i-byt",
       "angle": "температурные режимы и гарантия",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-05T01:52:54",
+      "slot": "evening",
+      "day": "2026-12-05"
     },
     {
       "slug": "gta-6-pervye-dni-chto-delat",
@@ -933,5 +939,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-05T01:51:53"
+  "updated": "2026-12-05T01:52:54"
 }
