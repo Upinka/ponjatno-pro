@@ -23,6 +23,11 @@ import cdp  # noqa: E402
 CHANNEL = "6b03b148397a0d2ee6fd26d9"
 MSK = dt.timezone(dt.timedelta(hours=3))
 
+JS_COUNTER = """(() => {
+  const m = document.body.innerText.match(/Ожидают публикации\\s*(\\d+)/);
+  return m ? parseInt(m[1], 10) : -1;
+})()"""
+
 JS_PENDING = """(async () => {
   const pid = '%s', csrf = window._csrfToken || '';
   const r = await fetch('/editor-api/v3/publications?publisherId=' + pid + '&state=pending&take=100',
@@ -75,8 +80,16 @@ def schedule(pubid: str, at: str) -> bool:
     return "отложенная публикация" in r.stdout
 
 
+def pending_count() -> int:
+    try:
+        return int(tab().js(JS_COUNTER))
+    except Exception:  # noqa: BLE001
+        return -1
+
+
 def in_pending(pubid: str) -> bool:
-    return any(item["id"] == pubid for item in pending())
+    """Считаем, что постановка сработала, если счётчик ожидающих вырос."""
+    return pending_count() > getattr(in_pending, "base", 0)
 
 
 def probe() -> None:

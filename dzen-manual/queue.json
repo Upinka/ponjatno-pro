@@ -142,7 +142,11 @@
   "tags": "авто, расход топлива, зимняя эксплуатация, экономия",
   "cover": "rashod-topliva-prichiny.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-05T10:53:06+03:00",
+  "url": "",
+  "slot": "2026-12-05 10:52"
  },
  {
   "pubid": "6b095eee34e0bf79e48e4893",
@@ -155,7 +159,11 @@
   "tags": "бытовая техника, покупки, экономия, чек-лист",
   "cover": "chek-list-pered-pokupkoj-tehniki.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-05T13:01:13+03:00",
+  "url": "",
+  "slot": "2026-12-05 13:00"
  },
  {
   "pubid": "6b097214c77e7d324ba4fcca",

@@ -183,5 +183,41 @@
   "cover": true,
   "cover_id": "6b095eee9450671536b1d4a3",
   "cover_image": "pub_6b095eeec77e7d324ba47a63_6b095eee9450671536b1d4a3"
+ },
+ "6b095eeec77e7d324ba47a69": {
+  "pubid": "6b095eeec77e7d324ba47a69",
+  "title": "Расход топлива вырос: 8 причин и что проверить",
+  "slug": "rashod-topliva-prichiny",
+  "article": "content\\karta-i-put\\rashod-topliva-prichiny.md",
+  "url": "",
+  "published_at": "2026-12-05T10:53:06+03:00",
+  "slot": "2026-12-05 10:52",
+  "tags": [],
+  "chars": 7149,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b095eee.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b095eeed48ca10b64a1c94d",
+  "cover_image": "pub_6b095eeec77e7d324ba47a69_6b095eeed48ca10b64a1c94d"
+ },
+ "6b095eee34e0bf79e48e4893": {
+  "pubid": "6b095eee34e0bf79e48e4893",
+  "title": "Чек-лист перед покупкой бытовой техники: 8 вопросов",
+  "slug": "chek-list-pered-pokupkoj-tehniki",
+  "article": "content\\dom-i-byt\\chek-list-pered-pokupkoj-tehniki.md",
+  "url": "",
+  "published_at": "2026-12-05T13:01:13+03:00",
+  "slot": "2026-12-05 13:00",
+  "tags": [],
+  "chars": 6809,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b095eee.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b095eeed48ca10b64a1c94e",
+  "cover_image": "pub_6b095eee34e0bf79e48e4893_6b095eeed48ca10b64a1c94e"
  }
 }

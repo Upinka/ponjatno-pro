@@ -578,8 +578,11 @@
       "title": "Генерация картинок для бизнеса: права и ограничения",
       "rubric": "ii-instrumenty",
       "angle": "лицензии, товарные знаки, стиль",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-05T15:00:03",
+      "slot": "midday",
+      "day": "2026-12-05"
     },
     {
       "slug": "bezopasnyj-zapros",
@@ -1038,5 +1041,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-05T05:02:59"
+  "updated": "2026-12-05T15:00:03"
 }
