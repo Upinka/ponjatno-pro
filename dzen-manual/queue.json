@@ -358,5 +358,70 @@
   "published_at": "2026-12-01T00:15:52+03:00",
   "url": "https://dzen.ru/a/awle7sd-fTJLpHph",
   "slot": "2026-12-03 08:00"
+ },
+ {
+  "pubid": "6b148d0434e0bf79e4aedf25",
+  "title": "Холодильник на балконе зимой: почему +16 °C в паспорте — не формальность",
+  "chars": 9123,
+  "cover_id": "6b148d05a422dc17e0fc9a96",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\holodilnik-zimoj-na-balkone.md",
+  "slug": "holodilnik-zimoj-na-balkone",
+  "tags": "холодильник, балкон, зима, бытовая техника",
+  "cover": "holodilnik-zimoj-na-balkone.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b1344fe2680b012bd68ab00",
+  "title": "Почему выросла квитанция за отопление и что проверить",
+  "chars": 8001,
+  "cover_id": "6b1344fe9d327f0eb048507e",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\pochemu-vyrosla-kvitanciya-otoplenie.md",
+  "slug": "pochemu-vyrosla-kvitanciya-otoplenie",
+  "tags": "ЖКХ, отопление, квитанция, дом",
+  "cover": "pochemu-vyrosla-kvitanciya-otoplenie.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b13466a2680b012bd68b363",
+  "title": "Подарки без переплаты: 7 идей до 2000 рублей, которые не выбрасывают",
+  "chars": 9260,
+  "cover_id": "6b13466a87851a5c7de33e18",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\podarki-bez-pereplaty.md",
+  "slug": "podarki-bez-pereplaty",
+  "tags": "подарки, Новый год, экономия, бюджет",
+  "cover": "podarki-bez-pereplaty.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b148d042680b012bd703f07",
+  "title": "Картинки из нейросети для бизнеса: кому принадлежат права и 6 проверок",
+  "chars": 6935,
+  "cover_id": "6b148d04d48ca10b64a3b51f",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\nejroset-dlja-biznesa-kartinki-instrukciya.md",
+  "slug": "nejroset-dlja-biznesa-kartinki",
+  "tags": "нейросети, авторское право, товарные знаки, лицензии, бизнес",
+  "cover": "nejroset-dlja-biznesa-kartinki-instrukciya.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
+ },
+ {
+  "pubid": "6b1344feda40f44389cd547b",
+  "title": "\"Как понять, что текст написал ИИ: 6 признаков и предел точности детекторов\"",
+  "chars": 6221,
+  "cover_id": "6b1344ff20b7d6526f7993f3",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\kak-proverit-tekst-ii-instrukciya.md",
+  "slug": "kak-proverit-tekst-ii",
+  "tags": "нейросети, детекторы, ИИ-текст, редактура, проверка",
+  "cover": "kak-proverit-tekst-ii-instrukciya.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]
