@@ -489,7 +489,7 @@
       "title": "Подработка в декабре: где реально платят перед праздниками",
       "rubric": "rabota-i-dohod",
       "angle": "сферы, ставки, график",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-05T05:00:03",
       "slot": "morning",
@@ -1038,5 +1038,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-05T05:00:03"
+  "updated": "2026-12-05T05:02:59"
 }
