@@ -317,8 +317,11 @@
       "title": "Холодильник зимой на балконе: почему это плохая идея",
       "rubric": "dom-i-byt",
       "angle": "температурные режимы и гарантия",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-05T20:00:03",
+      "slot": "evening",
+      "day": "2026-12-05"
     },
     {
       "slug": "gta-6-pervye-dni-chto-delat",
@@ -1041,5 +1044,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-05T15:00:03"
+  "updated": "2026-12-05T20:00:03"
 }
