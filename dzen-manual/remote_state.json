@@ -1,14 +1,14 @@
 {
  "ok": true,
- "checked_at": "2026-12-01T16:17:21+03:00",
+ "checked_at": "2026-12-05T02:02:17+03:00",
  "info": {
   "ok": true,
   "service": "Running",
   "startType": "Automatic",
-  "processes": 2,
+  "processes": 3,
   "exe": true,
   "service_running": true,
   "process_running": true,
-  "checked_at": "2026-12-01T16:17:21+03:00"
+  "checked_at": "2026-12-05T02:02:17+03:00"
  }
 }

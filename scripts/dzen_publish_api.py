@@ -274,7 +274,27 @@ def ensure_origin(t: cdp.Tab) -> None:
         return
     t.goto(PUBLIST, wait=5)
     if not t.wait_js("!!window._csrfToken", timeout=20):
-        log("внимание: window._csrfToken не появился на странице студии (%s)" % tab_url(t))
+        where = tab_url(t)
+        log("внимание: window._csrfToken не появился на странице студии (%s)" % where)
+        if "passport.yandex" in where or "auth" in where:
+            auth_alert(where)
+
+
+def auth_alert(where: str) -> None:
+    """Сессия Дзена истекла — один раз сообщаем владельцу."""
+    stamp = MAN / "auth_alert.json"
+    data = load_json(stamp, {})
+    now = time.time()
+    if now - float(data.get("at", 0)) < 3600:
+        return
+    atomic_write_json(stamp, {"at": now})
+    notify("\n".join([
+        "🔐 Сессия Дзена истекла",
+        "Браузер уводит на страницу входа, поэтому публикации не идут.",
+        "Адрес: " + where,
+        "Войдите в аккаунт в окне Chrome (можно через RustDesk: ID 328 608 845, пароль Ponjatno2026).",
+        "После входа публикации возобновятся сами.",
+    ]))
 
 
 def api(t: cdp.Tab, method: str, path: str, body=None) -> dict:
@@ -1956,6 +1976,15 @@ def cmd_publish(args: list[str]) -> dict:
         return cmd_dry_run(["--limit", "6"])
 
     now = now_msk()
+
+    # устаревшая метка капчи не должна блокировать очередь
+    try:
+        _st = load_json(CAPTCHA_STATE, {})
+        if str(_st.get("state") or "") == WAITING and not captcha_on_screen():
+            atomic_write_json(CAPTCHA_STATE, {"state": "idle", "state_ru": "ожиданий нет"})
+            print("метка капчи была устаревшей (капчи на экране нет) — снял")
+    except Exception:  # noqa: BLE001
+        pass
 
     # анти-спам: не чаще одной публикации в MIN_GAP_MINUTES
     if not force:

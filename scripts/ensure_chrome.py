@@ -19,7 +19,13 @@ from pathlib import Path
 
 PORT = 9222
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
-PROFILE = str(Path.home() / "AppData" / "Local" / "Google" / "Chrome" / "User Data")
+
+# Chrome 136+ молча игнорирует --remote-debugging-port на СТАНДАРТНОЙ папке
+# профиля (защита от кражи cookie), и порт 9222 не открывается. Обход —
+# запускать тот же самый профиль через junction-ссылку с другим путём:
+# cookie и вход в Дзен остаются на месте, а отладка открывается.
+PROFILE_REAL = str(Path.home() / "AppData" / "Local" / "Google" / "Chrome" / "User Data")
+PROFILE = str(Path.home() / "dzen-profile-link")
 
 # DSH: пока запущена игра, Chrome не трогаем. Раньше каждый тик задачи
 # (2 минуты — watchdog, 15 минут — публикация) при закрытом порте 9222 делал
@@ -60,9 +66,28 @@ def kill_chrome() -> None:
     subprocess.run(["taskkill", "/IM", "chrome.exe", "/F"], capture_output=True, text=True)
 
 
+def ensure_profile_link() -> str:
+    """Junction на настоящий профиль: другой путь, тот же вход в Дзен."""
+    link = Path(PROFILE)
+    if link.exists() and (link / "Default").exists():
+        return str(link)
+    link.parent.mkdir(parents=True, exist_ok=True)
+    if link.exists():
+        subprocess.run(["cmd", "/c", "rmdir", str(link)], capture_output=True, text=True)
+    subprocess.run(["cmd", "/c", "mklink", "/J", str(link), PROFILE_REAL],
+                   capture_output=True, text=True)
+    if not (link / "Default").exists():
+        raise SystemExit("не удалось создать ссылку на профиль Chrome: %s" % link)
+    return str(link)
+
+
 def start_chrome() -> None:
+    profile = ensure_profile_link()
     subprocess.Popen([CHROME, "--remote-debugging-port=%d" % PORT,
-                      "--user-data-dir=%s" % PROFILE, "--restore-last-session"],
+                      "--user-data-dir=%s" % profile, "--restore-last-session",
+                      "--no-first-run", "--no-default-browser-check",
+                      "--disable-session-crashed-bubble", "--disable-infobars",
+                      "--disable-features=ChromeWhatsNewUI,PrivacySandboxSettings4"],
                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 

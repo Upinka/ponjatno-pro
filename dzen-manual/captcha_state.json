@@ -1,19 +1,4 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-01T16:17:21+03:00",
- "pubid": "6b095eee34e0bf79e48e4891",
- "title": "Нейросеть для документов: как разобрать договор, инструкцию и квитанцию",
- "slot": "2026-12-01 22:00",
- "screenshot": "shots\\captcha-20261201-161724-6b095eee.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJEVm1JMGVhMlVFX1NuNlhLIiwia2lkIjoiMDBmOWRmMjktYzg0MS00ODY5LTgzOGUtODM5MTVkZGFiMjVlIiwidGFnIjoiYUVRN3BmTFVvejc2N09mTkoyd014QSIsInppcCI6IkRFRiJ9.aTCZW1Z5mah8_4T4xmoSJEqXO0qmwIbSe67NYjfHiWk.DQaMOYoL9dF80sYQ.GEgOV2agrKy5pwO9lr6Pk4igW_gaDGLPnwyQFLhPB0ewUcw5GHmfCIxsVvwC-S_1fLHtKZkKu7w4AwodAbhocMVn0ckKtZpIeEFTr7vRLSBGzfaeXZ8eBt-W5tm5ZHCRRAGHyKOnh0O9Yb7GLxzaHt30V2Q1RLnJ9qaI1W7Ww2CbOl9QsVEV3bU-_MqGYD1KcvwV8eYDXQKF6E-eTMwDmhl6Ckq-nWDFsiUiqRqGduEmYOoLSif3isWBXjBwuP0wRoKFNHm1GQfL2b1pKIVYcX5ab7dYai5z8VwSuwFSa6wXnRW-N_kCMG-hgwCLdXigZKcLyggAtPki8Dx7Uqu5UYc4hE1lA7c7eHsYxjNm6kNYyG_8VomB8rrnfrxolIoPzNeXYQUesgXyePpoQ6NyytYKB_Aa4FWQxLjtjfG3yrgcU7NI62t1-ePmZSIHWvXJiXq7EGGUk4gzX3f3HvTRqZPPUB_9LEMptFNdjx-GPTyS2zra6jKhk26sdA8-z2SrqH8zgx6uGc1Jgb5j_f9OEM8bd_GWImKwfafQgP_ZDFtod5-b9tU8lHXETeWZRsTb8_WtNLq0LGXesIVY0JYmRcM_n68VdHKBuKptCOk-D0smfBFPV0sfqEx7LJe-IR_hGN7OP3QMpTzoIrGVCS6-rlCQuXjvPHX0llihowooikT2sPFNr6qNbCHelE3pJPbeaJxGYLuVMXxphUT0Q2Xsqpho7YqUM0HoKfva9UBfsZ_f9r_0xzkJzwBtkwPGvWFqCL8dbAnU6NX0VzOxg3GrD-zaYQ_rbfOG3VCiXa7DWxfoABIfYEQGTO7CwOsIQMUITVnxEA9FvJF0hCgpC-IyVfOh1RMAgFguHEPLSppgkn1htvWI5PsW5g5yZ2Uh41pJGTdvl8BKt0nwY-aSaq7R-eNtmlZ_5S_qztyz3qsxXp8b25j1pzHFA-9f6ucnB85zlzcNnSACpzfysvNVdRsal4ib3sDcWl8lq_1zz9wlKxfjyBH1m_JmQHmB2wLJESxedHMkWDEXH_sGLczqjh75sBuYkwa38YDUwcDF7y8jZ3M1hMgpz8_0Quj0-vnThcBwkSiIZdJ-_y2ZmsKlxLe4NLfDQpYYuspl0WleN0ipJR-E2c3oXQr1mBZoSn1vMlB-WagQ5JvvL3QClpVWYjJwMWMQHfO6SbE30CL137RGzYxh6Y6gO9YCzRwYN6SaTjyc5w2bZ-tZI3U00kr8FlwhmW1cAa6X96gHnZ8Dw9CjwmGF_C7Mdn78rNzWePYrNGGmUC2L3VDF4dyfuZ4rUHAzF0BjhqNDIZWaNF7NedsThlaFulYA1F6DDsE.YWhlSWnwDHC-tI6VU9U7sA&variant=popup&blank=1&expired_at=1796131344",
- "signals": [
-  "ответ API: captcha-required-error"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "updated_at": "2026-12-01T16:17:25+03:00"
+ "state": "idle",
+ "state_ru": "ожиданий нет"
 }

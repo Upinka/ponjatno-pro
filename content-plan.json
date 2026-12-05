@@ -317,11 +317,8 @@
       "title": "Холодильник зимой на балконе: почему это плохая идея",
       "rubric": "dom-i-byt",
       "angle": "температурные режимы и гарантия",
-      "status": "in_progress",
-      "tag": "season",
-      "taken_at": "2026-12-05T01:52:54",
-      "slot": "evening",
-      "day": "2026-12-05"
+      "status": "new",
+      "tag": "season"
     },
     {
       "slug": "gta-6-pervye-dni-chto-delat",
@@ -492,8 +489,11 @@
       "title": "Подработка в декабре: где реально платят перед праздниками",
       "rubric": "rabota-i-dohod",
       "angle": "сферы, ставки, график",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-05T05:00:03",
+      "slot": "morning",
+      "day": "2026-12-05"
     },
     {
       "slug": "rezjume-2027",
@@ -1038,5 +1038,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-05T02:01:11"
+  "updated": "2026-12-05T05:00:03"
 }
