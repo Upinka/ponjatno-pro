@@ -424,8 +424,11 @@
       "title": "Как выбрать одеяло: вес, наполнитель и температура в спальне",
       "rubric": "dom-i-byt",
       "angle": "без переплаты за «эко» и «антибактериальное»",
-      "status": "new",
-      "tag": "season"
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-06T15:00:04",
+      "slot": "midday",
+      "day": "2026-12-06"
     },
     {
       "slug": "zimnee-uteplenie-okon",
@@ -1065,5 +1068,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-06T05:02:10"
+  "updated": "2026-12-06T15:07:54"
 }

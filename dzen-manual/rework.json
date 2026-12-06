@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "pubid": "6b095eeada40f44389afa74e",
+  "title": "\"7 бесплатных ИИ-сервисов: бесплатный тариф кончается раньше, чем кажется\"",
+  "slug": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka",
+  "article": "content\\ii-instrumenty\\besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.md",
+  "cover_file": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «\"7 бесплатных ИИ-сервисов: бесплатный тариф кончается раньше, чем кажется\"»"
+  ],
+  "checked_at": "2026-12-06T14:01:08+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b095ee82680b012bd2d1004",
+  "title": "Бесплатные модели против платных: когда подписка окупается",
+  "slug": "besplatnye-protiv-platnyh-modelej",
+  "article": "content\\ii-instrumenty\\besplatnye-protiv-platnyh-modelej.md",
+  "cover_file": "ii-tarify.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Бесплатные модели против платных: когда подписка окупается»"
+  ],
+  "checked_at": "2026-12-06T14:01:08+03:00",
+  "source": "publish",
+  "status": "rework"
+ }
+]

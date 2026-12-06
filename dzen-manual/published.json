@@ -237,5 +237,29 @@
   "cover": true,
   "cover_id": "6b134500d48ca10b64a38f56",
   "cover_image": "pub_6b1345002680b012bd68ab08_6b134500d48ca10b64a38f56"
+ },
+ "6b0de9c734e0bf79e49b38a7": {
+  "pubid": "6b0de9c734e0bf79e49b38a7",
+  "title": "GTA 6 против GTA 5: 7 механик, которые изменились сильнее всего",
+  "slug": "gta-6-protiv-gta-5-chto-izmenilos",
+  "article": "content\\igry\\gta-6-protiv-gta-5-chto-izmenilos.md",
+  "url": "https://dzen.ru/a/aw3pxzTgv3nkmzin",
+  "published_at": "2026-12-06T14:01:25+03:00",
+  "slot": "2026-12-06 14:01",
+  "tags": [
+   "GTA6",
+   "GTA5",
+   "сравнение",
+   "механики",
+   "Rockstar"
+  ],
+  "chars": 9319,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261206-140121-6b0de9c7.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bd7f66970147f0d19852",
+  "cover_image": "pub_6b0de9c734e0bf79e49b38a7_6b14bd7f66970147f0d19852"
  }
 }
