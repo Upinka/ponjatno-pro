@@ -129,7 +129,9 @@
   "tags": "ЖКХ, протечка, залив, квартира",
   "cover": "protechka-v-kvartire-chto-delat-instrukciya.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "skip",
+  "skip_reason": "дубль уже опубликованного материала"
  },
  {
   "pubid": "6b095eeec77e7d324ba47a69",
@@ -423,5 +425,70 @@
   "cover": "kak-proverit-tekst-ii-instrukciya.jpg",
   "rubric": "ii-instrumenty",
   "priority": 2
+ },
+ {
+  "pubid": "6b1345002680b012bd68ab08",
+  "title": "GTA 6 после финала: 7 занятий, которые остаются в Леониде",
+  "chars": 8569,
+  "cover_id": "6b134500d48ca10b64a38f56",
+  "draft_tags": [],
+  "article": "content\\igry\\gta-6-posle-prohozhdenija.md",
+  "slug": "gta-6-posle-prohozhdenija",
+  "tags": "GTA6 после финала Леонида трофеи",
+  "cover": "gta-6-posle-prohozhdenija.jpg",
+  "rubric": "igry",
+  "priority": 0
+ },
+ {
+  "pubid": "6b1345002680b012bd68ab09",
+  "title": "Патч 1.003 для GTA 6: 116 правок и что делать, если прогресс застрял",
+  "chars": 7415,
+  "cover_id": "6b134500d48ca10b64a38f57",
+  "draft_tags": [],
+  "article": "content\\igry\\gta-6-vtoroj-patch-1-003.md",
+  "slug": "gta-6-vtoroj-patch-1-003",
+  "tags": "GTA6 патч обновление Rockstar",
+  "cover": "gta-6-vtoroj-patch-1-003.jpg",
+  "rubric": "igry",
+  "priority": 0
+ },
+ {
+  "pubid": "6b1344fe2680b012bd68ab03",
+  "title": "Редкие тачки в GTA 6: где искать и как угнать без потери прогресса",
+  "chars": 8441,
+  "cover_id": "6b1344fe9d327f0eb048507f",
+  "draft_tags": [],
+  "article": "content\\igry\\gta-6-redkie-tachki-ugon.md",
+  "slug": "gta-6-redkie-tachki-ugon",
+  "tags": "GTA6 машины угон гараж Леонида",
+  "cover": "gta-6-redkie-tachki-ugon.jpg",
+  "rubric": "igry",
+  "priority": 0
+ },
+ {
+  "pubid": "6b0de9c734e0bf79e49b38a7",
+  "title": "GTA 6 против GTA 5: 7 механик, которые изменились сильнее всего",
+  "chars": 9319,
+  "cover_id": "6b0de9c720b7d6526f788077",
+  "draft_tags": [],
+  "article": "content\\igry\\gta-6-protiv-gta-5-chto-izmenilos.md",
+  "slug": "gta-6-protiv-gta-5-chto-izmenilos",
+  "tags": "GTA6 GTA5 сравнение механики Rockstar",
+  "cover": "gta-6-protiv-gta-5-chto-izmenilos.jpg",
+  "rubric": "igry",
+  "priority": 0
+ },
+ {
+  "pubid": "6b0de9c62680b012bd471457",
+  "title": "GTA 6 против Red Dead Redemption 2: где детализация сильнее",
+  "chars": 9208,
+  "cover_id": "6b0de9c79d327f0eb0473e6b",
+  "draft_tags": [],
+  "article": "content\\igry\\gta-6-protiv-rdr2-detalizaciya.md",
+  "slug": "gta-6-protiv-rdr2-detalizaciya",
+  "tags": "GTA6 RDR2 детализация Rockstar сравнение",
+  "cover": "gta-6-protiv-rdr2-detalizaciya.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
