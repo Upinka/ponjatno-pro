@@ -618,8 +618,11 @@
       "title": "Сервисы расшифровки встреч: что выбрать",
       "rubric": "ii-instrumenty",
       "angle": "точность, приватность, цена",
-      "status": "new",
-      "tag": "trend"
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-06T05:00:02",
+      "slot": "morning",
+      "day": "2026-12-06"
     },
     {
       "slug": "ii-agenty-2027",
@@ -1062,5 +1065,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-06T04:40:43"
+  "updated": "2026-12-06T05:02:10"
 }
