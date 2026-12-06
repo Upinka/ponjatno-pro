@@ -219,5 +219,23 @@
   "cover": true,
   "cover_id": "6b095eeed48ca10b64a1c94e",
   "cover_image": "pub_6b095eee34e0bf79e48e4893_6b095eeed48ca10b64a1c94e"
+ },
+ "6b1345002680b012bd68ab08": {
+  "pubid": "6b1345002680b012bd68ab08",
+  "title": "GTA 6 после финала: 7 занятий, которые остаются в Леониде",
+  "slug": "gta-6-posle-prohozhdenija",
+  "article": "content\\igry\\gta-6-posle-prohozhdenija.md",
+  "url": "",
+  "published_at": "2026-12-06T04:09:19+03:00",
+  "slot": "2026-12-06 04:09",
+  "tags": [],
+  "chars": 8569,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b134500.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b134500d48ca10b64a38f56",
+  "cover_image": "pub_6b1345002680b012bd68ab08_6b134500d48ca10b64a38f56"
  }
 }

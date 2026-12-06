@@ -33,7 +33,7 @@ JS_PENDING = """(async () => {
   const r = await fetch('/editor-api/v3/publications?publisherId=' + pid + '&state=pending&take=100',
                         {headers: {'x-csrf-token': csrf}, credentials: 'include'});
   const d = await r.json().catch(() => ({}));
-  const list = d.publications || d.items || [];
+  const list = d.publications || d.items || d.drafts || [];
   return JSON.stringify(list.map(p => ({id: p.id || '', title: p.titleForUrl || p.title || '',
                                         at: p.publishTime || ''})));
 })()""" % CHANNEL

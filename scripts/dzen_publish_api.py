@@ -91,7 +91,7 @@ LIST_PATH = ("/editor-api/v3/publications?state=published&pageSize=100"
              "&publisherId=%s&view=list" % CHANNEL_ID)
 
 MSK = dt.timezone(dt.timedelta(hours=3))
-SLOT_TIMES = (dt.time(9, 0), dt.time(13, 0), dt.time(18, 0), dt.time(22, 0))
+SLOT_TIMES = tuple(dt.time(h, 0) for h in (8, 10, 12, 14, 16, 18, 20, 22))
 SLOT_LABELS = ("08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00")
 SLOT_WINDOW_MIN = 120          # окно догоняющей публикации после начала слота
 MIN_TEXT_CHARS = 400           # правило: текст не короче 400 знаков
@@ -873,6 +873,26 @@ def source_mentions(text: str) -> list[str]:
     return SOURCE_HINT.findall(text or "")
 
 
+def article_sources(row: dict) -> list[str]:
+    """Ссылки-источники из статьи сайта.
+
+    В тексте черновика ссылки лежат в entityMap (hyperlink) и при извлечении
+    plain-text теряются: остаётся подпись «[«Коммерсантъ» по опросу SuperJob]»
+    без URL. Поэтому при проверке «цифры без источника» дополнительно смотрим
+    исходную markdown-статью, на которой построен черновик.
+    """
+    art = str((row or {}).get("article") or "").strip().replace("/", "\\")
+    if not art:
+        return []
+    path = ROOT / art
+    try:
+        if not path.exists():
+            return []
+        return source_mentions(path.read_text(encoding="utf-8", errors="replace"))
+    except OSError:
+        return []
+
+
 def cover_path(row: dict) -> Path | None:
     name = (row.get("cover") or "").strip()
     slug = (row.get("slug") or "").strip()
@@ -930,6 +950,8 @@ def check_item(row: dict, published_items: list[dict],
 
     numbers = risky_numbers(text)
     sources = source_mentions(text)
+    if numbers and not sources:
+        sources = article_sources(row)
     if numbers and not sources:
         problems.append("цифры без источника: " + ", ".join(numbers[:6]))
 
@@ -1761,11 +1783,10 @@ def print_plan(ready: list[dict], now: dt.datetime | None = None) -> list[tuple]
         print("%s%s — %s | %s" % (mark, slot_label(when), row.get("pubid"),
                                   row.get("title", "")[:70]))
     if len(plan) > 8:
-        print("   … ещё %d материалов — в следующие слоты 09:00/13:00/18:00/22:00"
-              % (len(plan) - 8))
+        print("   … ещё %d материалов — в следующие слоты" % (len(plan) - 8))
     days = len({w.date() for w, _ in plan})
-    print("  итого: %d материалов на %d дн. (4 слота в день: %s)"
-          % (len(plan), days, ", ".join(SLOT_LABELS)))
+    print("  итого: %d материалов на %d дн. (%d слотов в день: %s)"
+          % (len(plan), days, len(SLOT_TIMES), ", ".join(SLOT_LABELS)))
     return plan
 
 
@@ -1933,33 +1954,27 @@ MIN_GAP_MINUTES = 90   # пауза между публикациями (ант�
 
 
 def last_published_at():
-    """Время последней успешной публикации из slots.json или журнала."""
-    data = load_json(SLOTS_STATE, {})
+    """Время последней РЕАЛЬНОЙ публикации — только по журналу.
+
+    slots.json не используем: туда пишутся и неудачные попытки отложенной
+    постановки, из-за чего анти-спам ложно считал публикацию свежей.
+    """
     latest = None
-    for item in (data.get("slots") or {}).values():
-        if not isinstance(item, dict) or item.get("status") != "published":
+    log = MAN.parent / "logs" / "publish.log"
+    if not log.exists():
+        return None
+    for line in log.read_text(encoding="utf-8", errors="replace").splitlines()[-400:]:
+        if "ОПУБЛИКОВАНО" not in line:
             continue
-        raw = str(item.get("at") or "")
+        m = re.search(r"\[(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\]", line)
+        if not m:
+            continue
         try:
-            stamp = dt.datetime.fromisoformat(raw)
+            stamp = dt.datetime.strptime(m.group(1), "%Y-%m-%d %H:%M:%S").replace(tzinfo=MSK)
         except ValueError:
             continue
         if latest is None or stamp > latest:
             latest = stamp
-    log = MAN.parent / "logs" / "publish.log"
-    if log.exists():
-        for line in log.read_text(encoding="utf-8", errors="replace").splitlines()[-200:]:
-            if "ОПУБЛИКОВАНО" not in line:
-                continue
-            m = re.search(r"\[(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\]", line)
-            if not m:
-                continue
-            try:
-                stamp = dt.datetime.strptime(m.group(1), "%Y-%m-%d %H:%M:%S").replace(tzinfo=MSK)
-            except ValueError:
-                continue
-            if latest is None or stamp > latest:
-                latest = stamp
     return latest
 
 

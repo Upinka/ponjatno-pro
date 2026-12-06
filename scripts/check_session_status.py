@@ -25,12 +25,20 @@ URL = (
 EXPR = """
 (async () => {
   const tok = window._csrfToken;
-  if (!tok) return -1;
+  if (!tok) return {status: -1};
   try {
     const r = await fetch(%s, {credentials: 'include',
       headers: {'x-csrf-token': tok, 'content-type': 'application/json'}});
-    return r.status;
-  } catch (e) { return 'ERR:' + e.message; }
+    const out = {status: r.status};
+    if (r.ok) {
+      try {
+        const j = await r.json();
+        out.pending = (j.drafts || []).length;
+        out.total = j.total !== undefined ? j.total : null;
+      } catch (e) { out.pendingErr = e.message; }
+    }
+    return out;
+  } catch (e) { return {status: 'ERR:' + e.message}; }
 })()
 """ % json.dumps(URL)
 
@@ -43,7 +51,12 @@ def main() -> None:
         print("STATUS 0")
         sys.exit(0)
     tab = cdp.Tab(page["webSocketDebuggerUrl"])
-    print("STATUS", tab.js(EXPR))
+    res = tab.js(EXPR) or {}
+    print("STATUS", res.get("status"))
+    if "pending" in res:
+        print("PENDING", res["pending"])
+    if "total" in res:
+        print("TOTAL", res["total"])
 
 
 if __name__ == "__main__":

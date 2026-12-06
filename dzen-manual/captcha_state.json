@@ -1,6 +1,20 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-05T13:01:14+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-06T04:39:55+03:00",
+ "pubid": "6b0de9c734e0bf79e49b38a7",
+ "title": "GTA 6 против GTA 5: 7 механик, которые изменились сильнее всего",
+ "slot": "2026-12-06 04:39",
+ "screenshot": "shots\\captcha-20261206-043953-6b0de9c7.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJTZGloQzJOcVRyZHZpWk1fIiwia2lkIjoiZTU0MmRjYWMtODU0OC00NjkyLWEwYjktMjEwZjg5YmIxZTA4IiwidGFnIjoiUW5XSDI4NGhrLU04WG5WZTlOdFpxZyIsInppcCI6IkRFRiJ9.v_WkXWz9wCIIoevsCmnPUwv1_5LZZwEq3RAq5QK5ilI.S6AGh6VgTxSUV3x1.27_W0WgwMoK1uNI07kqNW2hifn1NHMGAOYTmJD4SIrIwfJpdEOn_pJVzdH0r62sM1oMNXG4iCIj-wY5AJqdlTPrikOmlplcLP8HI60x5kh8anPNDibCRWcFplYsMF_QyTejUcO4o6oZWBiABKDxh_j5By7J-rv9Rzwz3W9fJ-EeeexCBDjsvY4Skrfk21AcZ9h9RXMzSN-o-rOqgWS8lVnGiztQXkWMB9KShJTyKcyFZA1UMu6m8HQmhu9yxMJvC5miUnzwT-guUi3ygZju4qg6aUsuP_nTZfrXPl37RdzgNjkyCFz8rl2Sl-Ly_LC-H8eqkXTo9fyb-Ky1mwvBs1uhS7Rg9cbPFQixGqy3c9ea0BY2Ejlsk2CVXDD4W4L45D0_kvE_oQQG3BYBVzC2RgoJYuDffOneyEnWqtIUc0EZ-2kyQIGOs9uCkFXAYmcYICYv_5pmMRbFxmrYgwlQEXkfaFa8Ri0pfvsqxXgeB0jiVsvRTPOusQsvyJtCbsVTQ6TSfmh-xMBPJMMZw19phIa7SUdjmIUDqSfAd_V3zjlCaer77UjrE7kgIIRJKfbgPVT6fA0bc5-aF7q4pLYE2Li7wRwdpzapH7U-N0HJg4y3hd0mkWMbQKADKXqqaZwB1pg5D9awJcfkiEKkxJrEb04sbeqk93KKlxZHomspNsIQx7Z2IxroCrQtBpiIbrJpgV01HGBX8NqJxMnHwoROarckJ9jFFZ9Hjve7IWVSdkcZe4FzZV-9zYA3Pc-BUOWV5xWhMydklV75hCMBOU3qIc5HzjEvNkOe3enXw5bwitvVmxF9KFOK3DPzXvg3b8jrSnXYkFfhx7Pba5_KTQvdf_4fcp1W8WMHNEGOXo3yqiHqruD2llwBbZP0mX618J5fMvjh22jwxp5YpQM2hTZ3U9axIosAHFdq4-sTAmMeqc7Ynk-4RzkcI07jklbChriRzCv4xAqzGxrgT1GMjVlKrHICYO45lty50mZPOoA4peJARSIOZi18qMC13dTXTaWMESQLVtw8iw6Hs7T9T1m19y09ZNj31B62FxqFrUd6_NOf78d_cZ_7YwRVbg5dC_ocq5kD1bmsPVfCbzHB7_u13ZbrVshj4anSGvh-hiREImoOr4si9suCgdPBZ0Z15JAImeraOFK0GQG-uO1_KGQ7hGV1V_px6X5xnOYw-T_T5HdVCR3gM-GNM4T63NmVG9SX5v90GJVUawzwe7MP1NJ5a2CjBwJ0ZH5Wftaf3SNcWi-W9FkpcNlw6zaZUL4uZig_ZjVQ3A5ROBLSKrymvB4C7FSBQtJFfFSvW3Ab1y71VM29lqB_zQMZnlLM.qQB2FPsl3kXlJWwToAqbFQ&variant=popup&blank=1&expired_at=1796521492&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "ответ API: captcha-required-error",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "updated_at": "2026-12-06T04:39:55+03:00"
 }

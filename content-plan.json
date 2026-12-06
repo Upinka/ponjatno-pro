@@ -172,7 +172,9 @@
       "title": "Приватность в чат-ботах: какие данные нельзя отправлять",
       "rubric": "ii-instrumenty",
       "angle": "персональные данные, документы, рабочие тайны",
-      "status": "new"
+      "status": "done",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "privatnost-v-chat-botah-kakie-dannye-nelzya"
     },
     {
       "slug": "kvartira-k-zime",
@@ -207,7 +209,9 @@
       "title": "Домашняя аптечка: что должно быть и что просрочено",
       "rubric": "dom-i-byt",
       "angle": "базовый состав, сроки, хранение",
-      "status": "new"
+      "status": "done",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "domashnyaya-aptechka-chto-dolzhno-byt"
     },
     {
       "slug": "dalnaja-poezdka-s-detmi",
@@ -428,8 +432,10 @@
       "title": "Утепление окон на зиму: что реально работает",
       "rubric": "dom-i-byt",
       "angle": "ленты, плёнки и когда нужен мастер",
-      "status": "new",
-      "tag": "season"
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "uteplenie-okon-zimoj-chto-rabotaet"
     },
     {
       "slug": "plesen-v-vannoj",
@@ -452,8 +458,10 @@
       "title": "Хранение овощей зимой в квартире и на балконе",
       "rubric": "dom-i-byt",
       "angle": "температура, влажность, ошибки",
-      "status": "new",
-      "tag": "season"
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "hranenie-ovoshhej-zimoj-kvartira-balkon"
     },
     {
       "slug": "nakip-v-chajnike",
@@ -468,8 +476,10 @@
       "title": "Новогодние гирлянды: как не устроить пожар",
       "rubric": "dom-i-byt",
       "angle": "мощность, блок питания, правила",
-      "status": "new",
-      "tag": "season"
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "novogodnie-girlyandy-bez-pozhara"
     },
     {
       "slug": "remont-kraski-sten",
@@ -632,8 +642,10 @@
       "title": "Как выбрать зимнюю резину: шипы или липучка",
       "rubric": "karta-i-put",
       "angle": "климат, пробег, цена",
-      "status": "new",
-      "tag": "season"
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "shipy-ili-lipuchka-kak-vybrat"
     },
     {
       "slug": "dalnjaja-poezdka-zimoj",
@@ -648,8 +660,10 @@
       "title": "Что делать при ДТП: порядок действий по шагам",
       "rubric": "karta-i-put",
       "angle": "европротокол, ГИБДД, страховая",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "done",
+      "tag": "evergreen",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "chto-delat-pri-dtp-poryadok-dejstvij"
     },
     {
       "slug": "prodazha-avto-samostojatelno",
@@ -744,8 +758,10 @@
       "title": "Новогодние плейлисты: как собрать, чтобы не надоело",
       "rubric": "muzyka",
       "angle": "структура, длительность, повторы",
-      "status": "new",
-      "tag": "season"
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "novogodnie-plejlisty-kak-sobrat"
     },
     {
       "slug": "muzyka-v-doroge",
@@ -840,8 +856,10 @@
       "title": "Компьютер тормозит: 8 причин по порядку",
       "rubric": "igry",
       "angle": "диагностика без переустановки",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "done",
+      "tag": "evergreen",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "kompyuter-tormozit-8-prichin-poryadok"
     },
     {
       "slug": "igry-na-pk-fps",
@@ -1044,5 +1062,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-06T01:14:12"
+  "updated": "2026-12-06T04:40:43"
 }
