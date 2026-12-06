@@ -269,8 +269,11 @@
       "title": "Шины 2026: что изменилось в маркировке и на что смотреть",
       "rubric": "karta-i-put",
       "angle": "маркировка, сезонность, требования",
-      "status": "new",
-      "tag": "trend"
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-06T20:00:03",
+      "slot": "evening",
+      "day": "2026-12-06"
     },
     {
       "slug": "chto-novogo-v-nejrosetjah-za-mesjac",
@@ -1068,5 +1071,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-06T15:07:54"
+  "updated": "2026-12-06T20:07:02"
 }
