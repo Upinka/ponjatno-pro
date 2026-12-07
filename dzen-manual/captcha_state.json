@@ -1,6 +1,20 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-06T14:01:25+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-06T15:46:19+03:00",
+ "pubid": "6b0de9c62680b012bd471457",
+ "title": "GTA 6 против Red Dead Redemption 2: где детализация сильнее",
+ "slot": "2026-12-06 15:46",
+ "screenshot": "shots\\captcha-20261206-154616-6b0de9c6.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJLMEt1UENYaDJZMTlMNnhQIiwia2lkIjoiNmIyY2FiYTgtMTdhOC00YmQzLWJhMjItYzAyMGI3NjM2MTZjIiwidGFnIjoiSU4tcHhpWHhQa2VaeTdsWnRkWWw4dyIsInppcCI6IkRFRiJ9.pUjPzN7XA5pRcQo6y3GbANgt1OAX9jRUhIQ0TSJygw8.s-DeMvPotgFPxY2w.I6PkQOQZQuMM85iG4W5byJ2OtCK416TFkOcWqvxOmXYmo3EOwW4pWVceFuBlTWdUzHcB_h3-kq6fzPN0XzgqajS-UoUEkV2PHiMgv74EIXhzR84QVRrF8WA_Epq9BzJi3Zo4kNPgQDTDFoVqjZf3essI7euGTAVRpBdyvfBZo_STY65TqFqo2LjP0UaBdLWe5aO1mD29DHQ6nMthNyEhT8DrDgP78QQ3xcp_usOw68GV-Ks57XpLvH7ngCv5U06L-c_uB5MChnCHqrHBRIPCYOCQfqeYzPK_Podcs0V_-4M83HlryB7VT1zIXCFi7_SKd1C8Ed-qDfN67RlU-daenC12V6uKDE9-xipdNwCaKknTv2EvCxPcznx2mv36kBfisYfksmqoo3nniHSLy5J-ZPsuZYt5oG501Vrmhqjrsr8ou2Km0-27ohtNUvplWxX25LibEn2Flw6rWcECJ-Ro55RLXS82tiDSUgItWWRMu_5R9UvUYea3Tu5TYukPvhGJ8W1MnDUKkCC7JGHsgrpo0EOJ9-ZliHWyty-Mp2XkLTiRPR20U7R6aCzzz0Guuh-XPI51kpbrj29LBYjCLI0zfkNzA_TaigBQffIA_Vx8nhyH08iEXximP0ODwsOV8KaTXL92Lqs-VwXCGnUohcVWeWQueWZmnFj1qiEf5c1CphKF142DSydSo0aVr0eEC4ZLuF6sE9d1FSUD5JmtKJx743Vch7E9ysP18AFENHiOUQW0WZEhTqDcPbLB_II09r_eipwGZYQroYu3gfcnJfFGMotUzKIlGdnGbsU-U4suv4KugRaZuuoJjB4Ycxf_vJXTH24QcVqhwHZKbbqavFji_cr5HLgHYgP5TSUUWD0gZMW_a5SJT5B0cctP_BGBJBabPGFI3jcVFAfLziYuLVerX3LGoMi2OOQEsoq6srpAzFScBfkvSfpmIR9Uf1KwBExwn-S-jDTVSs8VQd3QmhogGCde_f7WTvWMjyecEfyDthdb9N4Baa5KFrpLHsTP6H1U8_5TtgwbNz9_skXWuKj4oKfFxw42T2M2zT57w-BHfQpwnpgPn7ZSrT_KoADF_ZJVXTbv2vyV5667Hx-6ypEO88m6QeXxwWFnoV05LVLZN7_TbKwiivusc88wKHszlu_QXwVyKx3JUMgqXLPHeZbuXHMNI9xHPqngUakLI9nHiNAYYl-Cu4e8C50nQoul4mQZsmVoa3mZvjuJty5agMA-E15tcMz95hYP5NROyau_rBDs5mbIk34AXm76LdugYwYGyu8jkBo2Ynju_2p7UWXwbm4TAbwguP-hn2reajZDFnHwyVwkBNAThQ.FVhfh1SoWPfFqjS6Kt6VQA&variant=popup&blank=1&expired_at=1796561476&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "ответ API: captcha-required-error",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "updated_at": "2026-12-06T15:46:19+03:00"
 }

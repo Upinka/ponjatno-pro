@@ -931,8 +931,11 @@
       "title": "Взнос на капремонт с 2027 года: на сколько вырастет",
       "rubric": "dom-i-byt",
       "angle": "регионы добавляют 11–15%, как проверить свой тариф и что делать",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-07T05:00:03",
+      "slot": "morning",
+      "day": "2026-12-07"
     },
     {
       "slug": "zhkh-plata-za-ploshhad",
@@ -1071,5 +1074,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-06T20:07:02"
+  "updated": "2026-12-07T05:00:03"
 }

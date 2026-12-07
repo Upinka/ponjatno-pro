@@ -24,5 +24,18 @@
   "checked_at": "2026-12-06T14:01:08+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b095eee34e0bf79e48e4889",
+  "title": "Как проверить факты, которые выдала модель: три приёма",
+  "slug": "kak-proverit-fakty-nejroseti",
+  "article": "content\\ii-instrumenty\\kak-proverit-fakty-nejroseti.md",
+  "cover_file": "ii-proverka-faktov.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Как проверить факты, которые выдала модель: три приёма»"
+  ],
+  "checked_at": "2026-12-06T15:46:03+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
