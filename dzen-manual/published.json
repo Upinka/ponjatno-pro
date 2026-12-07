@@ -261,5 +261,29 @@
   "cover": true,
   "cover_id": "6b14bd7f66970147f0d19852",
   "cover_image": "pub_6b0de9c734e0bf79e49b38a7_6b14bd7f66970147f0d19852"
+ },
+ "6b0de9ca2680b012bd47147e": {
+  "pubid": "6b0de9ca2680b012bd47147e",
+  "title": "GTA 6: 30 кадров, 212 ГБ и почему 60 fps не будет",
+  "slug": "gta-6-tehnika-proizvoditelnost",
+  "article": "content\\igry\\gta-6-tehnika-proizvoditelnost.md",
+  "url": "https://dzen.ru/a/aw3pyiaAsBK9RxR-",
+  "published_at": "2026-12-07T06:46:18+03:00",
+  "slot": "2026-12-07 06:46",
+  "tags": [
+   "GTA6",
+   "производительность",
+   "fps",
+   "PS5",
+   "Xbox"
+  ],
+  "chars": 6468,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261207-064614-6b0de9ca.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b0de9caa422dc17e0fb6604",
+  "cover_image": "pub_6b0de9ca2680b012bd47147e_6b0de9caa422dc17e0fb6604"
  }
 }

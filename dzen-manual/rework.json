@@ -37,5 +37,31 @@
   "checked_at": "2026-12-06T15:46:03+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b095ee82680b012bd2d1006",
+  "title": "Как выбрать наушники: 7 параметров, которые реально важны",
+  "slug": "muzyka-kak-vybrat-naushniki",
+  "article": "content\\muzyka\\muzyka-kak-vybrat-naushniki.md",
+  "cover_file": "muzyka-naushniki.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Как выбрать наушники: 7 параметров, которые реально важны»"
+  ],
+  "checked_at": "2026-12-07T06:31:03+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b0de9c62680b012bd471457",
+  "title": "GTA 6 против Red Dead Redemption 2: где детализация сильнее",
+  "slug": "gta-6-protiv-rdr2-detalizaciya",
+  "article": "content\\igry\\gta-6-protiv-rdr2-detalizaciya.md",
+  "cover_file": "gta-6-protiv-rdr2-detalizaciya.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «GTA 6 против Red Dead Redemption 2: где детализация сильнее»"
+  ],
+  "checked_at": "2026-12-07T06:46:02+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
