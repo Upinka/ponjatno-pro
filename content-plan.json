@@ -643,8 +643,11 @@
       "title": "Зимняя дорога: 8 правил, которые спасают",
       "rubric": "karta-i-put",
       "angle": "дистанция, торможение, шины",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-07T15:00:05",
+      "slot": "midday",
+      "day": "2026-12-07"
     },
     {
       "slug": "vybor-zimnej-reziny",
@@ -1170,5 +1173,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-07T08:01:28"
+  "updated": "2026-12-07T15:00:05"
 }

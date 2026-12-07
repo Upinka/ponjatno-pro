@@ -1,7 +1,35 @@
 {
- "fetched_at": "2026-12-07T07:12:56+03:00",
- "count": 38,
+ "fetched_at": "2026-12-07T13:46:10+03:00",
+ "count": 42,
  "items": [
+  {
+   "pubid": "6b0de9c6c77e7d324bbef122",
+   "title": "Карта Леониды против Лос-Сантоса: масштаб, плотность, время в пути",
+   "url": "https://dzen.ru/a/aw3pxsd-fTJLvvEi",
+   "status": "published",
+   "publishTime": 1796640367522
+  },
+  {
+   "pubid": "6b14ba6be503663c24211e3e",
+   "title": "Глитчи GTA 6 после патча 30 ноября: что починили и что живо",
+   "url": "https://dzen.ru/a/axS6a-UDZjwkIR4-",
+   "status": "published",
+   "publishTime": 1796637796348
+  },
+  {
+   "pubid": "6b1345002680b012bd68ab08",
+   "title": "GTA 6 после финала: 7 занятий, которые остаются в Леониде",
+   "url": "https://dzen.ru/a/axNFACaAsBK9aKsI",
+   "status": "published",
+   "publishTime": 1796623295853
+  },
+  {
+   "pubid": "6b095eeec77e7d324ba47a69",
+   "title": "Расход топлива вырос: 8 причин и что проверить",
+   "url": "https://dzen.ru/a/awle7sd-fTJLpHpp",
+   "status": "published",
+   "publishTime": 1796623295686
+  },
   {
    "pubid": "6b0de9ca2680b012bd47147e",
    "title": "GTA 6: 30 кадров, 212 ГБ и почему 60 fps не будет",

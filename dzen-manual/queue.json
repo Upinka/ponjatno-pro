@@ -631,7 +631,11 @@
   "tags": "GTA6 Леонида карта ЛосСантос плотность",
   "cover": "gta-6-leonida-protiv-los-santosa.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-07T13:46:21+03:00",
+  "url": "https://dzen.ru/a/aw3pxsd-fTJLvvEi",
+  "slot": "2026-12-07 13:46"
  },
  {
   "pubid": "6b0dad2bda40f44389bc066a",
@@ -696,7 +700,11 @@
   "tags": "игры, выбор, выходные",
   "cover": "kak-vybrat-igru-na-vyhodnye-zametka.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-07T12:01:15+03:00",
+  "url": "",
+  "slot": "2026-12-07 12:01"
  },
  {
   "pubid": "6b14ba6be503663c24211e3e",
@@ -709,7 +717,11 @@
   "tags": "GTA6 глитчи баги патч Rockstar",
   "cover": "gta-6-glitchi-i-bagi.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-07T08:31:15+03:00",
+  "url": "",
+  "slot": "2026-12-07 08:31"
  },
  {
   "pubid": "6b14ba8666970147f0cf62d1",
@@ -722,7 +734,11 @@
   "tags": "GTA6 деньги заработок Леонида",
   "cover": "gta-6-kak-zarabotat-dengi.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-07T10:16:16+03:00",
+  "url": "",
+  "slot": "2026-12-07 10:16"
  },
  {
   "pubid": "6b14ba9ef46fac11edb98015",
