@@ -363,5 +363,76 @@
   "cover": true,
   "cover_id": "6b0de9c77b92a35b7f2ff895",
   "cover_image": "pub_6b0de9c6c77e7d324bbef122_6b0de9c77b92a35b7f2ff895"
+ },
+ "6b14bc6d80f236550c8b6cc7": {
+  "pubid": "6b14bc6d80f236550c8b6cc7",
+  "title": "Компьютер тормозит: 8 причин по порядку — от бесплатных к дорогим",
+  "slug": "kompyuter-tormozit-8-prichin-poryadok",
+  "article": "content\\igry\\kompyuter-tormozit-8-prichin-poryadok.md",
+  "url": "https://dzen.ru/a/axS8bYDyNlUMi2zH",
+  "published_at": "2026-12-07T15:31:18+03:00",
+  "slot": "2026-12-07 15:31",
+  "tags": [
+   "компьютер",
+   "диагностика",
+   "Windows",
+   "SSD",
+   "производительность"
+  ],
+  "chars": 4923,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261207-153114-6b14bc6d.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bc6fa5330c5444d2a4d0",
+  "cover_image": "pub_6b14bc6d80f236550c8b6cc7_6b14bc6fa5330c5444d2a4d0"
+ },
+ "6b0de9c934e0bf79e49b38aa": {
+  "pubid": "6b0de9c934e0bf79e49b38aa",
+  "title": "Модификации GTA 6: что разрешено, а за что банят",
+  "slug": "gta-6-modifikacii-chto-razresheno",
+  "article": "content\\igry\\gta-6-modifikacii-chto-razresheno.md",
+  "url": "https://dzen.ru/a/aw3pyTTgv3nkmziq",
+  "published_at": "2026-12-07T17:16:19+03:00",
+  "slot": "2026-12-07 17:16",
+  "tags": [
+   "GTA6",
+   "моды",
+   "Rockstar",
+   "бан",
+   "правила"
+  ],
+  "chars": 7237,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261207-171615-6b0de9c9.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b0de9c9a422dc17e0fb6603",
+  "cover_image": "pub_6b0de9c934e0bf79e49b38aa_6b0de9c9a422dc17e0fb6603"
+ },
+ "6b14bafbed9c3972ef298d7d": {
+  "pubid": "6b14bafbed9c3972ef298d7d",
+  "title": "НЛО и паранормальное в GTA 6: что подтверждено, а что выдумка",
+  "slug": "gta-6-ufo-paranormalnoe",
+  "article": "content\\igry\\gta-6-ufo-paranormalnoe.md",
+  "url": "https://dzen.ru/a/axS6--2cOXLvKY19",
+  "published_at": "2026-12-07T19:01:23+03:00",
+  "slot": "2026-12-07 19:01",
+  "tags": [
+   "GTA6",
+   "НЛО",
+   "паранормальное",
+   "Леонида"
+  ],
+  "chars": 8067,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261207-190119-6b14bafb.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bafe4d631e3242c3e1a7",
+  "cover_image": "pub_6b14bafbed9c3972ef298d7d_6b14bafe4d631e3242c3e1a7"
  }
 }

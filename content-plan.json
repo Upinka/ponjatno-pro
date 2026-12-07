@@ -643,7 +643,7 @@
       "title": "Зимняя дорога: 8 правил, которые спасают",
       "rubric": "karta-i-put",
       "angle": "дистанция, торможение, шины",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-07T15:00:05",
       "slot": "midday",
@@ -738,8 +738,11 @@
       "title": "Подарочные карты и распродажи: как экономить",
       "rubric": "igry",
       "angle": "регионы, скидки, возврат",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-07T20:00:05",
+      "slot": "evening",
+      "day": "2026-12-07"
     },
     {
       "slug": "igry-dlja-detej",
@@ -1173,5 +1176,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-07T15:00:05"
+  "updated": "2026-12-07T20:00:05"
 }

@@ -63,5 +63,18 @@
   "checked_at": "2026-12-07T06:46:02+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b13466a2680b012bd68b363",
+  "title": "Подарки без переплаты: 7 идей до 2000 рублей, которые не выбрасывают",
+  "slug": "podarki-bez-pereplaty",
+  "article": "content\\dom-i-byt\\podarki-bez-pereplaty.md",
+  "cover_file": "podarki-bez-pereplaty.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Подарки без переплаты: 7 идей до 2000 рублей, которые не выбрасывают»"
+  ],
+  "checked_at": "2026-12-07T19:01:04+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
