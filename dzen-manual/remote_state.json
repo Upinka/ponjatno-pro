@@ -1,15 +1,14 @@
 {
- "ok": false,
- "checked_at": "2026-12-08T04:46:06+03:00",
- "alert_at": "2026-12-08T04:46:06+03:00",
+ "ok": true,
+ "checked_at": "2026-12-08T13:46:10+03:00",
  "info": {
-  "ok": false,
-  "service": "missing",
-  "startType": "",
-  "processes": 0,
+  "ok": true,
+  "service": "Running",
+  "startType": "Automatic",
+  "processes": 2,
   "exe": true,
-  "service_running": false,
-  "process_running": false,
-  "checked_at": "2026-12-08T04:46:05+03:00"
+  "service_running": true,
+  "process_running": true,
+  "checked_at": "2026-12-08T13:46:10+03:00"
  }
 }

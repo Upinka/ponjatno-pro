@@ -454,7 +454,11 @@
   "tags": "GTA6 патч обновление Rockstar",
   "cover": "gta-6-vtoroj-patch-1-003.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-08T12:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-08 12:01"
  },
  {
   "pubid": "6b1344fe2680b012bd68ab03",
@@ -583,7 +587,11 @@
   "tags": "GTA6 полиция розыск Heat Rockstar",
   "cover": "gta-6-policiya-sistema-rozyska.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-08T13:46:27+03:00",
+  "url": "",
+  "slot": "2026-12-08 13:46"
  },
  {
   "pubid": "6b0de9c734e0bf79e49b38a5",
@@ -609,7 +617,11 @@
   "tags": "GTA6 ПК Rockstar порт слухи",
   "cover": "gta-6-pk-versiya-chto-izvestno.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-08T08:31:19+03:00",
+  "url": "",
+  "slot": "2026-12-08 08:31"
  },
  {
   "pubid": "6b0de9c7c77e7d324bbef12a",
@@ -776,7 +788,11 @@
   "tags": "GTA6 оружие AmmuNation снаряжение гайд",
   "cover": "gta-6-oruzhie-i-snaryazhenie.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-08T06:46:24+03:00",
+  "url": "https://dzen.ru/a/axS6te2cOXLvKVj8",
+  "slot": "2026-12-08 06:46"
  },
  {
   "pubid": "6b14bacce39e112652f1583e",
@@ -789,7 +805,11 @@
   "tags": "GTA6 пасхалки секреты Леонида",
   "cover": "gta-6-paskhalki-sekrety.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-08T10:16:24+03:00",
+  "url": "",
+  "slot": "2026-12-08 10:16"
  },
  {
   "pubid": "6b14bae4e503663c242174dd",

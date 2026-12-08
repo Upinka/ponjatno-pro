@@ -664,7 +664,7 @@
       "title": "Дальняя поездка зимой: что взять и как ехать",
       "rubric": "karta-i-put",
       "angle": "трасса, ночёвка, аварийный набор",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-08T05:00:12",
       "slot": "morning",
@@ -760,8 +760,11 @@
       "title": "Какую консоль выбрать в 2027 году",
       "rubric": "igry",
       "angle": "эксклюзивы, цена, подписка",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-08T15:00:12",
+      "slot": "midday",
+      "day": "2026-12-08"
     },
     {
       "slug": "prohozhdenie-vdvoem",
@@ -1179,5 +1182,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-08T05:00:12"
+  "updated": "2026-12-08T15:00:12"
 }

@@ -263,6 +263,18 @@ def make(rubric: str, filename: str, seed: str = "") -> Path:
     return out
 
 
+def ensure_jpg(path):
+    """Гарантирует расширение .jpg у готовой обложки."""
+    import pathlib as _p
+    path = _p.Path(path)
+    if path.suffix.lower() in ('.jpg', '.jpeg'):
+        return path
+    target = path.with_suffix('.jpg')
+    if path.exists():
+        path.replace(target)
+    return target
+
+
 def main() -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
