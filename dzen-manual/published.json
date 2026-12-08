@@ -594,5 +594,77 @@
   "cover": true,
   "cover_id": "6b0de9c820b7d6526f788078",
   "cover_image": "pub_6b0de9c82680b012bd47145e_6b0de9c820b7d6526f788078"
+ },
+ "6b1344fe2680b012bd68ab03": {
+  "pubid": "6b1344fe2680b012bd68ab03",
+  "title": "Редкие тачки в GTA 6: где искать и как угнать без потери прогресса",
+  "slug": "gta-6-redkie-tachki-ugon",
+  "article": "content\\igry\\gta-6-redkie-tachki-ugon.md",
+  "url": "",
+  "published_at": "2026-12-08T15:31:29+03:00",
+  "slot": "2026-12-08 15:31",
+  "tags": [
+   "GTA6",
+   "машины",
+   "угон",
+   "гараж",
+   "Леонида"
+  ],
+  "chars": 8441,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b1344fe.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b17f88d301e7643fc607b2a",
+  "cover_image": "pub_6b1344fe2680b012bd68ab03_6b17f88d301e7643fc607b2a"
+ },
+ "6b14bae4e503663c242174dd": {
+  "pubid": "6b14bae4e503663c242174dd",
+  "title": "Сложные миссии GTA 6: как проходить без перезапусков",
+  "slug": "gta-6-slozhnye-missii",
+  "article": "content\\igry\\gta-6-slozhnye-missii.md",
+  "url": "",
+  "published_at": "2026-12-08T17:16:26+03:00",
+  "slot": "2026-12-08 17:16",
+  "tags": [
+   "GTA6",
+   "миссии",
+   "чекпоинты",
+   "сохранения",
+   "гайд"
+  ],
+  "chars": 6494,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bae4.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bae63eb84d1f3aaa4959",
+  "cover_image": "pub_6b14bae4e503663c242174dd_6b14bae63eb84d1f3aaa4959"
+ },
+ "6b0de9c734e0bf79e49b38a5": {
+  "pubid": "6b0de9c734e0bf79e49b38a5",
+  "title": "Физика, погода и время суток в GTA 6: как это работает",
+  "slug": "gta-6-fizika-pogoda-vremya-sutok",
+  "article": "content\\igry\\gta-6-fizika-pogoda-vremya-sutok.md",
+  "url": "",
+  "published_at": "2026-12-08T19:01:25+03:00",
+  "slot": "2026-12-08 19:01",
+  "tags": [
+   "GTA6",
+   "погода",
+   "физика",
+   "время",
+   "суток"
+  ],
+  "chars": 7204,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b0de9c7.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b0de9c720b7d6526f788076",
+  "cover_image": "pub_6b0de9c734e0bf79e49b38a5_6b0de9c720b7d6526f788076"
  }
 }

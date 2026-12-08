@@ -519,8 +519,11 @@
       "title": "Резюме в 2027: что убрать, что добавить",
       "rubric": "rabota-i-dohod",
       "angle": "формат, ключевые слова, ИИ",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-08T20:00:13",
+      "slot": "evening",
+      "day": "2026-12-08"
     },
     {
       "slug": "nalogovyj-vychet-za-obuchenie",
@@ -760,7 +763,7 @@
       "title": "Какую консоль выбрать в 2027 году",
       "rubric": "igry",
       "angle": "эксклюзивы, цена, подписка",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-08T15:00:12",
       "slot": "midday",
@@ -1182,5 +1185,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-08T15:00:12"
+  "updated": "2026-12-08T20:00:13"
 }
