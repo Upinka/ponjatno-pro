@@ -664,8 +664,11 @@
       "title": "Дальняя поездка зимой: что взять и как ехать",
       "rubric": "karta-i-put",
       "angle": "трасса, ночёвка, аварийный набор",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-08T05:00:12",
+      "slot": "morning",
+      "day": "2026-12-08"
     },
     {
       "slug": "chto-delat-pri-dtp",
@@ -738,7 +741,7 @@
       "title": "Подарочные карты и распродажи: как экономить",
       "rubric": "igry",
       "angle": "регионы, скидки, возврат",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-07T20:00:05",
       "slot": "evening",
@@ -1176,5 +1179,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-07T20:00:05"
+  "updated": "2026-12-08T05:00:12"
 }

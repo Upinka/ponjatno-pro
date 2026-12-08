@@ -81,6 +81,17 @@ def ensure_profile_link() -> str:
     return str(link)
 
 
+
+def chrome_running() -> bool:
+    """Есть ли уже запущенный Chrome (без нашего порта отладки)."""
+    try:
+        out = subprocess.run(["tasklist", "/FI", "IMAGENAME eq chrome.exe", "/FO", "CSV"],
+                             capture_output=True, text=True, timeout=15).stdout
+        return "chrome.exe" in out.lower()
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def start_chrome() -> None:
     profile = ensure_profile_link()
     subprocess.Popen([CHROME, "--remote-debugging-port=%d" % PORT,
@@ -103,7 +114,11 @@ def main() -> int:
         print("Chrome: запущена игра — не трогаю браузер, чтобы не сворачивать её")
         return 0
 
-    print("Chrome: порт %d закрыт — перезапускаю с отладкой" % PORT)
+    print("Chrome: порт %d закрыт" % PORT)
+    if chrome_running():
+        print("Chrome: уже запущен без отладки — не убиваю, чтобы не сбить сессии")
+        return 1
+    print("Chrome: не запущен — поднимаю с отладкой")
     kill_chrome()
     for _ in range(10):
         if not port_open():

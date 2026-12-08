@@ -434,5 +434,53 @@
   "cover": true,
   "cover_id": "6b14bafe4d631e3242c3e1a7",
   "cover_image": "pub_6b14bafbed9c3972ef298d7d_6b14bafe4d631e3242c3e1a7"
+ },
+ "6b14ba9ef46fac11edb98015": {
+  "pubid": "6b14ba9ef46fac11edb98015",
+  "title": "Ограбление картеля в GTA 6: подготовка и пять типичных ошибок",
+  "slug": "gta-6-ogrableniya-podgotovka",
+  "article": "content\\igry\\gta-6-ogrableniya-podgotovka.md",
+  "url": "https://dzen.ru/a/axS6nvRvrBHtuYAV",
+  "published_at": "2026-12-07T20:46:19+03:00",
+  "slot": "2026-12-07 20:46",
+  "tags": [
+   "GTA6",
+   "ограбление",
+   "картель",
+   "гайд",
+   "подготовка"
+  ],
+  "chars": 5859,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261207-204615-6b14ba9e.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14baa07a19c1041adf404c",
+  "cover_image": "pub_6b14ba9ef46fac11edb98015_6b14baa07a19c1041adf404c"
+ },
+ "6b0de9c7c77e7d324bbef12a": {
+  "pubid": "6b0de9c7c77e7d324bbef12a",
+  "title": "Онлайн-режим GTA 6: что подтверждено, а что пока слухи",
+  "slug": "gta-6-onlajn-chto-podtverzhdeno",
+  "article": "content\\igry\\gta-6-onlajn-chto-podtverzhdeno.md",
+  "url": "https://dzen.ru/a/aw3px8d-fTJLvvEq",
+  "published_at": "2026-12-07T22:31:24+03:00",
+  "slot": "2026-12-07 22:31",
+  "tags": [
+   "GTA6",
+   "онлайн",
+   "GTAOnline",
+   "мультиплеер",
+   "слухи"
+  ],
+  "chars": 7227,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261207-223120-6b0de9c7.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b17097aebf8753d07be752f",
+  "cover_image": "pub_6b0de9c7c77e7d324bbef12a_6b17097aebf8753d07be752f"
  }
 }
