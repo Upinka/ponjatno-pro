@@ -259,6 +259,8 @@ def make(rubric: str, filename: str, seed: str = "") -> Path:
 
     COVERS.mkdir(parents=True, exist_ok=True)
     out = COVERS / filename
+    if not str(out).lower().endswith((".jpg", ".jpeg")):
+        out = str(out) + ".jpg"
     img.convert("RGB").save(out, "JPEG", quality=88, optimize=True, progressive=True)
     return out
 

@@ -561,7 +561,11 @@
   "tags": "GTA6 деньги экономика BuckMe гаражи",
   "cover": "gta-6-ekonomika-na-chto-uhodyat-dengi.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-08T20:46:28+03:00",
+  "url": "",
+  "slot": "2026-12-08 20:46"
  },
  {
   "pubid": "6b0de9c934e0bf79e49b38aa",
@@ -877,7 +881,11 @@
   "tags": "дача, зима, дом",
   "cover": "karta-dacha.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-08T22:31:41+03:00",
+  "url": "",
+  "slot": "2026-12-08 22:31"
  },
  {
   "pubid": "6b14bb41e503663c2421bc5e",
@@ -890,7 +898,11 @@
   "tags": "ремонт, смета, подрядчик",
   "cover": "dom-master.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-09T02:01:31+03:00",
+  "url": "",
+  "slot": "2026-12-09 02:01"
  },
  {
   "pubid": "6b14bb58a5330c5444d1e28a",
@@ -955,7 +967,11 @@
   "tags": "Новый год, безопасность, электрика, дом, гирлянды",
   "cover": "novogodnie-girlyandy-bez-pozhara.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-09T03:46:26+03:00",
+  "url": "",
+  "slot": "2026-12-09 03:46"
  },
  {
   "pubid": "6b14bc0f66970147f0d08368",
@@ -1007,7 +1023,11 @@
   "tags": "здоровье, аптечка, дом, безопасность, Роспотребнадзор",
   "cover": "domashnyaya-aptechka-chto-dolzhno-byt.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-09T00:16:30+03:00",
+  "url": "",
+  "slot": "2026-12-09 00:16"
  },
  {
   "pubid": "6b14bc6d80f236550c8b6cc7",

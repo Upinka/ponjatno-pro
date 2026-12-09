@@ -666,5 +666,121 @@
   "cover": true,
   "cover_id": "6b0de9c720b7d6526f788076",
   "cover_image": "pub_6b0de9c734e0bf79e49b38a5_6b0de9c720b7d6526f788076"
+ },
+ "6b0de9ca2680b012bd47147a": {
+  "pubid": "6b0de9ca2680b012bd47147a",
+  "title": "Экономика GTA 6: куда реально уходят деньги и как их не потерять",
+  "slug": "gta-6-ekonomika-na-chto-uhodyat-dengi",
+  "article": "content\\igry\\gta-6-ekonomika-na-chto-uhodyat-dengi.md",
+  "url": "",
+  "published_at": "2026-12-08T20:46:28+03:00",
+  "slot": "2026-12-08 20:46",
+  "tags": [
+   "GTA6",
+   "деньги",
+   "экономика",
+   "BuckMe",
+   "гаражи"
+  ],
+  "chars": 6653,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b0de9ca.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b0de9caa0e9c15ea2723d09",
+  "cover_image": "pub_6b0de9ca2680b012bd47147a_6b0de9caa0e9c15ea2723d09"
+ },
+ "6b14bb2a86f1e4469ab29817": {
+  "pubid": "6b14bb2a86f1e4469ab29817",
+  "title": "Дача зимой: 7 дел, которые нельзя отложить до весны",
+  "slug": "dacha-zimoj-7-del",
+  "article": "content\\karta-i-put\\dacha-zimoj-7-del.md",
+  "url": "",
+  "published_at": "2026-12-08T22:31:41+03:00",
+  "slot": "2026-12-08 22:31",
+  "tags": [
+   "дача",
+   "зима",
+   "дом"
+  ],
+  "chars": 1768,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bb2a.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bb2d07b11b07a263bd56",
+  "cover_image": "pub_6b14bb2a86f1e4469ab29817_6b14bb2d07b11b07a263bd56"
+ },
+ "6b14bc55e39e112652f26452": {
+  "pubid": "6b14bc55e39e112652f26452",
+  "title": "Домашняя аптечка: что должно быть, что просрочено и как хранить",
+  "slug": "domashnyaya-aptechka-chto-dolzhno-byt",
+  "article": "content\\dom-i-byt\\domashnyaya-aptechka-chto-dolzhno-byt.md",
+  "url": "",
+  "published_at": "2026-12-09T00:16:30+03:00",
+  "slot": "2026-12-09 00:16",
+  "tags": [
+   "здоровье",
+   "аптечка",
+   "дом",
+   "безопасность",
+   "Роспотребнадзор"
+  ],
+  "chars": 4813,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bc55.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bc581e96b0078b57e5a7",
+  "cover_image": "pub_6b14bc55e39e112652f26452_6b14bc581e96b0078b57e5a7"
+ },
+ "6b14bb41e503663c2421bc5e": {
+  "pubid": "6b14bb41e503663c2421bc5e",
+  "title": "Как выбрать мастера для ремонта: 8 вопросов до подписания сметы",
+  "slug": "kak-vybrat-mastera-dlya-remonta",
+  "article": "content\\dom-i-byt\\kak-vybrat-mastera-dlya-remonta.md",
+  "url": "",
+  "published_at": "2026-12-09T02:01:31+03:00",
+  "slot": "2026-12-09 02:01",
+  "tags": [
+   "ремонт",
+   "смета",
+   "подрядчик"
+  ],
+  "chars": 2198,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bb41.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bb447a19c1041adfbb26",
+  "cover_image": "pub_6b14bb41e503663c2421bc5e_6b14bb447a19c1041adfbb26"
+ },
+ "6b14bbf7a5330c5444d24cba": {
+  "pubid": "6b14bbf7a5330c5444d24cba",
+  "title": "Новогодние гирлянды: как не устроить пожар и не сжечь проводку",
+  "slug": "novogodnie-girlyandy-bez-pozhara",
+  "article": "content\\dom-i-byt\\novogodnie-girlyandy-bez-pozhara.md",
+  "url": "",
+  "published_at": "2026-12-09T03:46:26+03:00",
+  "slot": "2026-12-09 03:46",
+  "tags": [
+   "Новый год",
+   "безопасность",
+   "электрика",
+   "дом",
+   "гирлянды"
+  ],
+  "chars": 5254,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bbf7.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bbfaf46fac11edba74a2",
+  "cover_image": "pub_6b14bbf7a5330c5444d24cba_6b14bbfaf46fac11edba74a2"
  }
 }

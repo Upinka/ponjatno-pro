@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import json
 import sys
+import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -51,7 +52,15 @@ def main() -> None:
         print("STATUS 0")
         sys.exit(0)
     tab = cdp.Tab(page["webSocketDebuggerUrl"])
-    res = tab.js(EXPR) or {}
+    # 400 invalid-csrf-token бывает транзиентным (ротация токена на вкладке),
+    # поэтому 200 и 401 считаем окончательными, остальное перепроверяем.
+    res = {}
+    for attempt in range(3):
+        res = tab.js(EXPR) or {}
+        status = res.get("status")
+        if status in (200, 401):
+            break
+        time.sleep(1.5)
     print("STATUS", res.get("status"))
     if "pending" in res:
         print("PENDING", res["pending"])

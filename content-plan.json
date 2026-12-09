@@ -519,7 +519,7 @@
       "title": "Резюме в 2027: что убрать, что добавить",
       "rubric": "rabota-i-dohod",
       "angle": "формат, ключевые слова, ИИ",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-08T20:00:13",
       "slot": "evening",
@@ -832,8 +832,11 @@
       "title": "Как собрать ПК в 2027: сборка под бюджет",
       "rubric": "igry",
       "angle": "совместимость, узкие места, цена",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-09T14:45:48",
+      "slot": "morning",
+      "day": "2026-12-09"
     },
     {
       "slug": "apgrejd-pk",
@@ -1185,5 +1188,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-08T20:00:13"
+  "updated": "2026-12-09T14:45:48"
 }
