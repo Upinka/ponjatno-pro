@@ -1,19 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-09T14:46:11+03:00",
- "pubid": "6b14bbe007b11b07a2643e7f",
- "title": "Утепление окон на зиму: 6 приёмов, которые реально работают",
- "slot": "2026-12-10 09:00",
- "screenshot": "shots\\captcha-20261209-144610-6b14bbe0.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJWRUkyMWQ3bXBFUUlUYkh4Iiwia2lkIjoiOGY0MTVlOTYtMmRlYS00N2I3LTgwNDgtOGE2NjNmODc5ZGQ4IiwidGFnIjoiYXRwOVVHUF9RelhEWURUM3c4MmFqZyIsInppcCI6IkRFRiJ9.Gz4bIWBdukhLm9pdHfPp1gGaChZMHUld_l6xtY21-Fg.nhQMIEx-RnfHf3Rw._1FQZe_k2ZfAzgz88JzIr2qEyA1u7Q5rb_EgG6lJ24ZXg0Oj0Nix-bgGYIx0_kBMFsikgr8Nr8uGoj7_5A7ArKUKO5DwTLpKZ07UShKfWA9znphcuM-SpBOfed8G6o8JS3u4NAD7ebE8ueA9jbK74EJyrf7qpPxXW4RboOZJ7XbqiuR7MsPw4-4F8bvpwEsXTuIQGsCeJVt-qWg4QJp6xwr7H1oovSe5pmqzrLWYXB6sYCUtnr2IL8eB818ZcRwpTaLiA_CGqG8PInBB9onHCTGBftfP4WZrwWaqcvKx-gkdtitq8YGlQrvPAwL4upuVrAwdhDKIPOZ688TksOoZ3-r_GxC8BElNgjY4y3heiEw9ussU8yPEXBu2OV9MbAot0TWYwYxIOydcNJ5vx4EiVuyXUZpH8AuqLlqDMR9OCtwaFWDCYA6nAILEq4nUpypD1eO6XngrCdMp0MfdP-Xp0stb37QgzFaT81EqdFNKRZSbLjA9UDObO1pr6qjhvQHTWNMPxTP8dxh_fa0bPq8mOdzGwwctF83eg_Yv6Oi_a6oiOEXDx0GGShI1QzU8Bxqyt-et4QDYS5YrMljvqLqZJnKLLKujRVeePY_Ry4nUmuys17EQns_AOt7Y6RRRclq_ZwWfMJk2R4ulzVB0r85-rgV6govK7HfQ9WRY_ufC6XfXQ-mSUn1tH2hf10N6O8q8dXz0ub-IB_Tkcr9tKMBuYXGN0e67PQHbaqOoKncRRgYxdAPEuX5ST9dT1O3pprNcbfPj6yhoamIqAP-nE8g4n-dUBl0Sp3Se67NGY61Lsss8XsZcI48Z5ZVidnGteVzhnZ71UGJ8_YL5WQx2Kw3mXr4z9NpzBHqBhKUmS8FkKSI92aZhQJjz_PHxvhKLNDSWsYrbnL-ZJFkvtkxbNAHrKYCjuAM-73v0HkKLYSlt-qwZo1Xm4Xe_ppsmM-kMHfAtWT4Gk25CwJMnMI6WetIGNNGy0YqPAnnS5Q_96hACdBt6xfglmMgImhFVJgWlUO1MJiLd7Bs2e75xuEI0L66uuVUYzvgz2YQ09JF0XqnQooGWLySwsVaiwRUxcDvYJ_BFIhWRR0wlHPB2T0_PFSUiIdMX66BI11Z_mEq0yBzwm_J16aqeuNYYcfbI4QzacMebOaAL4c3FU-fbV66EvHxdOYLpE8R-EL3mf4Rb8AWIk2yJkwu8EhBdJBDJbLm9Vfp7xSQ93nI5z_OBjKg4JR8tP-jVL5_qoBfkmln6QECaraHTNVdESD4B0V9rmfwvuVugT8e3L-Sq_CWwIPnqNzbErgLRi0z_N5U-9dXl6Xsj87b98evK.1Sjz4WywDK5dV_8blNVTRQ&variant=popup&blank=1&expired_at=1796817070",
- "signals": [
-  "ответ API: captcha-required-error"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "updated_at": "2026-12-09T14:46:11+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-09T14:46:19+03:00",
+ "reason": "published"
 }

@@ -44,28 +44,47 @@ EXPR = """
 """ % json.dumps(URL)
 
 
+def _candidates(pages):
+    """Вкладки dzen.ru: сначала редактор, потом остальные.
+
+    На обычной странице статьи (dzen.ru/a/...) CSRF-токен не подходит к
+    редакторскому API — приходит 400 invalid-csrf-token-error, хотя сессия жива.
+    """
+    dzen = [p for p in pages if (p.get("url") or "").startswith("https://dzen.ru/")]
+    editor = [p for p in dzen if "/profile/editor" in (p.get("url") or "")]
+    rest = [p for p in dzen if p not in editor]
+    return editor + rest
+
+
 def main() -> None:
     pages = [t for t in cdp.tabs() if t.get("type") == "page"]
-    dzen = [p for p in pages if (p.get("url") or "").startswith("https://dzen.ru/")]
-    page = dzen[0] if dzen else (pages[0] if pages else None)
-    if page is None:
+    cands = _candidates(pages)
+    if not cands:
         print("STATUS 0")
         sys.exit(0)
-    tab = cdp.Tab(page["webSocketDebuggerUrl"])
-    # 400 invalid-csrf-token бывает транзиентным (ротация токена на вкладке),
-    # поэтому 200 и 401 считаем окончательными, остальное перепроверяем.
-    res = {}
-    for attempt in range(3):
-        res = tab.js(EXPR) or {}
-        status = res.get("status")
-        if status in (200, 401):
+
+    last = {}
+    for page in cands:
+        try:
+            tab = cdp.Tab(page["webSocketDebuggerUrl"], timeout=60)
+        except Exception as exc:  # вкладка закрылась между /json и подключением
+            last = {"status": "ERR:%s" % exc}
+            continue
+        # 400 invalid-csrf-token бывает транзиентным (ротация токена на вкладке),
+        # поэтому 200 и 401 считаем окончательными, остальное перепроверяем.
+        for _ in range(2):
+            last = tab.js(EXPR) or {}
+            if last.get("status") in (200, 401):
+                break
+            time.sleep(1.5)
+        if last.get("status") in (200, 401):
             break
-        time.sleep(1.5)
-    print("STATUS", res.get("status"))
-    if "pending" in res:
-        print("PENDING", res["pending"])
-    if "total" in res:
-        print("TOTAL", res["total"])
+
+    print("STATUS", last.get("status"))
+    if "pending" in last:
+        print("PENDING", last["pending"])
+    if "total" in last:
+        print("TOTAL", last["total"])
 
 
 if __name__ == "__main__":

@@ -782,5 +782,23 @@
   "cover": true,
   "cover_id": "6b14bbfaf46fac11edba74a2",
   "cover_image": "pub_6b14bbf7a5330c5444d24cba_6b14bbfaf46fac11edba74a2"
+ },
+ "6b14bb58a5330c5444d1e28a": {
+  "pubid": "6b14bb58a5330c5444d1e28a",
+  "title": "Поверка счётчиков: как не платить дважды и не попасть на штраф",
+  "slug": "poverka-schetchikov-bez-pereplat",
+  "article": "content\\dom-i-byt\\poverka-schetchikov-bez-pereplat.md",
+  "url": "",
+  "published_at": "2026-12-09T14:46:17+03:00",
+  "slot": "2026-12-09 14:46",
+  "tags": [],
+  "chars": 2012,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bb58.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b14bb5bf6c4810864608469",
+  "cover_image": "pub_6b14bb58a5330c5444d1e28a_6b14bb5bf6c4810864608469"
  }
 }

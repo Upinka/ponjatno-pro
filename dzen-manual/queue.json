@@ -915,7 +915,11 @@
   "tags": "ЖКХ, счётчики, дом",
   "cover": "dom-schetchiki.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-09T14:46:17+03:00",
+  "url": "",
+  "slot": "2026-12-09 14:46"
  },
  {
   "pubid": "6b14bb70d22a626e44797e94",

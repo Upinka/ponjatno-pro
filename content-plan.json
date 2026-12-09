@@ -530,8 +530,11 @@
       "title": "Налоговый вычет за обучение: как вернуть часть денег",
       "rubric": "rabota-i-dohod",
       "angle": "кто может, документы, сроки",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-09T15:00:04",
+      "slot": "midday",
+      "day": "2026-12-09"
     },
     {
       "slug": "kak-najti-klientov-portfolio",
@@ -832,7 +835,7 @@
       "title": "Как собрать ПК в 2027: сборка под бюджет",
       "rubric": "igry",
       "angle": "совместимость, узкие места, цена",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-09T14:45:48",
       "slot": "morning",
@@ -1188,5 +1191,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-09T14:45:48"
+  "updated": "2026-12-09T15:00:04"
 }
