@@ -372,7 +372,11 @@
   "tags": "холодильник, балкон, зима, бытовая техника",
   "cover": "holodilnik-zimoj-na-balkone.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-09T20:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-09 20:01"
  },
  {
   "pubid": "6b1344fe2680b012bd68ab00",
@@ -385,7 +389,11 @@
   "tags": "ЖКХ, отопление, квитанция, дом",
   "cover": "pochemu-vyrosla-kvitanciya-otoplenie.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-09T16:31:21+03:00",
+  "url": "",
+  "slot": "2026-12-09 16:31"
  },
  {
   "pubid": "6b13466a2680b012bd68b363",
@@ -424,7 +432,11 @@
   "tags": "нейросети, детекторы, ИИ-текст, редактура, проверка",
   "cover": "kak-proverit-tekst-ii-instrukciya.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-10T04:46:21+03:00",
+  "url": "",
+  "slot": "2026-12-10 04:46"
  },
  {
   "pubid": "6b1345002680b012bd68ab08",
@@ -680,7 +692,11 @@
   "tags": "распродажи, скидки, покупки, экономия",
   "cover": "chernaja-pjatnica-falshivye-skidki.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-10T01:16:22+03:00",
+  "url": "",
+  "slot": "2026-12-10 01:16"
  },
  {
   "pubid": "6b0d680ac77e7d324bbc2c3b",
@@ -958,7 +974,11 @@
   "tags": "окна, зима, утепление, дом, экономия",
   "cover": "uteplenie-okon-zimoj-chto-rabotaet.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-09T18:16:22+03:00",
+  "url": "",
+  "slot": "2026-12-09 18:16"
  },
  {
   "pubid": "6b14bbf7a5330c5444d24cba",
@@ -988,7 +1008,11 @@
   "tags": "зима, урожай, овощи, хранение, дом",
   "cover": "hranenie-ovoshhej-zimoj-kvartira-balkon.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-09T21:46:20+03:00",
+  "url": "",
+  "slot": "2026-12-09 21:46"
  },
  {
   "pubid": "6b14bc26d7682b5cf8351bb1",
@@ -1014,7 +1038,11 @@
   "tags": "ДТП, ОСАГО, европротокол, авто, ГИБДД",
   "cover": "chto-delat-pri-dtp-poryadok-dejstvij.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-09T23:31:26+03:00",
+  "url": "",
+  "slot": "2026-12-09 23:31"
  },
  {
   "pubid": "6b14bc55e39e112652f26452",
@@ -1061,7 +1089,11 @@
   "tags": "шины, зима, авто, безопасность, выбор",
   "cover": "shipy-ili-lipuchka-kak-vybrat.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-10T03:01:20+03:00",
+  "url": "",
+  "slot": "2026-12-10 03:01"
  },
  {
   "pubid": "6b14bcc7d7682b5cf8358829",

@@ -530,7 +530,7 @@
       "title": "Налоговый вычет за обучение: как вернуть часть денег",
       "rubric": "rabota-i-dohod",
       "angle": "кто может, документы, сроки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-09T15:00:04",
       "slot": "midday",
@@ -904,8 +904,11 @@
       "title": "Подработка в ремонте техники: 5 757 ₽ за смену и рост спроса",
       "rubric": "rabota-i-dohod",
       "angle": "почему отклики выросли на 66%, какие навыки нужны и где искать смены",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-10T05:00:05",
+      "slot": "morning",
+      "day": "2026-12-10"
     },
     {
       "slug": "ndfl-s-vkladov-2027",
@@ -963,8 +966,11 @@
       "title": "ЖКХ по метражу: за большие квартиры платить больше",
       "rubric": "dom-i-byt",
       "angle": "надбавки на ремонт сетей, кого коснётся и когда ждать решения",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-10T05:00:05",
+      "slot": "evening",
+      "day": "2026-12-10"
     },
     {
       "slug": "teh-sbor-na-elektroniku",
@@ -1191,5 +1197,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-09T15:00:04"
+  "updated": "2026-12-10T05:00:05"
 }

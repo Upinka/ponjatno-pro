@@ -303,7 +303,7 @@ def main() -> None:
     if len(args) < 2:
         print(__doc__)
         return
-    print("обложка:", make(args[0], args[1]).relative_to(ROOT))
+    print("обложка:", make(args[0], args[1]))
 
 
 if __name__ == "__main__":
