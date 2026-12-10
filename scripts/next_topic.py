@@ -10,10 +10,13 @@
 Темы хранятся в content-plan.json, статусы: new → in_progress → done.
 """
 
+
 from __future__ import annotations
 
 import json
+import re
 import sys
+import pathlib
 from datetime import date, datetime
 from pathlib import Path
 
@@ -61,10 +64,46 @@ RUBRICS = ["rabota-i-dohod", "ii-instrumenty", "dom-i-byt", "karta-i-put", "igry
 SLOT_OFFSET = {"morning": 0, "midday": 1, "evening": 2}
 
 
+def recent_rubric_counts(days: int = 3) -> dict:
+    """Сколько материалов вышло по каждой рубрике за последние дни."""
+    from datetime import datetime, timedelta
+    counts = {r: 0 for r in RUBRICS}
+    tz = datetime.now().astimezone().tzinfo
+    cutoff = datetime.now(tz) - timedelta(days=days)
+    import re as _re
+    from pathlib import Path as _Path
+    root = _Path(__file__).resolve().parent.parent / "content"
+    for path in root.rglob("*.md"):
+        rubric = path.parent.name
+        if rubric not in counts:
+            continue
+        text = path.read_text(encoding="utf-8", errors="replace")
+        m = re.search(r"^date:\s*(\S+)", text, re.M)
+        if not m:
+            continue
+        try:
+            when = datetime.fromisoformat(m.group(1))
+        except ValueError:
+            continue
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=tz)
+        if when >= cutoff:
+            counts[rubric] += 1
+    return counts
+
+
 def rubric_for_slot(slot: str, today: date) -> str:
-    """Ротация: каждый день у слотов разные рубрики, за 4 дня покрываются все."""
-    base = today.toordinal() % len(RUBRICS)
-    return RUBRICS[(base + SLOT_OFFSET[slot]) % len(RUBRICS)]
+    """Рубрика слота: сначала те, что давно не выходили; слоты не совпадают.
+
+    Каждый слот берёт свой индекс в отсортированном списке, поэтому
+    утро, день и вечер в один день всегда из разных рубрик.
+    """
+    counts = recent_rubric_counts(3)
+    order = sorted(
+        RUBRICS,
+        key=lambda r: (counts.get(r, 0), (today.toordinal() + RUBRICS.index(r)) % len(RUBRICS)),
+    )
+    return order[SLOT_OFFSET[slot] % len(order)]
 
 
 def pick_for_rubric(plan: dict, rubric: str) -> dict | None:
