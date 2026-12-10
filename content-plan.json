@@ -641,8 +641,11 @@
       "title": "ИИ-агенты в 2027: что реально умеют",
       "rubric": "ii-instrumenty",
       "angle": "агент vs чат, примеры, риски",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-10T15:00:03",
+      "slot": "midday",
+      "day": "2026-12-10"
     },
     {
       "slug": "zimnjaja-doroga",
@@ -1293,5 +1296,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-10T08:02:18"
+  "updated": "2026-12-10T15:00:03"
 }
