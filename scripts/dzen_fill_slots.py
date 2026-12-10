@@ -114,8 +114,19 @@ def main() -> None:
             continue
         out = sh(["scripts/dzen_publish_api.py", "schedule", "--at", at,
                   "--pubid", item["id"]], timeout=420)
-        ok = "отложенная публикация" in out and "КАПЧА" not in out
-        status = "scheduled" if ok else ("captcha" if "КАПЧА" in out else "error")
+        # успех подтверждаем только фактическим появлением в «Ожидают публикации»:
+        # печать «отложенная публикация» случается ДО запроса, а API может ответить 404
+        confirmed = any(p["id"] == item["id"] for p in pending())
+        if confirmed:
+            status = "scheduled"
+        elif "КАПЧА" in out:
+            status = "captcha"
+        else:
+            detail = ""
+            for line in out.splitlines():
+                if "detail" in line or "нет публикации" in line or "error" in line.lower():
+                    detail = line.strip()[:120]
+            status = "error" + (": " + detail if detail else "")
         print("  %s <- %-40s %s" % (at, item["title"][:40], status))
         results.append({"at": at, "id": item["id"], "title": item["title"],
                         "status": status})

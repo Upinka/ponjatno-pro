@@ -4,58 +4,66 @@
 
     python scripts/add_trend_topics.py
 
-Пак тем собран по новостям конца ноября — начала декабря 2026 года:
-МРОТ-2027, НДС 22% на зарубежные покупки, крипторынок Мосбиржи,
-GigaChat MAX и школьная нейросеть, пауза в обучении моделей,
-индексация ЖКХ, утильсбор-2027, льготный автокредит, зимние шины.
+Пак тем собран по новостям первой недели декабря 2026 года:
+спецрежим для платформенных занятых, двойная индексация пенсий и маткапитал-2027,
+предустановка ИИ-помощников, ИИ-агент Apple, открытые модели Kimi K3.1,
+маркировка товаров для дома и блокировка «Честного знака»,
+компенсация капремонта с 70 лет, приёмка ремонта по акту жильцов,
+новые правила техосмотра и отсрочка оплаты парковки.
 
-Скрипт идемпотентный: существующие slug пропускаются, старые темы не меняются.
-Метки: trend (актуально сейчас), season (сезонное).
+Скрипт идемпотентный: существующие slug (в плане или в content/) пропускаются,
+старые темы не меняются. Метки: trend (актуально сейчас), season (сезонное).
 """
 
 from __future__ import annotations
 
 import json
+import re
 import sys
 from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PLAN = ROOT / "content-plan.json"
+CONTENT = ROOT / "content"
+
+RUBRICS = {"rabota-i-dohod", "ii-instrumenty", "dom-i-byt", "karta-i-put"}
+TAGS = {"trend", "season"}
+SLUG_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 # (slug, title, rubric, angle, tag)
-TREND_PACK_2026_12_05 = [
+TREND_PACK_2026_12_10 = [
     # работа и доход
-    ("mrot-2027-28935", "МРОТ 28 935 ₽ с 2027 года: кого касается и как проверить зарплату", "rabota-i-dohod",
-     "кому обязаны поднять оклад, как считать взносы малого бизнеса", "trend"),
-    ("kriptobirzha-limity-2027", "Криптобиржа для новичка: лимит 300 000 ₽ и налог на доход", "rabota-i-dohod",
-     "тестирование, годовой лимит, что придётся задекларировать", "trend"),
-    ("nds-dlya-sellerov-2027", "НДС 22% и селлеры: как пересчитать цены на маркетплейсе", "rabota-i-dohod",
-     "маржа, когда налог входит в цену, что успеть до января", "trend"),
+    ("platformennyj-rezhim-2027", "Спецрежим для платформенных занятых: что готовят таксистам и курьерам", "rabota-i-dohod",
+     "зачем обсуждают отдельный налог вместо НПД, сроки 2027 и что проверить самозанятому", "trend"),
+    ("pensii-dvojnaya-indeksaciya-2027", "Пенсии в 2027: двойная индексация 6,8% и 3,3% — сколько добавится", "rabota-i-dohod",
+     "как посчитать прибавку с февраля и апреля и кому повысят дважды", "trend"),
+    ("matkapital-2027-million", "Маткапитал с февраля 2027: больше миллиона — на что хватит", "rabota-i-dohod",
+     "новый размер, кто получает и на что хватит миллиона", "trend"),
 
     # ИИ и инструменты
-    ("gigachat-max-novye-modeli", "GigaChat MAX: что умеет новая модель и кому хватит бесплатной", "ii-instrumenty",
-     "экспертные ответы, многошаговый диалог, цена подписки", "trend"),
-    ("nejroset-dlya-shkol-2027", "Нейросеть для школ: что она будет уметь и кто её делает", "ii-instrumenty",
-     "какие задачи отдадут машине и что останется учителю", "trend"),
-    ("ii-pauza-bezopasnost", "ИИ-гиганты притормозили обучение моделей: что это значит для нас", "ii-instrumenty",
-     "пауза на 14 дней, риски самообучения, доступность сервисов", "trend"),
+    ("mincifry-ii-pomoshchniki-2027", "ИИ-помощник на смартфоне по умолчанию: что предустановят к 2027", "ii-instrumenty",
+     "какие решения из реестра, что это значит при выборе телефона и суверенные модели с 2028", "trend"),
+    ("apple-ii-agent-2027", "ИИ-агент Apple: что он сможет делать вместо вас к концу 2027", "ii-instrumenty",
+     "переключение между приложениями, многошаговые задачи и чего ждать от Siri", "trend"),
+    ("otkrytye-modeli-kimi-k3", "Kimi K3.1 Pro и открытые модели: зачем они, если есть ChatGPT", "ii-instrumenty",
+     "открытые веса, локальный запуск и приватность против подписки", "trend"),
 
     # дом и быт
-    ("nds-na-posylki-2027", "НДС 22% на зарубежные посылки: что подорожает с 2027 года", "dom-i-byt",
-     "какие покупки попадут под налог и что успеть до Нового года", "trend"),
-    ("indeksaciya-zhkh-2027", "ЖКХ с 1 июля 2027: индексация 8,6% и региональные надбавки", "dom-i-byt",
-     "как посчитать свою квитанцию и где смотреть местную цифру", "trend"),
-    ("subsidiya-zhkh-2027", "Субсидия на ЖКХ: как посчитать право и оформить без ошибок", "dom-i-byt",
-     "порог по доле расходов, документы, причины отказа", "trend"),
+    ("markirovka-tovarov-doma-2027", "Маркировка товаров для дома с апреля 2027: что проверять", "dom-i-byt",
+     "какие товары попадут в «Честный знак», как проверить код и что будет с ценами", "trend"),
+    ("chestnyj-znak-blokirovka-2027", "«Честный знак» остановит продажи за три дня: как это защитит", "dom-i-byt",
+     "дистанционная блокировка опасных партий с марта 2027 и что увидит покупатель", "trend"),
+    ("kompensaciya-kapremont-70-let", "Компенсация за капремонт с 70 лет: кому вернут взнос", "dom-i-byt",
+     "законопроект вместо порога 80 лет, условия и документы", "trend"),
+    ("remont-mkd-akt-zhilcov", "Ремонт в доме примут только с подписью жильцов: что изменится", "dom-i-byt",
+     "деньги УК после акта, как фиксировать недостатки и не подписывать формально", "trend"),
 
     # авто и путь
-    ("utilsbor-2027-cena-avto", "Утильсбор с 2027: почему машина подорожает на 234 тысячи", "karta-i-put",
-     "кого касается рост коэффициентов и когда выгоднее покупать", "trend"),
-    ("lgotnyj-avtokredit-2027", "Льготный автокредит: скидка 20% и 25% на Дальнем Востоке", "karta-i-put",
-     "какие категории и условия дают скидку и где подвох", "trend"),
-    ("shtraf-za-letnyuyu-rezinu", "Летняя резина зимой: штраф 500 ₽ и глубина протектора 4 мм", "karta-i-put",
-     "что проверяет инспектор и когда менять резину", "season"),
+    ("tehosmotr-2027-novye-pravila", "Техосмотр с 1 марта 2027: новые правила для такси и старых авто", "karta-i-put",
+     "сроки, периодичность и цифровая проверка диагностической карты", "trend"),
+    ("parkovka-otsrochka-2027", "Оплата парковки с отсрочкой: кого избавят от штрафа", "karta-i-put",
+     "что предлагают, когда платить и как оспорить, если не смог", "trend"),
 ]
 
 
@@ -63,20 +71,32 @@ def load_plan() -> dict:
     return json.loads(PLAN.read_text(encoding="utf-8"))
 
 
+def validate_pack() -> None:
+    seen: set[str] = set()
+    for slug, title, rubric, angle, tag in TREND_PACK_2026_12_10:
+        assert SLUG_RE.match(slug), "неверный slug: %s" % slug
+        assert slug not in seen, "дубль slug в паке: %s" % slug
+        seen.add(slug)
+        assert rubric in RUBRICS, "неизвестная рубрика: %s" % rubric
+        assert tag in TAGS, "неизвестная метка: %s" % tag
+        assert 1 <= len(title) <= 100, "заголовок %d знаков: %s" % (len(title), slug)
+        assert angle.strip(), "пустой angle: %s" % slug
+
+
 def main() -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
+    validate_pack()
     pack = {}
-    for slug, title, rubric, angle, tag in TREND_PACK_2026_12_05:
-        if len(title) > 100:
-            raise SystemExit("слишком длинный заголовок (%d): %s" % (len(title), slug))
+    for slug, title, rubric, angle, tag in TREND_PACK_2026_12_10:
         pack[slug] = {"slug": slug, "title": title, "rubric": rubric,
                       "angle": angle, "status": "new", "tag": tag}
 
     plan = load_plan()
     before = [t["slug"] for t in plan["topics"]]
-    pending = [slug for slug in pack if slug not in set(before)]
+    written = {p.stem for p in CONTENT.rglob("*.md")}
+    pending = [slug for slug in pack if slug not in set(before) and slug not in written]
     skipped = len(pack) - len(pending)
 
     if not pending:
@@ -103,12 +123,16 @@ def main() -> None:
     fresh["updated"] = datetime.now().isoformat(timespec="seconds")
     PLAN.write_text(json.dumps(fresh, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-    # проверка результата: файл валиден и ни одна прежняя тема не исчезла
+    # проверка результата: файл валиден, старые темы целы, дублей slug нет
     check = load_plan()
-    lost = [slug for slug in before if slug not in {t["slug"] for t in check["topics"]}]
+    now_slugs = [t["slug"] for t in check["topics"]]
+    lost = [slug for slug in before if slug not in set(now_slugs)]
     if lost:
         PLAN.write_bytes(backup.read_bytes())
         raise SystemExit("потеряны темы: %s — файл восстановлен из %s" % (lost, backup.name))
+    if len(now_slugs) != len(set(now_slugs)):
+        PLAN.write_bytes(backup.read_bytes())
+        raise SystemExit("появились дубли slug — файл восстановлен из %s" % backup.name)
     backup.unlink(missing_ok=True)
 
     by_rubric: dict[str, int] = {}
