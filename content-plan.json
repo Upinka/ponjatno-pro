@@ -641,7 +641,7 @@
       "title": "ИИ-агенты в 2027: что реально умеют",
       "rubric": "ii-instrumenty",
       "angle": "агент vs чат, примеры, риски",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-10T15:00:03",
       "slot": "midday",
@@ -980,8 +980,11 @@
       "title": "Техсбор на электронику с декабря: подорожает ли техника",
       "rubric": "dom-i-byt",
       "angle": "кто платит, какие товары в списке и стоит ли спешить с покупкой",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-10T20:00:20",
+      "slot": "evening",
+      "day": "2026-12-10"
     },
     {
       "slug": "pensija-posle-80-let",
@@ -1296,5 +1299,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-10T15:00:03"
+  "updated": "2026-12-10T20:00:20"
 }
