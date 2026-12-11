@@ -1147,5 +1147,29 @@
   "cover": true,
   "cover_id": "6b095eeea0e9c15ea2718499",
   "cover_image": "pub_6b095eee2680b012bd2d1027_6b095eeea0e9c15ea2718499"
+ },
+ "6b14bc26d7682b5cf8351bb1": {
+  "pubid": "6b14bc26d7682b5cf8351bb1",
+  "title": "Приватность в чат-ботах: 8 типов данных, которые нельзя отправлять",
+  "slug": "privatnost-v-chat-botah-kakie-dannye-nelzya",
+  "article": "content\\ii-instrumenty\\privatnost-v-chat-botah-kakie-dannye-nelzya.md",
+  "url": "",
+  "published_at": "2026-12-11T14:16:25+03:00",
+  "slot": "2026-12-11 14:16",
+  "tags": [
+   "нейросети",
+   "приватность",
+   "персональные данные",
+   "152-ФЗ",
+   "безопасность"
+  ],
+  "chars": 4962,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bc26.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bc29f6c481086461121c",
+  "cover_image": "pub_6b14bc26d7682b5cf8351bb1_6b14bc29f6c481086461121c"
  }
 }

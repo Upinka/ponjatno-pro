@@ -1045,7 +1045,11 @@
   "tags": "нейросети, приватность, персональные данные, 152-ФЗ, безопасность",
   "cover": "privatnost-v-chat-botah-kakie-dannye-nelzya.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-11T14:16:25+03:00",
+  "url": "",
+  "slot": "2026-12-11 14:16"
  },
  {
   "pubid": "6b14bc3e4fc3530c2c2f540a",

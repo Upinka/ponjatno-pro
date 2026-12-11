@@ -994,8 +994,11 @@
       "title": "Пенсия после 80 лет: как получить удвоенную выплату",
       "rubric": "dom-i-byt",
       "angle": "фиксированная часть вырастает до 19 169 ₽ — условия и порядок",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-11T15:00:13",
+      "slot": "midday",
+      "day": "2026-12-11"
     },
     {
       "slug": "ehvakuaciya-po-novomu-2027",
@@ -1462,5 +1465,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-11T05:00:33"
+  "updated": "2026-12-11T15:00:13"
 }
