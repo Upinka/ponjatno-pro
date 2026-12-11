@@ -1171,5 +1171,28 @@
   "cover": true,
   "cover_id": "6b14bc29f6c481086461121c",
   "cover_image": "pub_6b14bc26d7682b5cf8351bb1_6b14bc29f6c481086461121c"
+ },
+ "6b0c5de5c77e7d324bb638e5": {
+  "pubid": "6b0c5de5c77e7d324bb638e5",
+  "title": "Что нового в нейросетях за месяц: 5 изменений для быта",
+  "slug": "chto-novogo-v-nejrosetjah-za-mesjac",
+  "article": "content\\ii-instrumenty\\chto-novogo-v-nejrosetjah-za-mesjac.md",
+  "url": "",
+  "published_at": "2026-12-11T16:01:23+03:00",
+  "slot": "2026-12-11 16:01",
+  "tags": [
+   "нейросети",
+   "обзор",
+   "сервисы",
+   "быт"
+  ],
+  "chars": 9241,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b0c5de5.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b0c5de57b92a35b7f2faeb7",
+  "cover_image": "pub_6b0c5de5c77e7d324bb638e5_6b0c5de57b92a35b7f2faeb7"
  }
 }

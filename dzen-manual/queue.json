@@ -751,7 +751,11 @@
   "tags": "нейросети, обзор, сервисы, быт",
   "cover": "chto-novogo-v-nejrosetjah-za-mesjac.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-11T16:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-11 16:01"
  },
  {
   "pubid": "6b14b4b9368320615b4f1c17",

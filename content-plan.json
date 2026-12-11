@@ -876,8 +876,11 @@
       "title": "SSD или HDD в 2027: что брать и почему",
       "rubric": "igry",
       "angle": "скорость, ресурс, цена",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-11T20:00:16",
+      "slot": "evening",
+      "day": "2026-12-11"
     },
     {
       "slug": "monitor-dlja-raboty",
@@ -994,7 +997,7 @@
       "title": "Пенсия после 80 лет: как получить удвоенную выплату",
       "rubric": "dom-i-byt",
       "angle": "фиксированная часть вырастает до 19 169 ₽ — условия и порядок",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-11T15:00:13",
       "slot": "midday",
@@ -1465,5 +1468,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-11T15:00:13"
+  "updated": "2026-12-11T20:00:16"
 }
