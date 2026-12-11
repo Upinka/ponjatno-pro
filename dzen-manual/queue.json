@@ -709,7 +709,11 @@
   "tags": "нейросети, ИИ-агенты, безопасность, инструкция",
   "cover": "ii-agenty-chto-jeto.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-11T03:46:21+03:00",
+  "url": "",
+  "slot": "2026-12-11 03:46"
  },
  {
   "pubid": "6b0cda27c77e7d324bb8e278",
@@ -961,7 +965,11 @@
   "tags": "нейросети, промпты, продуктивность",
   "cover": "ii-prompt.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-11T02:01:21+03:00",
+  "url": "",
+  "slot": "2026-12-11 02:01"
  },
  {
   "pubid": "6b14bbe007b11b07a2643e7f",

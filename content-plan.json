@@ -710,8 +710,11 @@
       "title": "Что меняется для водителей в 2027 году",
       "rubric": "karta-i-put",
       "angle": "штрафы, техосмотр, нововведения",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-11T05:00:04",
+      "slot": "morning",
+      "day": "2026-12-11"
     },
     {
       "slug": "ehkonomija-topliva",
@@ -1299,5 +1302,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-10T20:01:47"
+  "updated": "2026-12-11T05:00:04"
 }

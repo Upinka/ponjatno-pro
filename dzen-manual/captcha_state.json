@@ -1,19 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-10T07:26:12+03:00",
- "pubid": "6b0d680ac77e7d324bbc2c3b",
- "title": "ИИ-агенты: чем отличаются от чат-ботов и зачем это вам",
- "slot": "2026-12-10 13:00",
- "screenshot": "shots\\captcha-20261210-072609-6b0d680a.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiItOW9acW5FaG4xNWd1UTZYIiwia2lkIjoiYzFlOWJlY2YtNzY1Ny00NGFhLWJlZTMtYTJiY2JhMjgzZGE5IiwidGFnIjoiOTJQbGxNWnpJZTI3ZkFSQ0FKZzhtUSIsInppcCI6IkRFRiJ9.EzdzLNwTKLxs9MhugLRFmaYmqKLb6xUGKwKY3h8A71A.UeCNNZ6r3tLfbR-6.qYi10Fto0vGbdD9FituTcwrkCF_IrQys-2u4Vr56D4mHMr8sutbPlQCvqRDDhgcB_HWXOUPoO9KjCk1iUFE2Gz3NTbjsQo-TMwaSAmSsD_UTPvL11mx0-DSoIzcAdBriaS7mK8jpjPlvpx-WSW3rLR8mJUDgo8BOzN2nK8149xF5B9MI2nLw83Ec4SIXGKCoEx-oxSgV-IB2_lIJE3dlNWCb0v6yTb-KwquS6b_6Y3PUZXmgjgK4LmMafgSoyOKNoxO-ayrEQIfeF__w-kIIEilVuxByDHvbo-putuvl9B6F2Ud9Cbd7zBcen5--R7mNqktW0qxlxksH93GkaQQDGr2UWd9tsls1NiSN4bHeABm4D70PBrC2IhGbCMHZhmRLeWYt3KdnQ6dMjz3jHla_V1hKM_2S7b4QHlj6jWVglYCXVuTdQNtmCaYmfEmqZhMZPUKE7qY-6rlhlWuxksA31wb5yuIUFfsVgjnpup0woDJw5eZQdLyQzTABC3_5yCwexYf43xvJNkSyuWDo0cNBBrw43fftgOsv3PEd-gKtxYagX3R9oo7u-sfd9P_vrh8qfGO9tbq_d6lQNVNu3vcnZJjKJWFHQwjeWTFq_XrDF18PYXS8a6bYTYAqcBB2b7ivjhgHonzVVOvv0fHWCkkAtkSNNZ_J_nF8SvpoYm43rkrbZP9YFRAyuUdiEZYmJXlDVjBSUIDykyOtNufl8qWg5H0CrEE7o1KY4DKoiuDv0cg-n_exTXZ8kKqm_cCCgggu9ktgsxO-MUOyxfTbMST2pGNj0ueqt7_j_Va901BEcddXGR3ogDNuhTQcLtq0iwSasPv32SqYk-wnoyoz8_HenjQuxeXZDNes-3FMBVxsT6Y2det3KWd34QoKyPAvTQ1SjV1KqcS5H25oIKC22FAiuJ-Y2wJygI2HQQiLhnd2ZBlW2vw369q_Pe4qEfiIzDocDcVGLcAo2D_1TzpETVhoOsrUiqoGu0wOwG5KJ2QiVfh3ITHZT91HZXwNNq70TnCmxwNdM2roK6kyUcpm2vzm5y4v_vgw9X3e_GQMfutUPAVzUyT8OlxeNFyI6vs9Y2JzqQWnMb5Z49dGBM5gHYh_GUQZ0tVb4YLBnKl8QwGNKDZmdv7ZXFQFIy9qfxzpwUPLtPC6wsvElHUdi3vPiBjVjwPITPSs4JnTm7XlrtFtUsWEsjZsnToYSKmHrgEBgAaCsH9-vn2fTardJPs4VzE7YNFSoNIibCYF6sKgYxd8C53aWCiJ0PKtAp2FBhCQ73h5Bq1iXVI2Ufa_mOIpEfhshDplKS9qviNzSdQ2aP4-3h5BFDR3BIM-.dWHqxEWZDk5R_tiOX10zNQ&variant=popup&blank=1&expired_at=1796877069",
- "signals": [
-  "ответ API: captcha-required-error"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "updated_at": "2026-12-10T07:26:12+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-11T03:46:22+03:00",
+ "reason": "published"
 }

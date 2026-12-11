@@ -989,5 +989,50 @@
   "cover": true,
   "cover_id": "6b1344ff20b7d6526f7993f3",
   "cover_image": "pub_6b1344feda40f44389cd547b_6b1344ff20b7d6526f7993f3"
+ },
+ "6b14bb894fc3530c2c2ece60": {
+  "pubid": "6b14bb894fc3530c2c2ece60",
+  "title": "Запрос к нейросети из пяти блоков: структура, которая экономит час",
+  "slug": "zapros-k-nejroseti-iz-5-blokov",
+  "article": "content\\ii-instrumenty\\zapros-k-nejroseti-iz-5-blokov.md",
+  "url": "",
+  "published_at": "2026-12-11T02:01:21+03:00",
+  "slot": "2026-12-11 02:01",
+  "tags": [
+   "нейросети",
+   "промпты",
+   "продуктивность"
+  ],
+  "chars": 2134,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bb89.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bb8b4d631e3242c44ce4",
+  "cover_image": "pub_6b14bb894fc3530c2c2ece60_6b14bb8b4d631e3242c44ce4"
+ },
+ "6b0d680ac77e7d324bbc2c3b": {
+  "pubid": "6b0d680ac77e7d324bbc2c3b",
+  "title": "ИИ-агенты: чем отличаются от чат-ботов и зачем это вам",
+  "slug": "ii-agenty-chto-jeto",
+  "article": "content\\ii-instrumenty\\ii-agenty-chto-jeto.md",
+  "url": "",
+  "published_at": "2026-12-11T03:46:21+03:00",
+  "slot": "2026-12-11 03:46",
+  "tags": [
+   "нейросети",
+   "ИИ-агенты",
+   "безопасность",
+   "инструкция"
+  ],
+  "chars": 6145,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b0d680a.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b0d680a20b7d6526f7864ed",
+  "cover_image": "pub_6b0d680ac77e7d324bbc2c3b_6b0d680a20b7d6526f7864ed"
  }
 }
