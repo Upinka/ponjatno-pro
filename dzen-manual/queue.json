@@ -419,7 +419,11 @@
   "tags": "нейросети, авторское право, товарные знаки, лицензии, бизнес",
   "cover": "nejroset-dlja-biznesa-kartinki-instrukciya.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-11T05:31:22+03:00",
+  "url": "",
+  "slot": "2026-12-11 05:31"
  },
  {
   "pubid": "6b1344feda40f44389cd547b",
@@ -1115,5 +1119,57 @@
   "cover": "novogodnie-plejlisty-kak-sobrat.jpg",
   "rubric": "muzyka",
   "priority": 3
+ },
+ {
+  "pubid": "6b1adb902680b012bd965053",
+  "title": "Техсбор на электронику с 1 декабря: подорожает ли техника и на сколько",
+  "chars": 4471,
+  "cover_id": "6b1adb9020b7d6526f7addff",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\teh-sbor-na-elektroniku.md",
+  "slug": "teh-sbor-na-elektroniku",
+  "tags": "деньги, техника, покупки",
+  "cover": "teh-sbor-na-elektroniku.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b1943a87bff5b088dfd9923",
+  "title": "Налоговый вычет за обучение: как вернуть 13% и не потерять документы",
+  "chars": 3867,
+  "cover_id": "6b1943a820b7d6526f7a8405",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\nalogovyj-vychet-za-obuchenie.md",
+  "slug": "nalogovyj-vychet-za-obuchenie",
+  "tags": "работа, налоги, деньги",
+  "cover": "nalogovyj-vychet-za-obuchenie.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
+ },
+ {
+  "pubid": "6b1838912680b012bd868e53",
+  "title": "Резюме в 2027: что убрать, что добавить, чтобы вас прочитали",
+  "chars": 4553,
+  "cover_id": "6b1838929d327f0eb04912b8",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\rezjume-2027.md",
+  "slug": "rezjume-2027",
+  "tags": "работа, резюме, поиск работы",
+  "cover": "rezjume-2027.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
+ },
+ {
+  "pubid": "6b162b63c77e7d324bf0ef8e",
+  "title": "Шины 2026: 5 изменений в маркировке и что проверить до оплаты",
+  "chars": 8039,
+  "cover_id": "6b162b6387851a5c7de391c7",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\shiny-2026-markirovka.md",
+  "slug": "shiny-2026-markirovka",
+  "tags": "шины, маркировка, Честный знак, зимние шины, 2026",
+  "cover": "shiny-2026-markirovka.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
