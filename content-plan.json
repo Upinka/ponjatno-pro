@@ -710,7 +710,7 @@
       "title": "Что меняется для водителей в 2027 году",
       "rubric": "karta-i-put",
       "angle": "штрафы, техосмотр, нововведения",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-11T05:00:04",
       "slot": "morning",
@@ -1300,7 +1300,167 @@
       "angle": "что предлагают, когда платить и как оспорить, если не смог",
       "status": "new",
       "tag": "trend"
+    },
+    {
+      "slug": "gta-6-obnovlenie-dekabr",
+      "title": "GTA 6: что в декабрьском обновлении",
+      "rubric": "igry",
+      "angle": "патч, режимы, баланс",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gta-6-onlajn-sluhi",
+      "title": "GTA 6 онлайн: что подтверждено к декабрю",
+      "rubric": "igry",
+      "angle": "официально, утечки, риски",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "igry-dekabrya-2026",
+      "title": "Игры декабря 2026: что выходит",
+      "rubric": "igry",
+      "angle": "релизы, платформы, цены",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "novogodnie-igry-2026",
+      "title": "Во что играть в новогодние праздники",
+      "rubric": "igry",
+      "angle": "короткие сессии, компании",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "pc-igry-2027-trebovaniya",
+      "title": "Игры 2027 на ПК: какие требования",
+      "rubric": "igry",
+      "angle": "железо, память, SSD",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "striming-igr-2026",
+      "title": "Стриминг игр: что выгоднее консоли",
+      "rubric": "igry",
+      "angle": "подписки, лаги, цена",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-dlja-2-igrokov",
+      "title": "Игры на двоих: что выбрать в 2027",
+      "rubric": "igry",
+      "angle": "кооп, сложность, время",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-ponjat-chto-igra-zajdet",
+      "title": "Как понять за час, что игра зайдёт",
+      "rubric": "igry",
+      "angle": "тест, рефанды, признаки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "gta-6-oshibki-novichkov",
+      "title": "GTA 6: ошибки новичков в первые дни",
+      "rubric": "igry",
+      "angle": "миссии, деньги, карта",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "igry-s-otkrytym-mirom-2027",
+      "title": "Открытый мир в 2027: какие игры стоят",
+      "rubric": "igry",
+      "angle": "масштаб, время, цена",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igrovye-podpiski-2027",
+      "title": "Игровые подписки в 2027: что выгодно",
+      "rubric": "igry",
+      "angle": "Game Pass, PS Plus, цены",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "retro-igry-2026",
+      "title": "Ретро-игры: почему возвращаются",
+      "rubric": "igry",
+      "angle": "эмуляция, цены, коллекции",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-dlja-slabogo-pk",
+      "title": "Игры для слабого ПК в 2027",
+      "rubric": "igry",
+      "angle": "требования, настройки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-gejmpad",
+      "title": "Геймпад для ПК: как выбрать",
+      "rubric": "igry",
+      "angle": "стики, задержка, цена",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-dlja-korotkih-sessij-2027",
+      "title": "Игры на 20 минут: подборка 2027",
+      "rubric": "igry",
+      "angle": "жанры, прогресс",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-sovmestno-onlajn",
+      "title": "Онлайн-игры для компании: что выбрать",
+      "rubric": "igry",
+      "angle": "серверы, голос, цена",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-ne-potratit-na-igrah",
+      "title": "Бюджет на игры: как не потратить лишнего",
+      "rubric": "igry",
+      "angle": "скидки, вишлист, возврат",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igrovye-novosti-dekabr",
+      "title": "Главные игровые новости декабря",
+      "rubric": "igry",
+      "angle": "релизы, патчи, скандалы",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "konsoli-vs-pk-2027",
+      "title": "Консоль или ПК в 2027: что выгоднее",
+      "rubric": "igry",
+      "angle": "цена, эксклюзивы, апгрейд",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "igry-dlja-detej-2027",
+      "title": "Игры для детей в 2027: на что смотреть",
+      "rubric": "igry",
+      "angle": "возраст, покупки, онлайн",
+      "status": "new",
+      "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-11T05:00:04"
+  "updated": "2026-12-11T05:00:33"
 }

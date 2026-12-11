@@ -92,17 +92,36 @@ def recent_rubric_counts(days: int = 3) -> dict:
     return counts
 
 
-def rubric_for_slot(slot: str, today: date) -> str:
-    """Рубрика слота: сначала те, что давно не выходили; слоты не совпадают.
+SLOT_RUBRIC_WEIGHTS = {
+    # игры — приоритетное направление: два слота из трёх
+    "morning": ["igry", "ii-instrumenty", "igry", "karta-i-put"],
+    "midday": ["igry", "igry", "dom-i-byt", "igry"],
+    "evening": ["igry", "igry", "rabota-i-dohod", "igry"],
+}
 
-    Каждый слот берёт свой индекс в отсортированном списке, поэтому
-    утро, день и вечер в один день всегда из разных рубрик.
+
+def rubric_for_slot(slot: str, today: date) -> str:
+    """Рубрика слота с приоритетом игр и учётом того, что давно не выходило.
+
+    У игр приоритет (лучше всего читаются), остальные рубрики получают
+    свой слот, чтобы канал не превратился в один раздел.
     """
     counts = recent_rubric_counts(3)
-    order = sorted(
-        RUBRICS,
-        key=lambda r: (counts.get(r, 0), (today.toordinal() + RUBRICS.index(r)) % len(RUBRICS)),
-    )
+    weights = SLOT_RUBRIC_WEIGHTS.get(slot, ["igry"])
+
+    # не больше двух игровых материалов в день
+    if slot == "evening":
+        earlier = [rubric_for_slot(s, today) for s in ("morning", "midday")]
+        if earlier.count("igry") >= 2:
+            order = sorted((r for r in RUBRICS if r != "igry"), key=lambda r: counts.get(r, 0))
+            return order[today.toordinal() % len(order)]
+
+    idx = (today.toordinal() + SLOT_OFFSET[slot]) % len(weights)
+    preferred = weights[idx]
+    if counts.get(preferred, 0) <= 2:
+        return preferred
+    # если приоритетная рубрика уже часто выходила, берём наименее занятую
+    order = sorted(RUBRICS, key=lambda r: counts.get(r, 0))
     return order[SLOT_OFFSET[slot] % len(order)]
 
 

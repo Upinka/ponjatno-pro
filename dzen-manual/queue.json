@@ -234,7 +234,11 @@
   "tags": "нейросети, документы, PDF, инструкция, договор",
   "cover": "nejroset-dlja-dokumentov-instrukciya.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-11T10:46:22+03:00",
+  "url": "",
+  "slot": "2026-12-11 10:46"
  },
  {
   "pubid": "6b095eee2680b012bd2d1027",
@@ -247,7 +251,11 @@
   "tags": "нейросети, здоровье, медицина, проверка",
   "cover": "gde-nejroset-vret-v-medicine.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-11T12:31:25+03:00",
+  "url": "",
+  "slot": "2026-12-11 12:31"
  },
  {
   "pubid": "6b095eee34e0bf79e48e488b",
@@ -1131,7 +1139,11 @@
   "tags": "деньги, техника, покупки",
   "cover": "teh-sbor-na-elektroniku.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-11T07:16:17+03:00",
+  "url": "",
+  "slot": "2026-12-11 07:16"
  },
  {
   "pubid": "6b1943a87bff5b088dfd9923",
@@ -1170,6 +1182,10 @@
   "tags": "шины, маркировка, Честный знак, зимние шины, 2026",
   "cover": "shiny-2026-markirovka.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-11T09:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-11 09:01"
  }
 ]
