@@ -298,7 +298,11 @@
   "tags": "удалёнка, выгорание, работа из дома, границы, трудовое право",
   "cover": "kak-ne-vygoret-na-udalenke.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-12T17:46:26+03:00",
+  "url": "",
+  "slot": "2026-12-12 17:46"
  },
  {
   "pubid": "6b095eecc77e7d324ba47a5e",
@@ -1249,7 +1253,11 @@
   "tags": "ИИ, нейросети, работа",
   "cover": "ii-agenty-2027.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-12T16:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-12 16:01"
  },
  {
   "pubid": "6b1a0809da40f44389e17d08",

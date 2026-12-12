@@ -1343,5 +1343,51 @@
   "cover": true,
   "cover_id": "6b14bdeca0e9c15ea27377fb",
   "cover_image": "pub_6b14bdecc77e7d324be8f29f_6b14bdeca0e9c15ea27377fb"
+ },
+ "6b1a95312680b012bd949e73": {
+  "pubid": "6b1a95312680b012bd949e73",
+  "title": "ИИ-агенты в 2027: что они реально умеют и где ломаются",
+  "slug": "ii-agenty-2027",
+  "article": "content\\ii-instrumenty\\ii-agenty-2027.md",
+  "url": "",
+  "published_at": "2026-12-12T16:01:23+03:00",
+  "slot": "2026-12-12 16:01",
+  "tags": [
+   "ИИ",
+   "нейросети",
+   "работа"
+  ],
+  "chars": 3996,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b1a9531.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b1a953120b7d6526f7ac787",
+  "cover_image": "pub_6b1a95312680b012bd949e73_6b1a953120b7d6526f7ac787"
+ },
+ "6b0b0a0e2680b012bd36fdb8": {
+  "pubid": "6b0b0a0e2680b012bd36fdb8",
+  "title": "Как не выгореть на удалёнке: границы, которые держат день",
+  "slug": "kak-ne-vygoret-na-udalenke",
+  "article": "content\\rabota-i-dohod\\kak-ne-vygoret-na-udalenke.md",
+  "url": "",
+  "published_at": "2026-12-12T17:46:26+03:00",
+  "slot": "2026-12-12 17:46",
+  "tags": [
+   "удалёнка",
+   "выгорание",
+   "работа из дома",
+   "границы",
+   "трудовое право"
+  ],
+  "chars": 7508,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b0b0a0e.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b0b0a0e9450671536b21a92",
+  "cover_image": "pub_6b0b0a0e2680b012bd36fdb8_6b0b0a0e9450671536b21a92"
  }
 }

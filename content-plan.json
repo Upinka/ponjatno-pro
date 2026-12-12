@@ -1011,8 +1011,11 @@
       "title": "Эвакуация по-новому: уведомление до погрузки машины",
       "rubric": "karta-i-put",
       "angle": "единая цифровая система, как получить уведомление и вернуть авто",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-12T20:00:08",
+      "slot": "evening",
+      "day": "2026-12-12"
     },
     {
       "slug": "osago-limity-vyplat-2027",
@@ -1474,5 +1477,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-12T15:00:55"
+  "updated": "2026-12-12T20:00:08"
 }
