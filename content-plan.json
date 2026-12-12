@@ -905,7 +905,7 @@
       "title": "Как поднять FPS на ПК без апгрейда",
       "rubric": "igry",
       "angle": "настройки, драйверы, фон",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-12T05:00:07",
       "slot": "morning",
@@ -1315,8 +1315,11 @@
       "title": "GTA 6: что в декабрьском обновлении",
       "rubric": "igry",
       "angle": "патч, режимы, баланс",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-12T15:00:07",
+      "slot": "midday",
+      "day": "2026-12-12"
     },
     {
       "slug": "gta-6-onlajn-sluhi",
@@ -1471,5 +1474,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-12T05:00:07"
+  "updated": "2026-12-12T15:00:07"
 }

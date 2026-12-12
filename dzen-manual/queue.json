@@ -1215,7 +1215,11 @@
   "tags": "игры, ПК, железо, SSD",
   "cover": "ssd-ili-hdd.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-12T07:16:18+03:00",
+  "url": "",
+  "slot": "2026-12-12 07:16"
  },
  {
   "pubid": "6b1be6bfda40f44389e73294",
@@ -1228,7 +1232,11 @@
   "tags": "деньги, пенсия, льготы",
   "cover": "pensija-posle-80-let.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-12T12:31:24+03:00",
+  "url": "",
+  "slot": "2026-12-12 12:31"
  },
  {
   "pubid": "6b1a95312680b012bd949e73",
@@ -1254,7 +1262,11 @@
   "tags": "ЖКХ, тарифы, дом",
   "cover": "zhkh-plata-za-ploshhad.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-12T09:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-12 09:01"
  },
  {
   "pubid": "6b162b61c77e7d324bf0ef8c",
@@ -1267,7 +1279,11 @@
   "tags": "одеяло, сон, дом, покупки",
   "cover": "kak-vybrat-odeyalo-instrukciya.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-12T10:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-12 10:46"
  },
  {
   "pubid": "6b14bdecc77e7d324be8f29f",
@@ -1280,6 +1296,10 @@
   "tags": "ДТП, ОСАГО, европротокол, авто, ГИБДД",
   "cover": "chto-delat-pri-dtp-poryadok-dejstvij.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-12T14:16:24+03:00",
+  "url": "",
+  "slot": "2026-12-12 14:16"
  }
 ]
