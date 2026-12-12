@@ -268,7 +268,11 @@
   "tags": "музыка, винил, индустрия",
   "cover": "muzyka-vinil.jpg",
   "rubric": "muzyka",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-12T05:31:23+03:00",
+  "url": "",
+  "slot": "2026-12-12 05:31"
  },
  {
   "pubid": "6b095ee82680b012bd2d1006",
@@ -1199,5 +1203,83 @@
   "published_at": "2026-12-11T09:01:22+03:00",
   "url": "",
   "slot": "2026-12-11 09:01"
+ },
+ {
+  "pubid": "6b1c2cd02680b012bd9e2e0d",
+  "title": "SSD или HDD в 2027: что брать и почему это зависит от записи, а не скорости",
+  "chars": 4620,
+  "cover_id": "6b1c2cd187851a5c7de4d0ef",
+  "draft_tags": [],
+  "article": "content\\igry\\ssd-ili-hdd.md",
+  "slug": "ssd-ili-hdd",
+  "tags": "игры, ПК, железо, SSD",
+  "cover": "ssd-ili-hdd.jpg",
+  "rubric": "igry",
+  "priority": 0
+ },
+ {
+  "pubid": "6b1be6bfda40f44389e73294",
+  "title": "Пенсия после 80 лет: как получить двойную фиксированную выплату",
+  "chars": 3644,
+  "cover_id": "6b1be6bf20b7d6526f7b0f13",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\pensija-posle-80-let.md",
+  "slug": "pensija-posle-80-let",
+  "tags": "деньги, пенсия, льготы",
+  "cover": "pensija-posle-80-let.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b1a95312680b012bd949e73",
+  "title": "ИИ-агенты в 2027: что они реально умеют и где ломаются",
+  "chars": 3996,
+  "cover_id": "6b1a953120b7d6526f7ac787",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\ii-agenty-2027.md",
+  "slug": "ii-agenty-2027",
+  "tags": "ИИ, нейросети, работа",
+  "cover": "ii-agenty-2027.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
+ },
+ {
+  "pubid": "6b1a0809da40f44389e17d08",
+  "title": "ЖКХ по метражу: почему за большую квартиру платить придётся больше",
+  "chars": 4531,
+  "cover_id": "6b1a080a20b7d6526f7aa1b1",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\zhkh-plata-za-ploshhad.md",
+  "slug": "zhkh-plata-za-ploshhad",
+  "tags": "ЖКХ, тарифы, дом",
+  "cover": "zhkh-plata-za-ploshhad.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b162b61c77e7d324bf0ef8c",
+  "title": "Как выбрать одеяло под свою спальню: вес, наполнитель и 20–22 °C",
+  "chars": 5842,
+  "cover_id": "6b162b629d327f0eb0489f3a",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-vybrat-odeyalo-instrukciya.md",
+  "slug": "kak-vybrat-odeyalo-instrukciya",
+  "tags": "одеяло, сон, дом, покупки",
+  "cover": "kak-vybrat-odeyalo-instrukciya.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b14bdecc77e7d324be8f29f",
+  "title": "Что делать при ДТП: пошаговый порядок, европротокол и лимиты выплат",
+  "chars": 5655,
+  "cover_id": "6b14bdeca0e9c15ea27377fb",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\chto-delat-pri-dtp-poryadok-dejstvij.md",
+  "slug": "chto-delat-pri-dtp-poryadok-dejstvij",
+  "tags": "ДТП, ОСАГО, европротокол, авто, ГИБДД",
+  "cover": "chto-delat-pri-dtp-poryadok-dejstvij.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
