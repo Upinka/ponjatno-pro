@@ -542,7 +542,11 @@
   "tags": "подработка, декабрь, курьер, ставки, Новый год",
   "cover": "novogodnjaja-podrabotka-zametka.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-12T03:46:28+03:00",
+  "url": "",
+  "slot": "2026-12-12 03:46"
  },
  {
   "pubid": "6b1345002680b012bd68ab0d",

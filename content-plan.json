@@ -876,7 +876,7 @@
       "title": "SSD или HDD в 2027: что брать и почему",
       "rubric": "igry",
       "angle": "скорость, ресурс, цена",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-11T20:00:16",
       "slot": "evening",
@@ -905,8 +905,11 @@
       "title": "Как поднять FPS на ПК без апгрейда",
       "rubric": "igry",
       "angle": "настройки, драйверы, фон",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-12T05:00:07",
+      "slot": "morning",
+      "day": "2026-12-12"
     },
     {
       "slug": "podrabotka-remont-tehniki-2026",
@@ -1468,5 +1471,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-11T20:00:16"
+  "updated": "2026-12-12T05:00:07"
 }
