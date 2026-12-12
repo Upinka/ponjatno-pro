@@ -46,7 +46,7 @@ kind: instruction
 
 ## Что ещё изменилось, но не попало в заметки
 
-По разбору RockstarIntel в патче есть и незадокументированные изменения — например, при ограблении магазина теперь можно repeatedly угрожать кассиру без ожидания кулдауна ([TechJuice](https://www.techjuice.pk/gta-6-update-1-003-makes-changes-without-mentioning-them/)).
+По разбору RockstarIntel в патче есть и незадокументированные изменения — например, при ограблении магазина теперь можно повторно угрожать кассиру без ожидания кулдауна ([TechJuice](https://www.techjuice.pk/gta-6-update-1-003-makes-changes-without-mentioning-them/)).
 
 Такие правки баланса не афишируют: они меняют ощущение от игры, но не ломают её.
 
