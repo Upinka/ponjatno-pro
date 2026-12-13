@@ -1389,5 +1389,68 @@
   "cover": true,
   "cover_id": "6b0b0a0e9450671536b21a92",
   "cover_image": "pub_6b0b0a0e2680b012bd36fdb8_6b0b0a0e9450671536b21a92"
+ },
+ "6b1d37c6c869a865ec465963": {
+  "pubid": "6b1d37c6c869a865ec465963",
+  "title": "GTA 6, патч 1.003: что исправили, что сломали и что не изменилось",
+  "slug": "gta-6-obnovlenie-dekabr",
+  "article": "content\\igry\\gta-6-obnovlenie-dekabr.md",
+  "url": "",
+  "published_at": "2026-12-13T06:31:23+03:00",
+  "slot": "2026-12-13 06:31",
+  "tags": [
+   "игры",
+   "GTA",
+   "обновления"
+  ],
+  "chars": 3585,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b1d37c6.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b1d37c69450671536b54d9b",
+  "cover_image": "pub_6b1d37c6c869a865ec465963_6b1d37c69450671536b54d9b"
+ },
+ "6b17f259c77e7d324bfc2d8a": {
+  "pubid": "6b17f259c77e7d324bfc2d8a",
+  "title": "Какую консоль выбрать в 2027 году: расчёт по цене владения",
+  "slug": "vybor-konsoli-2027",
+  "article": "content\\igry\\vybor-konsoli-2027.md",
+  "url": "",
+  "published_at": "2026-12-13T08:16:18+03:00",
+  "slot": "2026-12-13 08:16",
+  "tags": [],
+  "chars": 4318,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b17f259.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b17f259a422dc17e0fd251b",
+  "cover_image": "pub_6b17f259c77e7d324bfc2d8a_6b17f259a422dc17e0fd251b"
+ },
+ "6b16e6fd2680b012bd7e8d44": {
+  "pubid": "6b16e6fd2680b012bd7e8d44",
+  "title": "Подарочные карты и распродажи Steam: где реально экономия, а где потеря",
+  "slug": "podarochnye-karty-steam",
+  "article": "content\\igry\\podarochnye-karty-steam.md",
+  "url": "",
+  "published_at": "2026-12-13T10:01:23+03:00",
+  "slot": "2026-12-13 10:01",
+  "tags": [
+   "игры",
+   "Steam",
+   "покупки",
+   "скидки"
+  ],
+  "chars": 4857,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b16e6fd.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b16e6fd9450671536b423e3",
+  "cover_image": "pub_6b16e6fd2680b012bd7e8d44_6b16e6fd9450671536b423e3"
  }
 }

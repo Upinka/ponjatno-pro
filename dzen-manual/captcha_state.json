@@ -1,20 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-12T20:46:28+03:00",
- "pubid": "6b095eecc77e7d324ba47a5e",
- "title": "Как отвечать на вопрос о зарплате на собеседовании: вилка и три цифры",
- "slot": "2026-12-12 20:46",
- "screenshot": "shots\\captcha-20261212-204626-6b095eec.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJ6T0hDbFpRdWZIbW1YMHV4Iiwia2lkIjoiZmRjNWU3OTAtOTIwNi00MmQ0LWEyY2ItN2NkZTUyMzdmNDY1IiwidGFnIjoiX1R4MF82bmlmUkVGRU1JcVZHNnNyQSIsInppcCI6IkRFRiJ9.IZQT7R0hIhwcZRSjlts_iafJb-Fg3qXKitYOR_qXLVU.u_yiysuVPKcWoYx4.WMCWpvYDmfJ55cMJ_kFXgQkClfm3Qo4m2Gfr_ionhWXowFndLh_-Go2nu6QiM7vMxbTUYcG1_7OBJcNwYwrXXAP3BdbG5A14XwALrCjtPN6nFgqMtg7BBP3GuK6LIiHFKy_hBH-SerG7RK64lcdAZ__PkS9L6zVwLVRSAuoiYhuUMHWz62OewTDwnJmrYiwz4o-EnYYaQTZ4TprAuBR4z_tYMnwGjjFh25jtEcsPhrRPuNWFLtEKs5718IwyHwZVQ-BH3GB_s2q7aOUzp811mQEQjnKlGUWZgVsfk8uy7eMwZBqCxl4zbMXdNV-ThQqFDD2m4slmwpjI88iZlpAGTPIwEptpMucTNd2Uhjt0OGuDFb3hefkegeODnD9lLRPw-eM4BG6q5ftpYGy3u1kgdWT-kQFy29b_rdDnWg0_Y2N5SmCMVIiAkLw3d0XXKHJhr4_w65nG6XjXK9SG4rlnzTffkKCXVMBMGdZ1cnLlPNURQFzlrBtkL1uyv0gbi2jThVzV9K5zIHcr7V_gyf9wk4IRJY-tVQveAMABPXTZ0jEEB2vyyu5f0YSIpNP13rCd1iUVhz3pfwCgJS9waYib5guEeSInwIm05iNdK8N4Ga8dSeJnoPiCXxSoZh_Q1h8rtRfDOYFkFWGQbOGxyd89oFXS-XrO_G9krE18jRH-IwHmoVO14Wlm-qTHioy3dn21epB6bNMRD82zG1ziZlmiR1lq5kXz9t0XedKvEpaLDqy_RbwP79mQ5HDITixAs3TiDIch9SFd7wHtf7lCH0__SvPHLpwPQtQ9vhCCZbSQzoXVUkEMXByPDAYZiuFQY4uKCVLxXbzgFQot4e0FUsNsfgX7AKDoBGplOuF871QsqV8mAajs7yYXOOcMKKZX5GaSoIa4u9WZya2tMl1LZAx836o4KM_V0pyzibhFT3nh-5DiiPYX611ae_9hPf3RQxQYp-F-nrzia2aVRgfaR_P5Ei1762EbrLvxbY4lPEDUJuqGNMtGziprw6QXDsNuAg_ymjRN5PpvF1ra-pPoOcY7m-Q9ttmb_UWq1ikMpmOWJ_HUB0l6_bEjN7E0IMk0R8sG4xZkzLB0rORDEseQCzIQfQDao3Tf4wQyq5KMKilfvMIEjfL6HbjoeUXfchaQHe399Pggc_KU3BRMJqmeZlH6dEj_Cj3UkiC7CWBIz5og_OxYhjqnfit1RZo-r8BuTyc4XIImCX5aNAYXBLRULvLliIhDQGaHsG0bcdS0zs0yWpf99fbmQCCBZiA3NM1JHsp5YmMA7PYeF2874zi1WmZBb2yiNSdXuEvA7U5l13Oe7EogmsVv8cK8NWQ.hhQSkDp_zTV96CvTFZZGUQ&variant=popup&blank=1&expired_at=1797097885&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "ответ API: captcha-required-error",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "updated_at": "2026-12-12T20:46:28+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-13T10:01:23+03:00",
+ "reason": "published"
 }

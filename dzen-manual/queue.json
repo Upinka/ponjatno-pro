@@ -1334,7 +1334,11 @@
   "tags": "игры, GTA, обновления",
   "cover": "gta-6-obnovlenie-dekabr.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-13T06:31:23+03:00",
+  "url": "",
+  "slot": "2026-12-13 06:31"
  },
  {
   "pubid": "6b17f259c77e7d324bfc2d8a",
@@ -1347,7 +1351,11 @@
   "tags": "игры, консоли, покупки",
   "cover": "vybor-konsoli-2027.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-13T08:16:18+03:00",
+  "url": "",
+  "slot": "2026-12-13 08:16"
  },
  {
   "pubid": "6b16e6fd2680b012bd7e8d44",
@@ -1360,7 +1368,11 @@
   "tags": "игры, Steam, покупки, скидки",
   "cover": "podarochnye-karty-steam.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-13T10:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-13 10:01"
  },
  {
   "pubid": "6b16a06734e0bf79e4b50ab0",
