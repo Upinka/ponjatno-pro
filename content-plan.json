@@ -1332,8 +1332,11 @@
       "title": "GTA 6 онлайн: что подтверждено к декабрю",
       "rubric": "igry",
       "angle": "официально, утечки, риски",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-13T15:00:04",
+      "slot": "midday",
+      "day": "2026-12-13"
     },
     {
       "slug": "igry-dekabrya-2026",
@@ -1480,5 +1483,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-13T05:00:39"
+  "updated": "2026-12-13T15:00:04"
 }

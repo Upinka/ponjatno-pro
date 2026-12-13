@@ -1452,5 +1452,52 @@
   "cover": true,
   "cover_id": "6b16e6fd9450671536b423e3",
   "cover_image": "pub_6b16e6fd2680b012bd7e8d44_6b16e6fd9450671536b423e3"
+ },
+ "6b14bdea34e0bf79e4af6ee3": {
+  "pubid": "6b14bdea34e0bf79e4af6ee3",
+  "title": "Домашняя аптечка: что должно быть, что просрочено и как хранить",
+  "slug": "domashnyaya-aptechka-chto-dolzhno-byt",
+  "article": "content\\dom-i-byt\\domashnyaya-aptechka-chto-dolzhno-byt.md",
+  "url": "",
+  "published_at": "2026-12-13T11:46:23+03:00",
+  "slot": "2026-12-13 11:46",
+  "tags": [
+   "здоровье",
+   "аптечка",
+   "дом",
+   "безопасность",
+   "Роспотребнадзор"
+  ],
+  "chars": 4813,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bdea.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bdea87851a5c7de3679c",
+  "cover_image": "pub_6b14bdea34e0bf79e4af6ee3_6b14bdea87851a5c7de3679c"
+ },
+ "6b16a06734e0bf79e4b50ab0": {
+  "pubid": "6b16a06734e0bf79e4b50ab0",
+  "title": "Зимняя дорога: 8 правил, которые реально спасают",
+  "slug": "zimnjaja-doroga",
+  "article": "content\\karta-i-put\\zimnjaja-doroga.md",
+  "url": "",
+  "published_at": "2026-12-13T13:31:27+03:00",
+  "slot": "2026-12-13 13:31",
+  "tags": [
+   "авто",
+   "зима",
+   "безопасность",
+   "шины"
+  ],
+  "chars": 4621,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b16a067.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b16a0679450671536b412f0",
+  "cover_image": "pub_6b16a06734e0bf79e4b50ab0_6b16a0679450671536b412f0"
  }
 }

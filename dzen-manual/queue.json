@@ -1385,7 +1385,11 @@
   "tags": "авто, зима, безопасность, шины",
   "cover": "zimnjaja-doroga.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-13T13:31:27+03:00",
+  "url": "",
+  "slot": "2026-12-13 13:31"
  },
  {
   "pubid": "6b14bdfb2680b012bd716423",
@@ -1411,6 +1415,10 @@
   "tags": "здоровье, аптечка, дом, безопасность, Роспотребнадзор",
   "cover": "domashnyaya-aptechka-chto-dolzhno-byt.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-13T11:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-13 11:46"
  }
 ]
