@@ -550,7 +550,12 @@ def build(clean: bool = False) -> None:
         }
         if jsonld["image"] is None:
             jsonld.pop("image")
-        related = [x for x in articles if x.rubric == a.rubric and x.slug != a.slug][:3]
+        pool = [x for x in articles if x.slug != a.slug]
+        same = sorted((x for x in pool if x.rubric == a.rubric),
+                      key=lambda x: abs((x.date - a.date).total_seconds()))
+        others = sorted((x for x in pool if x.rubric != a.rubric),
+                        key=lambda x: abs((x.date - a.date).total_seconds()))
+        related = (same[:2] + others[:1]) if same else others[:3]
         related_html = ""
         if related:
             related_html = ('<aside class="related"><h2>Читайте также</h2><ul>%s</ul></aside>'
