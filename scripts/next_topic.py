@@ -92,13 +92,6 @@ def recent_rubric_counts(days: int = 3) -> dict:
     return counts
 
 
-SLOT_RUBRIC_WEIGHTS = {
-    # основа — быт и деньги (дают дочитывания и подписки),
-    # вечер — игры (дают охват), утро — тренды и спорные поводы
-    "morning": ["dom-i-byt", "dom-i-byt", "rabota-i-dohod", "dom-i-byt"],
-    "midday": ["dom-i-byt", "rabota-i-dohod", "dom-i-byt", "dom-i-byt"],
-    "evening": ["igry", "igry", "dom-i-byt", "igry"],
-}
 
 
 def recent_rubric_counts(days: int = 3) -> dict:
@@ -129,13 +122,6 @@ def recent_rubric_counts(days: int = 3) -> dict:
     return counts
 
 
-SLOT_RUBRIC_WEIGHTS = {
-    # по факту просмотров сильнее всего выстреливают:
-    # ЖКХ и деньги в квартире (18 448 показов) и гайды по GTA (1 400–2 200)
-    "morning": ["dom-i-byt", "igry", "rabota-i-dohod", "karta-i-put"],
-    "midday": ["igry", "dom-i-byt", "igry", "rabota-i-dohod"],
-    "evening": ["igry", "dom-i-byt", "karta-i-put", "igry"],
-}
 
 
 def recent_rubric_counts(days: int = 3) -> dict:
@@ -166,13 +152,6 @@ def recent_rubric_counts(days: int = 3) -> dict:
     return counts
 
 
-SLOT_RUBRIC_WEIGHTS = {
-    # в фокусе: игры (лучший охват) и деньги (острые поводы января-2027);
-    # музыка выведена из слотов — самый низкий интерес, темы остаются в банке
-    "morning": ["igry", "rabota-i-dohod", "karta-i-put", "igry"],
-    "midday": ["igry", "rabota-i-dohod", "dom-i-byt", "igry"],
-    "evening": ["igry", "rabota-i-dohod", "ii-instrumenty", "igry"],
-}
 
 
 def recent_rubric_counts(days: int = 3) -> dict:
@@ -203,13 +182,6 @@ def recent_rubric_counts(days: int = 3) -> dict:
     return counts
 
 
-SLOT_RUBRIC_WEIGHTS = {
-    # декабрь 2026: в фокусе игровое железо и цены, деньги (налоги, вклады,
-    # контроль переводов с 01.01.2027), зимняя дорога и техника
-    "morning": ["igry", "rabota-i-dohod", "karta-i-put", "dom-i-byt"],
-    "midday": ["rabota-i-dohod", "igry", "dom-i-byt", "igry"],
-    "evening": ["igry", "rabota-i-dohod", "igry", "karta-i-put"],
-}
 
 
 def recent_rubric_counts(days: int = 3) -> dict:
@@ -240,13 +212,13 @@ def recent_rubric_counts(days: int = 3) -> dict:
     return counts
 
 
-SLOT_RUBRIC_WEIGHTS = {
-    # игры — приоритетное направление: два слота из трёх
-    "morning": ["igry", "ii-instrumenty", "igry", "karta-i-put"],
-    "midday": ["igry", "igry", "dom-i-byt", "igry"],
-    "evening": ["igry", "igry", "rabota-i-dohod", "igry"],
-}
 
+
+SLOT_RUBRIC_WEIGHTS = {
+    "morning": ["dom-i-byt", "dom-i-byt", "rabota-i-dohod"],
+    "midday": ["dom-i-byt", "rabota-i-dohod", "dom-i-byt"],
+    "evening": ["igry", "igry", "dom-i-byt"],
+}
 
 def rubric_for_slot(slot: str, today: date) -> str:
     """Рубрика слота с приоритетом игр и учётом того, что давно не выходило.
