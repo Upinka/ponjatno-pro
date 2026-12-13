@@ -155,12 +155,9 @@ def rubric_for_slot(slot: str, today: date) -> str:
 
     idx = (today.toordinal() + SLOT_OFFSET[slot]) % len(weights)
     preferred = weights[idx]
-    if counts.get(preferred, 0) <= 2:
-        return preferred
+    # приоритет соблюдаем всегда; ограничение — не больше 2 игр в день выше
+    return preferred
     # если приоритетная рубрика уже часто выходила, берём наименее занятую
-    order = sorted(RUBRICS, key=lambda r: counts.get(r, 0))
-    return order[SLOT_OFFSET[slot] % len(order)]
-
 
 def pick_for_rubric(plan: dict, rubric: str) -> dict | None:
     used = existing_slugs()
