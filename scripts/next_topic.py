@@ -93,6 +93,43 @@ def recent_rubric_counts(days: int = 3) -> dict:
 
 
 SLOT_RUBRIC_WEIGHTS = {
+    # в фокусе: игры (лучший охват) и деньги (острые поводы января-2027);
+    # музыка выведена из слотов — самый низкий интерес, темы остаются в банке
+    "morning": ["igry", "rabota-i-dohod", "karta-i-put", "igry"],
+    "midday": ["igry", "rabota-i-dohod", "dom-i-byt", "igry"],
+    "evening": ["igry", "rabota-i-dohod", "ii-instrumenty", "igry"],
+}
+
+
+def recent_rubric_counts(days: int = 3) -> dict:
+    """Сколько материалов вышло по каждой рубрике за последние дни."""
+    from datetime import datetime, timedelta
+    counts = {r: 0 for r in RUBRICS}
+    tz = datetime.now().astimezone().tzinfo
+    cutoff = datetime.now(tz) - timedelta(days=days)
+    import re as _re
+    from pathlib import Path as _Path
+    root = _Path(__file__).resolve().parent.parent / "content"
+    for path in root.rglob("*.md"):
+        rubric = path.parent.name
+        if rubric not in counts:
+            continue
+        text = path.read_text(encoding="utf-8", errors="replace")
+        m = re.search(r"^date:\s*(\S+)", text, re.M)
+        if not m:
+            continue
+        try:
+            when = datetime.fromisoformat(m.group(1))
+        except ValueError:
+            continue
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=tz)
+        if when >= cutoff:
+            counts[rubric] += 1
+    return counts
+
+
+SLOT_RUBRIC_WEIGHTS = {
     # декабрь 2026: в фокусе игровое железо и цены, деньги (налоги, вклады,
     # контроль переводов с 01.01.2027), зимняя дорога и техника
     "morning": ["igry", "rabota-i-dohod", "karta-i-put", "dom-i-byt"],
