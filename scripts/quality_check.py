@@ -165,6 +165,20 @@ def check(article) -> tuple[int, list[tuple[str, str]]]:
         if not any(w in low for w in action_words):
             add("medium", "нет практического шага для читателя", 6)
 
+    # обязательные разделы шаблона (доказали лучшие дочитывания)
+    if article.kind != "note":
+        required = {
+            "кому это не подходит": "кому",
+            "итог": "## итог",
+            "отсылка к следующей статье": "следующий",
+        }
+        if "не подходит" not in low:
+            add("high", "нет раздела «кому это не подходит»", 20)
+        if "## итог" not in low:
+            add("high", "нет раздела «Итог»", 20)
+        if "следующий логичный вопрос" not in low and "следующий разбор" not in low:
+            add("medium", "нет отсылки к следующей статье", 10)
+
     return max(0, score), issues
 
 

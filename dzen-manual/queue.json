@@ -315,7 +315,11 @@
   "tags": "работа, собеседование, зарплата, переговоры",
   "cover": "kak-otvetit-na-vopros-o-zarplate-instrukciya.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-13T17:16:30+03:00",
+  "url": "",
+  "slot": "2026-12-13 17:16"
  },
  {
   "pubid": "6b095ee8da40f44389afa748",
@@ -328,7 +332,11 @@
   "tags": "музыка, подписки, экономия",
   "cover": "muzyka-legalno.jpg",
   "rubric": "muzyka",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-13T18:16:23+03:00",
+  "url": "",
+  "slot": "2026-12-13 18:16"
  },
  {
   "pubid": "6b095eeec77e7d324ba47a65",
@@ -1321,7 +1329,11 @@
   "tags": "авто, штрафы, законы",
   "cover": "ehvakuaciya-po-novomu-2027.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-13T16:16:25+03:00",
+  "url": "",
+  "slot": "2026-12-13 16:16"
  },
  {
   "pubid": "6b1d37c6c869a865ec465963",

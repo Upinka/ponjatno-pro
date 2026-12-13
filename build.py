@@ -193,7 +193,7 @@ def add_toc(html_text: str) -> str:
         return '<h2 id="s%d">%s</h2>' % (counter[0], match.group(1))
 
     new_html = re.sub(r"<h2>(.*?)</h2>", repl, html_text, flags=re.S)
-    if counter[0] < 5:
+    if counter[0] < 4:
         return html_text
     items = re.findall(r'<h2 id="(s\d+)">(.*?)</h2>', new_html, flags=re.S)
     links = "".join('<li><a href="#%s">%s</a></li>' % (anchor, title)

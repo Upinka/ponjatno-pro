@@ -1523,5 +1523,72 @@
   "cover": true,
   "cover_id": "6b14bdfb670c6f3420c90c61",
   "cover_image": "pub_6b14bdfb2680b012bd716423_6b14bdfb670c6f3420c90c61"
+ },
+ "6b1d7e66c869a865ec47bd5e": {
+  "pubid": "6b1d7e66c869a865ec47bd5e",
+  "title": "Эвакуация по-новому: 15 минут через Госуслуги, чтобы успеть забрать машину",
+  "slug": "ehvakuaciya-po-novomu-2027",
+  "article": "content\\karta-i-put\\ehvakuaciya-po-novomu-2027.md",
+  "url": "",
+  "published_at": "2026-12-13T16:16:25+03:00",
+  "slot": "2026-12-13 16:16",
+  "tags": [
+   "авто",
+   "штрафы",
+   "законы"
+  ],
+  "chars": 5127,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b1d7e66.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b1d7e6620b7d6526f7b49d0",
+  "cover_image": "pub_6b1d7e66c869a865ec47bd5e_6b1d7e6620b7d6526f7b49d0"
+ },
+ "6b095eecc77e7d324ba47a5e": {
+  "pubid": "6b095eecc77e7d324ba47a5e",
+  "title": "Как отвечать на вопрос о зарплате на собеседовании: вилка и три цифры",
+  "slug": "kak-otvetit-na-vopros-o-zarplate-instrukciya",
+  "article": "content\\rabota-i-dohod\\kak-otvetit-na-vopros-o-zarplate-instrukciya.md",
+  "url": "",
+  "published_at": "2026-12-13T17:16:30+03:00",
+  "slot": "2026-12-13 17:16",
+  "tags": [
+   "работа",
+   "собеседование",
+   "зарплата",
+   "переговоры"
+  ],
+  "chars": 4207,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b095eec.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b1ea8a74fbef93bf3c38596",
+  "cover_image": "pub_6b095eecc77e7d324ba47a5e_6b1ea8a74fbef93bf3c38596"
+ },
+ "6b095ee8da40f44389afa748": {
+  "pubid": "6b095ee8da40f44389afa748",
+  "title": "Как слушать много музыки легально и платить меньше",
+  "slug": "muzyka-slushat-legalno-deshevle",
+  "article": "content\\muzyka\\muzyka-slushat-legalno-deshevle.md",
+  "url": "",
+  "published_at": "2026-12-13T18:16:23+03:00",
+  "slot": "2026-12-13 18:16",
+  "tags": [
+   "музыка",
+   "подписки",
+   "экономия"
+  ],
+  "chars": 1807,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b095ee8.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b095ee87b92a35b7f2f4332",
+  "cover_image": "pub_6b095ee8da40f44389afa748_6b095ee87b92a35b7f2f4332"
  }
 }
