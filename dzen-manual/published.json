@@ -1499,5 +1499,29 @@
   "cover": true,
   "cover_id": "6b16a0679450671536b412f0",
   "cover_image": "pub_6b16a06734e0bf79e4b50ab0_6b16a0679450671536b412f0"
+ },
+ "6b14bdfb2680b012bd716423": {
+  "pubid": "6b14bdfb2680b012bd716423",
+  "title": "Хранение овощей зимой: температуры, ящики и ошибки на балконе",
+  "slug": "hranenie-ovoshhej-zimoj-kvartira-balkon",
+  "article": "content\\dom-i-byt\\hranenie-ovoshhej-zimoj-kvartira-balkon.md",
+  "url": "",
+  "published_at": "2026-12-13T15:16:24+03:00",
+  "slot": "2026-12-13 15:16",
+  "tags": [
+   "зима",
+   "урожай",
+   "овощи",
+   "хранение",
+   "дом"
+  ],
+  "chars": 4967,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b14bdfb.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b14bdfb670c6f3420c90c61",
+  "cover_image": "pub_6b14bdfb2680b012bd716423_6b14bdfb670c6f3420c90c61"
  }
 }

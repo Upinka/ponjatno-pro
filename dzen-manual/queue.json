@@ -1402,7 +1402,11 @@
   "tags": "зима, урожай, овощи, хранение, дом",
   "cover": "hranenie-ovoshhej-zimoj-kvartira-balkon.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-13T15:16:24+03:00",
+  "url": "",
+  "slot": "2026-12-13 15:16"
  },
  {
   "pubid": "6b14bdea34e0bf79e4af6ee3",
