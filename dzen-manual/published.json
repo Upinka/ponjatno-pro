@@ -1590,5 +1590,23 @@
   "cover": true,
   "cover_id": "6b095ee87b92a35b7f2f4332",
   "cover_image": "pub_6b095ee8da40f44389afa748_6b095ee87b92a35b7f2f4332"
+ },
+ "6b1943a87bff5b088dfd9923": {
+  "pubid": "6b1943a87bff5b088dfd9923",
+  "title": "Налоговый вычет за обучение: как вернуть 13% и не потерять документы",
+  "slug": "nalogovyj-vychet-za-obuchenie",
+  "article": "content\\rabota-i-dohod\\nalogovyj-vychet-za-obuchenie.md",
+  "url": "",
+  "published_at": "2026-12-13T19:31:23+03:00",
+  "slot": "2026-12-13 19:30",
+  "tags": [],
+  "chars": 3867,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b1943a8.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b1ec846e070563fc908c53e",
+  "cover_image": "pub_6b1943a87bff5b088dfd9923_6b1ec846e070563fc908c53e"
  }
 }

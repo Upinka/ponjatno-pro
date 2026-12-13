@@ -1343,8 +1343,11 @@
       "title": "Игры декабря 2026: что выходит",
       "rubric": "igry",
       "angle": "релизы, платформы, цены",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-13T20:00:26",
+      "slot": "evening",
+      "day": "2026-12-13"
     },
     {
       "slug": "novogodnie-igry-2026",
@@ -1555,5 +1558,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-13T15:00:43"
+  "updated": "2026-12-13T20:00:26"
 }

@@ -1,20 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-13T19:16:20+03:00",
- "pubid": "6b1943a87bff5b088dfd9923",
- "title": "Налоговый вычет за обучение: как вернуть 13% и не потерять документы",
- "slot": "2026-12-13 19:16",
- "screenshot": "shots\\captcha-20261213-191617-6b1943a8.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJTMUVTZlZrRWo0SThWVHM1Iiwia2lkIjoiZGVmNzA4OTMtNWQ3NC00MjZmLWJjZjAtOGM4MGI0MjVmNjIxIiwidGFnIjoiYXRxUzZ2UUN5eFNhRk5SeFAyampaQSIsInppcCI6IkRFRiJ9.5u1iMrZxLpfVsUqU96uOf6bfcbWtm8utrhAwncb-YFg.8z0Og4CnE945zp_G.ZP4iaTfpoNTkX6iFhhGcDzxlcTcM5kFXnIw8K-utqMkDcN5863CEkSMpCsGaOuB2TaMoAKySM-LovBM0sfiTNyqiAbWXnx2Mq4aLw7dmBvuOSJcztUKFjBDIktfF4xaVemC9ay8CNDP-rwsgG6ODdFUfj1CuMKt-Y--aEl9abn2u5De5JvPHrUJXJxKLGlIcYtSZolC2F80DDelYQGZeVWzu_rgIWTYahkb0abd8vqK3nGMPuMCvgQynkeHomE84IAUS7oh-WN6gqyU6GSJbmK6cwR3KrRTTzy0zRzEvXFe3dG_7m1zr4Np-IW7tpAtS7vZN8pZ_qpNnbu5UgWZsN4VfzWwf1qNQigCSE_7r_BBzE2JQ-aVTqfbSMx4Og1zfEV3UmaylFyTMC3mNTgqmUE6MgCD-05cyv-VtmiAPJyoWKoe9nZRfwX5JUGxLosZZdagZLe7F9e01VbAmXNUjahgVtTiSbPC1YLZEIlKan_Eh8MhPE87ODpOALIOgKJU0XS2E-LfE1RywQ9T9hVWXaHl7et7aazDDXuDwiy9jF4nbA-LI5exR_786R_I_Ezc5_vAs839USVVZMGgnVKxzIMpzxr-7CqRctHGuLCXreeurPJlaCjDMW0vX_OJZAsq9Ca1tNdDkxEPmmdj49dGQzg-S4YSB_ylK0JqE_j7Mm8XHRwfa3RW-0a5HG2yQBt-Rh6lf8yXeU6027iKwImjmKbMOIUnVDDsb5qJqscs1XqcjzqdN0dQSH9M_R3qL82j4-8e2f4HJ3M0_EacrTPHadWzgHf0HXmLyaVpZhDnSkhCoOqAUADmr63cSKmwelNz--VqcklTyTl1AfpOwrKiICXIB9DiyHe7fyh_uVLvx18cigkkUOsXRKbsWNBEKbpGHyDrGBpLgKTQI809ncteAXZxp7FZhvYz_ho0klHv6JDlxBbV2qN_4FBL_K5IH715G6N6cXNa8Bx7-SpZpby4n7CbBMXbiK8LBlI9J6TdBFhvOMRpy3-uNLXNc0xmMlSPxm2ksN2-OtTd6tFJb1SdVlULzSy9CM8Em7arpYrRTrrmvyrMUeg5XoL9mUnQEZZawIvaUAkQojFpBZZFIu7_l8R4b4_a56jaRGgK0m0-VS1GFHUL-pp164buemOJTbi4fwWeWN5NzX_jV9SlPCkl--WO4q2tu2YL58UuKlvFoppExV3C8jbiA1kKqK2erkPZdL1_tWlHE3fsuXGhMgLg5eiY0eFIefavaHFoVREHDkGmO-oyVUkKdg9oi-0ppj3Unp_Nz0iGrWoazT7PKeEOilZLBwGf859qddX9azN31KkLU7ctxoEYU0A.xcHFpu7oPdpqMlJSmmteNQ&variant=popup&blank=1&expired_at=1797178877&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "ответ API: captcha-required-error",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "updated_at": "2026-12-13T19:16:20+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-13T19:31:23+03:00",
+ "reason": "published"
 }
