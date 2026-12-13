@@ -93,6 +93,43 @@ def recent_rubric_counts(days: int = 3) -> dict:
 
 
 SLOT_RUBRIC_WEIGHTS = {
+    # основа — быт и деньги (дают дочитывания и подписки),
+    # вечер — игры (дают охват), утро — тренды и спорные поводы
+    "morning": ["dom-i-byt", "dom-i-byt", "rabota-i-dohod", "dom-i-byt"],
+    "midday": ["dom-i-byt", "rabota-i-dohod", "dom-i-byt", "dom-i-byt"],
+    "evening": ["igry", "igry", "dom-i-byt", "igry"],
+}
+
+
+def recent_rubric_counts(days: int = 3) -> dict:
+    """Сколько материалов вышло по каждой рубрике за последние дни."""
+    from datetime import datetime, timedelta
+    counts = {r: 0 for r in RUBRICS}
+    tz = datetime.now().astimezone().tzinfo
+    cutoff = datetime.now(tz) - timedelta(days=days)
+    import re as _re
+    from pathlib import Path as _Path
+    root = _Path(__file__).resolve().parent.parent / "content"
+    for path in root.rglob("*.md"):
+        rubric = path.parent.name
+        if rubric not in counts:
+            continue
+        text = path.read_text(encoding="utf-8", errors="replace")
+        m = re.search(r"^date:\s*(\S+)", text, re.M)
+        if not m:
+            continue
+        try:
+            when = datetime.fromisoformat(m.group(1))
+        except ValueError:
+            continue
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=tz)
+        if when >= cutoff:
+            counts[rubric] += 1
+    return counts
+
+
+SLOT_RUBRIC_WEIGHTS = {
     # по факту просмотров сильнее всего выстреливают:
     # ЖКХ и деньги в квартире (18 448 показов) и гайды по GTA (1 400–2 200)
     "morning": ["dom-i-byt", "igry", "rabota-i-dohod", "karta-i-put"],
