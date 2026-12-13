@@ -1481,6 +1481,78 @@
       "angle": "возраст, покупки, онлайн",
       "status": "new",
       "tag": "evergreen"
+    },
+    {
+      "slug": "zhkh-tarify-2027-inflyaciya",
+      "title": "Тарифы ЖКХ 2027: на сколько вырастут и что делать",
+      "rubric": "dom-i-byt",
+      "angle": "цифры, регионы, субсидии",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kapremont-zadolzhennost-kak-proverit",
+      "title": "Капремонт: как проверить долг и не платить дважды",
+      "rubric": "dom-i-byt",
+      "angle": "проверка, перерасчёт, жалоба",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "otoplenie-kvartira-holodno",
+      "title": "В квартире холодно: как добиться перерасчёта за отопление",
+      "rubric": "dom-i-byt",
+      "angle": "акты, замеры, сроки",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "remont-podezd-zheu",
+      "title": "Ремонт подъезда: кто платит и как заставить УК",
+      "rubric": "dom-i-byt",
+      "angle": "смета, собрание, сроки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "gta-6-dengi-bystro",
+      "title": "GTA 6: как поднять деньги быстро после финала",
+      "rubric": "igry",
+      "angle": "активности, окупаемость",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gta-6-luchshie-talchki",
+      "title": "GTA 6: какие машины стоят своих денег",
+      "rubric": "igry",
+      "angle": "классы, тюнинг, цена",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gta-6-sekrety-karty",
+      "title": "GTA 6: 10 мест на карте, которые все пропускают",
+      "rubric": "igry",
+      "angle": "пасхалки, локации",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gta-6-prohozhdenie-na-100",
+      "title": "GTA 6: как пройти на 100% без гринда",
+      "rubric": "igry",
+      "angle": "чек-лист, порядок",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kvartira-arenda-2027-pravila",
+      "title": "Аренда квартиры в 2027: что проверять в договоре",
+      "rubric": "dom-i-byt",
+      "angle": "договор, залог, риски",
+      "status": "new",
+      "tag": "trend"
     }
   ],
   "updated": "2026-12-13T15:00:43"
