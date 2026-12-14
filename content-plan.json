@@ -938,8 +938,11 @@
       "title": "Фриланс или найм в 2027: арифметика выбора после курсов",
       "rubric": "rabota-i-dohod",
       "angle": "19 резюме на junior-вакансию против 14 млн фрилансеров: где деньги и где риски",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-14T07:30:09",
+      "slot": "morning",
+      "day": "2026-12-14"
     },
     {
       "slug": "gigachat-4-avtonomnye-zadachi",
@@ -1561,5 +1564,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-14T05:00:34"
+  "updated": "2026-12-14T07:30:09"
 }
