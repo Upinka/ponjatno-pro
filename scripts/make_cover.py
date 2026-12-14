@@ -285,6 +285,16 @@ def main() -> None:
     import build  # noqa: E402
 
     args = sys.argv[1:]
+    if "--slug" in args:
+        slug = args[args.index("--slug") + 1]
+        articles = {a.slug: a for a in build.load_articles()}
+        article = articles.get(slug)
+        if article is None:
+            raise SystemExit("Статья не найдена: " + slug)
+        cover = article.cover or (slug + ".jpg")
+        print("обложка:", make(article.rubric, cover, article.slug))
+        return
+
     if "--all" in args or "--list" in args:
         rebuild_all = "--all" in args
         articles = build.load_articles()
