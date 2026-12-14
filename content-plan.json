@@ -1424,8 +1424,11 @@
       "title": "GTA 6: ошибки новичков в первые дни",
       "rubric": "igry",
       "angle": "миссии, деньги, карта",
-      "status": "new",
-      "tag": "trend"
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T17:06:17",
+      "slot": "evening",
+      "day": "2026-12-14"
     },
     {
       "slug": "igry-s-otkrytym-mirom-2027",
@@ -1684,5 +1687,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-14T17:06:11"
+  "updated": "2026-12-14T17:09:08"
 }
