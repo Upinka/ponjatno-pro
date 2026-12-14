@@ -349,7 +349,11 @@
   "tags": "фриланс, первый заказ, портфолио",
   "cover": "rabota-pervyj-zakaz.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-13T22:31:23+03:00",
+  "url": "",
+  "slot": "2026-12-13 22:31"
  },
  {
   "pubid": "6b095eeb2680b012bd2d1012",
@@ -575,7 +579,11 @@
   "tags": "удалёнка, рынок труда, hh.ru, гибрид",
   "cover": "udaljonka-2026-chto-izmenilos-zametka.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-14T01:46:25+03:00",
+  "url": "",
+  "slot": "2026-12-14 01:46"
  },
  {
   "pubid": "6b0de9ca2680b012bd47147e",
@@ -758,7 +766,11 @@
   "tags": "тринадцатая зарплата, премия, личные финансы, резерв",
   "cover": "trinadcataja-zarplata-kuda-det-zametka.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-14T00:46:32+03:00",
+  "url": "",
+  "slot": "2026-12-14 00:46"
  },
  {
   "pubid": "6b0c5de5c77e7d324bb638e5",
@@ -924,7 +936,11 @@
   "tags": "новогодний бюджет, подарки, кредит, накопления, личные финансы",
   "cover": "novogodnij-bjudzhet-instrukciya.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-13T21:31:24+03:00",
+  "url": "",
+  "slot": "2026-12-13 21:31"
  },
  {
   "pubid": "6b14bb2a86f1e4469ab29817",
@@ -988,7 +1004,11 @@
   "tags": "работа, вакансии, удалёнка",
   "cover": "rabota-vakansii.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-14T02:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-14 02:46"
  },
  {
   "pubid": "6b14bb894fc3530c2c2ece60",
@@ -1154,7 +1174,11 @@
   "tags": "музыка, Новый год, плейлист, праздник, дом",
   "cover": "novogodnie-plejlisty-kak-sobrat.jpg",
   "rubric": "muzyka",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-13T20:31:24+03:00",
+  "url": "",
+  "slot": "2026-12-13 20:31"
  },
  {
   "pubid": "6b1adb902680b012bd965053",
@@ -1201,7 +1225,11 @@
   "tags": "работа, резюме, поиск работы",
   "cover": "rezjume-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-13T23:31:23+03:00",
+  "url": "",
+  "slot": "2026-12-13 23:31"
  },
  {
   "pubid": "6b162b63c77e7d324bf0ef8e",

@@ -927,8 +927,11 @@
       "title": "НДФЛ с вкладов и дивидендов в 2027: шкала 13–22%",
       "rubric": "rabota-i-dohod",
       "angle": "что объединят в общую базу, кого затронет и как посчитать свою ставку",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-14T05:00:07",
+      "slot": "morning",
+      "day": "2026-12-14"
     },
     {
       "slug": "frilans-ili-najm-2027",
@@ -1343,7 +1346,7 @@
       "title": "Игры декабря 2026: что выходит",
       "rubric": "igry",
       "angle": "релизы, платформы, цены",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-13T20:00:26",
       "slot": "evening",
@@ -1558,5 +1561,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-13T20:00:26"
+  "updated": "2026-12-14T05:00:07"
 }
