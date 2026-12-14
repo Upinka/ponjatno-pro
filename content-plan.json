@@ -1389,8 +1389,11 @@
       "title": "Игры 2027 на ПК: какие требования",
       "rubric": "igry",
       "angle": "железо, память, SSD",
-      "status": "new",
-      "tag": "trend"
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T17:04:34",
+      "slot": "evening",
+      "day": "2026-12-14"
     },
     {
       "slug": "striming-igr-2026",
@@ -1681,5 +1684,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-14T17:04:27"
+  "updated": "2026-12-14T17:06:11"
 }
