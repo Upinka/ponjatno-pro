@@ -1378,8 +1378,11 @@
       "title": "Во что играть в новогодние праздники",
       "rubric": "igry",
       "angle": "короткие сессии, компании",
-      "status": "new",
-      "tag": "season"
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-14T17:00:14",
+      "slot": "evening",
+      "day": "2026-12-14"
     },
     {
       "slug": "pc-igry-2027-trebovaniya",
@@ -1678,5 +1681,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-14T15:00:47"
+  "updated": "2026-12-14T17:04:27"
 }
