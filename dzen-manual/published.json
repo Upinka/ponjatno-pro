@@ -1763,5 +1763,27 @@
   "cover": true,
   "cover_id": "6b14bb72d7682b5cf834a54d",
   "cover_image": "pub_6b14bb70d22a626e44797e94_6b14bb72d7682b5cf834a54d"
+ },
+ "6b2020ab69292a57b3c7dc06": {
+  "pubid": "6b2020ab69292a57b3c7dc06",
+  "title": "GTA 6: 5 ошибок новичков в первые дни — миссии, деньги, карта",
+  "slug": "gta-6-oshibki-novichkov",
+  "article": "content\\igry\\gta-6-oshibki-novichkov.md",
+  "url": "",
+  "published_at": "2026-12-14T20:01:24+03:00",
+  "slot": "2026-12-14 20:01",
+  "tags": [
+   "игры",
+   "GTA 6",
+   "гайд"
+  ],
+  "chars": 8058,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2020ab.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b2020ae68731f4e53f17764",
+  "cover_image": "pub_6b2020ab69292a57b3c7dc06_6b2020ae68731f4e53f17764"
  }
 }

@@ -1443,8 +1443,11 @@
       "title": "Игровые подписки в 2027: что выгодно",
       "rubric": "igry",
       "angle": "Game Pass, PS Plus, цены",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-14T20:05:30",
+      "slot": "evening",
+      "day": "2026-12-14"
     },
     {
       "slug": "retro-igry-2026",
@@ -1687,5 +1690,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-14T17:09:08"
+  "updated": "2026-12-14T20:05:30"
 }
