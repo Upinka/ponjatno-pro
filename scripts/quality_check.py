@@ -69,7 +69,14 @@ def check(article) -> tuple[int, list[tuple[str, str]]]:
         score -= penalty
 
     # объём по типу материала
-    low_limit, high_limit = LENGTH_LIMITS.get(article.kind, LENGTH_LIMITS["article"])
+    # новые требования действуют для статей с 14.12.2026, старые не переделываем
+    import datetime as _dt
+    _cut = _dt.datetime(2026, 12, 14, tzinfo=article.date.tzinfo)
+    if article.date < _cut:
+        bounds = {"note": (700, 2400), "instruction": (3500, 12000), "article": (5000, 22000)}
+        low_limit, high_limit = bounds.get(article.kind, bounds["article"])
+    else:
+        low_limit, high_limit = LENGTH_LIMITS.get(article.kind, LENGTH_LIMITS["article"])
     if chars < low_limit:
         add("high", "коротко для формата %s: %d знаков (нужно %d+)"
             % (article.kind, chars, low_limit), 18)
