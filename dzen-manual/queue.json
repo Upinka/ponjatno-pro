@@ -2071,8 +2071,8 @@
  {
   "pubid": "6b21b317e177926a359b187c",
   "title": "Инвестиции для новичка: где теряют деньги и как считать доход",
-  "chars": 15504,
-  "cover_id": "",
+  "chars": 15440,
+  "cover_id": "6b21b31cd680eb42bf66adaf",
   "draft_tags": [],
   "article": "content\\rabota-i-dohod\\kak-ne-poteryat-dengi-na-investiciyah.md",
   "slug": "kak-ne-poteryat-dengi-na-investiciyah",
@@ -2080,5 +2080,18 @@
   "cover": "kak-ne-poteryat-dengi-na-investiciyah.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b21b32bc07ea86c0cc7eac4",
+  "title": "Новогоднее меню на 6 человек: сколько продуктов и во сколько обойдётся",
+  "chars": 10728,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-sostavit-novogodnee-menu.md",
+  "slug": "kak-sostavit-novogodnee-menu",
+  "tags": "Новый год, меню, продукты, расчёт, экономия",
+  "cover": "kak-sostavit-novogodnee-menu.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
