@@ -1980,8 +1980,8 @@
  {
   "pubid": "6b21b25b8049087f0ac20308",
   "title": "Игры на двоих в 2027: цены, Friend's Pass и сколько это часов",
-  "chars": 13087,
-  "cover_id": "",
+  "chars": 13055,
+  "cover_id": "6b21b260dd15d7090ee72c38",
   "draft_tags": [],
   "article": "content\\igry\\igry-dlja-dvuh-2027.md",
   "slug": "igry-dlja-dvuh-2027",
@@ -1989,5 +1989,18 @@
   "cover": "igry-dlja-dvuh-2027.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b21b270e177926a359a3a0a",
+  "title": "Закупка к Новому году — 2027: что купить до 20 декабря и что не доживёт до 31-го",
+  "chars": 10340,
+  "cover_id": "6b21b277e8839740b02764b9",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\zakupka-k-novomu-godu-2027.md",
+  "slug": "zakupka-k-novomu-godu-2027",
+  "tags": "Новый год, закупка, продукты, морозилка, цены",
+  "cover": "zakupka-k-novomu-godu-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
