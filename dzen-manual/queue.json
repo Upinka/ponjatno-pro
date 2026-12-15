@@ -2251,19 +2251,6 @@
   "priority": 1
  },
  {
-  "pubid": "6b21b466e177926a359c9ea7",
-  "title": "Ремонт ванной в 2027: из чего складывается смета",
-  "chars": 11873,
-  "cover_id": "6b21b46cdc3dcb0a79847827",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\remont-vannoj-komnaty-ceny-2027.md",
-  "slug": "remont-vannoj-komnaty-ceny-2027",
-  "tags": "ремонт, ванная, смета, 2027, цены",
-  "cover": "remont-vannoj-komnaty-ceny-2027.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
   "pubid": "6b21b49f738a5451d91dcf99",
   "title": "Подросток и разговор: 15 минут без оценки и 3 границы",
   "chars": 11227,
@@ -2275,5 +2262,18 @@
   "cover": "kak-govorit-s-podrostkom.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b466e177926a359c9ea7",
+  "title": "Себестоимость услуг: как посчитать цену и не уйти в минус",
+  "chars": 11514,
+  "cover_id": "6b21b46c69b3a915a8c42736",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-schitat-sebestoimost-uslug.md",
+  "slug": "kak-schitat-sebestoimost-uslug",
+  "tags": "себестоимость, цены, услуги, ИП, расчёты",
+  "cover": "kak-schitat-sebestoimost-uslug.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
