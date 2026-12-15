@@ -22,6 +22,8 @@ kind: article
 
 Практический вывод: пик цен на потребительские SSD, похоже, пройден, но возврата к ценам 2025 года не будет.
 
+![SSD Samsung 870 QVO. Фото: PantheraLeo1359531, CC BY 4.0, Wikimedia Commons](/static/img/ssd-ili-hdd-foto.jpg)
+
 ## Надёжность: SSD или HDD
 
 Распространённый миф — «SSD живёт меньше». Данные больших парков говорят обратное: годовая частота отказов у SSD около 0,98%, у HDD — около 1,64% ([Backblaze через Yahoo](https://tech.yahoo.com/computing/articles/hdd-ssd-storage-drive-longer-191500296.html)).
