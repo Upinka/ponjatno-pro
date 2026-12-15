@@ -1994,5 +1994,28 @@
   "cover": true,
   "cover_id": "6b20e65aefc0222923df74dc",
   "cover_image": "pub_6b20e657b3918444cbcffae3_6b20e65aefc0222923df74dc"
+ },
+ "6b20e66f0d749520bfa1c1b4": {
+  "pubid": "6b20e66f0d749520bfa1c1b4",
+  "title": "Сантехник в квитанции ЖКХ: за что придётся платить",
+  "slug": "santehnik-v-kvitancii-2026",
+  "article": "content\\dom-i-byt\\santehnik-v-kvitancii-2026.md",
+  "url": "",
+  "published_at": "2026-12-15T13:01:23+03:00",
+  "slot": "2026-12-15 13:01",
+  "tags": [
+   "ЖКХ",
+   "квитанция",
+   "управляющая компания",
+   "быт"
+  ],
+  "chars": 7631,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b20e66f.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b20e672a76c465c1e92bf10",
+  "cover_image": "pub_6b20e66f0d749520bfa1c1b4_6b20e672a76c465c1e92bf10"
  }
 }

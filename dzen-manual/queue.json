@@ -1719,7 +1719,11 @@
   "tags": "ЖКХ, квитанция, управляющая компания, быт",
   "cover": "santehnik-v-kvitancii-2026.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T13:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-15 13:01"
  },
  {
   "pubid": "6b20f427d7a16f7b2545dba7",
