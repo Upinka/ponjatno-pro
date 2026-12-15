@@ -30,8 +30,10 @@ PY = sys.executable
 MSK = dt.timezone(dt.timedelta(hours=3))
 
 
-def run(args: list[str], check: bool = True, capture: bool = True) -> subprocess.CompletedProcess:
-    p = subprocess.run([PY] + args, cwd=str(ROOT), capture_output=capture, text=True,
+def run(args: list[str], check: bool = True, capture: bool = True,
+        python: bool = True) -> subprocess.CompletedProcess:
+    cmd = ([PY] if python else []) + args
+    p = subprocess.run(cmd, cwd=str(ROOT), capture_output=capture, text=True,
                        encoding="utf-8", errors="replace")
     if check and p.returncode != 0:
         raise SystemExit("шаг не прошёл: %s\n%s\n%s" % (" ".join(args), (p.stdout or "")[-1200:], (p.stderr or "")[-800:]))
@@ -130,10 +132,10 @@ def main() -> None:
     m = re.search(r"^title:\s*(.+)$", path.read_text(encoding="utf-8"), re.M)
     if m:
         title = m.group(1).strip().strip('"').strip("'")
-    run(["git", "add", "-A"], check=False)
+    run(["git", "add", "-A"], check=False, python=False)
     run(["git", "-c", "user.name=DSH", "-c", "user.email=dsh@local",
-         "commit", "-m", "content: %s" % title], check=False)
-    run(["git", "push", "origin", "main"], check=False)
+         "commit", "-m", "content: %s" % title], check=False, python=False)
+    run(["git", "push", "origin", "main"], check=False, python=False)
     print("закоммичено и отправлено")
 
     # 5. черновик в Дзен и очередь

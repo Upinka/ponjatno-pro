@@ -1814,5 +1814,18 @@
   "cover": "kompensaciya-kapremont-70-let.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b214b2a893dea6ccd805af0",
+  "title": "Ремонт в доме примут только с подписью жильцов: что изменится",
+  "chars": 10126,
+  "cover_id": "6b214b31526bd73fe079d10f",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\remont-mkd-akt-zhilcov.md",
+  "slug": "remont-mkd-akt-zhilcov",
+  "tags": "ЖКХ, ремонт, управляющая компания, акт",
+  "cover": "remont-mkd-akt-zhilcov.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
