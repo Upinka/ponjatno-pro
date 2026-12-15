@@ -241,7 +241,12 @@ def set_cover_from_body(t: cdp.Tab, pubid: str, img: dict) -> bool:
     cs = json.loads(((pub.get("content") or {}).get("articleContent") or {})
                     .get("contentState") or "{}")
     blocks = cs.get("blocks") or []
-    if not any(b.get("type") == "atomic:image" for b in blocks):
+    first = blocks[0] if blocks else {}
+    first_img = ((first.get("data") or {}).get("image") or {}) if isinstance(first, dict) else {}
+    # Обложка Дзена — первая картинка тела. Если в статье уже есть свои
+    # картинки (инфографика, фото), их нельзя оставлять первыми: иначе
+    # preview.image возьмёт инфографику вместо обложки.
+    if not (first.get("type") == "atomic:image" and first_img.get("id") == img.get("id")):
         blocks.insert(0, {"key": block_key(), "text": "", "type": "atomic:image",
                           "depth": 0, "inlineStyleRanges": [], "entityRanges": [],
                           "data": {"image": img}})
@@ -260,8 +265,17 @@ def set_cover_from_body(t: cdp.Tab, pubid: str, img: dict) -> bool:
         time.sleep(1.5)
         pub2, _, _ = m.get_publication(t, pubid)
         cover = (((pub2 or {}).get("content") or {}).get("preview") or {}).get("image") or {}
-        if cover.get("id"):
-            return cover.get("id") == img.get("id")
+        if cover.get("id") == img.get("id"):
+            return True
+    # Если в статье уже были картинки, Дзен мог закрепить в preview.image
+    # инфографику вместо обложки. Тогда записываем обложку напрямую —
+    # этот путь работает даже когда preview.image уже не пустой.
+    pub2, _, _ = m.get_publication(t, pubid)
+    if pub2:
+        m.set_preview_cover(t, pubid, pub2, img)
+        pub3, _, _ = m.get_publication(t, pubid)
+        cover = (((pub3 or {}).get("content") or {}).get("preview") or {}).get("image") or {}
+        return cover.get("id") == img.get("id")
     return False
 
 

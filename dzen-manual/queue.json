@@ -1480,7 +1480,11 @@
   "tags": "работа, зарплата, МРОТ, налоги",
   "cover": "mrot-2027-28935.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-15T16:16:18+03:00",
+  "url": "",
+  "slot": "2026-12-15 16:16"
  },
  {
   "pubid": "6b202044b3918444cb9351cf",
@@ -1792,6 +1796,23 @@
   "tags": "самозанятые, больничный, СФР, деньги",
   "cover": "bolnichnye-samozanyatye-2026.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-15T15:16:22+03:00",
+  "url": "",
+  "slot": "2026-12-15 15:16"
+ },
+ {
+  "pubid": "6b2149940ca1881ceb55d477",
+  "title": "Компенсация за капремонт с 70 лет: кому вернут взнос и сколько",
+  "chars": 9758,
+  "cover_id": "6b2149ef526bd73fe073c69b",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kompensaciya-kapremont-70-let.md",
+  "slug": "kompensaciya-kapremont-70-let",
+  "tags": "ЖКХ, капремонт, пенсионеры, льготы",
+  "cover": "kompensaciya-kapremont-70-let.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

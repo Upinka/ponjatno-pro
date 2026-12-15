@@ -2040,5 +2040,46 @@
   "cover": true,
   "cover_id": "6b20211927c3086eb6486578",
   "cover_image": "pub_6b2021160d749520bf6d682f_6b20211927c3086eb6486578"
+ },
+ "6b212c2effc9ec64ae97a5d8": {
+  "pubid": "6b212c2effc9ec64ae97a5d8",
+  "title": "Больничные для самозанятых: сколько платить, чтобы получить выплату",
+  "slug": "bolnichnye-samozanyatye-2026",
+  "article": "content\\rabota-i-dohod\\bolnichnye-samozanyatye-2026.md",
+  "url": "",
+  "published_at": "2026-12-15T15:16:22+03:00",
+  "slot": "2026-12-15 15:16",
+  "tags": [
+   "самозанятые",
+   "больничный",
+   "СФР",
+   "деньги"
+  ],
+  "chars": 5618,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b212c2e.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b212c5bc67ced7974be9e21",
+  "cover_image": "pub_6b212c2effc9ec64ae97a5d8_6b212c5bc67ced7974be9e21"
+ },
+ "6b2020041f115d31efe4d05a": {
+  "pubid": "6b2020041f115d31efe4d05a",
+  "title": "МРОТ 28 935 ₽ с 2027 года: кого касается и как проверить зарплату",
+  "slug": "mrot-2027-28935",
+  "article": "content\\rabota-i-dohod\\mrot-2027-28935.md",
+  "url": "",
+  "published_at": "2026-12-15T16:16:18+03:00",
+  "slot": "2026-12-15 16:16",
+  "tags": [],
+  "chars": 8203,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b202004.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b20200775c695363a28d858",
+  "cover_image": "pub_6b2020041f115d31efe4d05a_6b20200775c695363a28d858"
  }
 }

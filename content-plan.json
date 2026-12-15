@@ -1337,8 +1337,11 @@
       "title": "Компенсация за капремонт с 70 лет: кому вернут взнос",
       "rubric": "dom-i-byt",
       "angle": "законопроект вместо порога 80 лет, условия и документы",
-      "status": "new",
-      "tag": "trend"
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T17:00:48",
+      "slot": "evening",
+      "day": "2026-12-15"
     },
     {
       "slug": "remont-mkd-akt-zhilcov",
@@ -1778,5 +1781,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-15T15:02:17"
+  "updated": "2026-12-15T17:07:49"
 }
