@@ -1830,7 +1830,11 @@
   "tags": "ЖКХ, ремонт, управляющая компания, акт",
   "cover": "remont-mkd-akt-zhilcov.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T18:16:21+03:00",
+  "url": "",
+  "slot": "2026-12-15 18:16"
  },
  {
   "pubid": "6b214c447a5b287dead13fb8",
@@ -1843,6 +1847,10 @@
   "tags": "ЖКХ, тарифы, квитанция, субсидии",
   "cover": "zhkh-tarify-2027-inflyaciya.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T19:16:20+03:00",
+  "url": "",
+  "slot": "2026-12-15 19:16"
  }
 ]

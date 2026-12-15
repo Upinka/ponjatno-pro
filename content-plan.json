@@ -1567,8 +1567,11 @@
       "title": "Капремонт: как проверить долг и не платить дважды",
       "rubric": "dom-i-byt",
       "angle": "проверка, перерасчёт, жалоба",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-15T20:00:06",
+      "slot": "evening",
+      "day": "2026-12-15"
     },
     {
       "slug": "otoplenie-kvartira-holodno",
@@ -1787,5 +1790,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-15T17:19:06"
+  "updated": "2026-12-15T20:00:06"
 }

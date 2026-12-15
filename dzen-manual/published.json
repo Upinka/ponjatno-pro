@@ -2104,5 +2104,51 @@
   "cover": true,
   "cover_id": "6b2149ef526bd73fe073c69b",
   "cover_image": "pub_6b2149940ca1881ceb55d477_6b2149ef526bd73fe073c69b"
+ },
+ "6b214b2a893dea6ccd805af0": {
+  "pubid": "6b214b2a893dea6ccd805af0",
+  "title": "Ремонт в доме примут только с подписью жильцов: что изменится",
+  "slug": "remont-mkd-akt-zhilcov",
+  "article": "content\\dom-i-byt\\remont-mkd-akt-zhilcov.md",
+  "url": "",
+  "published_at": "2026-12-15T18:16:21+03:00",
+  "slot": "2026-12-15 18:16",
+  "tags": [
+   "ЖКХ",
+   "ремонт",
+   "управляющая компания",
+   "акт"
+  ],
+  "chars": 10126,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b214b2a.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b214b31526bd73fe079d10f",
+  "cover_image": "pub_6b214b2a893dea6ccd805af0_6b214b31526bd73fe079d10f"
+ },
+ "6b214c447a5b287dead13fb8": {
+  "pubid": "6b214c447a5b287dead13fb8",
+  "title": "Тарифы ЖКХ 2027: на сколько вырастут и что делать",
+  "slug": "zhkh-tarify-2027-inflyaciya",
+  "article": "content\\dom-i-byt\\zhkh-tarify-2027-inflyaciya.md",
+  "url": "",
+  "published_at": "2026-12-15T19:16:20+03:00",
+  "slot": "2026-12-15 19:16",
+  "tags": [
+   "ЖКХ",
+   "тарифы",
+   "квитанция",
+   "субсидии"
+  ],
+  "chars": 9078,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b214c44.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b214c4bfc25194b617e86b9",
+  "cover_image": "pub_6b214c447a5b287dead13fb8_6b214c4bfc25194b617e86b9"
  }
 }
