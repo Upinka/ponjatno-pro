@@ -1685,7 +1685,11 @@
   "tags": "Честный знак, маркировка, покупки, Роспотребнадзор",
   "cover": "chestnyj-znak-blokirovka-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T11:01:24+03:00",
+  "url": "",
+  "slot": "2026-12-15 11:01"
  },
  {
   "pubid": "6b20e657b3918444cbcffae3",
@@ -1712,5 +1716,18 @@
   "cover": "santehnik-v-kvitancii-2026.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b20f427d7a16f7b2545dba7",
+  "title": "НДС 22% и селлеры: как пересчитать цены на маркетплейсе",
+  "chars": 9043,
+  "cover_id": "6b20f42a8b3794747bc2d4a0",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\nds-dlya-sellerov-2027.md",
+  "slug": "nds-dlya-sellerov-2027",
+  "tags": "НДС, маркетплейсы, селлеры, УСН",
+  "cover": "nds-dlya-sellerov-2027.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]

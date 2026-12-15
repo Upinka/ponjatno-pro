@@ -1948,5 +1948,28 @@
   "cover": true,
   "cover_id": "6b209f5395acc95f415507f4",
   "cover_image": "pub_6b209f50f83c6b58dbf4c197_6b209f5395acc95f415507f4"
+ },
+ "6b20e63f1f115d31ef020150": {
+  "pubid": "6b20e63f1f115d31ef020150",
+  "title": "«Честный знак» остановит продажи за три дня: как это защитит",
+  "slug": "chestnyj-znak-blokirovka-2027",
+  "article": "content\\dom-i-byt\\chestnyj-znak-blokirovka-2027.md",
+  "url": "",
+  "published_at": "2026-12-15T11:01:24+03:00",
+  "slot": "2026-12-15 11:01",
+  "tags": [
+   "Честный знак",
+   "маркировка",
+   "покупки",
+   "Роспотребнадзор"
+  ],
+  "chars": 7086,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b20e63f.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b20e64169292a57b3df9457",
+  "cover_image": "pub_6b20e63f1f115d31ef020150_6b20e64169292a57b3df9457"
  }
 }
