@@ -1656,5 +1656,18 @@
   "published_at": "2026-12-14T21:01:19+03:00",
   "url": "",
   "slot": "2026-12-14 21:01"
+ },
+ {
+  "pubid": "6b209f50f83c6b58dbf4c197",
+  "title": "УК через Госуслуги: заявка фиксируется и срок ответа виден",
+  "chars": 1106,
+  "cover_id": "6b209f5395acc95f415507f4",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\uk-cherez-gosuslugi-2026-zametka.md",
+  "slug": "uk-cherez-gosuslugi-2026-zametka",
+  "tags": "ЖКХ, дом, Госуслуги",
+  "cover": "uk-cherez-gosuslugi-2026-zametka.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
