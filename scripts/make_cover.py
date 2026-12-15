@@ -39,6 +39,7 @@ RUBRIC_STYLE = {
     "karta-i-put": ((234, 88, 12), (59, 18, 4), (253, 186, 116)),
     "igry": ((236, 72, 153), (40, 10, 55), (253, 186, 216)),
     "muzyka": ((6, 182, 212), (8, 34, 55), (165, 243, 252)),
+    "novyj-god": ((220, 38, 38), (40, 10, 10), (253, 224, 71)),
 }
 RUBRIC_TITLES = {
     "rabota-i-dohod": "Работа и доход",
@@ -47,6 +48,7 @@ RUBRIC_TITLES = {
     "karta-i-put": "Авто и путь",
     "igry": "Игры",
     "muzyka": "Музыка",
+    "novyj-god": "Новый год",
 }
 DEFAULT_STYLE = ((26, 86, 219), (15, 23, 42), (191, 219, 254))
 
@@ -216,6 +218,36 @@ def motif_muzyka(draw: ImageDraw.ImageDraw, w: int, h: int,
         draw.rounded_rectangle([(x, base - bh), (x + bw, base)], radius=4, fill=color + (110,))
 
 
+
+def motif_novyj_god(d, w, h, color, rnd=random):
+    """Снежинки, ёлка и гирлянда — новогодняя обложка."""
+    # гирлянда по верхнему краю
+    for i in range(24):
+        x = int(w * i / 24)
+        y = int(h * 0.06 + math.sin(i / 2.0) * 12)
+        d.ellipse([(x - 6, y - 6), (x + 6, y + 6)], fill=color + (190,))
+    # снежинки
+    for _ in range(26):
+        cx = int(w * rnd.random())
+        cy = int(h * rnd.uniform(0.10, 0.92))
+        r = int(h * rnd.uniform(0.008, 0.020))
+        for a in range(0, 360, 60):
+            dx = int(r * math.cos(math.radians(a)))
+            dy = int(r * math.sin(math.radians(a)))
+            d.line([(cx - dx, cy - dy), (cx + dx, cy + dy)], fill=color + (120,), width=2)
+    # ёлка справа
+    cx = int(w * 0.82)
+    base = int(h * 0.84)
+    for layer in range(3):
+        half = int(w * (0.09 - layer * 0.02))
+        top = base - int(h * (0.16 + layer * 0.14))
+        d.polygon([(cx, top), (cx - half, top + int(h * 0.22)), (cx + half, top + int(h * 0.22))],
+                  fill=color + (70 - layer * 12,))
+    d.rectangle([cx - 12, base - 6, cx + 12, base + 26], fill=color + (150,))
+    # звезда
+    d.ellipse([cx - 14, base - int(h * 0.60) - 14, cx + 14, base - int(h * 0.60) + 14], fill=color + (230,))
+
+
 MOTIFS = {
     "rabota-i-dohod": motif_rabota,
     "ii-instrumenty": motif_ii,
@@ -223,6 +255,7 @@ MOTIFS = {
     "karta-i-put": motif_karta,
     "igry": motif_igry,
     "muzyka": motif_muzyka,
+    "novyj-god": motif_novyj_god,
 }
 
 

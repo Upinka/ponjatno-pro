@@ -74,12 +74,13 @@ def parse_data(raw: str) -> list[tuple[str, float]]:
     return out
 
 
-def render(slug: str, title: str, data: list[tuple[str, float]], unit: str, source: str) -> pathlib.Path:
-    img = Image.new("RGB", (W, H), BG)
+def render(slug: str, title: str, data: list[tuple[str, float]], unit: str, source: str, theme: str = "light") -> pathlib.Path:
+    bg, bar1, bar2 = ((255, 248, 240), (185, 28, 28), (220, 38, 38)) if theme == "newyear" else (BG, BAR, BAR2)
+    img = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(img)
 
     # верхняя плашка
-    d.rectangle([0, 0, W, 12], fill=BAR)
+    d.rectangle([0, 0, W, 12], fill=bar1)
 
     f_title = font(44)
     f_label = font(28)
@@ -104,7 +105,7 @@ def render(slug: str, title: str, data: list[tuple[str, float]], unit: str, sour
         cy = top + idx * row_h
         d.text((left, cy + (bar_h - 30) / 2), label, font=f_label, fill=INK)
         width = int(bar_max * (value / max_val))
-        color = BAR if idx == 0 else BAR2
+        color = bar1 if idx == 0 else bar2
         d.rounded_rectangle([bar_x, cy, bar_x + max(6, width), cy + bar_h], radius=8, fill=color)
         text = ("%g" % value).replace(".", ",") + ((" " + unit) if unit else "")
         d.text((bar_x + max(6, width) + 14, cy + (bar_h - 30) / 2), text, font=f_value, fill=INK)
@@ -128,9 +129,10 @@ def main() -> None:
     ap.add_argument("--data", required=True)
     ap.add_argument("--unit", default="")
     ap.add_argument("--source", default="")
+    ap.add_argument("--theme", default="light", choices=["light", "newyear"])
     args = ap.parse_args()
     data = parse_data(args.data)
-    out = render(args.slug, args.title, data, args.unit, args.source)
+    out = render(args.slug, args.title, data, args.unit, args.source, args.theme)
     rel = "/" + out.relative_to(ROOT).as_posix()
     print("готово:", out)
     print("в статью:")

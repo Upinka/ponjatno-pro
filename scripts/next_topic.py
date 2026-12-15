@@ -60,7 +60,7 @@ def by_priority(topics: list) -> list:
     return sorted(topics, key=lambda x: TAG_PRIORITY.get(x.get("tag", "evergreen"), 1))
 
 
-RUBRICS = ["rabota-i-dohod", "ii-instrumenty", "dom-i-byt", "karta-i-put", "igry"]
+RUBRICS = ["rabota-i-dohod", "ii-instrumenty", "dom-i-byt", "karta-i-put", "igry", "novyj-god"]
 SLOT_OFFSET = {"morning": 0, "midday": 1, "evening": 2}
 
 
@@ -215,7 +215,7 @@ def recent_rubric_counts(days: int = 3) -> dict:
 
 
 SLOT_RUBRIC_WEIGHTS = {
-    "morning": ["dom-i-byt", "dom-i-byt", "rabota-i-dohod"],
+    "morning": ["novyj-god", "dom-i-byt", "dom-i-byt"],
     "midday": ["dom-i-byt", "rabota-i-dohod", "dom-i-byt"],
     "evening": ["igry", "igry", "dom-i-byt"],
 }

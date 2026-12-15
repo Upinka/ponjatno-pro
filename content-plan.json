@@ -1709,6 +1709,70 @@
       "angle": "уведомления о расторжении полиса страховщиком с 2027 года и что делать, если полис аннулировали",
       "status": "new",
       "tag": "trend"
+    },
+    {
+      "slug": "novogodnij-stol-2026-ceny",
+      "title": "Новогодний стол 2026: сколько стоит и как сэкономить",
+      "rubric": "novyj-god",
+      "angle": "бюджет, меню, закупки",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "podarki-2027-idei",
+      "title": "Подарки на Новый год 2027: что дарить и сколько потратить",
+      "rubric": "novyj-god",
+      "angle": "бюджет, идеи, антиподарки",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "elka-2026-gde-kupit",
+      "title": "Ёлка к Новому году 2027: живую или искусственную",
+      "rubric": "novyj-god",
+      "angle": "цены, уход, утилизация",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "novogodnie-kanikuly-2027",
+      "title": "Новогодние каникулы 2027: выходные, дорога, планы",
+      "rubric": "novyj-god",
+      "angle": "даты, билеты, отдых",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-ne-pereplatifit-na-podarkah",
+      "title": "Как не переплатить за подарки: 7 приёмов",
+      "rubric": "novyj-god",
+      "angle": "скидки, кэшбэк, возврат",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "novogodniy-korporativ-buhgalteriya",
+      "title": "Новогодний корпоратив: что можно списать",
+      "rubric": "novyj-god",
+      "angle": "налоги, лимиты, документы",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "girlyanda-bez-pozhara",
+      "title": "Гирлянда без пожара: 6 правил",
+      "rubric": "novyj-god",
+      "angle": "электрика, сертификация",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "novyj-god-s-detmi",
+      "title": "Новый год с детьми: что успеть и не переплатить",
+      "rubric": "novyj-god",
+      "angle": "бюджет, подарки, ёлки",
+      "status": "new",
+      "tag": "season"
     }
   ],
   "updated": "2026-12-15T11:07:32"
