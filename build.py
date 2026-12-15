@@ -623,8 +623,22 @@ def build(clean: bool = False) -> None:
     )
 
     # --- рубрики ----------------------------------------------------------
+    NY_SLUGS = {
+        "prazdnik-bez-stressa", "kak-sostavit-novogodnee-menu", "novogodnie-slasti-na-stol",
+        "zakupka-k-novomu-godu-2027", "pirog-k-novomu-godu-recept", "kak-vybrat-rybu-k-novomu-godu",
+        "novogodnie-igry-2026", "podarki-kollegam-bjudzhet", "podarki-bez-pereplaty",
+        "novogodnij-bjudzhet-instrukciya", "novogodnie-girlyandy-bez-pozhara",
+        "girlyanda-proverka-2027-zametka", "novogodnie-plejlisty-kak-sobrat",
+    }
     for slug, r in rubrics.items():
         items = [a for a in articles if a.rubric == slug]
+        if slug == "novyj-god":
+            # раздел «Новый год» собирает тематические статьи из всех рубрик
+            ny = [a for a in articles
+                  if a.slug in NY_SLUGS
+                  or __import__("re").search(r"новогод|новый год|ёлк|подарк|празднич|каникул",
+                                             (a.title + " " + (a.description or "")).lower())]
+            items = sorted({a.slug: a for a in ny}.values(), key=lambda z: z.date, reverse=True)
         content = ('<h1 class="page-title">%s</h1>\n<p class="page-lead">%s</p>\n<div class="cards">%s</div>'
                    % (ep(r["title"]), ep(r.get("description", "")),
                       "".join(article_card(a, cfg) for a in items) or "<p>Пока пусто.</p>"))
