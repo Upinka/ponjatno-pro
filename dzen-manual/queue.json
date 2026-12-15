@@ -1729,5 +1729,18 @@
   "cover": "nds-dlya-sellerov-2027.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b20f4c506f9290a0bd784d9",
+  "title": "Подработка за смену в декабре: 7 542 ₽ у такси, 5 500 ₽ на кухне",
+  "chars": 8591,
+  "cover_id": "6b20f4c85c66267263511dfb",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\podrabotka-za-smenu-ceny-2026.md",
+  "slug": "podrabotka-za-smenu-ceny-2026",
+  "tags": "подработка, смены, декабрь, доход",
+  "cover": "podrabotka-za-smenu-ceny-2026.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
