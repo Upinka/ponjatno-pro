@@ -2106,5 +2106,31 @@
   "cover": "kupit-produkty-na-nedelyu-deshevo.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b379690e573d0dc94aa0",
+  "title": "Почему зимой овощи дорожают: что покупать выгодно",
+  "chars": 9720,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\ceny-na-ovoshchi-zimoj-2027.md",
+  "slug": "ceny-na-ovoshchi-zimoj-2027",
+  "tags": "зима, овощи, цены, продукты, хранение",
+  "cover": "ceny-na-ovoshchi-zimoj-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b38369b3a915a8c30aa1",
+  "title": "Кофе дома против кофейни: расчёт за год и когда выгоднее купить чашку",
+  "chars": 11143,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-svarit-kofe-doma-deshevo.md",
+  "slug": "kak-svarit-kofe-doma-deshevo",
+  "tags": "кофе, экономия, кофейня, расчёт, дом",
+  "cover": "kak-svarit-kofe-doma-deshevo.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

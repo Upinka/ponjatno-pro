@@ -128,5 +128,44 @@
   "checked_at": "2026-12-16T00:16:01+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "",
+  "title": "Обогреватель для дачи: какой безопаснее и дешевле",
+  "slug": "kak-vybrat-obogrevatel-dlya-dachi",
+  "article": "content\\dom-i-byt\\kak-vybrat-obogrevatel-dlya-dachi.md",
+  "cover_file": "kak-vybrat-obogrevatel-dlya-dachi.jpg",
+  "problems": [
+   "не удалось создать черновик: не удалось создать черновик: меню «Создать» без пункта «Написать статью»"
+  ],
+  "checked_at": "2026-12-16T00:39:08+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b21b379690e573d0dc94aa0",
+  "title": "Почему зимой овощи дорожают: что покупать выгодно",
+  "slug": "ceny-na-ovoshchi-zimoj-2027",
+  "article": "content\\dom-i-byt\\ceny-na-ovoshchi-zimoj-2027.md",
+  "cover_file": "ceny-na-ovoshchi-zimoj-2027.jpg",
+  "problems": [
+   "обложка не загрузилась через add-image"
+  ],
+  "checked_at": "2026-12-16T00:39:12+03:00",
+  "source": "create-from-site-fill",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:ceny-na-ovoshchi-zimoj-2027",
+  "title": "Почему зимой овощи дорожают: что покупать выгодно",
+  "slug": "ceny-na-ovoshchi-zimoj-2027",
+  "article": "content\\dom-i-byt\\ceny-na-ovoshchi-zimoj-2027.md",
+  "cover_file": "ceny-na-ovoshchi-zimoj-2027.jpg",
+  "problems": [
+   "уже в очереди: «Почему зимой овощи дорожают: что покупать выгодно»"
+  ],
+  "checked_at": "2026-12-16T00:39:16+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]
