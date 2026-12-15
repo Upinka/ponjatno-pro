@@ -1788,6 +1788,654 @@
       "angle": "бюджет, подарки, ёлки",
       "status": "new",
       "tag": "season"
+    },
+    {
+      "slug": "kak-sostavit-novogodnee-menu",
+      "title": "Новогоднее меню на 6 человек: сколько продуктов и во сколько обойдётся",
+      "rubric": "dom-i-byt",
+      "angle": "расчёт, список, замены",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kupit-produkty-na-nedelyu-deshevo",
+      "title": "Продукты на неделю: как уложиться в 5 000 ₽",
+      "rubric": "dom-i-byt",
+      "angle": "список, магазины, заготовки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ceny-na-ovoshchi-zimoj-2027",
+      "title": "Почему зимой овощи дорожают: что покупать выгодно",
+      "rubric": "dom-i-byt",
+      "angle": "сезонность, хранение, цены",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-hranit-produkty-bez-holodilnika",
+      "title": "Как хранить продукты без холодильника: сроки и ошибки",
+      "rubric": "dom-i-byt",
+      "angle": "температура, сроки, зоны",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kulinarnye-lajfhaki-2027",
+      "title": "Кухонные лайфхаки, которые реально экономят время",
+      "rubric": "dom-i-byt",
+      "angle": "5–7 приёмов, проверенных на кухне",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "suhie-zavtraki-vred-ili-polza",
+      "title": "Сухие завтраки: что в составе и стоит ли брать",
+      "rubric": "dom-i-byt",
+      "angle": "состав, сахар, цена за порцию",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-svarit-kofe-doma-deshevo",
+      "title": "Кофе дома против кофейни: расчёт за год",
+      "rubric": "dom-i-byt",
+      "angle": "зерно, молоко, оборудование",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "pamyatka-po-srokam-godnosti",
+      "title": "Сроки годности: что можно есть после даты",
+      "rubric": "dom-i-byt",
+      "angle": "категории, риски, маркировка",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-rybu-k-novomu-godu",
+      "title": "Как выбрать рыбу к празднику: свежесть, цена",
+      "rubric": "dom-i-byt",
+      "angle": "признаки, заморозка, сорта",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "pirog-k-novomu-godu-recept",
+      "title": "Пирог к Новому году: 3 рецепта и стоимость",
+      "rubric": "dom-i-byt",
+      "angle": "ингредиенты, время, духовка",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "zakupka-k-novomu-godu-2027",
+      "title": "Закупка к Новому году: когда и что брать",
+      "rubric": "dom-i-byt",
+      "angle": "динамика цен, сроки, заморозка",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "hleb-v-magazine-vs-domashnij",
+      "title": "Хлеб в магазине или свой: считаем себестоимость",
+      "rubric": "dom-i-byt",
+      "angle": "мука, энергия, время",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-umenshit-vodu-v-kvartire",
+      "title": "Как уменьшить расход воды без потери комфорта",
+      "rubric": "dom-i-byt",
+      "angle": "счётчики, насадки, привычки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "prostye-blyuda-za-30-minut",
+      "title": "Ужин за 30 минут: 7 блюд из простых продуктов",
+      "rubric": "dom-i-byt",
+      "angle": "список, себестоимость, замена",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-ne-pereplachivat-za-dostavku-edy",
+      "title": "Доставка еды: где наценка и когда выгоднее готовить",
+      "rubric": "dom-i-byt",
+      "angle": "сравнение цен, время, доставка",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ceny-na-kuricu-yaica-2027",
+      "title": "Почему яйца и курица дорожают: что делать",
+      "rubric": "dom-i-byt",
+      "angle": "причины, аналоги, закупка",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-vybrat-bytovuyu-tehniku-na-kuhnyu",
+      "title": "Бытовая техника на кухню: что не переплата",
+      "rubric": "dom-i-byt",
+      "angle": "мощность, классы, сервис",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "novogodnie-slasti-na-stol",
+      "title": "Конфеты и сладости к празднику: цена за килограмм",
+      "rubric": "dom-i-byt",
+      "angle": "сравнение, подделки, бренды",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-razmorozit-produkty-pravilno",
+      "title": "Как правильно размораживать: ошибки и сроки",
+      "rubric": "dom-i-byt",
+      "angle": "температура, виды продуктов",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kakie-produkty-zamorozit-na-zimu",
+      "title": "Что заморозить на зиму: список и упаковка",
+      "rubric": "dom-i-byt",
+      "angle": "овощи, ягоды, сроки",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "dachnye-zimnie-raboty",
+      "title": "Что сделать на даче зимой: список работ",
+      "rubric": "dom-i-byt",
+      "angle": "подготовка, инструменты, сроки",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "teplica-vesnoj-iz-byudzheta",
+      "title": "Теплица своими руками: материалы и цены",
+      "rubric": "dom-i-byt",
+      "angle": "каркас, плёнка, расчёт",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-obogrevatel-dlya-dachi",
+      "title": "Обогреватель на дачу: какой безопаснее и дешевле",
+      "rubric": "dom-i-byt",
+      "angle": "мощность, расход, пожарная безопасность",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "remont-vannoj-komnaty-ceny-2027",
+      "title": "Ремонт ванной в 2027: из чего складывается смета",
+      "rubric": "dom-i-byt",
+      "angle": "материалы, работа, скрытые расходы",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-proverit-podryadchika-remont",
+      "title": "Подрядчик на ремонт: 8 вопросов до договора",
+      "rubric": "dom-i-byt",
+      "angle": "смета, сроки, гарантия",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "vodyanye-filtry-dlya-kvartiry",
+      "title": "Фильтры для воды: какие нужны и сколько стоят",
+      "rubric": "dom-i-byt",
+      "angle": "картриджи, ресурс, анализ воды",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "shumovye-peregorodki-v-kvartire",
+      "title": "Шумоизоляция в квартире: материалы и цена",
+      "rubric": "dom-i-byt",
+      "angle": "стены, пол, окна",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-laminat-i-ne-pozhalet",
+      "title": "Ламинат в 2027: класс, подложка, укладка",
+      "rubric": "dom-i-byt",
+      "angle": "толщина, замок, цена за м²",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "polotno-natyazhnye-potolki-ceny",
+      "title": "Натяжные потолки: что влияет на цену за м²",
+      "rubric": "dom-i-byt",
+      "angle": "полотно, светильники, монтаж",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-uteplit-kvartiru-ekonomno",
+      "title": "Утепление квартиры: что даёт эффект, а что нет",
+      "rubric": "dom-i-byt",
+      "angle": "стены, окна, вентиляция",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "mebel-na-zakaz-ili-gotovaya",
+      "title": "Мебель на заказ или готовая: сравнение",
+      "rubric": "dom-i-byt",
+      "angle": "цена, сроки, ошибки с размерами",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-snyat-pledku-s-oboev",
+      "title": "Ремонт своими руками: где реально сэкономить",
+      "rubric": "dom-i-byt",
+      "angle": "материалы, инструмент, время",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "podgotovka-kvartyry-k-prodazhe",
+      "title": "Подготовка квартиры к продаже: что окупается",
+      "rubric": "dom-i-byt",
+      "angle": "косметика, документы, цена",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-schitat-vremya-na-dorogu",
+      "title": "Сколько времени уходит на дела: учёт и экономия",
+      "rubric": "dom-i-byt",
+      "angle": "расчёт, тайм-блоки, результат",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "lajfhaki-dlya-malenkoj-kvartiry",
+      "title": "Маленькая квартира: 9 приёмов хранения",
+      "rubric": "dom-i-byt",
+      "angle": "зоны, мебель, порядок",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-izbavitsya-ot-zapaha-v-kvartire",
+      "title": "Запахи в квартире: причины и как убрать",
+      "rubric": "dom-i-byt",
+      "angle": "вентиляция, текстиль, кухня",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kreditka-ili-rassrochka",
+      "title": "Кредитка или рассрочка: что дороже на самом деле",
+      "rubric": "dom-i-byt",
+      "angle": "проценты, штрафы, пример",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vesti-semeynyj-byudzhet",
+      "title": "Семейный бюджет: 3 схемы и какая работает",
+      "rubric": "dom-i-byt",
+      "angle": "доходы, конверты, учёт",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "podarochnye-karty-vygoda",
+      "title": "Подарочные карты: где теряются деньги",
+      "rubric": "dom-i-byt",
+      "angle": "срок, комиссии, возврат",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-vybrat-stiralnuyu-mashinu",
+      "title": "Стиральная машина в 2027: на что смотреть",
+      "rubric": "dom-i-byt",
+      "angle": "загрузка, класс, ремонт",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-ne-potratit-lishnee-v-internete",
+      "title": "Онлайн-покупки: как не переплатить",
+      "rubric": "dom-i-byt",
+      "angle": "сравнение цен, возврат, доставка",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "uborka-za-30-minut",
+      "title": "Уборка за 30 минут: порядок действий и средства",
+      "rubric": "dom-i-byt",
+      "angle": "зоны, инвентарь, частота",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-kvartiru-v-arendu",
+      "title": "Аренда квартиры: что проверить в договоре",
+      "rubric": "dom-i-byt",
+      "angle": "залог, ремонт, коммуналка",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-spravlyatsya-s-trevogoj",
+      "title": "Тревога: 5 техник, которые работают сразу",
+      "rubric": "dom-i-byt",
+      "angle": "дыхание, дневник, границы",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-perezhit-vygoranie",
+      "title": "Выгорание: признаки и что делать сначала",
+      "rubric": "dom-i-byt",
+      "angle": "стадии, отдых, режим",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-govorit-s-podrostkom",
+      "title": "Подросток и разговор: как не сорваться",
+      "rubric": "dom-i-byt",
+      "angle": "слушать, границы, пример",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "konflikt-s-sosedyami-kak-reshat",
+      "title": "Конфликт с соседями: как решать без крика",
+      "rubric": "dom-i-byt",
+      "angle": "шум, протечка, полиция",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-uhazhivat-za-pozhilemi-roditelyami",
+      "title": "Уход за пожилыми родителями: с чего начать",
+      "rubric": "dom-i-byt",
+      "angle": "документы, быт, помощь",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-perezhit-razvod",
+      "title": "Развод: финансовые и бытовые шаги",
+      "rubric": "dom-i-byt",
+      "angle": "документы, жильё, дети",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "prazdnik-bez-stressa",
+      "title": "Праздник без стресса: план на 7 дней",
+      "rubric": "dom-i-byt",
+      "angle": "список, бюджет, гости",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-otdyhat-posle-raboty",
+      "title": "Отдых после работы: что реально восстанавливает",
+      "rubric": "dom-i-byt",
+      "angle": "сон, экран, прогулка",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-planirat-otpusk-2027",
+      "title": "Отпуск в 2027: когда брать и сколько копить",
+      "rubric": "dom-i-byt",
+      "angle": "сезон, цены, расчёт",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-rabotat-s-emociyami",
+      "title": "Эмоции в споре: 4 приёма из практики",
+      "rubric": "dom-i-byt",
+      "angle": "пауза, факты, я-сообщения",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-kopit-na-kvartiru",
+      "title": "Как копить на квартиру: реалистичный расчёт",
+      "rubric": "rabota-i-dohod",
+      "angle": "доход, взнос, ипотека",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ip-ili-samozanyatyj-2027",
+      "title": "ИП или самозанятость: что выгоднее в 2027",
+      "rubric": "rabota-i-dohod",
+      "angle": "налоги, взносы, лимиты",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-vernut-nalog-za-lechenie",
+      "title": "Вычет за лечение: список документов и сроки",
+      "rubric": "rabota-i-dohod",
+      "angle": "чеки, справка, подача",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-schitat-sebestoimost-uslug",
+      "title": "Себестоимость услуг: как посчитать и не уйти в минус",
+      "rubric": "rabota-i-dohod",
+      "angle": "постоянные, переменные, маржа",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-bank-dlya-biznesa",
+      "title": "Счёт для ИП: на что смотреть в 2027",
+      "rubric": "rabota-i-dohod",
+      "angle": "тарифы, переводы, сервис",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-ne-poteryat-dengi-na-investiciyah",
+      "title": "Инвестиции для новичка: где теряют деньги",
+      "rubric": "rabota-i-dohod",
+      "angle": "взносы, комиссии, риски",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "zarplata-v-konverte-riski",
+      "title": "Зарплата в конверте: риски для работника",
+      "rubric": "rabota-i-dohod",
+      "angle": "взносы, стаж, суд",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-otkryt-samozanyatost-2027",
+      "title": "Самозанятость в 2027: регистрация и первый доход",
+      "rubric": "rabota-i-dohod",
+      "angle": "приложение, чеки, налог",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kakie-vychety-polozheny-rabotayushchim",
+      "title": "Вычеты для работающих: полный список",
+      "rubric": "rabota-i-dohod",
+      "angle": "обучение, лечение, спорт",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vesti-dengi-frilansera",
+      "title": "Деньги фрилансера: резерв, налоги, кассовый разрыв",
+      "rubric": "rabota-i-dohod",
+      "angle": "2 счёта, резерв, отчётность",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ceny-na-arendu-ofisa-2027",
+      "title": "Аренда офиса или коворкинг: что выбрать",
+      "rubric": "rabota-i-dohod",
+      "angle": "цена за м², договор, скрытые платежи",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-poluchit-kompensaciyu-za-otpusk",
+      "title": "Компенсации и выплаты: что положено при увольнении",
+      "rubric": "rabota-i-dohod",
+      "angle": "расчёт, сроки, спор",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ceny-na-benzin-2027",
+      "title": "Бензин в 2027: от чего зависит цена",
+      "rubric": "karta-i-put",
+      "angle": "акцизы, нефть, регионы",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-ne-popast-na-shtrafy-zimoj",
+      "title": "Штрафы зимой: что чаще всего ловит камера",
+      "rubric": "karta-i-put",
+      "angle": "скорость, зимняя резина, парковка",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-vybrat-zimnie-shiny-2027",
+      "title": "Зимние шины: цена, ресурс, тесты",
+      "rubric": "karta-i-put",
+      "angle": "шипы, липучка, размер",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "osago-bez-pereplaty-2027",
+      "title": "ОСАГО в 2027: как не переплатить за полис",
+      "rubric": "karta-i-put",
+      "angle": "тариф, коэффициенты, сравнение",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "chistka-snega-vo-dvore",
+      "title": "Уборка снега во дворе: кто отвечает",
+      "rubric": "karta-i-put",
+      "angle": "УК, дворник, жалоба",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-sdelat-zakupki-na-mesyac",
+      "title": "Закупки на месяц: список и где экономия",
+      "rubric": "dom-i-byt",
+      "angle": "список, хранение, бюджет",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "chto-prigotovit-iz-ostavshegosya",
+      "title": "Что приготовить из остатков: 7 идей",
+      "rubric": "dom-i-byt",
+      "angle": "остатки, замены, экономия",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-kuhonnyj-garnitur",
+      "title": "Кухонный гарнитур: что важно в цене",
+      "rubric": "dom-i-byt",
+      "angle": "материалы, фурнитура, замер",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "psihologicheskaya-razgruzka-doma",
+      "title": "Как разгрузить голову дома: 5 практик",
+      "rubric": "dom-i-byt",
+      "angle": "порядок, ритуалы, сон",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-razgovarivat-s-rodstvennikami-o-dengah",
+      "title": "Разговор с родственниками о деньгах: где границы",
+      "rubric": "dom-i-byt",
+      "angle": "границы, помощь, долги",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-uznat-svoyu-rynoc-2027",
+      "title": "Рынок труда 2027: как понять свою ставку",
+      "rubric": "rabota-i-dohod",
+      "angle": "зарплаты, навыки, регионы",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-ne-vygorat-na-udalenke",
+      "title": "Удалёнка и выгорание: режим и границы",
+      "rubric": "rabota-i-dohod",
+      "angle": "тайм-блоки, перерывы, отчётность",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-otkryt-ip-i-ne-popast-na-shtrafy",
+      "title": "ИП: открытие и первые отчёты без ошибок",
+      "rubric": "rabota-i-dohod",
+      "angle": "регистрация, взносы, отчётность",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-prodat-uslugu-dorozhe",
+      "title": "Как продавать услугу дороже: упаковка и аргументы",
+      "rubric": "rabota-i-dohod",
+      "angle": "оффер, пример, клиенты",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-dlja-dvuh-2027",
+      "title": "Игры на двоих в 2027: кооператив и цены",
+      "rubric": "igry",
+      "angle": "кооп, сложность, время",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-ekonomit-na-igrah-v-2027",
+      "title": "Как экономить на играх в 2027: скидки и подписки",
+      "rubric": "igry",
+      "angle": "вишлист, распродажи, возврат",
+      "status": "new",
+      "tag": "evergreen"
     }
   ],
   "updated": "2026-12-15T20:01:33"
