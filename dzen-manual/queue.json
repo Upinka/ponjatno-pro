@@ -2327,5 +2327,31 @@
   "cover": "vodyanye-filtry-dlya-kvartiry.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b5d7dc3dcb0a79863e7a",
+  "title": "Ремонт ванной в 2027: из чего складывается смета",
+  "chars": 11873,
+  "cover_id": "6b21b5ddd680eb42bf6c2557",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\remont-vannoj-komnaty-ceny-2027.md",
+  "slug": "remont-vannoj-komnaty-ceny-2027",
+  "tags": "ремонт, ванная, смета, 2027, цены",
+  "cover": "remont-vannoj-komnaty-ceny-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b5f313527d157ffa03fa",
+  "title": "Как сэкономить на играх в 2027 году: вишлист, скидки и возврат",
+  "chars": 12460,
+  "cover_id": "6b21b5f769b3a915a8c6252e",
+  "draft_tags": [],
+  "article": "content\\igry\\kak-ekonomit-na-igrah-v-2027.md",
+  "slug": "kak-ekonomit-na-igrah-v-2027",
+  "tags": "игры, скидки, Steam, экономия",
+  "cover": "kak-ekonomit-na-igrah-v-2027.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
