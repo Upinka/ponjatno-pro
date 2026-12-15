@@ -106,9 +106,28 @@ def parse_row(text: str) -> dict:
     }
 
 
-def collect(tab, rounds: int = 10) -> tuple[list[dict], int | None]:
-    subs = None
+def collect(tab, rounds: int = 14) -> tuple[list[dict], int | None]:
+    """Прокручивает таблицу и ждёт подгрузки строк.
+
+    Студия подгружает строки лениво; ждём, пока число строк перестанет
+    расти. Сейчас источник отдаёт максимум 30 последних публикаций —
+    остальные добираются историей срезов.
+    """
+    def count_rows() -> int:
+        try:
+            return int(tab.js("[...document.querySelectorAll('tr')].filter(r => /Опубликовано/.test(r.innerText||'')).length"))
+        except Exception:
+            return 0
+
+    # ждём первичную загрузку таблицы
+    for _ in range(15):
+        if count_rows() >= 5:
+            break
+        time.sleep(1.0)
+
     best: dict[str, dict] = {}
+    prev_count = -1
+    stable = 0
     for i in range(rounds):
         raw = tab.js(JS_ROWS)
         rows = json.loads(raw) if isinstance(raw, str) else (raw or [])
@@ -117,16 +136,27 @@ def collect(tab, rounds: int = 10) -> tuple[list[dict], int | None]:
                 parsed = parse_row(r["text"])
                 parsed["title"] = r["title"]
                 best[r["title"]] = parsed
-        if i == 0:
-            s = tab.js(JS_SUBS)
-            try:
-                subs = int(s) if s not in (None, "null", "") else None
-            except Exception:
-                subs = None
-        if i < rounds - 1:
-            tab.js("window.scrollTo(0, document.body.scrollHeight); true")
-            time.sleep(1.3)
-    return list(best.values()), subs
+        cur = count_rows()
+        if cur == prev_count:
+            stable += 1
+        else:
+            stable = 0
+        prev_count = cur
+        if stable >= 3 and i >= 3:
+            break
+        # прокручиваем небольшими шагами и ждём подгрузку
+        tab.js("window.scrollBy(0, Math.round(window.innerHeight * 0.8)); true")
+        time.sleep(1.8)
+    tab.js("window.scrollTo(0, 0); true")
+    return list(best.values()), subs_value(tab)
+
+
+def subs_value(tab) -> int | None:
+    try:
+        s = tab.js(JS_SUBS)
+        return int(s) if s not in (None, "null", "") else None
+    except Exception:
+        return None
 
 
 def main() -> None:

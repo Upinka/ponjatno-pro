@@ -1,12 +1,12 @@
 {
-  "collected": "2026-12-15T13:51:31",
+  "collected": "2026-12-15T13:55:19",
   "source": "Дзен → Статистика → Публикации",
   "subscribers": 61,
   "total": 30,
   "items": [
     {
       "date": "19 апр",
-      "views": 17,
+      "views": 20,
       "opens": 3,
       "reads": 0,
       "comments": 0,
@@ -16,7 +16,7 @@
     },
     {
       "date": "1 апр",
-      "views": 13,
+      "views": 15,
       "opens": 0,
       "reads": 0,
       "comments": 0,
@@ -76,9 +76,9 @@
     },
     {
       "date": "1 июл",
-      "views": 1159,
+      "views": 1187,
       "opens": 14,
-      "reads": 4,
+      "reads": 5,
       "comments": 0,
       "likes": 0,
       "title": "ЖКХ с 1 июля 2027: платёж вырастет на 11% в среднем, по регионам — до 20,5%",
@@ -86,7 +86,7 @@
     },
     {
       "date": "14 дек",
-      "views": 269,
+      "views": 270,
       "opens": 3,
       "reads": 0,
       "comments": 0,
@@ -96,7 +96,7 @@
     },
     {
       "date": "14 дек",
-      "views": 273,
+      "views": 274,
       "opens": 2,
       "reads": 0,
       "comments": 0,
@@ -126,7 +126,7 @@
     },
     {
       "date": "19 ноя",
-      "views": 831,
+      "views": 851,
       "opens": 18,
       "reads": 9,
       "comments": 0,
@@ -186,7 +186,7 @@
     },
     {
       "date": "13 дек",
-      "views": 5641,
+      "views": 5646,
       "opens": 17,
       "reads": 5,
       "comments": 0,
