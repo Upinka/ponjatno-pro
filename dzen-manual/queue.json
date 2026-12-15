@@ -1967,8 +1967,8 @@
  {
   "pubid": "6b21b237e8839740b0271034",
   "title": "Пирог к Новому году: 3 рецепта и расчёт стоимости по ценам Росстата",
-  "chars": 9095,
-  "cover_id": "",
+  "chars": 8991,
+  "cover_id": "6b21b23dfa8565545136d41f",
   "draft_tags": [],
   "article": "content\\dom-i-byt\\pirog-k-novomu-godu-recept.md",
   "slug": "pirog-k-novomu-godu-recept",
@@ -1976,5 +1976,18 @@
   "cover": "pirog-k-novomu-godu-recept.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b25b8049087f0ac20308",
+  "title": "Игры на двоих в 2027: цены, Friend's Pass и сколько это часов",
+  "chars": 13087,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\igry\\igry-dlja-dvuh-2027.md",
+  "slug": "igry-dlja-dvuh-2027",
+  "tags": "игры, кооператив, PS5, Steam",
+  "cover": "igry-dlja-dvuh-2027.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
