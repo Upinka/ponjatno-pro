@@ -1,0 +1,1651 @@
+<!DOCTYPE html>
+<html lang="ru-RU" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="yandex-verification" content="45e7e537be03c489">
+<meta name="p:domain_verify" content="c4b3d88e817b5127d46f31ea29fb3cc6">
+<meta name="zen-verification" content="Hn0fpezydQJFoukg22ECYPQUZqEsz6ogjYiPUM843FxbvpwaK6o84fPkNH88uqdO">
+<script>
+// Запуск в простое браузера через delay мс после load — не на первом скролле (иначе тяжёлый скрипт
+// парсится ровно в момент прокрутки и она «залипает»; замер 04.12.2026: до 117 мс на кадр).
+window.tkOnIdle = window.tkOnIdle || function (fn, delay) {
+  function go() { setTimeout(function () { (window.requestIdleCallback || function (f) { return setTimeout(f, 1); })(function () { try { fn(); } catch (e) {} }, { timeout: 4000 }); }, delay || 0); }
+  if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
+};
+window.tkAfterInteraction = window.tkAfterInteraction || function (fn, delay) {
+  var done = false, evs = ['scroll', 'pointerdown', 'touchstart', 'mousemove', 'keydown'];
+  function run() {
+    if (done) return; done = true;
+    evs.forEach(function (e) { removeEventListener(e, run, {passive: true}); });
+    try { fn(); } catch (e) {}
+  }
+  evs.forEach(function (e) { addEventListener(e, run, {passive: true, once: true}); });
+  if (document.readyState === 'complete') setTimeout(run, delay);
+  else addEventListener('load', function () { setTimeout(run, delay); }, {once: true});
+};
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+   ym(93533522, "init", {webvisor:true, trackHash:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/93533522" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+        <!-- Roistat counter -->
+<script>
+(function(w, d, s, h, id) {
+    w.roistatProjectId = id; w.roistatHost = h; w.roistatPage = d.location.href; w.roistatReferrer = d.referrer;
+    var p = d.location.protocol == "https:" ? "https://" : "http://";
+    var u = /^.*roistat_visit=[^;]+(.*)?$/.test(d.cookie) ? "/dist/module.js" : "/api/site/1.0/"+id+"/init?referrer="+encodeURIComponent(d.location.href);
+    var js = d.createElement(s); js.charset="UTF-8"; js.async = 1; js.src = p+h+u; var js2 = d.getElementsByTagName(s)[0]; js2.parentNode.insertBefore(js, js2);
+})(window, document, 'script', 'cloud.roistat.com', 'c66c8d050ac83af77b19839fc3dab245');
+</script>
+<!-- /Roistat counter -->
+        <!-- Top.Mail.Ru counter -->
+<script type="text/javascript">
+var _tmr = window._tmr || (window._tmr = []);
+_tmr.push({id: "3729187", type: "pageView", start: (new Date()).getTime()});
+(function (d, w, id) {
+  if (d.getElementById(id)) return;
+  var ts = d.createElement("script"); ts.type = "text/javascript"; ts.async = true; ts.id = id;
+  ts.src = "https://top-fwz1.mail.ru/js/code.js";
+  var f = function () {var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ts, s);};
+  // ТЗ скорости 08.11.2026: код счётчика — после первого действия или load+3 с; события в _tmr копятся в очереди
+  window.tkAfterInteraction(f, 3000);
+})(document, window, "tmr-code");
+</script>
+<noscript><div><img src="https://top-fwz1.mail.ru/counter?id=3729187;js=na" style="position:absolute;left:-9999px;" alt="Top.Mail.Ru" /></div></noscript>
+<!-- /Top.Mail.Ru counter -->
+        <script src="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/js/tk-beacon.js?v=1797355515" defer></script>
+<link rel="preload" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/fonts/figtree-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/fonts/figtree-700.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- SEO от Rank Math - https://rankmath.com/ -->
+<title>Какой фильтр для кухни выбрать: виды, размеры, цены</title>
+<meta name="description" content="Какой фильтр для кухни выбрать под мойку, вытяжку и воду: типы, ресурс картриджей, цены 2026 года и советы по установке в кухонный гарнитур."/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large"/>
+<link rel="canonical" href="https://thekitchen.msk.ru/kakoy-filtr-dlya-kuhni-vybrat/" />
+<meta property="og:locale" content="ru_RU" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Какой фильтр для кухни выбрать: виды, размеры, цены" />
+<meta property="og:description" content="Какой фильтр для кухни выбрать под мойку, вытяжку и воду: типы, ресурс картриджей, цены 2026 года и советы по установке в кухонный гарнитур." />
+<meta property="og:url" content="https://thekitchen.msk.ru/kakoy-filtr-dlya-kuhni-vybrat/" />
+<meta property="og:site_name" content="The Kitchen" />
+<meta property="article:tag" content="Выбор кухни" />
+<meta property="article:tag" content="Размеры" />
+<meta property="article:section" content="Гайды" />
+<meta property="og:image" content="https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk.webp" />
+<meta property="og:image:secure_url" content="https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk.webp" />
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="900" />
+<meta property="og:image:alt" content="Кухня «Инсбрук» — угловая, белый / дуб" />
+<meta property="og:image:type" content="image/webp" />
+<meta property="article:published_time" content="2026-08-24T03:15:12+03:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Какой фильтр для кухни выбрать: виды, размеры, цены" />
+<meta name="twitter:description" content="Какой фильтр для кухни выбрать под мойку, вытяжку и воду: типы, ресурс картриджей, цены 2026 года и советы по установке в кухонный гарнитур." />
+<meta name="twitter:image" content="https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk.webp" />
+<meta name="twitter:label1" content="Автор" />
+<meta name="twitter:data1" content="Владимир Ермаков" />
+<meta name="twitter:label2" content="Время чтения" />
+<meta name="twitter:data2" content="6 минут" />
+<script type="application/ld+json" class="rank-math-schema">{"@context":"https://schema.org","@graph":[{"@type":"ImageObject","@id":"https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk.webp","url":"https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk.webp","width":"1600","height":"900","caption":"\u041a\u0443\u0445\u043d\u044f \u00ab\u0418\u043d\u0441\u0431\u0440\u0443\u043a\u00bb \u2014 \u0443\u0433\u043b\u043e\u0432\u0430\u044f, \u0431\u0435\u043b\u044b\u0439 / \u0434\u0443\u0431","inLanguage":"ru-RU"},{"@type":"WebPage","@id":"https://thekitchen.msk.ru/kakoy-filtr-dlya-kuhni-vybrat/#webpage","url":"https://thekitchen.msk.ru/kakoy-filtr-dlya-kuhni-vybrat/","name":"\u041a\u0430\u043a\u043e\u0439 \u0444\u0438\u043b\u044c\u0442\u0440 \u0434\u043b\u044f \u043a\u0443\u0445\u043d\u0438 \u0432\u044b\u0431\u0440\u0430\u0442\u044c: \u0432\u0438\u0434\u044b, \u0440\u0430\u0437\u043c\u0435\u0440\u044b, \u0446\u0435\u043d\u044b","datePublished":"2026-08-24T03:15:12+03:00","dateModified":"2026-08-24T03:15:12+03:00","isPartOf":{"@id":"https://thekitchen.msk.ru/#website"},"primaryImageOfPage":{"@id":"https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk.webp"},"inLanguage":"ru-RU"},{"@type":"Person","@id":"https://thekitchen.msk.ru/onas/vladimir-ermakov/#person","name":"\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u0415\u0440\u043c\u0430\u043a\u043e\u0432","url":"https://thekitchen.msk.ru/onas/vladimir-ermakov/","image":{"@type":"ImageObject","@id":"https://thekitchen.msk.ru/wp-content/uploads/2026/05/vladimir-ermakov-avatar-1.jpg","url":"https://thekitchen.msk.ru/wp-content/uploads/2026/05/vladimir-ermakov-avatar-1.jpg","caption":"\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u0415\u0440\u043c\u0430\u043a\u043e\u0432","inLanguage":"ru-RU"},"sameAs":["https://thekitchen.msk.ru/"],"worksFor":{"@id":"https://thekitchen.msk.ru/#organization"},"jobTitle":"\u0413\u043b\u0430\u0432\u043d\u044b\u0439 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433"},{"@type":"BlogPosting","headline":"\u041a\u0430\u043a\u043e\u0439 \u0444\u0438\u043b\u044c\u0442\u0440 \u0434\u043b\u044f \u043a\u0443\u0445\u043d\u0438 \u0432\u044b\u0431\u0440\u0430\u0442\u044c: \u0432\u0438\u0434\u044b, \u0440\u0430\u0437\u043c\u0435\u0440\u044b, \u0446\u0435\u043d\u044b","datePublished":"2026-08-24T03:15:12+03:00","dateModified":"2026-08-24T03:15:12+03:00","articleSection":"\u0413\u0430\u0439\u0434\u044b","author":{"@id":"https://thekitchen.msk.ru/onas/vladimir-ermakov/#person","name":"\u0412\u043b\u0430\u0434\u0438\u043c\u0438\u0440 \u0415\u0440\u043c\u0430\u043a\u043e\u0432","@type":"Person","jobTitle":"\u0413\u043b\u0430\u0432\u043d\u044b\u0439 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433","url":"https://thekitchen.msk.ru/onas/vladimir-ermakov/","worksFor":{"@id":"https://thekitchen.msk.ru/#organization"},"description":"\u0413\u043b\u0430\u0432\u043d\u044b\u0439 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433 \u043c\u0435\u0431\u0435\u043b\u044c\u043d\u043e\u0439 \u0444\u0430\u0431\u0440\u0438\u043a\u0438 The Kitchen. \u041e\u0442\u0432\u0435\u0447\u0430\u0435\u0442 \u0437\u0430 \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0441\u0442\u0432\u043e, \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b\u044b \u0438 \u0444\u0443\u0440\u043d\u0438\u0442\u0443\u0440\u0443. \u041b\u0438\u0447\u043d\u043e \u0441\u043b\u0435\u0434\u0438\u0442 \u0437\u0430 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u043e\u043c \u043a\u0430\u0436\u0434\u043e\u0439 \u043a\u0443\u0445\u043d\u0438 \u043d\u0430 \u0441\u043e\u0431\u0441\u0442\u0432\u0435\u043d\u043d\u043e\u0439 \u0444\u0430\u0431\u0440\u0438\u043a\u0435 \u0432 \u041a\u043e\u0440\u043e\u043b\u0451\u0432\u0435. \u041e\u043f\u044b\u0442 \u0440\u0430\u0431\u043e\u0442\u044b \u0432 \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434\u0441\u0442\u0432\u0435 \u043c\u0435\u0431\u0435\u043b\u0438 \u2014 12 \u043b\u0435\u0442.","image":"https://thekitchen.msk.ru/wp-content/uploads/2026/05/vladimir-ermakov-avatar-1-200x200.jpg"},"publisher":{"@id":"https://thekitchen.msk.ru/#organization"},"description":"\u041a\u0430\u043a\u043e\u0439 \u0444\u0438\u043b\u044c\u0442\u0440 \u0434\u043b\u044f \u043a\u0443\u0445\u043d\u0438 \u0432\u044b\u0431\u0440\u0430\u0442\u044c \u043f\u043e\u0434 \u043c\u043e\u0439\u043a\u0443, \u0432\u044b\u0442\u044f\u0436\u043a\u0443 \u0438 \u0432\u043e\u0434\u0443: \u0442\u0438\u043f\u044b, \u0440\u0435\u0441\u0443\u0440\u0441 \u043a\u0430\u0440\u0442\u0440\u0438\u0434\u0436\u0435\u0439, \u0446\u0435\u043d\u044b 2026 \u0433\u043e\u0434\u0430 \u0438 \u0441\u043e\u0432\u0435\u0442\u044b \u043f\u043e \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0435 \u0432 \u043a\u0443\u0445\u043e\u043d\u043d\u044b\u0439 \u0433\u0430\u0440\u043d\u0438\u0442\u0443\u0440.","name":"\u041a\u0430\u043a\u043e\u0439 \u0444\u0438\u043b\u044c\u0442\u0440 \u0434\u043b\u044f \u043a\u0443\u0445\u043d\u0438 \u0432\u044b\u0431\u0440\u0430\u0442\u044c: \u0432\u0438\u0434\u044b, \u0440\u0430\u0437\u043c\u0435\u0440\u044b, \u0446\u0435\u043d\u044b","speakable":{"@type":"SpeakableSpecification","cssSelector":[".summary-answer","h1","h2",".post-intro","article p:first-of-type"]},"wordCount":"1527","inLanguage":"ru-RU","@id":"https://thekitchen.msk.ru/kakoy-filtr-dlya-kuhni-vybrat/#richSnippet","isPartOf":{"@id":"https://thekitchen.msk.ru/kakoy-filtr-dlya-kuhni-vybrat/#webpage"},"image":{"@id":"https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk.webp"},"mainEntityOfPage":{"@id":"https://thekitchen.msk.ru/kakoy-filtr-dlya-kuhni-vybrat/#webpage"}}]}</script>
+<!-- /Rank Math WordPress SEO плагин -->
+
+<link rel='dns-prefetch' href='//cdn.jsdelivr.net' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://thekitchen.msk.ru/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekitchen.msk.ru%2Fkakoy-filtr-dlya-kuhni-vybrat%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://thekitchen.msk.ru/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthekitchen.msk.ru%2Fkakoy-filtr-dlya-kuhni-vybrat%2F&#038;format=xml" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["Organization","LocalBusiness","FurnitureStore"],"@id":"https://thekitchen.msk.ru/#organization","name":"The Kitchen","legalName":"ООО «Мебельная Фабрика Китчен»","description":"Фабрика кухонь на заказ в Москве и Московской области","url":"https://thekitchen.msk.ru/","logo":{"@type":"ImageObject","url":"https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/logo.png"},"image":"https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/logo.png","telephone":"+7-499-302-42-39","email":"info@thekitchen.msk.ru","priceRange":"₽₽","address":{"@type":"PostalAddress","streetAddress":"пр-кт Волгоградский, 47","addressLocality":"Москва","postalCode":"109316","addressCountry":"RU"},"geo":{"@type":"GeoCoordinates","latitude":"55.723","longitude":"37.742"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"21:00"}],"sameAs":["https://vk.com/thekitchenmsk","https://max.ru/thekitchenmsk","https://yandex.ru/maps/org/the_kitchen/148063224094/","https://ru.pinterest.com/thekitchenmsk/","https://dzen.ru/thekitchenmsk"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"749","ratingCount":"855","bestRating":"5"},"areaServed":{"@type":"GeoCircle","geoMidpoint":{"@type":"GeoCoordinates","latitude":"55.755","longitude":"37.617"},"geoRadius":"80000"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://thekitchen.msk.ru/#website","url":"https://thekitchen.msk.ru/","name":"The Kitchen","publisher":{"@id":"https://thekitchen.msk.ru/#organization"},"inLanguage":"ru-RU"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://thekitchen.msk.ru/"},{"@type":"ListItem","position":2,"name":"Блог","item":"https://thekitchen.msk.ru/blog/"},{"@type":"ListItem","position":3,"name":"Гайды","item":"https://thekitchen.msk.ru/category/gaidy/"},{"@type":"ListItem","position":4,"name":"Какой фильтр для кухни выбрать: виды, размеры, цены","item":"https://thekitchen.msk.ru/kakoy-filtr-dlya-kuhni-vybrat/"}]}</script>
+<style id='wp-img-auto-sizes-contain-inline-css'>
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id='wp-block-library-inline-css'>
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}.has-text-align-center{text-align:center}.has-text-align-left{text-align:left}.has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-wrap:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=wp-block-library-inline-css */
+</style>
+<style id='classic-theme-styles-inline-css'>
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+<style id='global-styles-inline-css'>
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='contact-form-7-css' href='https://thekitchen.msk.ru/wp-content/plugins/contact-form-7/includes/css/styles.css' media='all' />
+<style id='woocommerce-inline-inline-css'>
+.woocommerce form .form-row .required { visibility: visible; }
+/*# sourceURL=woocommerce-inline-inline-css */
+</style>
+<link rel="preload" as="style" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"></noscript>
+<link rel='stylesheet' id='thekitchen-style-css' href='https://thekitchen.msk.ru/wp-content/themes/thekitchen/style.css?ver=1796376877' media='all' />
+<style id='thekitchen-style-inline-css'>
+
+.tk-kuhni{margin:48px 0}
+.tk-kuhni .tk-kuhni__title{margin:0 0 20px}
+.tk-kuhni__list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tk-kuhni .p-card{background:#fff;display:flex;flex-direction:column}
+.tk-kuhni .p-img-link img,.tk-kuhni .p-img-placeholder{height:180px}
+.tk-kuhni .p-img-link img{margin:0;border-radius:0;width:100%;object-fit:cover}
+.tk-kuhni .p-body{display:flex;flex-direction:column;flex:1}
+.tk-kuhni .p-title{display:block;color:var(--black);text-decoration:none;line-height:1.35;margin-bottom:8px}
+.tk-kuhni .p-title:hover{color:var(--red)}
+.tk-kuhni .p-price-row{margin-bottom:4px}
+.tk-kuhni__monthly{font-size:13px;line-height:1.4;color:var(--g700);margin-bottom:12px}
+.tk-kuhni__btn{margin-top:auto;display:block;padding:9px;border:1px solid var(--g300);border-radius:8px;text-align:center;font-size:13px;font-weight:600;color:var(--black);text-decoration:none;transition:border-color .2s,color .2s}
+.tk-kuhni__btn:hover{border-color:var(--red);color:var(--red)}
+.tk-kuhni__all{display:inline-block;margin-top:16px;font-weight:600;color:var(--red);text-decoration:none}
+.tk-kuhni__all:hover{text-decoration:underline}
+.tk-kuhni__note{margin:8px 0 0;font-size:12px;line-height:1.5;color:var(--g500)}
+@media (max-width:760px){
+  .tk-kuhni__list{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+  .tk-kuhni__list>*{scroll-snap-align:start}
+  .tk-kuhni .p-card:hover{transform:none}
+}
+.tk-kviz{margin:32px 0;padding:22px 24px;border-radius:12px;background:var(--g100);border-left:4px solid var(--red)}
+.tk-kviz .tk-kviz__title{margin:0 0 6px;font-size:20px;font-weight:700;line-height:1.3;color:var(--black)}
+.tk-kviz .tk-kviz__text{margin:0 0 14px;line-height:1.5;color:var(--g700)}
+.tk-kviz__btn{cursor:pointer;border:none;font-family:inherit}
+@media (max-width:760px){.tk-kviz{padding:18px}.tk-kviz__btn{width:100%}}
+
+/*# sourceURL=thekitchen-style-inline-css */
+</style>
+<link rel="https://api.w.org/" href="https://thekitchen.msk.ru/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://thekitchen.msk.ru/wp-json/wp/v2/posts/2760" /><link rel="icon" type="image/svg+xml" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/favicon-v2.svg">
+<link rel="icon" type="image/x-icon" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/favicon-v2.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="120x120" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/favicon-120x120.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/favicon-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/favicon-180x180.png">
+	<noscript><style>.woocommerce-product-gallery{ opacity: 1 !important; }</style></noscript>
+	</head>
+<body class="wp-singular post-template-default single single-post postid-2760 single-format-standard wp-theme-thekitchen theme-thekitchen woocommerce-no-js">
+
+<!-- ====== HEADER ====== -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <a href="https://thekitchen.msk.ru/" class="logo">
+      <img src="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/logo.webp" width="660" height="178" alt="The Kitchen — мебельная фабрика">
+    </a>
+    <nav>
+      <ul class="main-nav"><li id="menu-item-483" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-483 has-megamenu"><a href="https://thekitchen.msk.ru/catalog/">Каталог кухонь</a>    <div class="mega-menu" aria-hidden="true">
+      <div class="mega-menu-inner">
+        <div class="mega-menu-cols">
+                      <div class="mega-menu-col">
+              <div class="mega-menu-title">По форме</div>
+              <ul class="mega-menu-list">
+                                  <li><a href="https://thekitchen.msk.ru/catalog/uglovye/">Угловые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/pryamye/">Прямые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/s-ostrovom/">С островом</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/s-barnoy-stoykoy/">С барной стойкой</a></li>
+                              </ul>
+            </div>
+                      <div class="mega-menu-col">
+              <div class="mega-menu-title">По цвету</div>
+              <ul class="mega-menu-list">
+                                  <li><a href="https://thekitchen.msk.ru/catalog/belaya-kuhnya/">Белые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/seraya-kuhnya/">Серые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/derevyannaya-kuhnya/">В текстуре дерева</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/bezhevaya-kuhnya/">Бежевые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/chernaya-kuhnya/">Чёрные</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/sinyaya-kuhnya/">Синие</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/zelenaya-kuhnya/">Зелёные</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/dvuhcvetnaya-kuhnya/">Двухцветные</a></li>
+                              </ul>
+            </div>
+                      <div class="mega-menu-col">
+              <div class="mega-menu-title">По стилю</div>
+              <ul class="mega-menu-list">
+                                  <li><a href="https://thekitchen.msk.ru/catalog/sovremennaya/">Современные</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/minimalizm/">Минимализм</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/loft/">Лофт</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/hi-tek/">Хай-тек</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/skandinavskaya/">Скандинавский</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/klassicheskaya/">Классические</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/neoklassika/">Неоклассика</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/modern/">Модерн</a></li>
+                              </ul>
+            </div>
+                      <div class="mega-menu-col">
+              <div class="mega-menu-title">Особенности</div>
+              <ul class="mega-menu-list">
+                                  <li><a href="https://thekitchen.msk.ru/catalog/glyancevye/">Глянцевые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/matovye/">Матовые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/s-frezerovkoy/">С фрезеровкой</a></li>
+                              </ul>
+            </div>
+                  </div>
+        <div class="mega-menu-footer">
+          <a href="https://thekitchen.msk.ru/catalog/" class="mega-menu-all">Смотреть весь каталог →</a>
+        </div>
+      </div>
+    </div>
+    </li>
+<li id="menu-item-2881" class="menu-item-red menu-item menu-item-type-custom menu-item-object-custom menu-item-2881"><a href="https://thekitchen.msk.ru/rasprodazha/">Готовые кухни</a></li>
+<li id="menu-item-489" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-489"><a rel="nofollow" href="https://thekitchen.msk.ru/akcii/">Акции</a></li>
+<li id="menu-item-493" class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-493"><a rel="nofollow" href="https://thekitchen.msk.ru/blog/">Блог</a></li>
+<li id="menu-item-602" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-602"><a rel="nofollow" href="https://thekitchen.msk.ru/otzyvy/">Отзывы</a></li>
+<li id="menu-item-490" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-490"><a rel="nofollow" href="https://thekitchen.msk.ru/kontakty/">Контакты</a></li>
+<li id="menu-item-487" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-487"><a rel="nofollow" href="https://thekitchen.msk.ru/servis/">Служба сервиса</a></li>
+<li id="menu-item-484" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-484"><a rel="nofollow" href="https://thekitchen.msk.ru/onas/">О компании</a>
+<ul class="sub-menu">
+	<li id="menu-item-485" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-485"><a href="https://thekitchen.msk.ru/proizvodstvo/">Производство</a></li>
+	<li id="menu-item-486" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-486"><a href="https://thekitchen.msk.ru/materialy/">Материалы</a></li>
+	<li id="menu-item-672" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-672"><a href="https://thekitchen.msk.ru/sertifikaty/">Сертификаты</a></li>
+	<li id="menu-item-1468" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1468"><a href="https://thekitchen.msk.ru/karta-kuhon/">Карта кухонь</a></li>
+	<li id="menu-item-1664" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1664"><a href="https://thekitchen.msk.ru/oplata/">Оплата</a></li>
+</ul>
+</li>
+</ul>    </nav>
+    <div class="header-right">
+      <a href="tel:+74993024239" class="header-phone">
+        +7 (499) 302-42-39      </a>
+      <button class="btn-red" data-popup="popup-3d">Заказать дизайн-проект</button>
+
+      <!-- Mobile call button -->
+      <a href="tel:+74993024239" class="header-call-mobile" aria-label="Позвонить">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.81.36 1.6.68 2.35a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.75.32 1.54.55 2.35.68A2 2 0 0122 16.92z"/></svg>
+      </a>
+
+      <!-- Mobile burger -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ====== MOBILE MENU ====== -->
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-menu-inner">
+    <ul id="menu-%d0%be%d1%81%d0%bd%d0%be%d0%b2%d0%bd%d0%be%d0%b5-%d0%bc%d0%b5%d0%bd%d1%8e-1" class="mobile-nav"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-483 has-megamenu"><a href="https://thekitchen.msk.ru/catalog/">Каталог кухонь</a>    <div class="mega-menu" aria-hidden="true">
+      <div class="mega-menu-inner">
+        <div class="mega-menu-cols">
+                      <div class="mega-menu-col">
+              <div class="mega-menu-title">По форме</div>
+              <ul class="mega-menu-list">
+                                  <li><a href="https://thekitchen.msk.ru/catalog/uglovye/">Угловые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/pryamye/">Прямые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/s-ostrovom/">С островом</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/s-barnoy-stoykoy/">С барной стойкой</a></li>
+                              </ul>
+            </div>
+                      <div class="mega-menu-col">
+              <div class="mega-menu-title">По цвету</div>
+              <ul class="mega-menu-list">
+                                  <li><a href="https://thekitchen.msk.ru/catalog/belaya-kuhnya/">Белые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/seraya-kuhnya/">Серые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/derevyannaya-kuhnya/">В текстуре дерева</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/bezhevaya-kuhnya/">Бежевые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/chernaya-kuhnya/">Чёрные</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/sinyaya-kuhnya/">Синие</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/zelenaya-kuhnya/">Зелёные</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/dvuhcvetnaya-kuhnya/">Двухцветные</a></li>
+                              </ul>
+            </div>
+                      <div class="mega-menu-col">
+              <div class="mega-menu-title">По стилю</div>
+              <ul class="mega-menu-list">
+                                  <li><a href="https://thekitchen.msk.ru/catalog/sovremennaya/">Современные</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/minimalizm/">Минимализм</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/loft/">Лофт</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/hi-tek/">Хай-тек</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/skandinavskaya/">Скандинавский</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/klassicheskaya/">Классические</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/neoklassika/">Неоклассика</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/modern/">Модерн</a></li>
+                              </ul>
+            </div>
+                      <div class="mega-menu-col">
+              <div class="mega-menu-title">Особенности</div>
+              <ul class="mega-menu-list">
+                                  <li><a href="https://thekitchen.msk.ru/catalog/glyancevye/">Глянцевые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/matovye/">Матовые</a></li>
+                                  <li><a href="https://thekitchen.msk.ru/catalog/s-frezerovkoy/">С фрезеровкой</a></li>
+                              </ul>
+            </div>
+                  </div>
+        <div class="mega-menu-footer">
+          <a href="https://thekitchen.msk.ru/catalog/" class="mega-menu-all">Смотреть весь каталог →</a>
+        </div>
+      </div>
+    </div>
+    </li>
+<li class="menu-item-red menu-item menu-item-type-custom menu-item-object-custom menu-item-2881"><a href="https://thekitchen.msk.ru/rasprodazha/">Готовые кухни</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-489"><a rel="nofollow" href="https://thekitchen.msk.ru/akcii/">Акции</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current_page_parent menu-item-493"><a rel="nofollow" href="https://thekitchen.msk.ru/blog/">Блог</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-602"><a rel="nofollow" href="https://thekitchen.msk.ru/otzyvy/">Отзывы</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-490"><a rel="nofollow" href="https://thekitchen.msk.ru/kontakty/">Контакты</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-487"><a rel="nofollow" href="https://thekitchen.msk.ru/servis/">Служба сервиса</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-484"><a rel="nofollow" href="https://thekitchen.msk.ru/onas/">О компании</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-485"><a href="https://thekitchen.msk.ru/proizvodstvo/">Производство</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-486"><a href="https://thekitchen.msk.ru/materialy/">Материалы</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-672"><a href="https://thekitchen.msk.ru/sertifikaty/">Сертификаты</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1468"><a href="https://thekitchen.msk.ru/karta-kuhon/">Карта кухонь</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1664"><a href="https://thekitchen.msk.ru/oplata/">Оплата</a></li>
+</ul>
+</li>
+</ul>    <div class="mobile-menu-contacts">
+      <a href="tel:+74993024239" class="mobile-phone">
+        +7 (499) 302-42-39      </a>
+      <button class="btn-red" data-popup="popup-3d" style="width:100%;margin-top:16px">Заказать дизайн-проект</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- Breadcrumbs -->
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><div class="container"><a href="https://thekitchen.msk.ru/">Главная</a> <span>/</span> <a href="https://thekitchen.msk.ru/blog/">Блог</a> <span>/</span> <a href="https://thekitchen.msk.ru/category/gaidy/">Гайды</a> <span>/</span> <span>Какой фильтр для кухни выбрать: виды, размеры, цены</span></div></nav>
+<main>
+
+
+<div class="article-layout container">
+  <div class="article-content">
+    <section class="article-hero">
+              <div class="article-cat">Гайды</div>
+            <h1 class="article-title">Какой фильтр для кухни выбрать: виды, размеры, цены</h1>
+            <div class="article-author-mini">
+        <img alt='Фото аватара' src='https://thekitchen.msk.ru/wp-content/uploads/2026/05/vladimir-ermakov-avatar-1-48x48.jpg' srcset='https://thekitchen.msk.ru/wp-content/uploads/2026/05/vladimir-ermakov-avatar-1.jpg 2x' class='avatar avatar-48 photo article-author-mini__img' height='48' width='48' decoding='async'/>        <div class="article-author-mini__info">
+          <a class="article-author-mini__name" href="https://thekitchen.msk.ru/onas/vladimir-ermakov/">Владимир Ермаков</a>
+                      <div class="article-author-mini__job">Главный технолог · The Kitchen</div>
+                  </div>
+        <div class="article-author-mini__date">
+                      <time datetime="2026-08-24T03:15:12+03:00">24.08.2026</time>
+                    · Обновлено <time datetime="2026-08-24T03:15:12+03:00">24.08.2026</time>
+          · 8 мин
+        </div>
+      </div>
+    </section>
+
+          <div class="article-featured">
+        <img width="1200" height="675" src="https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk-1200x675.webp" class="attachment-gallery-full size-gallery-full wp-post-image" alt="Кухня «Инсбрук» — угловая, белый / дуб" decoding="async" fetchpriority="high" srcset="https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk-1200x675.webp 1200w, https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk-300x169.webp 300w, https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk-1024x576.webp 1024w, https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk-768x432.webp 768w, https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk-1536x864.webp 1536w, https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk-600x338.webp 600w, https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-insbruk-01-tk.webp 1600w" sizes="(max-width: 1200px) 100vw, 1200px" />      </div>
+    
+    <p class="post-intro">Какой фильтр для кухни выбрать под мойку, вытяжку и воду: типы, ресурс картриджей, цены 2026 года и советы по установке в кухонный гарнитур.</p>
+<h2 id="toc-0-какой-фильтр-для-кухни-выбрать-краткий-ответ">Какой фильтр для кухни выбрать: краткий ответ</h2>
+<p>Какой фильтр для кухни выбрать — зависит от трёх вещей: жёсткости воды из крана, площади кухни и того, встраиваете вы систему в готовый гарнитур или проектируете кухню с нуля. Для большинства квартир в Москве и области подходит трёхступенчатый проточный фильтр под мойку — он стоит от 3 500 до 9 000 ₽ и меняет картриджи раз в 6-8 месяцев. Если вода жёсткая (больше 7 мг-экв/л) или в доме стоит старая чугунная разводка — нужен фильтр с обратным осмосом от 12 000 ₽, он снижает жёсткость и убирает соли тяжёлых металлов почти полностью.</p>
+<h2 id="toc-1-почему-фильтр-под-мойкой-ломает-готовую-кухню">Почему фильтр под мойкой ломает готовую кухню</h2>
+<p>Вот факт, который не пишут в рекламе фильтров: 4 из 5 систем очистки воды, купленных отдельно от кухни, физически не помещаются в тумбу под мойкой. Стандартная напольная секция под мойкой — 60 см в ширину, и туда уже втиснуты сифон, шланги посудомойки, иногда мусорное ведро. Колба обратного осмоса высотой 45 см с баком на 8 литров занимает почти всё оставшееся пространство. Итог — либо фильтр стоит криво, прижатый к трубам, либо хозяева выпиливают дно тумбы под кухонным гарнитуром, теряя гарантию производителя мебели. Вывод простой: фильтр для кухни выбирают не после покупки гарнитура, а вместе с проектом кухни — тогда под него закладывают нишу ещё на этапе черновика.</p>
+<h2 id="toc-2-виды-фильтров-для-кухни-от-кувшина-до-обратного-осмоса">Виды фильтров для кухни: от кувшина до обратного осмоса</h2>
+<p>На рынке пять типов систем очистки воды для кухни, и у каждой свой ресурс и своя ниша по деньгам.</p>
+<table class="md-table">
+<thead>
+<tr>
+<th>Тип фильтра</th>
+<th>Ресурс картриджа</th>
+<th>Цена комплекта, ₽</th>
+<th>Что убирает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Кувшинный</td>
+<td>300-400 л (1-2 мес.)</td>
+<td>700-2 500</td>
+<td>Хлор, часть примесей</td>
+</tr>
+<tr>
+<td>Насадка на кран</td>
+<td>500-600 л (2-3 мес.)</td>
+<td>1 000-3 000</td>
+<td>Хлор, механику, ржавчину</td>
+</tr>
+<tr>
+<td>Проточный (1-2 ступени)</td>
+<td>6 000-8 000 л (6 мес.)</td>
+<td>2 500-6 000</td>
+<td>Хлор, механику, тяжёлые металлы частично</td>
+</tr>
+<tr>
+<td>Трёхступенчатый под мойку</td>
+<td>8 000-10 000 л (6-8 мес.)</td>
+<td>3 500-9 000</td>
+<td>Хлор, механику, органику, металлы</td>
+</tr>
+<tr>
+<td>Обратный осмос</td>
+<td>6-12 мес. на мембрану</td>
+<td>12 000-30 000</td>
+<td>До 98% солей, вирусов, бактерий, жёсткости</td>
+</tr>
+</tbody>
+</table>
+<p>Кувшин и насадка на кран решают вопрос быстро и дёшево, но требуют менять картридж каждые 4-6 недель — неудобно, если семья из четырёх человек выпивает 3-4 литра воды в день на готовку и чай. Проточные системы устанавливают стационарно под мойку, воду набирают через отдельный кран-краник на столешнице — это уже не аксессуар, а часть инженерии кухни.</p>
+<h3 id="toc-3-фильтр-под-мойку-проточный-или-тр-хступенчатый">Фильтр под мойку: проточный или трёхступенчатый</h3>
+<p>Проточный фильтр в одну-две ступени подходит, если вода в доме уже неплохая — стоит центральная очистка на вводе в дом, характерная для новостроек Москвы после 2015 года. Трёхступенчатый вариант — универсальный выбор для вторичного жилья: первая ступень снимает механику (песок, ржавчину из старых труб), вторая — хлор и органику через уголь, третья — доочищает воду. Для семьи из 3-4 человек с потреблением около 3 литров питьевой воды в день трёхступенчатый фильтр с ресурсом 8 000 л прослужит 7-8 месяцев без замены картриджей — это удобный ритм, который легко привязать к плановому обслуживанию кухни.</p>
+<h3 id="toc-4-обратный-осмос-когда-он-оправдан">Обратный осмос: когда он оправдан</h3>
+<p>Обратный осмос — единственная бытовая система, которая физически продавливает воду через мембрану с порами 0,0001 микрона, отсекая соли жёсткости, нитраты и большинство вирусов. Цена вопроса — 12 000-30 000 ₽ за комплект с баком-накопителем, и он оправдан в трёх случаях: вода из скважины или колодца за городом, жёсткость выше 10 мг-экв/л (в чайнике за месяц откладывается заметный слой накипи), или в доме есть грудной ребёнок. Минус системы — она забирает под мойку нишу минимум 35х45х20 см под бак и колбы, поэтому при проектировании кухни этот объём нужно закладывать в чертёж тумбы заранее, а не искать место постфактум.</p>
+<h2 id="toc-5-фильтр-для-вытяжки-жировой-и-угольный">Фильтр для вытяжки: жировой и угольный</h2>
+<p>Фильтр для кухни — это не только вода. У вытяжки два типа фильтров, и путать их нельзя. Жировой фильтр (металлическая сетка или кассета из акрила) стоит на входе воздуха и задерживает капли жира — его моют в посудомоечной машине раз в 3-4 недели или чаще, если готовите жарку каждый день. Угольный фильтр ставят в вытяжках рециркуляции (без отвода в вентиляцию) — он поглощает запахи, но не моется, а меняется целиком каждые 3-4 месяца, комплект стоит 800-2 000 ₽. Если вытяжка подключена к вентканалу напрямую (проточный режим) — угольный фильтр не нужен вообще, и это стоит уточнить у монтажников до установки, чтобы не переплачивать за расходники впустую.</p>
+<h2 id="toc-6-как-выбрать-фильтр-по-ж-сткости-воды-и-площади-кухни">Как выбрать фильтр по жёсткости воды и площади кухни</h2>
+<p>Последовательность выбора фильтра для кухни укладывается в три шага.</p>
+<p>Шаг 1. Узнайте жёсткость воды — заказать анализ можно в местном Водоканале или купить тест-полоски за 300-500 ₽. До 4 мг-экв/л — мягкая вода, хватит трёхступенчатого фильтра. От 4 до 7 — средняя, тоже подойдёт трёхступенчатый с угольным картриджем повышенного ресурса. Выше 7 — жёсткая, здесь без обратного осмоса накипь появится в чайнике и посудомойке уже через 2-3 месяца.</p>
+<p>Шаг 2. Замерьте нишу под мойкой. Стандартная тумба 60 см вмещает трёхступенчатый фильтр без проблем, но для обратного осмоса с баком нужна секция от 80 см или отдельный вертикальный пенал.</p>
+<p>Шаг 3. Соотнесите с материалом столешницы для кухни — под кран фильтра придётся сверлить отверстие диаметром 12-35 мм. В искусственном камне (акрил, кварц) отверстие делают на этапе производства столешницы, после установки сверлить кварц кустарно рискованно — трещина расходится от края отверстия. В ЛДСП с HPL-покрытием отверстие проще, но кромку нужно герметизировать силиконом, иначе влага пойдёт в плиту.</p>
+<h2 id="toc-7-ч-рный-список-ошибок-при-выборе-и-установке-фильтра">Чёрный список ошибок при выборе и установке фильтра</h2>
+<p>Есть свой чёрный список на кухне — типичные промахи, которые всплывают через полгода-год после установки:</p>
+<ul>
+<li>Покупка фильтра без анализа воды — переплата за обратный осмос там, где хватило бы простого проточного, либо наоборот, недостаточная очистка при жёсткой воде.</li>
+<li>Экономия на кране для фильтрованной воды — дешёвые краники за 500-700 ₽ текут через 3-4 месяца, и вода льётся в тумбу, а не в раковину.</li>
+<li>Установка без учёта цвета фурнитуры — отдельный кран фильтра часто ставят хромированным, хотя смеситель на чёрной кухне матовый чёрный, и разнобой в металле заметен сразу.</li>
+<li>Игнорирование доступа для обслуживания — если колбы фильтра упираются в заднюю стенку тумбы, менять картриджи придётся, разбирая часть кухни.</li>
+<li>Установка фильтра до заказа мебели — тумба проектируется под конкретную модель фильтра, а не наоборот, иначе ниша окажется либо слишком маленькой, либо неудобной по высоте.</li>
+</ul>
+<h2 id="toc-8-как-встроить-фильтр-в-кухонный-гарнитур-без-потери-места">Как встроить фильтр в кухонный гарнитур без потери места</h2>
+<p>Грамотное встраивание фильтра начинается на этапе замера кухни, а не после доставки гарнитура. На фабрике The Kitchen (thekitchen.msk.ru) дизайнер выезжает на объект — до 60 км от МКАД — и фиксирует, где именно в тумбе под мойкой встанет фильтр: под трёхступенчатую систему закладывают нишу шириной от 25 см сбоку от сифона, под обратный осмос — отдельную секцию или соседний пенал с выдвижной полкой для обслуживания. Корпус тумб The Kitchen делают из ЛДСП Nordeco класса E0.5 — она устойчива к влаге при точечных протечках у фильтра лучше, чем плиты без класса эмиссии. Дизайн-проект с расстановкой мойки, крана и ниши под фильтр готовят за 1 час на встрече, где можно сразу приложить образец фильтра к макету тумбы — на встрече доступны 50+ образцов материалов фасадов и столешниц, чтобы сразу видеть, как чёрная кухня или светлый гарнитур будут выглядеть с конкретной фурнитурой крана.</p>
+<h2 id="toc-9-что-не-получится-рассчитать-без-замера">Что не получится рассчитать без замера</h2>
+<p>Онлайн-калькуляторы фильтров считают только ресурс картриджа по паспорту, но не видят вашу тумбу, разводку труб и высоту сифона — а именно от них зависит, влезет система целиком или упрётся в стену. На встрече с дизайнером The Kitchen нишу под фильтр рассчитывают вместе с расстановкой ящиков, встроенной техники и наполнения тумбы, чтобы фильтр не спорил за место с ведром для мусора или выдвижной сушкой. Рассрочка 0% на 3, 6, 9 или 12 месяцев от 8+ банков позволяет заказать кухню с уже продуманной нишей под фильтр, не откладывая ремонт до накопления полной суммы — цены на кухни The Kitchen начинаются от 60 000 ₽, средний чек по проекту — около 200 000 ₽, а изготовление занимает от 14 рабочих дней. Даже недорогие кухни в базовой комплектации проектируют с запасом места под инженерию — это дешевле, чем потом выпиливать тумбу под уже смонтированный фильтр.</p>
+<h2 id="toc-10-частые-вопросы">Частые вопросы</h2>
+<div class="faq-list">
+<details class="faq-item">
+<summary>Какой фильтр для кухни выбрать при жёсткой воде из скважины?</summary>
+<div class="faq-answer">При жёсткости выше 10 мг-экв/л и воде из скважины или колодца нужен фильтр с обратным осмосом — он снижает жёсткость и убирает соли тяжёлых металлов почти полностью. Комплект стоит от 12 000 до 30 000 ₽.</div>
+</details>
+<details class="faq-item">
+<summary>Как часто менять картриджи в проточном фильтре под мойку?</summary>
+<div class="faq-answer">Трёхступенчатый фильтр под мойку с ресурсом 8 000-10 000 л меняют раз в 6-8 месяцев при потреблении около 3 литров питьевой воды в день на семью из 3-4 человек.</div>
+</details>
+<details class="faq-item">
+<summary>Можно ли поставить фильтр обратного осмоса в стандартную тумбу 60 см?</summary>
+<div class="faq-answer">Тесно: колба и бак на 8 литров занимают почти весь объём тумбы 60 см. Комфортнее закладывать секцию от 80 см или отдельный пенал ещё на этапе проекта кухни.</div>
+</details>
+<details class="faq-item">
+<summary>Нужен ли угольный фильтр для вытяжки, если она подключена к вентиляции?</summary>
+<div class="faq-answer">Нет. Угольный фильтр ставят только в вытяжках рециркуляции без отвода воздуха в вентканал. При прямом подключении к вентиляции угольный фильтр не нужен.</div>
+</details>
+<details class="faq-item">
+<summary>Сколько стоит отверстие под кран фильтра в столешнице из искусственного камня?</summary>
+<div class="faq-answer">Отверстие диаметром 12-35 мм в акриле или кварце делают на этапе производства столешницы — сверлить готовую плиту камня самостоятельно рискованно, может пойти трещина.</div>
+</details>
+<details class="faq-item">
+<summary>Как The Kitchen помогает встроить фильтр в кухню на этапе проекта?</summary>
+<div class="faq-answer">Дизайнер выезжает на замер до 60 км от МКАД и закладывает нишу под фильтр в тумбе под мойкой ещё в дизайн-проекте, который готовят за 1 час на встрече.</div>
+</details>
+</div>
+
+<section class="tk-kuhni" aria-label="Доступные кухни фабрики"><h2 class="tk-kuhni__title">Доступные кухни фабрики</h2><div class="tk-kuhni__list"><div class="p-card tk-kuhni__card"><a class="p-img-link" href="https://thekitchen.msk.ru/kitchen/graf/"><img width="600" height="450" src="https://thekitchen.msk.ru/wp-content/uploads/2026/04/Кухня_Граф_1-600x450.png" class="p-img" alt="Кухня «Граф» — прямая, серая матовая, в современном стиле" loading="lazy" decoding="async" /></a><div class="p-body"><a class="p-title" href="https://thekitchen.msk.ru/kitchen/graf/">Кухня «Граф»</a><div class="p-price-row"><span class="p-price">от 79 600 ₽</span></div><div class="tk-kuhni__monthly">от 6 700 ₽/мес · рассрочка 0% на 12 месяцев</div><a class="tk-kuhni__btn" href="https://thekitchen.msk.ru/kitchen/graf/">Смотреть кухню</a></div></div><div class="p-card tk-kuhni__card"><a class="p-img-link" href="https://thekitchen.msk.ru/kitchen/arvika/"><img width="600" height="450" src="https://thekitchen.msk.ru/wp-content/uploads/2026/05/редакция__1-4-600x450.webp" class="p-img" alt="Кухня «Арвика» — угловая, бежевая матовая, в минимализме" loading="lazy" decoding="async" /></a><div class="p-body"><a class="p-title" href="https://thekitchen.msk.ru/kitchen/arvika/">Кухня «Арвика»</a><div class="p-price-row"><span class="p-price">от 106 103 ₽</span></div><div class="tk-kuhni__monthly">от 8 900 ₽/мес · рассрочка 0% на 12 месяцев</div><a class="tk-kuhni__btn" href="https://thekitchen.msk.ru/kitchen/arvika/">Смотреть кухню</a></div></div><div class="p-card tk-kuhni__card"><a class="p-img-link" href="https://thekitchen.msk.ru/kitchen/komo/"><img width="600" height="450" src="https://thekitchen.msk.ru/wp-content/uploads/2026/05/komo-03-600x450.webp" class="p-img" alt="Кухня «Комо» — прямая, белая матовая, в неоклассике" loading="lazy" decoding="async" /></a><div class="p-body"><a class="p-title" href="https://thekitchen.msk.ru/kitchen/komo/">Кухня «Комо»</a><div class="p-price-row"><span class="p-price">от 60 000 ₽</span></div><div class="tk-kuhni__monthly">от 5 000 ₽/мес · рассрочка 0% на 12 месяцев</div><a class="tk-kuhni__btn" href="https://thekitchen.msk.ru/kitchen/komo/">Смотреть кухню</a></div></div></div><a class="tk-kuhni__all" href="https://thekitchen.msk.ru/catalog/">Весь каталог кухонь →</a><p class="tk-kuhni__note">Рассрочку 0% предоставляют банки-партнёры. Итоговая стоимость — после замера.</p></section><aside class="tk-blog-catalog-links" style="margin:32px 0;padding:24px;background:#fafaf8;border-radius:12px;border:1px solid #e8e8e6;"><h3 id="toc-11-смотрите-в-каталоге">Смотрите в каталоге</h3><ul style="margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px;"><li><a href="https://thekitchen.msk.ru/catalog/uglovye/">Угловые кухни</a></li><li><a href="https://thekitchen.msk.ru/catalog/belaya-kuhnya/">Белые кухни</a></li><li><a href="https://thekitchen.msk.ru/catalog/sovremennaya/">Современные кухни</a></li></ul></aside>  </div>
+
+    <aside class="article-toc-wrap">
+    <div class="article-toc" id="article-toc">
+      <div class="article-toc-title">Содержание</div>
+      <nav class="article-toc-list">
+                  <a href="#toc-0-какой-фильтр-для-кухни-выбрать-краткий-ответ"
+             class="article-toc-link article-toc-link--h2"
+             data-target="toc-0-какой-фильтр-для-кухни-выбрать-краткий-ответ">
+            Какой фильтр для кухни выбрать: краткий ответ          </a>
+                  <a href="#toc-1-почему-фильтр-под-мойкой-ломает-готовую-кухню"
+             class="article-toc-link article-toc-link--h2"
+             data-target="toc-1-почему-фильтр-под-мойкой-ломает-готовую-кухню">
+            Почему фильтр под мойкой ломает готовую кухню          </a>
+                  <a href="#toc-2-виды-фильтров-для-кухни-от-кувшина-до-обратного-осмоса"
+             class="article-toc-link article-toc-link--h2"
+             data-target="toc-2-виды-фильтров-для-кухни-от-кувшина-до-обратного-осмоса">
+            Виды фильтров для кухни: от кувшина до обратного осмоса          </a>
+                  <a href="#toc-3-фильтр-под-мойку-проточный-или-тр-хступенчатый"
+             class="article-toc-link article-toc-link--h3"
+             data-target="toc-3-фильтр-под-мойку-проточный-или-тр-хступенчатый">
+            Фильтр под мойку: проточный или трёхступенчатый          </a>
+                  <a href="#toc-4-обратный-осмос-когда-он-оправдан"
+             class="article-toc-link article-toc-link--h3"
+             data-target="toc-4-обратный-осмос-когда-он-оправдан">
+            Обратный осмос: когда он оправдан          </a>
+                  <a href="#toc-5-фильтр-для-вытяжки-жировой-и-угольный"
+             class="article-toc-link article-toc-link--h2"
+             data-target="toc-5-фильтр-для-вытяжки-жировой-и-угольный">
+            Фильтр для вытяжки: жировой и угольный          </a>
+                  <a href="#toc-6-как-выбрать-фильтр-по-ж-сткости-воды-и-площади-кухни"
+             class="article-toc-link article-toc-link--h2"
+             data-target="toc-6-как-выбрать-фильтр-по-ж-сткости-воды-и-площади-кухни">
+            Как выбрать фильтр по жёсткости воды и площади кухни          </a>
+                  <a href="#toc-7-ч-рный-список-ошибок-при-выборе-и-установке-фильтра"
+             class="article-toc-link article-toc-link--h2"
+             data-target="toc-7-ч-рный-список-ошибок-при-выборе-и-установке-фильтра">
+            Чёрный список ошибок при выборе и установке фильтра          </a>
+                  <a href="#toc-8-как-встроить-фильтр-в-кухонный-гарнитур-без-потери-места"
+             class="article-toc-link article-toc-link--h2"
+             data-target="toc-8-как-встроить-фильтр-в-кухонный-гарнитур-без-потери-места">
+            Как встроить фильтр в кухонный гарнитур без потери места          </a>
+                  <a href="#toc-9-что-не-получится-рассчитать-без-замера"
+             class="article-toc-link article-toc-link--h2"
+             data-target="toc-9-что-не-получится-рассчитать-без-замера">
+            Что не получится рассчитать без замера          </a>
+                  <a href="#toc-10-частые-вопросы"
+             class="article-toc-link article-toc-link--h2"
+             data-target="toc-10-частые-вопросы">
+            Частые вопросы          </a>
+                  <a href="#toc-11-смотрите-в-каталоге"
+             class="article-toc-link article-toc-link--h3"
+             data-target="toc-11-смотрите-в-каталоге">
+            Смотрите в каталоге          </a>
+              </nav>
+    </div>
+  </aside>
+  </div>
+
+<section class="related-articles">
+  <div class="container">
+    <h2 class="related-articles-title">Читайте также в рубрике «Гайды»</h2>
+    <div class="blog-grid">
+              <a href="https://thekitchen.msk.ru/taburet-dlya-kuhni-derevyannyy/" class="blog-card">
+                      <div class="blog-card-img"><img width="600" height="450" src="https://thekitchen.msk.ru/wp-content/uploads/2026/11/kuhnya-bari-01-tk-600x450.webp" class="attachment-card-thumb size-card-thumb wp-post-image" alt="Кухня «Бари» — прямая, светло-серый / дерево" decoding="async" /></div>
+                    <div class="blog-card-body">
+            <h3 class="blog-card-title">Табурет для кухни деревянный: виды, размеры, как выбрать</h3>
+            <div class="blog-card-excerpt">Табурет для кухни деревянный: породы дерева, высота под столешницу, цены. Разбор моделей и советы по подбору под белую,&hellip;</div>
+            <div class="blog-card-meta">13.08.2026 · <span class="blog-card-link">Читать &rarr;</span></div>
+          </div>
+        </a>
+              <a href="https://thekitchen.msk.ru/divan-dlya-kuhni-pryamoy/" class="blog-card">
+                      <div class="blog-card-img"><img width="600" height="450" src="https://thekitchen.msk.ru/wp-content/uploads/2026/04/Кухня_Вильнюс_1-600x450.jpg" class="attachment-card-thumb size-card-thumb wp-post-image" alt="Кухня «Вильнюс» — прямая, белая матовая, в классическом стиле" decoding="async" loading="lazy" /></div>
+                    <div class="blog-card-body">
+            <h3 class="blog-card-title">Диван для кухни прямой: размеры, виды и как выбрать</h3>
+            <div class="blog-card-excerpt">Прямой диван для кухни — размеры от 120 до 200 см, обивка, цены и планировка. Как выбрать под&hellip;</div>
+            <div class="blog-card-meta">02.07.2026 · <span class="blog-card-link">Читать &rarr;</span></div>
+          </div>
+        </a>
+              <a href="https://thekitchen.msk.ru/uglovoy-shkaf-na-kuhne/" class="blog-card">
+                      <div class="blog-card-img"><img width="600" height="400" src="https://thekitchen.msk.ru/wp-content/uploads/2026/04/Кухня_Норд_1-600x400.png" class="attachment-card-thumb size-card-thumb wp-post-image" alt="Кухня «Норд» — угловая, матовая под дерево, в современном стиле" decoding="async" loading="lazy" /></div>
+                    <div class="blog-card-body">
+            <h3 class="blog-card-title">Угловой шкаф на кухне: виды, размеры и как выбрать</h3>
+            <div class="blog-card-excerpt">Угловой шкаф на кухне: карусель, Lemans или глухой угол — разбираем конструкции, размеры и цены. Как не потерять&hellip;</div>
+            <div class="blog-card-meta">27.05.2026 · <span class="blog-card-link">Читать &rarr;</span></div>
+          </div>
+        </a>
+              <a href="https://thekitchen.msk.ru/ruchki-dlya-kuhonnoy-mebeli/" class="blog-card">
+                      <div class="blog-card-img"><img width="505" height="400" src="https://thekitchen.msk.ru/wp-content/uploads/2026/04/Кухня_Кварц_1.png" class="attachment-card-thumb size-card-thumb wp-post-image" alt="Кухня «Кварц» — угловая, белая глянцевая, в минимализме" decoding="async" loading="lazy" srcset="https://thekitchen.msk.ru/wp-content/uploads/2026/04/Кухня_Кварц_1.png 505w, https://thekitchen.msk.ru/wp-content/uploads/2026/04/Кухня_Кварц_1-300x238.png 300w" sizes="auto, (max-width: 505px) 100vw, 505px" /></div>
+                    <div class="blog-card-body">
+            <h3 class="blog-card-title">Ручки для кухонной мебели: виды, размеры и как выбрать</h3>
+            <div class="blog-card-excerpt">Ручки для кухонной мебели: виды (скобы, кнопки, профильные), размеры от 96 до 320 мм, материалы и цены в&hellip;</div>
+            <div class="blog-card-meta">26.05.2026 · <span class="blog-card-link">Читать &rarr;</span></div>
+          </div>
+        </a>
+          </div>
+  </div>
+</section>
+
+
+<!-- CTA — замер (сильный, с формой) -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-card">
+      <div>
+        <h2>Закажите дизайн-проект<br>вашей кухни — 0 ₽</h2>
+        <p>Получите готовый дизайн-проект вашей кухни за 1 час — дизайнер приедет к вам домой.</p>
+        <ul class="cta-list">
+          <li>Спроектируете кухню вместе с дизайнером — откроете каждый ящик в 3D</li>
+          <li>Потрогаете 50+ образцов фасадов и покрытий — выберете на месте</li>
+          <li>Узнаете точную стоимость — с подбором под ваш бюджет</li>
+          <li>Замер помещения до сантиметра</li>
+        </ul>
+        <div class="cta-stats">
+          <div class="cta-stat"><div class="num">50+</div><div class="label">образцов с собой</div></div>
+          <div class="cta-stat"><div class="num">1 час</div><div class="label">готовый проект</div></div>
+          <div class="cta-stat"><div class="num">до 60 км</div><div class="label">от МКАД</div></div>
+        </div>
+        <p class="cta-or">Или просто <a href="https://thekitchen.msk.ru/catalog/">посмотрите каталог The Kitchen →</a></p>
+      </div>
+      <div class="cta-form">
+        <form class="tk-form" data-form-name="Заказать замер (блог)">
+          <div class="field"><label>Ваше имя</label><input type="text" name="name" placeholder="Иван" required></div>
+          <div class="field"><label>Телефон</label><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div>
+          <div class="field"><label>Удобная дата</label><input type="text" name="date" class="datepicker" placeholder="Выберите дату" readonly></div>
+          <input type="hidden" name="roistat_visit" class="js-roistat">
+          <input type="hidden" name="utm_source" class="js-utm" data-param="utm_source">
+          <input type="hidden" name="utm_medium" class="js-utm" data-param="utm_medium">
+          <input type="hidden" name="utm_campaign" class="js-utm" data-param="utm_campaign">
+          <input type="hidden" name="utm_term" class="js-utm" data-param="utm_term">
+          <input type="hidden" name="utm_content" class="js-utm" data-param="utm_content">
+          <input type="hidden" name="page_url" class="js-page-url">
+          <input type="hidden" name="form_name" value="Заказать замер (блог)">
+          <div class="field-checkbox">
+            <input type="checkbox" id="blog-agree" required>
+            <label for="blog-agree">Я даю согласие на обработку персональных данных и соглашаюсь с&nbsp;<a href="https://thekitchen.msk.ru/privacy-policy/">политикой конфиденциальности</a></label>
+          </div>
+          <button type="submit" class="btn-red submit-btn">Заказать замер</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Col 1: Brand -->
+      <div class="footer-col">
+        <a href="https://thekitchen.msk.ru/" class="footer-logo">
+          <img src="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/logo.webp" width="660" height="178" alt="The Kitchen — мебельная фабрика" loading="lazy" decoding="async">
+        </a>
+        <p class="footer-desc">Фабрика кухонь на заказ в Москве.<br>Собственное производство. Опыт 20+ лет.</p>
+        <div class="footer-social">
+                      <a href="https://vk.ru/thekitchenmsk" target="_blank" rel="noopener" aria-label="VKontakte" class="footer-social-icon footer-social-vk">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="#fff"><path d="M12.785 16.241s.288-.032.435-.194c.135-.148.131-.427.131-.427s-.02-1.304.576-1.496c.588-.19 1.341 1.26 2.14 1.818.605.422 1.064.33 1.064.33l2.137-.03s1.117-.071.587-.964c-.043-.073-.308-.661-1.588-1.87-1.34-1.264-1.16-1.059.453-3.246.983-1.331 1.376-2.145 1.253-2.493-.117-.332-.84-.244-.84-.244l-2.406.015s-.178-.025-.31.056c-.13.079-.213.262-.213.262s-.382 1.03-.89 1.907c-1.07 1.85-1.499 1.948-1.674 1.832-.407-.267-.305-1.075-.305-1.65 0-1.794.267-2.541-.521-2.732-.262-.064-.454-.106-1.123-.113-.86-.009-1.587.003-1.999.207-.274.136-.485.439-.356.456.159.022.519.099.71.363.246.341.237 1.107.237 1.107s.142 2.11-.33 2.371c-.325.18-.77-.187-1.725-1.865-.489-.859-.859-1.81-.859-1.81s-.07-.176-.198-.27c-.154-.114-.37-.149-.37-.149l-2.286.015s-.343.01-.469.161c-.112.135-.009.412-.009.412s1.79 4.258 3.817 6.403c1.858 1.967 3.968 1.838 3.968 1.838h.957z"/></svg>
+            </a>
+                                <a href="https://max.ru/u/f9LHodD0cOLrvxbOAdWzT-5VGuFVogjMrAcOcXIrJxwTUSNgL_q5Z1aUhGI" target="_blank" rel="noopener" aria-label="MAX" class="footer-social-icon footer-social-max">
+              <svg viewBox="0 0 1000 1000" width="20" height="20"><path fill="#fff" fill-rule="evenodd" d="M508 878c-75 0-110-11-170-55-39 50-160 88-165 22 0-49-11-91-24-137-15-56-31-119-31-210 0-216 178-379 388-379 211 0 376 171 376 381 1 208-167 377-374 378m3-572c-103-5-183 66-200 177-15 92 11 205 33 210 11 3 37-19 54-35a190 190 0 0093 33c106 5 197-76 204-182 4-106-78-197-184-203Z"/></svg>
+            </a>
+                  </div>
+      </div>
+
+      <!-- Col 2: Catalog -->
+      <div class="footer-col">
+        <div class="footer-col-title">Каталог</div>
+        <a href="https://thekitchen.msk.ru/catalog/uglovye/">Угловые кухни</a>
+        <a href="https://thekitchen.msk.ru/catalog/pryamye/">Прямые кухни</a>
+        <a href="https://thekitchen.msk.ru/catalog/s-ostrovom/">Кухни с островом</a>
+        <a href="https://thekitchen.msk.ru/catalog/">Весь каталог моделей</a>
+      </div>
+
+      <!-- Col 3: Company -->
+      <div class="footer-col">
+        <div class="footer-col-title">Компания</div>
+        <a href="https://thekitchen.msk.ru/proizvodstvo/">Производство</a>
+        <a href="https://thekitchen.msk.ru/materialy/">Материалы</a>
+        <a href="https://thekitchen.msk.ru/onas/">О нас</a>
+        <a href="https://thekitchen.msk.ru/akcii/">Акции</a>
+        <a href="https://thekitchen.msk.ru/servis/">Служба сервиса</a>
+        <a href="https://thekitchen.msk.ru/blog/">Блог</a>
+      </div>
+
+      <!-- Col 4: Contacts -->
+      <div class="footer-col">
+        <div class="footer-col-title">Контакты</div>
+        <a href="tel:+74993024239" style="color:var(--white);font-weight:700">
+          +7 (499) 302-42-39        </a>
+        <a href="mailto:info@thekitchen.msk.ru">info@thekitchen.msk.ru</a>
+                <a href="https://yandex.ru/maps/org/the_kitchen/148063224094/" target="_blank" rel="noopener">109316, г. Москва, пр-кт Волгоградский, д. 47 — офис, на карте</a>
+        <span style="display:block;font-size:13px;color:var(--g500);padding:5px 0;margin-top:8px">Пн-Вс: 09:00 — 21:00</span>
+      </div>
+    </div>
+    <!-- Geo cities -->
+    <div class="footer-cities">
+      <div class="footer-col-title">Кухни на заказ по Москве и МО</div>
+      <div class="footer-cities-grid">
+                <a href="https://thekitchen.msk.ru/kuhni-v-koroleve/">Кухни в Королёве</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-podolske/">Кухни в Подольске</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-balashikhe/">Кухни в Балашихе</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-khimkah/">Кухни в Химках</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-mytishchakh/">Кухни в Мытищах</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-lyubertsah/">Кухни в Люберцах</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-pushkino/">Кухни в Пушкино</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-odintsovo/">Кухни в Одинцово</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-shchelkove/">Кухни в Щёлково</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-krasnogorske/">Кухни в Красногорске</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-vidnom/">Кухни в Видном</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-reutove/">Кухни в Реутове</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-troitske/">Кухни в Троицке</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-dolgoprudnom/">Кухни в Долгопрудном</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-kotelnikah/">Кухни в Котельниках</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-domodedovo/">Кухни в Домодедово</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-zhukovskom/">Кухни в Жуковском</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-ramenskom/">Кухни в Раменском</a>
+                <a href="https://thekitchen.msk.ru/kuhni-v-dzerzhinskom/">Кухни в Дзержинском</a>
+              </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 ООО «Мебельная Фабрика Китчен» · ИНН 9722045455 · ОГРН 1237700314444</span>
+      <a href="https://thekitchen.msk.ru/privacy-policy/">Политика конфиденциальности</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ====== POPUPS ====== -->
+<!-- Popup: Квиз «Рассчитать стоимость» -->
+<div class="popup" id="popup-calc">
+  <div class="popup-overlay"></div>
+  <div class="popup-content popup-content--quiz">
+    <button class="popup-close" aria-label="Закрыть">&times;</button>
+
+    <!-- Progress bar -->
+    <div class="quiz-progress"><div class="quiz-progress-bar" style="width:25%"></div></div>
+
+    <!-- Step 1: Форма -->
+    <div class="quiz-step active" data-step="1">
+      <div class="quiz-step-num">Шаг 1 из 4</div>
+      <h3 class="quiz-title">Какая форма кухни вас интересует?</h3>
+      <div class="quiz-options">
+        <button class="quiz-opt" data-value="Прямая">
+          <svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="16" width="40" height="20" rx="2"/><line x1="4" y1="20" x2="44" y2="20"/></svg>
+          <span>Прямая</span>
+        </button>
+        <button class="quiz-opt" data-value="Угловая">
+          <svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 16h24v20H4zM28 16v20h16V28"/><line x1="4" y1="20" x2="28" y2="20"/><line x1="28" y1="20" x2="44" y2="20"/></svg>
+          <span>Угловая</span>
+        </button>
+        <button class="quiz-opt" data-value="П-образная">
+          <svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 16h40v20h-12V24H16v12H4z"/><line x1="4" y1="20" x2="44" y2="20"/></svg>
+          <span>П-образная</span>
+        </button>
+        <button class="quiz-opt" data-value="С островом">
+          <svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="8" width="40" height="14" rx="2"/><line x1="4" y1="12" x2="44" y2="12"/><rect x="14" y="30" width="20" height="10" rx="2"/></svg>
+          <span>С островом</span>
+        </button>
+        <button class="quiz-opt" data-value="Пока не знаю">
+          <svg width="32" height="32" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="24" r="16"/><path d="M18 20a6 6 0 0112 0c0 4-6 4-6 8"/><circle cx="24" cy="34" r="1.5" fill="currentColor"/></svg>
+          <span>Пока не знаю</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Step 2: Размер -->
+    <div class="quiz-step" data-step="2">
+      <div class="quiz-step-num">Шаг 2 из 4</div>
+      <h3 class="quiz-title">Какой примерный размер кухни?</h3>
+      <p class="quiz-hint">Если угловая — укажите длину большей стены</p>
+      <div class="quiz-options quiz-options--list">
+        <button class="quiz-opt" data-value="До 2 метров">До 2 метров</button>
+        <button class="quiz-opt" data-value="2–3 метра">2–3 метра</button>
+        <button class="quiz-opt" data-value="3–4 метра">3–4 метра</button>
+        <button class="quiz-opt" data-value="Больше 4 метров">Больше 4 метров</button>
+      </div>
+      <button class="quiz-back">&larr; Назад</button>
+    </div>
+
+    <!-- Step 3: Бюджет -->
+    <div class="quiz-step" data-step="3">
+      <div class="quiz-step-num">Шаг 3 из 4</div>
+      <h3 class="quiz-title">На какой бюджет ориентируетесь?</h3>
+      <p class="quiz-hint">В каждом бюджете есть достойные решения</p>
+      <div class="quiz-options quiz-options--list">
+        <button class="quiz-opt" data-value="До 100 000 ₽">До 100 000 ₽</button>
+        <button class="quiz-opt" data-value="100–200 000 ₽">100–200 000 ₽</button>
+        <button class="quiz-opt" data-value="200–300 000 ₽">200–300 000 ₽</button>
+        <button class="quiz-opt" data-value="Больше 300 000 ₽">Больше 300 000 ₽</button>
+      </div>
+      <button class="quiz-back">&larr; Назад</button>
+    </div>
+
+    <!-- Step 4: Сроки -->
+    <div class="quiz-step" data-step="4">
+      <div class="quiz-step-num">Шаг 4 из 4</div>
+      <h3 class="quiz-title">Когда планируете установить кухню?</h3>
+      <div class="quiz-options quiz-options--list">
+        <button class="quiz-opt" data-value="В этом месяце">В этом месяце</button>
+        <button class="quiz-opt" data-value="От 1 до 3 месяцев">От 1 до 3 месяцев</button>
+        <button class="quiz-opt" data-value="Через 3–6 месяцев">Через 3–6 месяцев</button>
+        <button class="quiz-opt" data-value="Пока просто смотрю">Пока просто смотрю</button>
+      </div>
+      <button class="quiz-back">&larr; Назад</button>
+    </div>
+
+    <!-- Step 5: Контакты -->
+    <div class="quiz-step" data-step="5">
+      <div class="quiz-step-num">Последний шаг</div>
+      <h3 class="quiz-title">Оставьте контакт для расчёта</h3>
+      <p class="quiz-hint">Менеджер свяжется в течение 15 минут</p>
+      <form class="tk-form" data-form-name="Квиз: Рассчитать стоимость" data-goal="lead_calc" data-source="main_popup" id="quiz-form">
+        <div class="field"><label>Ваше имя</label><input type="text" name="name" placeholder="Иван" required></div>
+        <div class="field"><label>Телефон</label><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div>
+        <div class="field">
+          <label>Удобный способ связи</label>
+          <div class="messenger-select">
+            <label class="msg-opt"><input type="radio" name="messenger" value="phone" checked><span class="msg-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E31E24" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.81.36 1.6.68 2.35a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.75.32 1.54.55 2.35.68A2 2 0 0122 16.92z"/></svg> Звонок</span></label>
+            <label class="msg-opt"><input type="radio" name="messenger" value="telegram"><span class="msg-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="#2AABEE"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.53 8.15l-1.8 8.5c-.13.6-.5.75-.99.47l-2.75-2.03-1.33 1.27c-.15.15-.27.27-.55.27l.2-2.8 5.1-4.6c.22-.2-.05-.3-.34-.13l-6.3 3.97-2.72-.85c-.6-.18-.6-.58.12-.87l10.6-4.1c.5-.17.93.13.76.87z"/></svg> Telegram</span></label>
+            <label class="msg-opt"><input type="radio" name="messenger" value="whatsapp"><span class="msg-btn"><svg width="16" height="16" viewBox="0 0 24 24" fill="#25D366"><path d="M12 0C5.37 0 0 5.37 0 12c0 2.12.55 4.13 1.6 5.93L0 24l6.27-1.64A11.94 11.94 0 0012 24c6.63 0 12-5.37 12-12S18.63 0 12 0zm5.95 16.97c-.25.7-1.47 1.37-2.03 1.44-.53.07-1.2.1-1.94-.12a17.8 17.8 0 01-1.75-.65c-3.08-1.33-5.1-4.45-5.25-4.65-.15-.2-1.26-1.68-1.26-3.2s.8-2.27 1.08-2.58c.28-.3.62-.38.83-.38h.6c.19 0 .45-.07.7.54.26.62.87 2.13.95 2.28.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.17-.31.38-.45.51-.15.15-.3.3-.13.6.17.3.78 1.28 1.67 2.07 1.15 1.02 2.12 1.34 2.42 1.49.3.15.47.13.65-.08.17-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.08.12.08.72-.17 1.42z"/></svg> WhatsApp<sup class="wa-mark">*</sup></span></label>
+            <label class="msg-opt"><input type="radio" name="messenger" value="max"><span class="msg-btn"><svg width="16" height="16" viewBox="0 0 1000 1000"><defs><linearGradient id="max-g" x1="118" x2="1000" y1="761" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4cf"/><stop offset=".66" stop-color="#53e"/><stop offset="1" stop-color="#93d"/></linearGradient></defs><rect width="1000" height="1000" fill="url(#max-g)" rx="250"/><path fill="#fff" fill-rule="evenodd" d="M508 878c-75 0-110-11-170-55-39 50-160 88-165 22 0-49-11-91-24-137-15-56-31-119-31-210 0-216 178-379 388-379 211 0 376 171 376 381 1 208-167 377-374 378m3-572c-103-5-183 66-200 177-15 92 11 205 33 210 11 3 37-19 54-35a190 190 0 0093 33c106 5 197-76 204-182 4-106-78-197-184-203Z"/></svg> Max</span></label>
+          </div>
+          <p class="wa-disclaimer">* WhatsApp&nbsp;— продукт Meta Platforms, Inc., признанной в&nbsp;РФ экстремистской организацией, её деятельность запрещена на&nbsp;территории РФ.</p>
+        </div>
+        <div class="field" id="tg-nick-field" style="display:none">
+          <label>Ник в Telegram</label>
+          <input type="text" name="telegram_nick" placeholder="@username">
+        </div>
+        <input type="hidden" name="quiz_shape" id="quiz-shape">
+        <input type="hidden" name="quiz_size" id="quiz-size">
+        <input type="hidden" name="quiz_budget" id="quiz-budget">
+        <input type="hidden" name="quiz_timing" id="quiz-timing">
+        <input type="hidden" name="roistat_visit" class="js-roistat">
+        <input type="hidden" name="utm_source" class="js-utm" data-param="utm_source">
+        <input type="hidden" name="utm_medium" class="js-utm" data-param="utm_medium">
+        <input type="hidden" name="utm_campaign" class="js-utm" data-param="utm_campaign">
+        <input type="hidden" name="utm_term" class="js-utm" data-param="utm_term">
+        <input type="hidden" name="utm_content" class="js-utm" data-param="utm_content">
+        <input type="hidden" name="page_url" class="js-page-url">
+        <input type="hidden" name="form_name" value="Квиз: Рассчитать стоимость">
+        <div class="field-checkbox">
+          <input type="checkbox" id="quiz-agree" required>
+          <label for="quiz-agree">Я даю согласие на обработку персональных данных и соглашаюсь с&nbsp;<a href="https://thekitchen.msk.ru/privacy-policy/">политикой конфиденциальности</a></label>
+        </div>
+        <button type="submit" class="btn-red submit-btn">Получить расчёт</button>
+      </form>
+      <button class="quiz-back">&larr; Назад</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- Popup: Заказать замер -->
+<div class="popup" id="popup-3d">
+  <div class="popup-overlay"></div>
+  <div class="popup-content popup-content--wide">
+    <button class="popup-close" aria-label="Закрыть">&times;</button>
+    <div class="popup-cta">
+      <div>
+        <h3>Закажите дизайн-проект<br>вашей кухни — 0 ₽</h3>
+        <p>Дизайнер приедет к вам, замерит помещение до сантиметра и за 1 час соберёт 3D-проект с точным расчётом стоимости.</p>
+        <ul class="cta-list">
+          <li>Увидите свою кухню в 3D — откроете каждый ящик ещё до заказа</li>
+          <li>Потрогаете 50+ образцов фасадов и покрытий — выберете на месте</li>
+          <li>Получите точную смету — с подбором материалов под ваш бюджет</li>
+          <li>Проект и расчёт остаются у вас — решение принимаете без спешки</li>
+        </ul>
+        <div class="cta-stats">
+          <div class="cta-stat"><div class="num">0 &#8381;</div><div class="label">дизайн-проект</div></div>
+          <div class="cta-stat"><div class="num">1 час</div><div class="label">готовый проект</div></div>
+          <div class="cta-stat"><div class="num">до 60 км</div><div class="label">от МКАД</div></div>
+        </div>
+      </div>
+      <div class="cta-form">
+        <form class="tk-form" data-form-name="Заказать замер (попап)" data-goal="lead_zamer" data-source="main_popup">
+          <div class="field"><label>Ваше имя</label><input type="text" name="name" placeholder="Иван" required></div>
+          <div class="field"><label>Телефон</label><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div>
+          <div class="field"><label>Удобная дата</label><input type="text" name="date" class="datepicker" placeholder="Выберите дату" readonly></div>
+          <input type="hidden" name="roistat_visit" class="js-roistat">
+          <input type="hidden" name="utm_source" class="js-utm" data-param="utm_source">
+          <input type="hidden" name="utm_medium" class="js-utm" data-param="utm_medium">
+          <input type="hidden" name="utm_campaign" class="js-utm" data-param="utm_campaign">
+          <input type="hidden" name="utm_term" class="js-utm" data-param="utm_term">
+          <input type="hidden" name="utm_content" class="js-utm" data-param="utm_content">
+          <input type="hidden" name="page_url" class="js-page-url">
+          <input type="hidden" name="form_name" value="Заказать замер (попап)">
+          <div class="field-checkbox">
+            <input type="checkbox" id="popup-agree" required>
+            <label for="popup-agree">Я даю согласие на обработку персональных данных и соглашаюсь с&nbsp;<a href="https://thekitchen.msk.ru/privacy-policy/">политикой конфиденциальности</a></label>
+          </div>
+          <button type="submit" class="btn-red submit-btn">Заказать дизайн-проект</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Popup: Служба сервиса -->
+<div class="popup" id="popup-service">
+  <div class="popup-overlay"></div>
+  <div class="popup-content popup-content--service">
+    <button class="popup-close" aria-label="Закрыть">&times;</button>
+    <h3 class="popup-service-title">Задайте вопрос в службу сервиса</h3>
+    <p class="popup-service-sub">Все обращения проверяются и контролируются лично генеральным директором.</p>
+    <form class="tk-form tk-form--compact" data-form-name="Служба сервиса" data-goal="lead_service" data-source="main_popup">
+      <div class="service-row">
+        <div class="field"><label>Имя</label><input type="text" name="name" placeholder="Иван" required></div>
+        <div class="field"><label>Телефон</label><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div>
+      </div>
+      <div class="field"><label>Номер договора</label><input type="text" name="contract_number" placeholder="МО 020 или ЯО 098 (СК)"></div>
+      <div class="field"><label>Описание проблемы</label><textarea name="message" rows="3" placeholder="Расскажите подробнее о Вашей проблеме" required></textarea></div>
+      <div class="field field--inline">
+        <input type="file" name="attachment[]" id="service-file" multiple accept="image/*,.pdf,.doc,.docx" style="display:none">
+        <label for="service-file" class="file-upload-btn-sm">📎 Прикрепить файл</label>
+        <span class="file-upload-name" id="service-file-name"></span>
+      </div>
+      <input type="hidden" name="roistat_visit" class="js-roistat">
+      <input type="hidden" name="utm_source" class="js-utm" data-param="utm_source">
+      <input type="hidden" name="utm_medium" class="js-utm" data-param="utm_medium">
+      <input type="hidden" name="utm_campaign" class="js-utm" data-param="utm_campaign">
+      <input type="hidden" name="utm_term" class="js-utm" data-param="utm_term">
+      <input type="hidden" name="utm_content" class="js-utm" data-param="utm_content">
+      <input type="hidden" name="page_url" class="js-page-url">
+      <input type="hidden" name="form_name" value="Служба сервиса">
+      <div class="field-checkbox">
+        <input type="checkbox" id="service-agree" required>
+        <label for="service-agree">Я даю согласие на обработку персональных данных и соглашаюсь с&nbsp;<a href="https://thekitchen.msk.ru/privacy-policy/">политикой конфиденциальности</a></label>
+      </div>
+      <button type="submit" class="btn-red submit-btn" style="width:100%">Отправить</button>
+    </form>
+  </div>
+</div>
+
+<!-- Popup: Видео производства -->
+<div class="video-popup" id="video-popup">
+  <div class="video-popup-overlay"></div>
+  <div class="video-popup-inner">
+    <button class="video-popup-close" aria-label="Закрыть">&times;</button>
+    <!-- src подставляется при открытии (ТЗ скорости 08.11.2026: плеер тянул 2,8 МБ сразу и был LCP-элементом) -->
+    <video controls controlslist="nodownload" disablepictureinpicture preload="none" playsinline id="video-popup-player" data-src="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/production-video.mp4"></video>
+  </div>
+</div>
+
+<script>
+(function(){
+  var btn = document.getElementById('adv-video-expand');
+  var wrap = document.getElementById('adv-video-wrap');
+  var popup = document.getElementById('video-popup');
+  var player = document.getElementById('video-popup-player');
+  var close = popup ? popup.querySelector('.video-popup-close') : null;
+  var overlay = popup ? popup.querySelector('.video-popup-overlay') : null;
+
+  function ensureSrc(){
+    if(player && !player.getAttribute('src') && player.dataset.src){ player.src = player.dataset.src; }
+  }
+  // Окно могут открыть и чужие кнопки (page-o-nas.php) — подставляем src при появлении класса is-open
+  if(popup && player && 'MutationObserver' in window){
+    new MutationObserver(function(){ if(popup.classList.contains('is-open')) ensureSrc(); })
+      .observe(popup, {attributes:true, attributeFilter:['class']});
+  }
+  function openVideo(){
+    if(!popup) return;
+    ensureSrc();
+    popup.classList.add('is-open');
+    document.body.classList.add('popup-open');
+    player.currentTime = 0;
+    player.play();
+  }
+  function closeVideo(){
+    if(!popup) return;
+    popup.classList.remove('is-open');
+    document.body.classList.remove('popup-open');
+    player.pause();
+  }
+
+  if(btn) btn.addEventListener('click', openVideo);
+  if(wrap) wrap.addEventListener('click', function(e){ if(e.target === wrap || e.target.tagName === 'VIDEO') openVideo(); });
+  if(close) close.addEventListener('click', closeVideo);
+  if(overlay) overlay.addEventListener('click', closeVideo);
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeVideo(); });
+})();
+
+// Quiz logic
+(function(){
+  var quiz = document.querySelector('#popup-calc .popup-content--quiz');
+  if(!quiz) return;
+  var steps = quiz.querySelectorAll('.quiz-step');
+  var bar = quiz.querySelector('.quiz-progress-bar');
+  var current = 1;
+  var answers = {};
+  var fieldMap = {1:'quiz-shape', 2:'quiz-size', 3:'quiz-budget', 4:'quiz-timing'};
+
+  function goTo(step){
+    current = step;
+    steps.forEach(function(s){ s.classList.toggle('active', +s.dataset.step === step); });
+    bar.style.width = Math.min(step/5*100, 100) + '%';
+  }
+
+  // Option click → save answer, go next
+  quiz.querySelectorAll('.quiz-opt').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var step = +this.closest('.quiz-step').dataset.step;
+      // highlight
+      this.closest('.quiz-options').querySelectorAll('.quiz-opt').forEach(function(b){ b.classList.remove('selected'); });
+      this.classList.add('selected');
+      // save
+      answers[step] = this.dataset.value;
+      var hidden = document.getElementById(fieldMap[step]);
+      if(hidden) hidden.value = this.dataset.value;
+      // next after brief delay
+      setTimeout(function(){ goTo(step + 1); }, 200);
+    });
+  });
+
+  // Back buttons
+  quiz.querySelectorAll('.quiz-back').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var step = +this.closest('.quiz-step').dataset.step;
+      goTo(step - 1);
+    });
+  });
+
+  // Reset on popup close
+  var popup = document.getElementById('popup-calc');
+  if(popup){
+    var overlay = popup.querySelector('.popup-overlay');
+    var close = popup.querySelector('.popup-close');
+    function resetQuiz(){
+      goTo(1);
+      answers = {};
+      quiz.querySelectorAll('.quiz-opt').forEach(function(b){ b.classList.remove('selected'); });
+    }
+    // Reset when popup opens
+    document.querySelectorAll('[data-popup="popup-calc"]').forEach(function(btn){
+      btn.addEventListener('click', resetQuiz);
+    });
+  }
+})();
+
+// Service form file upload label
+(function(){
+  var input = document.getElementById('service-file');
+  var nameSpan = document.getElementById('service-file-name');
+  if(!input || !nameSpan) return;
+  input.addEventListener('change', function(){
+    if(!this.files.length){ nameSpan.textContent = ''; return; }
+    if(this.files.length === 1) nameSpan.textContent = this.files[0].name;
+    else nameSpan.textContent = this.files.length + ' файла(ов)';
+  });
+})();
+
+// Telegram nick field toggle
+document.querySelectorAll('input[name="messenger"]').forEach(function(r){
+  r.addEventListener('change', function(){
+    var nick = document.getElementById('tg-nick-field');
+    if(nick) nick.style.display = this.value === 'telegram' ? '' : 'none';
+  });
+});
+
+// Hidden fields: Roistat, UTM, page URL
+(function(){
+  function getCookie(name){
+    var m = document.cookie.match(new RegExp('(?:^|; )'+name+'=([^;]*)'));
+    return m ? decodeURIComponent(m[1]) : '';
+  }
+  function getParam(name){
+    var url = new URL(window.location.href);
+    return url.searchParams.get(name) || sessionStorage.getItem(name) || '';
+  }
+  // Save UTM to sessionStorage on first visit
+  ['utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(function(p){
+    var v = new URL(window.location.href).searchParams.get(p);
+    if(v) sessionStorage.setItem(p, v);
+  });
+
+  function fillHidden(){
+    // Roistat visit_id
+    var rid = getCookie('roistat_visit') || (window.roistat ? window.roistat.getVisit() : '');
+    document.querySelectorAll('.js-roistat').forEach(function(el){ el.value = rid; });
+    // UTM
+    document.querySelectorAll('.js-utm').forEach(function(el){ el.value = getParam(el.dataset.param); });
+    // Page URL
+    document.querySelectorAll('.js-page-url').forEach(function(el){ el.value = window.location.href; });
+  }
+
+  // Fill on load and on popup open
+  document.addEventListener('DOMContentLoaded', fillHidden);
+  document.addEventListener('click', function(e){
+    if(e.target.matches('[data-popup]')) setTimeout(fillHidden, 100);
+  });
+})();
+
+// Flatpickr init
+document.addEventListener('DOMContentLoaded', function(){
+  if(typeof flatpickr === 'undefined') return;
+  flatpickr('.datepicker', {
+    locale: 'ru',
+    dateFormat: 'd.m.Y',
+    minDate: 'today',
+    disableMobile: false,
+    monthSelectorType: 'static'
+  });
+  // A11y: flatpickr на мобиле ставит tabindex="1" своему input — ломает
+  // порядок табуляции (Lighthouse: tabindex > 0). Снимаем.
+  document.querySelectorAll('.flatpickr-mobile[tabindex]').forEach(function(el){
+    el.removeAttribute('tabindex');
+  });
+});
+</script>
+
+<style>
+.flatpickr-calendar{font-family:'Figtree',sans-serif!important;border-radius:12px!important;box-shadow:0 8px 32px rgba(0,0,0,0.12)!important;border:1px solid #F5F5F3!important}
+.flatpickr-months{border-radius:12px 12px 0 0;background:#1E1E1C;padding:8px 0}
+.flatpickr-months .flatpickr-month{color:#fff;fill:#fff}
+.flatpickr-current-month .flatpickr-monthDropdown-months{color:#fff;background:#1E1E1C}
+.flatpickr-months .flatpickr-prev-month,.flatpickr-months .flatpickr-next-month{color:#fff;fill:#fff}
+.flatpickr-months .flatpickr-prev-month:hover svg,.flatpickr-months .flatpickr-next-month:hover svg{fill:#E31E24}
+.flatpickr-current-month input.cur-year{color:#fff}
+span.flatpickr-weekday{color:#8C8C8A;font-weight:600;font-size:12px}
+.flatpickr-day{border-radius:8px;font-weight:500}
+.flatpickr-day:hover{background:#FEF2F2;border-color:#FEF2F2;color:#E31E24}
+.flatpickr-day.selected{background:#E31E24!important;border-color:#E31E24!important;color:#fff!important}
+.flatpickr-day.today{border-color:#E31E24}
+.flatpickr-day.today:hover{background:#E31E24;color:#fff}
+@media (max-width: 480px){
+  .flatpickr-calendar{max-width:calc(100vw - 32px)!important;width:calc(100vw - 32px)!important}
+  .flatpickr-days,.dayContainer{min-width:0!important;max-width:100%!important;width:100%!important}
+  .flatpickr-day{max-width:14.2857%!important;height:36px!important;line-height:36px!important;font-size:14px!important}
+  .flatpickr-current-month{font-size:14px!important;padding:6px 0!important}
+  span.flatpickr-weekday{font-size:11px}
+}
+</style>
+
+<!-- Cookie Consent -->
+<div class="cookie-bar" id="cookie-bar">
+  <div class="cookie-bar-inner">
+    <p>Мы используем файлы cookie для улучшения работы сайта и аналитики. Продолжая пользоваться сайтом и нажимая «Принять», вы даёте согласие на&nbsp;обработку персональных данных через файлы cookie и&nbsp;соглашаетесь с <a href="https://thekitchen.msk.ru/privacy-policy/">политикой конфиденциальности</a>.</p>
+    <button class="btn-red cookie-accept" id="cookie-accept">Принять</button>
+  </div>
+</div>
+<script>
+(function(){
+  var bar = document.getElementById('cookie-bar');
+  var btn = document.getElementById('cookie-accept');
+  if(!bar || !btn) return;
+  if(localStorage.getItem('tk_cookie_ok')) { bar.style.display='none'; return; }
+  bar.classList.add('is-visible');
+  btn.addEventListener('click', function(){
+    localStorage.setItem('tk_cookie_ok','1');
+    bar.classList.remove('is-visible');
+    setTimeout(function(){ bar.style.display='none'; }, 400);
+  });
+})();
+</script>
+
+<!-- ====== Яндекс.Метрика — глобальные цели (формы, клики, попапы) ====== -->
+<script>
+(function(){
+  var YM_ID = 93533522;
+  var fired = {}; // анти-дубль для кликов в пределах сессии вкладки
+
+  // Всегда добавляем page_url в параметры целей — для разрезов по странице без переразметки
+  function enrichParams(params){
+    var base = {
+      page_url: location.pathname + location.search,
+      page_path: location.pathname
+    };
+    if (!params) return base;
+    for (var k in params) if (Object.prototype.hasOwnProperty.call(params, k)) base[k] = params[k];
+    return base;
+  }
+
+  function goal(name, params, once){
+    if (!name) return;
+    if (once) { if (fired[name]) return; fired[name] = true; }
+    if (typeof ym !== 'function') return;
+    ym(YM_ID, 'reachGoal', name, enrichParams(params));
+  }
+
+  // --- Honeypot + поведенческие сигналы (детекция ботов без CAPTCHA) ---
+  function tkInjectHoneypot(f){
+    if (f._tkHpDone) return;
+    f._tkHpDone = true;
+    // Honeypot контейнер
+    var hp = document.createElement('div');
+    hp.style.cssText = 'position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none';
+    hp.setAttribute('aria-hidden', 'true');
+    hp.innerHTML = '<label>Не заполняйте это поле</label>' +
+      '<input type="text" name="hp_field_a" tabindex="-1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">' +
+      '<input type="text" name="hp_field_b" tabindex="-1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">';
+    f.appendChild(hp);
+    // Hidden-инпуты для трекинга
+    var trackers = {
+      '_form_open_at':   String(Date.now()),
+      'hp_mouse_count':  '0',
+      'hp_key_count':    '0',
+      'hp_focus_count':  '0',
+      'hp_touch_count':  '0',
+      'hp_scroll_count': '0',
+      'hp_first_input':  '-1',
+    };
+    var inputs = {};
+    Object.keys(trackers).forEach(function(name){
+      var t = document.createElement('input');
+      t.type = 'hidden'; t.name = name; t.value = trackers[name];
+      f.appendChild(t);
+      inputs[name] = t;
+    });
+    // Счётчики событий (truncate до 200 — защита от переполнения)
+    var counters = { mouse:0, key:0, focus:0, touch:0, scroll:0 };
+    var firstInput = -1;
+    function bump(k, max){
+      max = max || 200;
+      if (counters[k] >= max) return;
+      counters[k]++;
+      var name = 'hp_' + k + '_count';
+      if (inputs[name]) inputs[name].value = String(counters[k]);
+    }
+    f.addEventListener('mousemove', function(){ bump('mouse'); }, { passive: true });
+    f.addEventListener('mousedown', function(){ bump('mouse'); }, { passive: true });
+    f.addEventListener('keydown',   function(){ bump('key'); }, { passive: true });
+    f.addEventListener('focusin',   function(){ bump('focus'); });
+    f.addEventListener('touchstart',function(){ bump('touch'); }, { passive: true });
+    // Первый ввод — фиксируем относительно открытия формы
+    f.addEventListener('input', function(){
+      if (firstInput === -1) {
+        var openAt = parseInt(inputs._form_open_at.value, 10) || Date.now();
+        firstInput = Date.now() - openAt;
+        inputs.hp_first_input.value = String(firstInput);
+      }
+    }, { passive: true });
+    // Скролл — глобальный (форма редко скроллится сама)
+    var scrollFired = false;
+    window.addEventListener('scroll', function(){
+      if (scrollFired) return; scrollFired = true;
+      bump('scroll');
+    }, { passive: true, once: true });
+
+    // Отпечаток окружения для форензики фрода (28.08.2026): canvas-хеш + экран/таймзона/язык.
+    // Серийность отпечатков у «разных людей» = кликферма с одного устройства.
+    try {
+      var env = {
+        fp_hash:       tkFpHash(),
+        client_screen: (screen.width || 0) + 'x' + (screen.height || 0) + '@' + (window.devicePixelRatio || 1),
+        client_tz:     (Intl.DateTimeFormat().resolvedOptions().timeZone || ''),
+        client_lang:   (navigator.language || '') + '|' + ((navigator.languages || []).slice(0, 3).join(','))
+      };
+      Object.keys(env).forEach(function(name){
+        var t = document.createElement('input');
+        t.type = 'hidden'; t.name = name; t.value = String(env[name]).slice(0, 120);
+        f.appendChild(t);
+      });
+    } catch (e) {}
+  }
+
+  var _tkFpCache = null;
+  function tkFpHash(){
+    if (_tkFpCache) return _tkFpCache;
+    try {
+      var c = document.createElement('canvas');
+      c.width = 240; c.height = 60;
+      var x = c.getContext('2d');
+      x.textBaseline = 'top';
+      x.font = '14px Arial';
+      x.fillStyle = '#f60'; x.fillRect(120, 1, 62, 20);
+      x.fillStyle = '#069'; x.fillText('the.kitchen fp éèж', 2, 15);
+      x.fillStyle = 'rgba(102,204,0,.7)'; x.fillText('the.kitchen fp éèж', 4, 17);
+      var s = c.toDataURL() + '|' + (navigator.hardwareConcurrency || 0) + '|' + (navigator.platform || '') + '|' + (navigator.maxTouchPoints || 0);
+      var h = 5381;
+      for (var i = 0; i < s.length; i++) { h = ((h << 5) + h + s.charCodeAt(i)) | 0; }
+      _tkFpCache = (h >>> 0).toString(16);
+    } catch (e) { _tkFpCache = 'na'; }
+    return _tkFpCache;
+  }
+  document.querySelectorAll('.tk-form').forEach(tkInjectHoneypot);
+  document.addEventListener('focusin', function(e){
+    var f = e.target.closest && e.target.closest('.tk-form');
+    if (f) tkInjectHoneypot(f);
+  });
+
+  // --- Формы сайта (.tk-form) — отправка в Битрикс24 + цели Метрики ---
+  document.addEventListener('submit', function(e){
+    var form = e.target;
+    if (!form.classList || !form.classList.contains('tk-form')) return;
+    e.preventDefault();
+    tkInjectHoneypot(form); // на случай если фокуса не было
+
+    var btn = form.querySelector('button[type=submit]');
+    var btnText = btn ? btn.textContent : '';
+    if (btn) { btn.disabled = true; btn.textContent = 'Отправка...'; }
+
+    // 1. Заполняем скрытые поля Roistat visit + UTM + page_url прямо перед отправкой
+    var roistat = (function(){
+      var m = document.cookie.match(/roistat_visit=([^;]+)/);
+      if (m) return m[1];
+      return (window.roistat && window.roistat.getVisit) ? window.roistat.getVisit() : '';
+    })();
+    form.querySelectorAll('.js-roistat').forEach(function(el){ el.value = roistat; });
+
+    var qs = new URLSearchParams(location.search);
+    form.querySelectorAll('.js-utm').forEach(function(el){
+      var p = el.getAttribute('data-param');
+      if (p) el.value = qs.get(p) || '';
+    });
+    form.querySelectorAll('.js-page-url').forEach(function(el){
+      el.value = location.pathname + location.search;
+    });
+
+    // 2. Готовим FormData для admin-ajax
+    var fd = new FormData(form);
+    fd.append('action', 'tk_form_submit');
+    if (window.thekitchen && window.thekitchen.nonce) fd.append('nonce', window.thekitchen.nonce);
+    // Metrica ClientID + yclid + _ym_uid — захвачены заранее в main.js (window._tkCaptured)
+    if (window._tkCaptured) {
+      if (window._tkCaptured.ym_client_id) fd.append('ym_client_id', window._tkCaptured.ym_client_id);
+      if (window._tkCaptured.ym_uid)       fd.append('ym_uid',       window._tkCaptured.ym_uid);
+      if (window._tkCaptured.yclid)        fd.append('yclid',        window._tkCaptured.yclid);
+      if (window._tkCaptured.utm_referrer) fd.append('utm_referrer', window._tkCaptured.utm_referrer);
+    }
+
+    var endpoint = (window.thekitchen && window.thekitchen.ajax_url) || '/wp-admin/admin-ajax.php';
+
+    // 3. Отправляем
+    fetch(endpoint, { method: 'POST', body: fd, credentials: 'same-origin' })
+      .then(function(r){ return r.json(); })
+      .then(function(data){
+        if (data && data.success) {
+          // Цели Метрики
+          var g   = form.getAttribute('data-goal');
+          var src = form.getAttribute('data-source') || 'main_popup';
+          var pos = form.getAttribute('data-position') || 'main';
+          var params = { source: src, position: pos };
+          if (g) goal(g, params);
+          // Если сервер пометил заявку как возможный бот — отдельная цель, без обычных
+          if (data.data && data.data.is_bot) {
+            goal('bot_lead', params);
+          } else {
+            goal('lead_any', params);
+            goal('allleads', params); // Обратная совместимость: старая цель «=== Все заявки» (ID 349719853) в Директе
+          }
+
+          // Редирект на страницу «Спасибо» (персонализированную — для срабатывания старых URL-целей Метрики)
+          form.reset();
+          if (form.closest('#popup-tz30-pdf') && data.data && data.data.redirect_url) {
+            var link = document.createElement('a');
+            link.href = data.data.redirect_url;
+            link.download = 'cheklist-gazovshchika.pdf';
+            link.textContent = 'Скачать чек-лист (PDF)';
+            form.replaceWith(link);
+            link.click();
+            return;
+          }
+          window.location.href = (data.data && data.data.redirect_url) || '/spasibo/';
+          return;
+        } else {
+          var msg = (data && data.data && data.data.msg) || 'Ошибка отправки, попробуйте позже или позвоните нам';
+          alert(msg);
+        }
+      })
+      .catch(function(){
+        alert('Ошибка сети. Проверьте интернет или позвоните нам.');
+      })
+      .finally(function(){
+        if (btn) { btn.disabled = false; btn.textContent = btnText; }
+      });
+  });
+
+  // --- Клики по телефону (tel:) ---
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="tel:"]');
+    if (a) goal('click_phone');
+  });
+
+  // --- Клики по мессенджерам (WhatsApp / Telegram / Max) ---
+  document.addEventListener('click', function(e){
+    var a = e.target.closest('a[href]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (/wa\.me|whatsapp\.com|api\.whatsapp/.test(href)) goal('click_whatsapp');
+    else if (/t\.me|telegram\.me/.test(href)) goal('click_telegram');
+    else if (/max\.ru|oneme\.ru/.test(href)) goal('click_max');
+  });
+
+  // --- Открытие попапов (data-popup) ---
+  document.addEventListener('click', function(e){
+    var trg = e.target.closest('[data-popup]');
+    if (!trg) return;
+    var id = trg.getAttribute('data-popup');
+    if (id === 'popup-calc')    goal('popup_calc_open');
+    if (id === 'popup-3d')      goal('popup_zamer_open');
+    if (id === 'popup-service') goal('popup_service_open');
+  });
+})();
+</script>
+
+<style>
+.tk-promo-modal{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(30,30,28,0.65);backdrop-filter:blur(6px);padding:20px;opacity:0;transition:opacity .3s ease}
+.tk-promo-modal.show{display:flex;opacity:1}
+.tk-promo-modal__card{position:relative;width:100%;max-width:980px;max-height:90vh;background:#fff;border-radius:18px;box-shadow:0 24px 64px rgba(0,0,0,0.42);overflow:hidden;transform:scale(0.94);transition:transform .35s cubic-bezier(0.34,1.56,0.64,1);font-family:inherit;display:flex;align-items:stretch}
+.tk-promo-modal.show .tk-promo-modal__card{transform:scale(1)}
+.tk-promo-modal__close{position:absolute;top:12px;right:12px;width:32px;height:32px;border:none;background:rgba(0,0,0,0.4);cursor:pointer;color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:background .15s,transform .15s;z-index:2}
+.tk-promo-modal__close:hover{background:var(--red);transform:rotate(90deg)}
+.tk-promo-modal__close svg{width:14px;height:14px}
+.tk-promo-modal__imgwrap{flex:0 0 520px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:14px}
+.tk-promo-modal__image{display:block;width:100%;height:auto;max-height:100%;object-fit:contain}
+.tk-promo-modal__body{flex:1;padding:36px 36px 32px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.tk-promo-modal__label{display:inline-block;align-self:flex-start;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:0.1em;color:var(--red);background:#FEF2F2;padding:5px 10px;border-radius:4px;margin-bottom:14px}
+.tk-promo-modal__title{font-size:26px;font-weight:800;line-height:1.2;color:var(--black);margin-bottom:8px}
+.tk-promo-modal__title strong{color:var(--red)}
+.tk-promo-modal__sub{font-size:14px;color:var(--g700);line-height:1.5;margin-bottom:20px}
+.tk-promo-modal__cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--black);color:#fff !important;text-decoration:none;border:none;padding:14px 22px;border-radius:10px;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer;transition:background .15s,transform .1s}
+.tk-promo-modal__cta:hover{background:var(--red)}
+.tk-promo-modal__cta:active{transform:scale(0.98)}
+.tk-promo-modal__cta svg{width:14px;height:14px}
+.tk-promo-modal__hint{font-size:11px;color:var(--g500);margin-top:14px;letter-spacing:0.01em}
+@media(max-width:600px){.tk-promo-modal__card{flex-direction:column;max-width:340px}.tk-promo-modal__imgwrap{flex:0 0 auto;width:100%;max-height:48vh;border-right:0;border-bottom:1px solid var(--g100)}.tk-promo-modal__body{padding:20px 22px 22px;text-align:center}.tk-promo-modal__label{align-self:center}.tk-promo-modal__title{font-size:18px}.tk-promo-modal__cta{width:100%}}
+</style>
+<div class="tk-promo-modal" id="tkPromoModal" role="dialog" aria-modal="true" aria-label="Акция: посудомойка в подарок до 31.12">
+  <div class="tk-promo-modal__card">
+    <button class="tk-promo-modal__close" id="tkPromoClose" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="tk-promo-modal__imgwrap">
+      <img class="tk-promo-modal__image" src="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/promo/posudomoyka-podarok.webp?v=20261201" alt="Посудомоечная машина в подарок при заказе замера и покупке от 200 000 ₽ — до 31.12" width="1672" height="941">
+    </div>
+    <div class="tk-promo-modal__body">
+      <span class="tk-promo-modal__label">Акция до 31.12</span>
+      <div class="tk-promo-modal__title">Закажите замер — <strong>посудомойка в&nbsp;подарок</strong></div>
+      <div class="tk-promo-modal__sub">При заказе замера и&nbsp;покупке кухни от&nbsp;200&nbsp;000&nbsp;₽. Дизайнер приедет с&nbsp;50+ образцами и&nbsp;за&nbsp;час соберёт 3D-проект с&nbsp;точной стоимостью.</div>
+      <button class="tk-promo-modal__cta" data-popup="popup-3d" id="tkPromoCta">
+        Заказать дизайн-проект
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+      <div class="tk-promo-modal__hint">Подробности уточняйте у&nbsp;менеджера</div>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var KEY = 'tk_promo_modal_dismissed_v6_sep30';
+  var TTL = 24*60*60*1000; // 24h
+  var force = location.search.indexOf('showpromo') !== -1;
+  if (force) localStorage.removeItem(KEY);
+  var dismissed = parseInt(localStorage.getItem(KEY) || '0', 10);
+  if (!force && dismissed && (Date.now() - dismissed) < TTL) return;
+  var modal = document.getElementById('tkPromoModal');
+  if (!modal) return;
+  function close(){
+    modal.classList.remove('show');
+    localStorage.setItem(KEY, String(Date.now()));
+    document.body.style.overflow = '';
+  }
+  function open(){
+    modal.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  // Простой серверный трекинг событий (без Метрики, без Битрикса)
+  function logEvent(name){
+    try {
+      var fd = new FormData();
+      fd.append('event', name);
+      fd.append('page', location.pathname);
+      fetch('https://thekitchen.msk.ru/wp-json/tk/v1/promo-event', {method:'POST', body:fd, keepalive:true}).catch(function(){});
+    } catch(e){}
+  }
+  function openWithLog(){
+    open();
+    logEvent('shown');
+  }
+  setTimeout(openWithLog, 10000); // ТЗ 01: попап не перекрывает H1 при загрузке — через 10 с
+  document.getElementById('tkPromoClose').addEventListener('click', function(){
+    logEvent('closed');
+    close();
+  });
+  modal.addEventListener('click', function(e){ if (e.target === modal) close(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && modal.classList.contains('show')) close(); });
+  var ctaBtn = document.getElementById('tkPromoCta');
+  if (ctaBtn) {
+    ctaBtn.addEventListener('click', function(){
+      logEvent('cta_click');
+
+      // Помечаем форму popup-3d уникальным маркером промо-акции —
+      // ГЛАВНОЕ: перезаписываем hidden input name="form_name" (именно он идёт
+      // в POST и попадает в Bitrix UF_CRM_1777903058125). Не data-form-name.
+      var popup3d = document.getElementById('popup-3d');
+      var form = popup3d ? popup3d.querySelector('form') : null;
+      if (form) {
+        var fnInput = form.querySelector('input[name="form_name"]');
+        if (fnInput) fnInput.value = 'Заказать замер (промо: посудомойка 07.2026)';
+        // data-* атрибуты — для JS-трекинга Метрики/Roistat (main.js читает их для goal и source)
+        form.setAttribute('data-form-name', 'Заказать замер (промо: посудомойка 07.2026)');
+        form.setAttribute('data-source', 'promo_posudomoyka_jul2026');
+        // Дублирующее hidden поле для страховки (кладётся в COMMENTS handler'ом)
+        var existing = form.querySelector('input[name="promo_source"]');
+        if (!existing) {
+          var hi = document.createElement('input');
+          hi.type = 'hidden';
+          hi.name = 'promo_source';
+          hi.value = 'posudomoyka_jul2026';
+          form.appendChild(hi);
+        }
+      }
+
+      localStorage.setItem(KEY, String(Date.now()));
+      modal.classList.remove('show');
+      modal.style.display = 'none';
+    });
+  }
+})();
+</script>
+
+<script>
+(function(){
+  var K='tk_first_ref', ref='';
+  try {
+    if (document.referrer && document.referrer.indexOf(location.hostname) === -1 && !sessionStorage.getItem(K)) sessionStorage.setItem(K, document.referrer.slice(0, 250));
+    ref = sessionStorage.getItem(K) || '';
+  } catch (e) {}
+  function put(f, n, v){ if (!v) return; var i = f.querySelector('input[name="'+n+'"]'); if (!i) { i = document.createElement('input'); i.type='hidden'; i.name=n; f.appendChild(i); } i.value = v; }
+  function mark(f){
+    if (!f || f.tagName !== 'FORM') return;
+    put(f, 'form_source', f.getAttribute('data-source') || '');
+    put(f, 'form_position', f.getAttribute('data-position') || '');
+    if (!f.querySelector('input[name="utm_referrer"]')) put(f, 'utm_referrer', ref);
+  }
+  function all(){ document.querySelectorAll('form').forEach(mark); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
+  document.addEventListener('submit', function(e){ mark(e.target); }, true);
+  document.addEventListener('click', function(e){ var b = e.target.closest && e.target.closest('button,[type=submit]'); if (b && b.form) mark(b.form); }, true);
+})();
+</script>
+    <script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/wp-content/uploads/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/thekitchen/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+	<script>
+		(function () {
+			var c = document.body.className;
+			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
+			document.body.className = c;
+		})();
+	</script>
+	<script src="https://thekitchen.msk.ru/wp-includes/js/dist/hooks.min.js" id="wp-hooks-js"></script>
+<script src="https://thekitchen.msk.ru/wp-includes/js/dist/i18n.min.js" id="wp-i18n-js"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script src="https://thekitchen.msk.ru/wp-content/plugins/contact-form-7/includes/swv/js/index.js" id="swv-js"></script>
+<script id="contact-form-7-js-translations">
+( function( domain, translations ) {
+	var localeData = translations.locale_data[ domain ] || translations.locale_data.messages;
+	localeData[""].domain = domain;
+	wp.i18n.setLocaleData( localeData, domain );
+} )( "contact-form-7", {"translation-revision-date":"2026-07-09 09:06:29+0000","generator":"GlotPress\/4.0.3","domain":"messages","locale_data":{"messages":{"":{"domain":"messages","plural-forms":"nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);","lang":"ru"},"This contact form is placed in the wrong place.":["\u042d\u0442\u0430 \u043a\u043e\u043d\u0442\u0430\u043a\u0442\u043d\u0430\u044f \u0444\u043e\u0440\u043c\u0430 \u0440\u0430\u0437\u043c\u0435\u0449\u0435\u043d\u0430 \u0432 \u043d\u0435\u043f\u0440\u0430\u0432\u0438\u043b\u044c\u043d\u043e\u043c \u043c\u0435\u0441\u0442\u0435."],"Error:":["\u041e\u0448\u0438\u0431\u043a\u0430:"]}},"comment":{"reference":"includes\/js\/index.js"}} );
+//# sourceURL=contact-form-7-js-translations
+</script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "https:\/\/thekitchen.msk.ru\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script src="https://thekitchen.msk.ru/wp-content/plugins/contact-form-7/includes/js/index.js" id="contact-form-7-js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flatpickr" id="flatpickr-js-js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ru.js" id="flatpickr-ru-js"></script>
+<script id="thekitchen-main-js-extra">
+var thekitchen = {"ajax_url":"https://thekitchen.msk.ru/wp-admin/admin-ajax.php","nonce":"9255683a3f"};
+//# sourceURL=thekitchen-main-js-extra
+</script>
+<script src="https://thekitchen.msk.ru/wp-content/themes/thekitchen/assets/js/main.js?ver=1796376877" id="thekitchen-main-js"></script>
+<script>
+(function(){
+  var form = document.getElementById('quiz-form');
+  if (!form) return;
+  var field = form.querySelector('input[name="form_name"]');
+  var defName = field ? field.value : 'Квиз: Рассчитать стоимость';
+  var defPos = form.getAttribute('data-position');
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-popup="popup-calc"]');
+    if (!btn) return;
+    if (field) field.value = btn.getAttribute('data-form-name') || defName;
+    form.setAttribute('data-form-name', btn.getAttribute('data-form-name') || defName);
+    var pos = btn.getAttribute('data-position') || defPos;
+    if (pos) form.setAttribute('data-position', pos); else form.removeAttribute('data-position');
+  }, true);
+})();
+</script>
+    <!-- Битрикс24 виджет — отложенная загрузка (Lighthouse: тянул ~19 МБ при открытии страницы).
+     Инжект при первом взаимодействии (скролл/тач/мышь/клик) или через 8 сек — что раньше.
+     Чат по-прежнему доступен всем: никто не открывает его в первые секунды. -->
+<script data-b24-form="click/1/auto" data-skip-moving="true">
+(function(w,d,u){
+  var loaded = false;
+  function loadB24(){
+    if (loaded) return;
+    loaded = true;
+    // Мобайл: без автооткрытия чата (через 25 с/по скроллу он перекрывал квиз и формы).
+    // Виджет пропускает Triggers.init() при этом флаге; кнопка чата работает как обычно. Проверено 26.10.2026.
+    if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || w.innerWidth <= 900) {
+      w.__b24u_triggers_initialized = true;
+    }
+    var s=d.createElement('script');s.async=true;s.src=u+'?'+(Date.now()/60000|0);
+    var h=d.getElementsByTagName('script')[0];h.parentNode.insertBefore(s,h);
+    ['pointerdown','keydown'].forEach(function(e){
+      w.removeEventListener(e, loadB24, {passive:true});
+    });
+  }
+  // 04.12.2026: не по скроллу/движению мыши — виджет (~19 МБ) парсился в момент прокрутки и она залипала.
+  // Явное действие (клик, клавиша) или простой браузера через 8 с после загрузки.
+  ['pointerdown','keydown'].forEach(function(e){
+    w.addEventListener(e, loadB24, {passive:true, once:true});
+  });
+  w.addEventListener('load', function(){ setTimeout(function(){ (w.requestIdleCallback||function(f){return setTimeout(f,1);})(loadB24, {timeout:4000}); }, 8000); }, {once:true});
+  // Таймер-фолбэк убран: любые реальные посетители триггерят взаимодействие,
+  // а «пассивные» сканеры (Lighthouse и боты) не тянут 19 МБ виджета
+})(window,document,'//i.b24u.ru/thekitchen.msk.ru');
+</script>
+<!-- /Битрикс24 -->
+        <script>
+// Свежесть залежавшихся вкладок (13.08.2026): вкладка, открытая неделями, показывает
+// устаревшие акции/цены (кейс: попап «до 31.07» в августе). При возврате на вкладку
+// старше 12 часов — тихая перезагрузка. Не перезагружаем, если человек что-то вводит
+// или открыт попап (не терять заполняемую форму).
+(function(){
+  var LOADED = Date.now();
+  var MAX_AGE = 12*60*60*1000; // 12 часов
+  function userBusy(){
+    var ae = document.activeElement;
+    if (ae && (ae.tagName === 'INPUT' || ae.tagName === 'TEXTAREA' || ae.tagName === 'SELECT')) return true;
+    var popup = document.querySelector('.popup.show, .tk-promo-modal.show');
+    return !!popup;
+  }
+  function maybeReload(){
+    if (Date.now() - LOADED > MAX_AGE && !userBusy()) location.reload();
+  }
+  document.addEventListener('visibilitychange', function(){
+    if (document.visibilityState === 'visible') maybeReload();
+  });
+  window.addEventListener('pageshow', function(e){
+    if (e.persisted) maybeReload(); // возврат из bfcache
+  });
+})();
+</script>
+<script>
+/* Аудит 15.10.2026 (F11): пока открыт попап/квиз/модалка или человек вводит данные в форму,
+   прячем плавающие «Скачать каталог» (#tkCatFab) и кнопку чата Битрикс24 — чтобы не
+   перекрывали поля и не уводили из формы. После закрытия показываем снова. */
+(function(){
+  var OPEN = '.popup.is-open, .video-popup.is-open, #tkPromoModal.show, #tkCatModal.show, #mobile-menu.is-open';
+  var typing = false;
+  function sync(){
+    var hide = typing || document.body.classList.contains('popup-open') || !!document.querySelector(OPEN);
+    document.body.classList.toggle('tk-overlay-open', hide);
+    var chat = document.querySelectorAll('[data-chat-widget-b24u="button"]');
+    for (var i = 0; i < chat.length; i++) {
+      if (hide) chat[i].style.setProperty('visibility', 'hidden', 'important');
+      else chat[i].style.removeProperty('visibility');
+    }
+  }
+  function isField(el){ return el && el.matches && el.matches('form input:not([type=hidden]), form textarea, form select'); }
+  document.addEventListener('focusin', function(e){ if (isField(e.target)) { typing = true; sync(); } });
+  document.addEventListener('focusout', function(e){ if (isField(e.target)) { setTimeout(function(){ typing = isField(document.activeElement); sync(); }, 150); } });
+  // не чаще раза за кадр: классы меняются при прокрутке, в слайдерах и в чате (04.12.2026)
+  var syncQueued = false;
+  function syncSoon(){ if (syncQueued) return; syncQueued = true; requestAnimationFrame(function(){ syncQueued = false; sync(); }); }
+  new MutationObserver(syncSoon).observe(document.body, {attributes: true, subtree: true, attributeFilter: ['class']});
+  sync();
+})();
+</script>
+</body>
+</html>
