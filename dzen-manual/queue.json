@@ -1831,5 +1831,18 @@
   "cover": "remont-mkd-akt-zhilcov.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b214c447a5b287dead13fb8",
+  "title": "Тарифы ЖКХ 2027: на сколько вырастут и что делать",
+  "chars": 9078,
+  "cover_id": "6b214c4bfc25194b617e86b9",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\zhkh-tarify-2027-inflyaciya.md",
+  "slug": "zhkh-tarify-2027-inflyaciya",
+  "tags": "ЖКХ, тарифы, квитанция, субсидии",
+  "cover": "zhkh-tarify-2027-inflyaciya.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
