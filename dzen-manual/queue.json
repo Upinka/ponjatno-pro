@@ -1924,5 +1924,18 @@
   "cover": "ceny-na-benzin-2027.jpg",
   "rubric": "karta-i-put",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b0faf3691f4baa37950e",
+  "title": "Подрядчик на ремонт: 8 проверок, которые занимают 15 минут",
+  "chars": 12792,
+  "cover_id": "6b21b100690e573d0dc5c013",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-proverit-podryadchika-remont.md",
+  "slug": "kak-proverit-podryadchika-remont",
+  "tags": "ремонт, подрядчик, договор, смета, защита прав потребителей",
+  "cover": "kak-proverit-podryadchika-remont.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
