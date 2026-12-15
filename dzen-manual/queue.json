@@ -2006,8 +2006,8 @@
  {
   "pubid": "6b21b298c07ea86c0cc721f6",
   "title": "Фильтры для воды в квартире: какие нужны и сколько стоят",
-  "chars": 12164,
-  "cover_id": "",
+  "chars": 12009,
+  "cover_id": "6b21b2a4b5c14427cba99423",
   "draft_tags": [],
   "article": "content\\dom-i-byt\\vodyanye-filtry-dlya-kvartiry.md",
   "slug": "vodyanye-filtry-dlya-kvartiry",
@@ -2017,10 +2017,23 @@
   "priority": 1
  },
  {
+  "pubid": "6b21b2be46dc0955d09037cd",
+  "title": "Теплица своими руками: каркас, плёнка и цены в 2027 году",
+  "chars": 12294,
+  "cover_id": "6b21b2c3a74f86221e829d61",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\teplica-vesnoj-iz-byudzheta.md",
+  "slug": "teplica-vesnoj-iz-byudzheta",
+  "tags": "теплица, дача, поликарбонат, стройка, бюджет",
+  "cover": "teplica-vesnoj-iz-byudzheta.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
   "pubid": "6b21b2aec07ea86c0cc7409e",
   "title": "Конфеты и сладости к Новому году: цена за килограмм и 5 проверок на коробке",
-  "chars": 11574,
-  "cover_id": "",
+  "chars": 11465,
+  "cover_id": "6b21b2b56d29a428f85fbe99",
   "draft_tags": [],
   "article": "content\\dom-i-byt\\novogodnie-slasti-na-stol.md",
   "slug": "novogodnie-slasti-na-stol",
