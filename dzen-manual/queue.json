@@ -2160,19 +2160,6 @@
   "priority": 3
  },
  {
-  "pubid": "6b21b3d6ea71f41dcd64f81f",
-  "title": "Сроки годности: что означает дата на упаковке и что делать с просрочкой",
-  "chars": 13526,
-  "cover_id": "",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\pamyatka-po-srokam-godnosti.md",
-  "slug": "pamyatka-po-srokam-godnosti",
-  "tags": "срок годности, продукты, маркировка, хранение, безопасность",
-  "cover": "pamyatka-po-srokam-godnosti.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
   "pubid": "6b21b3dcb5c14427cbab4fbe",
   "title": "Как хранить продукты без холодильника: сроки и ошибки",
   "chars": 14100,
@@ -2197,5 +2184,31 @@
   "cover": "shumovye-peregorodki-v-kvartire.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b3d6ea71f41dcd64f81f",
+  "title": "Сроки годности: что означает дата на упаковке и что делать с просрочкой",
+  "chars": 13465,
+  "cover_id": "6b21b3dd4c98031e37a38f42",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\pamyatka-po-srokam-godnosti.md",
+  "slug": "pamyatka-po-srokam-godnosti",
+  "tags": "срок годности, продукты, маркировка, хранение, безопасность",
+  "cover": "pamyatka-po-srokam-godnosti.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b40046dc0955d091c50d",
+  "title": "ИП или самозанятый в 2027: 61 154 ₽ взносов против лимита 2,4 млн",
+  "chars": 11262,
+  "cover_id": "6b21b4071ed00a3318ed5c33",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\ip-ili-samozanyatyj-2027.md",
+  "slug": "ip-ili-samozanyatyj-2027",
+  "tags": "ИП, самозанятость, налоги, взносы, 2027",
+  "cover": "ip-ili-samozanyatyj-2027.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]

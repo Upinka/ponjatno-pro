@@ -1850,7 +1850,7 @@
       "title": "Сроки годности: что можно есть после даты",
       "rubric": "dom-i-byt",
       "angle": "категории, риски, маркировка",
-      "status": "new",
+      "status": "done",
       "tag": "evergreen"
     },
     {
@@ -2002,7 +2002,7 @@
       "title": "Шумоизоляция в квартире: материалы и цена",
       "rubric": "dom-i-byt",
       "angle": "стены, пол, окна",
-      "status": "new",
+      "status": "done",
       "tag": "evergreen"
     },
     {
@@ -2226,7 +2226,7 @@
       "title": "ИП или самозанятость: что выгоднее в 2027",
       "rubric": "rabota-i-dohod",
       "angle": "налоги, взносы, лимиты",
-      "status": "new",
+      "status": "done",
       "tag": "trend"
     },
     {
@@ -2438,5 +2438,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T00:40:50"
+  "updated": "2026-12-16T00:41:42"
 }
