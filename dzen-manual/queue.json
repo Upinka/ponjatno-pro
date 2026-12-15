@@ -2160,19 +2160,6 @@
   "priority": 3
  },
  {
-  "pubid": "6b21b3dcb5c14427cbab4fbe",
-  "title": "Как хранить продукты без холодильника: сроки и ошибки",
-  "chars": 14100,
-  "cover_id": "",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\kak-hranit-produkty-bez-holodilnika.md",
-  "slug": "kak-hranit-produkty-bez-holodilnika",
-  "tags": "хранение, продукты, безопасность, Роспотребнадзор, дом",
-  "cover": "kak-hranit-produkty-bez-holodilnika.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
   "pubid": "6b21b3e533e57e7910f63231",
   "title": "Шумоизоляция в квартире: 3 системы, цены за м² и норматив 52 дБ",
   "chars": 12017,
@@ -2210,5 +2197,31 @@
   "cover": "ip-ili-samozanyatyj-2027.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b21b3dcb5c14427cbab4fbe",
+  "title": "Как хранить продукты без холодильника: сроки и ошибки",
+  "chars": 14100,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-hranit-produkty-bez-holodilnika.md",
+  "slug": "kak-hranit-produkty-bez-holodilnika",
+  "tags": "хранение, продукты, безопасность, Роспотребнадзор, дом",
+  "cover": "kak-hranit-produkty-bez-holodilnika.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b42213527d157ff79201",
+  "title": "Тревога: 5 техник, которые работают за 5 минут, и когда нужен врач",
+  "chars": 10839,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-spravlyatsya-s-trevogoj.md",
+  "slug": "kak-spravlyatsya-s-trevogoj",
+  "tags": "тревога, психическое здоровье, самопомощь, дыхание, стресс",
+  "cover": "kak-spravlyatsya-s-trevogoj.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
