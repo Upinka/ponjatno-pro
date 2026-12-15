@@ -2199,32 +2199,6 @@
   "priority": 3
  },
  {
-  "pubid": "6b21b3dcb5c14427cbab4fbe",
-  "title": "Как хранить продукты без холодильника: сроки и ошибки",
-  "chars": 14100,
-  "cover_id": "",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\kak-hranit-produkty-bez-holodilnika.md",
-  "slug": "kak-hranit-produkty-bez-holodilnika",
-  "tags": "хранение, продукты, безопасность, Роспотребнадзор, дом",
-  "cover": "kak-hranit-produkty-bez-holodilnika.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
-  "pubid": "6b21b42213527d157ff79201",
-  "title": "Тревога: 5 техник, которые работают за 5 минут, и когда нужен врач",
-  "chars": 10839,
-  "cover_id": "",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\kak-spravlyatsya-s-trevogoj.md",
-  "slug": "kak-spravlyatsya-s-trevogoj",
-  "tags": "тревога, психическое здоровье, самопомощь, дыхание, стресс",
-  "cover": "kak-spravlyatsya-s-trevogoj.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
   "pubid": "6b21b430e8839740b029b35c",
   "title": "Как выбрать рыбу и икру к Новому году: цены, свежесть и маркировка",
   "chars": 13173,
@@ -2236,5 +2210,44 @@
   "cover": "kak-vybrat-rybu-k-novomu-godu.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b3dcb5c14427cbab4fbe",
+  "title": "Как хранить продукты без холодильника: сроки и ошибки",
+  "chars": 14071,
+  "cover_id": "6b21b423ea71f41dcd655f23",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-hranit-produkty-bez-holodilnika.md",
+  "slug": "kak-hranit-produkty-bez-holodilnika",
+  "tags": "хранение, продукты, безопасность, Роспотребнадзор, дом",
+  "cover": "kak-hranit-produkty-bez-holodilnika.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b42213527d157ff79201",
+  "title": "Тревога: 5 техник, которые работают за 5 минут, и когда нужен врач",
+  "chars": 10720,
+  "cover_id": "6b21b428690e573d0dca4581",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-spravlyatsya-s-trevogoj.md",
+  "slug": "kak-spravlyatsya-s-trevogoj",
+  "tags": "тревога, психическое здоровье, самопомощь, дыхание, стресс",
+  "cover": "kak-spravlyatsya-s-trevogoj.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b441690e573d0dca6efc",
+  "title": "Вычет за лечение: как вернуть 13% за 2026 год и какие нужны документы",
+  "chars": 11856,
+  "cover_id": "6b21b447738a5451d91d56e1",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-vernut-nalog-za-lechenie.md",
+  "slug": "kak-vernut-nalog-za-lechenie",
+  "tags": "налоги, вычет, лечение, НДФЛ, документы",
+  "cover": "kak-vernut-nalog-za-lechenie.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
