@@ -2043,19 +2043,6 @@
   "priority": 0
  },
  {
-  "pubid": "6b21b2e8b5c14427cba9f36a",
-  "title": "Сухие завтраки: 30–40% сахара — вред или польза и кому не подходит",
-  "chars": 11044,
-  "cover_id": "",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\suhie-zavtraki-vred-ili-polza.md",
-  "slug": "suhie-zavtraki-vred-ili-polza",
-  "tags": "сухие завтраки, сахар, дети, состав, завтрак",
-  "cover": "suhie-zavtraki-vred-ili-polza.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
   "pubid": "6b21b2f8738a5451d91b91ec",
   "title": "Праздник без стресса: план на 7 дней до 31 декабря и смета на 45–50 тыс. ₽",
   "chars": 11602,
@@ -2067,5 +2054,31 @@
   "cover": "prazdnik-bez-stressa.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b2e8b5c14427cba9f36a",
+  "title": "Сухие завтраки: 30–40% сахара — вред или польза и кому не подходит",
+  "chars": 10928,
+  "cover_id": "6b21b2efd2f8205f4c582992",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\suhie-zavtraki-vred-ili-polza.md",
+  "slug": "suhie-zavtraki-vred-ili-polza",
+  "tags": "сухие завтраки, сахар, дети, состав, завтрак",
+  "cover": "suhie-zavtraki-vred-ili-polza.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b317e177926a359b187c",
+  "title": "Инвестиции для новичка: где теряют деньги и как считать доход",
+  "chars": 15504,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-ne-poteryat-dengi-na-investiciyah.md",
+  "slug": "kak-ne-poteryat-dengi-na-investiciyah",
+  "tags": "инвестиции, вклады, налоги, 2027",
+  "cover": "kak-ne-poteryat-dengi-na-investiciyah.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
