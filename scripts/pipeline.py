@@ -84,6 +84,17 @@ def main() -> None:
     else:
         print("обложка есть:", cover.name)
 
+    # 2б. проверка картинок из тела статьи
+    body = path.read_text(encoding="utf-8", errors="replace")
+    imgs = re.findall(r"!\[[^\]]*\]\((/[^)\s]+)\)", body)
+    missing = [u for u in imgs if not (ROOT / u.lstrip("/")).exists()]
+    if imgs:
+        print("картинок в статье:", len(imgs), "| отсутствуют файлы:", len(missing))
+    for u in missing:
+        print("  НЕТ ФАЙЛА:", u)
+    if missing:
+        raise SystemExit("картинка не найдена в static — поправьте путь или создайте файл")
+
     # 3. гейты
     print("сборка и проверки...")
     run(["build.py", "--clean"])
