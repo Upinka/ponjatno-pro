@@ -102,5 +102,18 @@
   "checked_at": "2026-12-15T12:07:42+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "pending:istoria-chit-kodov-gta",
+  "title": "Чит-коды GTA: полная история — от отладочных команд до награды за сюжет",
+  "slug": "istoria-chit-kodov-gta",
+  "article": "content\\igry\\istoria-chit-kodov-gta.md",
+  "cover_file": "cheats-4.jpg",
+  "problems": [
+   "дубль с опубликованным: «Чит-коды GTA: полная история — от отладочных команд до награды за сюже»"
+  ],
+  "checked_at": "2026-12-15T14:00:04+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]

@@ -90,6 +90,15 @@ def md_to_state(body: str) -> dict:
             continue
         if line.startswith("|---") or re.match(r"^\|[\s:|-]+\|$", line):
             continue
+        m_img = re.match(r"^!\[(.*?)\]\(([^)\s]+)\)$", line)
+        if m_img:
+            blocks.append({
+                "key": block_key(), "text": m_img.group(1).strip(),
+                "type": "image-pending", "depth": 0,
+                "inlineStyleRanges": [], "entityRanges": [],
+                "data": {"src": m_img.group(2)},
+            })
+            continue
         typ = "unstyled"
         if line.startswith("### "):
             typ, line = "header-three", line[4:]
@@ -195,7 +204,7 @@ EDITOR_TPL = "https://dzen.ru/profile/editor/id/%s/%s/edit"
 
 
 def upload_cover(t: cdp.Tab, pubid: str, cover_path: Path) -> dict | None:
-    """Загружает обложку в публикацию через add-image (multipart, поле image)."""
+    """Загружает картинку в публикацию через add-image (multipart, поле image)."""
     import base64
     b64 = base64.b64encode(cover_path.read_bytes()).decode("ascii")
     raw = t.js(JS_UPLOAD % (json.dumps(pubid), json.dumps(b64)))
@@ -258,6 +267,30 @@ def fill_draft(t: cdp.Tab, pubid: str, row: dict, fm: dict, state: dict) -> dict
     pub, res, kind = m.get_publication(t, pubid)
     if not pub:
         return {"ok": False, "problems": ["пустой черновик не найден: " + kind]}
+
+    # 1а) картинки из тела: загрузить и превратить в atomic:image
+    blocks = state.get("blocks") or []
+    fixed = []
+    for b in blocks:
+        if b.get("type") == "image-pending":
+            src = (b.get("data") or {}).get("src", "")
+            alt = (b.get("text") or "").strip()
+            up = None
+            if src.startswith("/static/"):
+                img_path = ROOT / src.lstrip("/")
+                if img_path.exists():
+                    up = upload_cover(t, pubid, img_path)
+            if up and up.get("id"):
+                fixed.append({"key": block_key(), "text": "", "type": "atomic:image",
+                              "depth": 0, "inlineStyleRanges": [], "entityRanges": [],
+                              "data": {"image": up}})
+            else:
+                fixed.append({"key": block_key(), "text": ("[Фото: " + alt + "]") if alt else "[Фото]",
+                              "type": "unstyled", "depth": 0,
+                              "inlineStyleRanges": [], "entityRanges": [], "data": {}})
+        else:
+            fixed.append(b)
+    state["blocks"] = fixed
 
     # 1) тело + заголовок + подзаголовок (+ теги через tagsInput из строки очереди)
     save = m.update_content(t, pubid, pub, preview={"title": title, "snippet": desc},
