@@ -2234,7 +2234,7 @@
       "title": "Вычет за лечение: список документов и сроки",
       "rubric": "rabota-i-dohod",
       "angle": "чеки, справка, подача",
-      "status": "new",
+      "status": "done",
       "tag": "season"
     },
     {
@@ -2438,5 +2438,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T00:42:38"
+  "updated": "2026-12-16T00:42:44"
 }
