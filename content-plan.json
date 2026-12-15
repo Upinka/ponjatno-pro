@@ -1209,8 +1209,11 @@
       "title": "УК через Госуслуги: что теперь можно решить не выходя из дома",
       "rubric": "dom-i-byt",
       "angle": "содержание общего имущества и текущий ремонт, перенос срока оплаты и как зафиксировать обращение",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-15T05:00:06",
+      "slot": "morning",
+      "day": "2026-12-15"
     },
     {
       "slug": "santehnik-v-kvitancii-2026",
@@ -1443,7 +1446,7 @@
       "title": "Игровые подписки в 2027: что выгодно",
       "rubric": "igry",
       "angle": "Game Pass, PS Plus, цены",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-14T20:05:30",
       "slot": "evening",
@@ -1690,5 +1693,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-14T20:05:30"
+  "updated": "2026-12-15T05:00:06"
 }

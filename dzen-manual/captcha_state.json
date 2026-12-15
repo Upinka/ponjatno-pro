@@ -1,6 +1,20 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-14T20:01:25+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-15T04:46:20+03:00",
+ "pubid": "6b2021160d749520bf6d682f",
+ "title": "Криптобиржа для новичка: лимит 300 000 ₽ и налог на доход",
+ "slot": "2026-12-15 04:46",
+ "screenshot": "shots\\captcha-20261215-044617-6b202116.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiI1aFVLeXplOUNEZTd2RFRMIiwia2lkIjoiZWMwYTA1MTQtY2IyMy00MmFlLWExMjQtNDE3YWY5MmQ5ODI0IiwidGFnIjoibkIwaUZhMEtlUlpIaW90RHowX3FXQSIsInppcCI6IkRFRiJ9.-Q-FoBAfW6k7dsX7WdM8PS7hlaqocc8L81iqBWcAf7w.P3onmknUqHcxGpWE.Z07eEKCkdKAHzSJQ80xFBbsfCOzzSNKhqBKDtyGS3m8PXEvP2Rk2d5Vi0yPeOQ02PbVoWLvJHeGcC4PiBx26rMhEnq0XV-Jq1XnAziNe_qH4KIYmfRYnlR1RYmlWb_rPh5PMp5TFzWdgW-UszYNkMvW0H2Om6cbx2dn_rkkhWSClL_6lfuODw7mxoOUBTvaBzIl_PnLWatsB_SUwXrKhAJwch3ZSqy2D2g8eX8tBRIAvIo5gIizEeeUChZAMHC3qP-Bwizb81iych3cdT31L4QtlXe6HdV3wfxFimgdibpWmO5U3oayC9uQ6QPkce3rcakaFZs6MMtd5-TaefPfnY5owi5JsCp2xfgjVLWRG2glFQa8KriKT2XsvpnBkIvqgrjydLY7jJRl9RrLkBATwnMltPJFBDH5eM-BXVNmnWPa0WuAxueBsF1m64ditI7_8U_0ZzqQS3iA6mnoEebDva10Mspdq5EnpQYFDmCvA2T0tcdHiHNG3cwmmF73hHR8JS6FBP-8gqkkbemkAOz-76sYtIiS0H7x8CVXtreqyEjl5QUimPf8NS9ytISLmEHDplbahooouj2jQaIGa1UXi09xcMcO8qKlBSY9o-6Uru6IwXG9u-lgY3duCvpqlwIr8kwMsfC3_MEbu8SrYn37H7JLz359JLUdxktNLHNjIw9lB5Mb_viLfSQ6_2ai_d3QTYyr6KS4WUvL_PekHigUga5yy7UshUc_INnlAEoEJDafx-UkyJDRsGyS0E8PRHwedN7_Rd6EdiP9UOzvxuVCL27-IsK-Hd2t0LuvJ9n1pOtUzh2RVasb_mATgks25zgzSE5vMCEOnoSmtaULDPsXeqod-nyPcWB5fswXnLcFIKQ_e6i6xdxr3fGcGzqGhjLeZ-ftTo73EECY17var6kZ9vJyV7eVfGbQEWQRB5RtaLB7gAOyvXzoAFo_eYHbiGEjhu9bxJtQQeg0WXcwSHMcJ3EKogJ38i1jIVKZflhMPCQzklWsnKRJc__oxwCdFxmlmWAzo7ax8lw27FYs9Za23CPsIhgr_JAAwAkl3pP_W8Xup5qdShlGd1Sw1EUi0x2E5qztjboUUzR-N0nEt5CO0cAGk3f74VLInBmyvesLVypr8EEueOVBqw39_LmI2LSRFaYSEtKheT9gf3mQvX8lotzETW-FVx6pMS3Gwh3d5i0bK5NeDM9ECArEItHwXedsldZXyoRGeTJUSfTYfmkevV1xSi4kBgM7c7Beg9b-rJM7PzIQYjRim8FA3UvEisKo1a_IFI-7vNxtuBAWP4mh6w55Mc88aDCUoI7LKAQ1lvHfiKypi.jK3bTnUVewIThGplsdM6ag&variant=popup&blank=1&expired_at=1797299477&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "ответ API: captcha-required-error",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "updated_at": "2026-12-15T04:46:20+03:00"
 }

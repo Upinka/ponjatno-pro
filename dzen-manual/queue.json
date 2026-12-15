@@ -1493,7 +1493,11 @@
   "tags": "ЖКХ, тарифы, индексация, 2027",
   "cover": "indeksaciya-zhkh-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T00:46:26+03:00",
+  "url": "",
+  "slot": "2026-12-15 00:46"
  },
  {
   "pubid": "6b20205deaaad6008d317b5d",
@@ -1506,7 +1510,11 @@
   "tags": "НДС, посылки, маркетплейсы, 2027",
   "cover": "nds-na-posylki-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T01:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-15 01:46"
  },
  {
   "pubid": "6b2020770fe78635d0bcedb7",
@@ -1519,7 +1527,11 @@
   "tags": "дом, ремонт, ЖКХ",
   "cover": "pereplanirovka-soglasovanie-2026.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T02:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-15 02:46"
  },
  {
   "pubid": "6b20209175c695363a29f85d",
@@ -1532,7 +1544,11 @@
   "tags": "ЖКХ, субсидия, льготы, 2027",
   "cover": "subsidiya-zhkh-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T03:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-15 03:46"
  },
  {
   "pubid": "6b2020ab69292a57b3c7dc06",
@@ -1562,7 +1578,11 @@
   "tags": "игры, компания, новогодние праздники",
   "cover": "novogodnie-igry-2026.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-14T23:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-14 23:46"
  },
  {
   "pubid": "6b2020e206f9290a0b8eb94f",
@@ -1575,7 +1595,11 @@
   "tags": "игры, железо, ПК, апгрейд",
   "cover": "pc-igry-2027-trebovaniya.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-14T22:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-14 22:46"
  },
  {
   "pubid": "6b2020fcf8bd3307a86d8b2b",
@@ -1615,5 +1639,22 @@
   "cover": "ndfl-s-vkladov-2027-zametka.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2022dc0fe78635d0c9831f",
+  "title": "Игровые подписки в 2027: Game Pass, PS Plus и что выгодно на самом деле",
+  "chars": 8103,
+  "cover_id": "6b2022dfebc31b04cf8d0aa2",
+  "draft_tags": [],
+  "article": "content\\igry\\igrovye-podpiski-2027.md",
+  "slug": "igrovye-podpiski-2027",
+  "tags": "игры, подписки, PS Plus, Game Pass",
+  "cover": "igrovye-podpiski-2027.jpg",
+  "rubric": "igry",
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-14T21:01:19+03:00",
+  "url": "",
+  "slot": "2026-12-14 21:01"
  }
 ]
