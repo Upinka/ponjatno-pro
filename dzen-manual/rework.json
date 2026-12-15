@@ -115,5 +115,18 @@
   "checked_at": "2026-12-15T14:00:04+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "pending:podarki-kollegam-bjudzhet",
+  "title": "Подарки коллегам: лимит 1500 рублей, пять правил и что не дарить",
+  "slug": "podarki-kollegam-bjudzhet",
+  "article": "content\\rabota-i-dohod\\podarki-kollegam-bjudzhet.md",
+  "cover_file": "podarki-kollegam-bjudzhet.jpg",
+  "problems": [
+   "дубль с опубликованным: «Подарки коллегам: лимит 1500 рублей, пять правил и что не дарить»"
+  ],
+  "checked_at": "2026-12-16T00:16:01+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]

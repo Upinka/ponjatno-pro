@@ -1646,7 +1646,11 @@
   "tags": "деньги, налоги, вклады",
   "cover": "ndfl-s-vkladov-2027-zametka.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-15T22:16:24+03:00",
+  "url": "",
+  "slot": "2026-12-15 22:16"
  },
  {
   "pubid": "6b2022dc0fe78635d0c9831f",
@@ -1744,7 +1748,11 @@
   "tags": "НДС, маркетплейсы, селлеры, УСН",
   "cover": "nds-dlya-sellerov-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-15T21:16:21+03:00",
+  "url": "",
+  "slot": "2026-12-15 21:16"
  },
  {
   "pubid": "6b20f4c506f9290a0bd784d9",
@@ -1757,7 +1765,11 @@
   "tags": "подработка, смены, декабрь, доход",
   "cover": "podrabotka-za-smenu-ceny-2026.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-15T23:16:26+03:00",
+  "url": "",
+  "slot": "2026-12-15 23:16"
  },
  {
   "pubid": "6b20f552b5e9b84ca9c4d407",
@@ -1852,5 +1864,52 @@
   "published_at": "2026-12-15T19:16:20+03:00",
   "url": "",
   "slot": "2026-12-15 19:16"
+ },
+ {
+  "pubid": "6b21725846dc0955d01a0a59",
+  "title": "Капремонт: как проверить долг и не платить дважды",
+  "chars": 8201,
+  "cover_id": "6b21725df3691f4baababb2c",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kapremont-zadolzhennost-kak-proverit.md",
+  "slug": "kapremont-zadolzhennost-kak-proverit",
+  "tags": "ЖКХ, капремонт, долг, перерасчёт",
+  "cover": "kapremont-zadolzhennost-kak-proverit.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T20:16:20+03:00",
+  "url": "",
+  "slot": "2026-12-15 20:16"
+ },
+ {
+  "pubid": "6b21adea3e76d05ab7bcc149",
+  "title": "Игры декабря 2026: 7 релизов, которые стоит проверить",
+  "chars": 4428,
+  "cover_id": "6b21adedfa85655451310303",
+  "draft_tags": [],
+  "article": "content\\igry\\igry-dekabrya-2026.md",
+  "slug": "igry-dekabrya-2026",
+  "tags": "игры, релизы, декабрь",
+  "cover": "igry-dekabrya-2026.jpg",
+  "rubric": "igry",
+  "priority": 0
+ },
+ {
+  "pubid": "6b21ae02a74f86221e7b6776",
+  "title": "GTA 6 онлайн: что подтверждено, а что пока слухи",
+  "chars": 3510,
+  "cover_id": "6b21ae0530a815300e3584b7",
+  "draft_tags": [],
+  "article": "content\\igry\\gta-6-onlajn-sluhi.md",
+  "slug": "gta-6-onlajn-sluhi",
+  "tags": "игры, GTA, онлайн",
+  "cover": "gta-6-onlajn-sluhi.jpg",
+  "rubric": "igry",
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-16T00:16:21+03:00",
+  "url": "",
+  "slot": "2026-12-16 00:16"
  }
 ]
