@@ -208,14 +208,14 @@ def check_quality_gate() -> None:
     bad = []
     for a in fresh:
         score, issues = quality_check.check(a)
-        if score < 65:
+        if score < 80:
             bad.append((score, a, issues))
     if bad:
         for score, a, issues in bad:
             err("качество %d/100: %s — %s"
                 % (score, a.title[:50], "; ".join(msg for _, msg in issues[:3])))
     else:
-        ok("качество свежих статей (%d): все выше порога 65" % len(fresh))
+        ok("качество свежих статей (%d): все выше порога 80" % len(fresh))
 
 
 def main() -> None:

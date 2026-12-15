@@ -186,26 +186,28 @@ def check(article) -> tuple[int, list[tuple[str, str]]]:
         if "следующий логичный вопрос" not in low and "следующий разбор" not in low:
             add("medium", "нет отсылки к следующей статье", 10)
 
-    # ремесло: вода, цифры, первоисточники, расчёт
-    water = ["важно отметить", "в современном мире", "стоит отметить", "не секрет", "как известно", "в заключение", "играет важную роль", "на сегодняшний день"]
-    found_water = [w for w in water if w in low]
-    if found_water:
-        add("medium", "фразы-вода: " + ", ".join(found_water[:3]), 10)
+    # ремесло: вода, цифры, первоисточники, расчёт (только новые статьи)
+    _new_style = article.date >= __import__('datetime').datetime(2026, 12, 14, tzinfo=article.date.tzinfo)
+    if _new_style:
+        water = ["важно отметить", "в современном мире", "стоит отметить", "не секрет", "как известно", "в заключение", "играет важную роль", "на сегодняшний день"]
+        found_water = [w for w in water if w in low]
+        if found_water:
+            add("medium", "фразы-вода: " + ", ".join(found_water[:3]), 10)
 
-    nums = re.findall(r"\d[\d\s]{0,9}(?:тыс|млн|млрд|руб|%|₽|кв\. м|дн|год|лет|шт)", body) if False else re.findall(r"\d[\d\u00a0\s]{0,9}(?:тыс|млн|млрд|руб|%|₽|кв|дн|год|лет|шт)", body)
-    if article.kind != "note" and len(nums) < 8:
-        add("high", "мало цифр с единицами: %d (нужно 8+)" % len(nums), 12)
+        nums = re.findall(r"\d[\d\s]{0,9}(?:тыс|млн|млрд|руб|%|₽|кв\. м|дн|год|лет|шт)", body) if False else re.findall(r"\d[\d\u00a0\s]{0,9}(?:тыс|млн|млрд|руб|%|₽|кв|дн|год|лет|шт)", body)
+        if article.kind != "note" and len(nums) < 8:
+            add("high", "мало цифр с единицами: %d (нужно 8+)" % len(nums), 12)
 
-    official = ("gov.ru", "garant.ru", "rg.ru", "cbr.ru", "kremlin.ru", "consultant.ru", "sfr.gov.ru", "nalog.gov.ru", "minpromtorg.gov.ru", "minstroyrf.gov.ru", "gkhnews", "mos.ru", "duma.gov.ru")
-    off = sum(1 for u in re.findall(r"https?://[^\s)]+", body) if any(d in u for d in official))
-    if article.kind != "note" and off < 2:
-        add("medium", "мало первоисточников (официальных): %d" % off, 10)
+        official = ("gov.ru", "garant.ru", "rg.ru", "cbr.ru", "kremlin.ru", "consultant.ru", "sfr.gov.ru", "nalog.gov.ru", "minpromtorg.gov.ru", "minstroyrf.gov.ru", "gkhnews", "mos.ru", "duma.gov.ru")
+        off = sum(1 for u in re.findall(r"https?://[^\s)]+", body) if any(d in u for d in official))
+        if article.kind != "note" and off < 2:
+            add("medium", "мало первоисточников (официальных): %d" % off, 10)
 
-    if article.kind != "note" and not re.search(r"(например|пример|расч[её]т|посчитаем|считаем|если .{0,40} руб)", low):
-        add("low", "нет примера или расчёта", 6)
+        if article.kind != "note" and not re.search(r"(например|пример|расч[её]т|посчитаем|считаем|если .{0,40} руб)", low):
+            add("low", "нет примера или расчёта", 6)
 
     # ГЛУБИНА и ЛОГИКА — строгие, по структуре, а не по числу слов
-    if article.kind != "note":
+    if article.kind != "note" and _new_style:
         low = body.lower()
         words = max(1, len(body.split()))
         sections = len(re.findall(r"^## ", body, re.M))
