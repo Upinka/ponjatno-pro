@@ -1702,7 +1702,11 @@
   "tags": "маркировка, товары для дома, Честный знак, покупки",
   "cover": "markirovka-tovarov-doma-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T12:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-15 12:01"
  },
  {
   "pubid": "6b20e66f0d749520bfa1c1b4",

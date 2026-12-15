@@ -14,6 +14,8 @@ kind: article
 
 ## Сколько стоит PS Plus после повышений
 
+![PS Plus: цена месяца, $](/static/img/igrovye-podpiski-2027.png)
+
 Sony поднимала цены в мае 2026 года. Актуальные тарифы: **Essential — $10,99 в месяц**, **Extra — $16,99**, **Premium — $19,99** ([rutab, 21.05.2026](https://rutab.net/video-games/2026/05/21/podpiska-playstation-plus-snova-podorozhala-novye-ceny-na-vse-tarify.html); [PlayStation Plus, официальные тарифы](https://www.playstation.com/en-us/ps-plus/)).
 
 Годовые подписки: Essential — $79,99, Extra — $134,99, Premium — $159,99 ([Клерк, разбор оплаты из России](https://www.klerk.ru/blogs/plati-po-vsemu-miru/715965/)).
