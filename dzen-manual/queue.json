@@ -2110,8 +2110,8 @@
  {
   "pubid": "6b21b379690e573d0dc94aa0",
   "title": "Почему зимой овощи дорожают: что покупать выгодно",
-  "chars": 9720,
-  "cover_id": "",
+  "chars": 9543,
+  "cover_id": "6b21b3a7d680eb42bf6816b2",
   "draft_tags": [],
   "article": "content\\dom-i-byt\\ceny-na-ovoshchi-zimoj-2027.md",
   "slug": "ceny-na-ovoshchi-zimoj-2027",
@@ -2123,8 +2123,8 @@
  {
   "pubid": "6b21b38369b3a915a8c30aa1",
   "title": "Кофе дома против кофейни: расчёт за год и когда выгоднее купить чашку",
-  "chars": 11143,
-  "cover_id": "",
+  "chars": 11034,
+  "cover_id": "6b21b38aa74f86221e83b433",
   "draft_tags": [],
   "article": "content\\dom-i-byt\\kak-svarit-kofe-doma-deshevo.md",
   "slug": "kak-svarit-kofe-doma-deshevo",
@@ -2132,5 +2132,31 @@
   "cover": "kak-svarit-kofe-doma-deshevo.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b3993e76d05ab7c4947a",
+  "title": "Обогреватель для дачи: какой безопаснее и дешевле",
+  "chars": 11829,
+  "cover_id": "6b21b3a04c98031e37a33bcb",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-vybrat-obogrevatel-dlya-dachi.md",
+  "slug": "kak-vybrat-obogrevatel-dlya-dachi",
+  "tags": "обогреватель, дача, электричество, безопасность, зима",
+  "cover": "kak-vybrat-obogrevatel-dlya-dachi.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b3c673b73f12a4aa2916",
+  "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
+  "chars": 11943,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
+  "slug": "kak-kopit-na-kvartiru",
+  "tags": "квартира, накопления, ипотека, вклады, семья",
+  "cover": "kak-kopit-na-kvartiru.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
