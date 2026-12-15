@@ -154,5 +154,18 @@
   "checked_at": "2026-12-16T00:40:30+03:00",
   "source": "create-from-site-fill",
   "status": "rework"
+ },
+ {
+  "pubid": "pending:kak-kopit-na-kvartiru",
+  "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
+  "slug": "kak-kopit-na-kvartiru",
+  "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
+  "cover_file": "kak-kopit-na-kvartiru.jpg",
+  "problems": [
+   "уже в очереди: «Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%»"
+  ],
+  "checked_at": "2026-12-16T00:40:35+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]
