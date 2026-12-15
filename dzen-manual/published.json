@@ -2081,5 +2081,28 @@
   "cover": true,
   "cover_id": "6b20200775c695363a28d858",
   "cover_image": "pub_6b2020041f115d31efe4d05a_6b20200775c695363a28d858"
+ },
+ "6b2149940ca1881ceb55d477": {
+  "pubid": "6b2149940ca1881ceb55d477",
+  "title": "Компенсация за капремонт с 70 лет: кому вернут взнос и сколько",
+  "slug": "kompensaciya-kapremont-70-let",
+  "article": "content\\dom-i-byt\\kompensaciya-kapremont-70-let.md",
+  "url": "",
+  "published_at": "2026-12-15T17:16:24+03:00",
+  "slot": "2026-12-15 17:16",
+  "tags": [
+   "ЖКХ",
+   "капремонт",
+   "пенсионеры",
+   "льготы"
+  ],
+  "chars": 9758,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b214994.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b2149ef526bd73fe073c69b",
+  "cover_image": "pub_6b2149940ca1881ceb55d477_6b2149ef526bd73fe073c69b"
  }
 }

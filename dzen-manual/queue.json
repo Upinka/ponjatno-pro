@@ -1813,7 +1813,11 @@
   "tags": "ЖКХ, капремонт, пенсионеры, льготы",
   "cover": "kompensaciya-kapremont-70-let.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T17:16:24+03:00",
+  "url": "",
+  "slot": "2026-12-15 17:16"
  },
  {
   "pubid": "6b214b2a893dea6ccd805af0",
