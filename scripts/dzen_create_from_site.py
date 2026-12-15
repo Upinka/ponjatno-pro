@@ -124,6 +124,12 @@ def md_to_state(body: str) -> dict:
             "inlineStyleRanges": styles, "entityRanges": ranges,
             "data": {},
         })
+    cta = ("Подпишитесь на канал «Понятно про» — здесь разбираем ЖКХ, налоги, работу "
+           "и технику простыми словами. Поставьте лайк и напишите в комментариях, "
+           "как у вас: на самые частые вопросы отвечаем отдельным разбором.")
+    if not any(cta[:30] in (b.get("text") or "") for b in blocks):
+        blocks.append({"key": block_key(), "text": cta, "type": "unstyled", "depth": 0,
+                       "inlineStyleRanges": [], "entityRanges": [], "data": {}})
     return {"blocks": blocks, "entityMap": entities}
 
 

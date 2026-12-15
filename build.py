@@ -532,6 +532,18 @@ def build(clean: bool = False) -> None:
     # --- статьи -----------------------------------------------------------
     for a in articles:
         body_html = add_toc(md_to_html(a.body_md))
+        if a.kind != "note":
+            links_cfg = cfg.get("links") or {}
+            dzen_link = links_cfg.get("dzen") or links_cfg.get("telegram") or ""
+            href = (' <a href="%s" rel="noopener">Перейти в канал</a>' % ea(dzen_link)) if dzen_link else ""
+            mid = ('<aside class="cta cta--mid"><p class="cta__title">Обсудим?</p>'
+                   '<p class="cta__text">Напишите в комментариях, как обстоят дела у вас: '
+                   'мы читаем и отвечаем, а самые частые случаи разбираем отдельно.<span class="cta__links">'
+                   + href + '</span></p></aside>')
+            h2s = [m.start() for m in __import__("re").finditer("</h2>", body_html)]
+            if len(h2s) >= 2:
+                pos = h2s[1] + 5
+                body_html = body_html[:pos] + mid + body_html[pos:]
         cover_block = ""
         cover_abs = ""
         if a.cover:
@@ -571,8 +583,8 @@ def build(clean: bool = False) -> None:
         if cta_links:
             cta_html = (
                 '<aside class="cta"><p class="cta__title">Разборы выходят каждый день</p>'
-                '<p class="cta__text">Три материала в день: утром — заметка, днём — инструкция, '
-                'вечером — разбор. Подпишитесь, чтобы не искать заново.</p>'
+                '<p class="cta__text">Подпишитесь на канал в Дзене, поставьте лайк и напишите в комментариях, '
+                'как у вас, — на самые интересные истории отвечаем разбором.</p>'
                 '<p class="cta__links">%s</p></aside>' % " · ".join(cta_links)
             )
         content = (
