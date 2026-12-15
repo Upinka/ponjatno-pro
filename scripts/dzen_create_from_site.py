@@ -447,6 +447,9 @@ def main() -> None:
         path = ROOT / a["path"]
         fm, body = parse_md(path)
         title = (fm.get("title") or a["title"]).strip().strip('"')
+        if (fm.get("kind") or "").strip() == "note" and not force:
+            print("%-36s заметка — в Дзен не отправляем (формат уходит в rework)" % a["slug"])
+            continue
         state = md_to_state(body)
         text = state_text(state)
         problems = []
