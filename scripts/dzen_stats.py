@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Сбор статистики публикаций из Студии Дзена (показы, открытия, дочитывания).
+"""Статистика Дзена из раздела «Статистика → Публикации».
 
-    python scripts/dzen_stats.py            # собрать и показать сводку
-    python scripts/dzen_stats.py --json     # сырые данные
+    python scripts/dzen_stats.py              # собрать и показать сводку
+    python scripts/dzen_stats.py --json       # сырые данные
 
-Пишет analytics/dzen_stats.json (последний срез) и analytics/dzen_history.jsonl
-(история по дням). Рубрика определяется по совпадению заголовка с локальной
-статьёй сайта.
+Пишет:
+    analytics/dzen_stats.json    последний срез (публикации + подписчики)
+    analytics/dzen_history.jsonl история по дням
 
-Требует запущенный Chrome с портом 9222 и открытую сессию Дзена.
+Берёт таблицу с показами, открытиями и дочитываниями (раздел
+«Статистика → Публикации»), а не список публикаций — там есть все метрики.
+Число подписчиков — со вкладки «Подписчики».
 
-Известное ограничение: таблица Студии отдаёт только последние ~30 публикаций
-без явной пагинации; старые материалы в срез не попадают. Это отмечается
-в поле "coverage".
+Требует Chrome с портом 9222 и открытую сессию Дзена.
 """
 from __future__ import annotations
 
@@ -31,33 +31,31 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import cdp  # noqa: E402
 
 ANALYTICS = ROOT / "analytics"
-URL = "https://dzen.ru/profile/editor/ponjatno-pro.ru/publications"
+STATS_URL = "https://dzen.ru/profile/editor/id/6b03b148397a0d2ee6fd26d9/publications-stat"
 
-JS = r"""(() => {
-  const out = [];
+JS_TAB = """(() => {
+  const el = [...document.querySelectorAll('*')].find(x => x.children.length === 0 && (x.innerText||'').trim() === 'Публикации');
+  if (el) { el.click(); return true; }
+  return false;
+})()"""
+
+JS_ROWS = r"""(() => {
+  const rows = [...document.querySelectorAll('tr')].filter(r => /Опубликовано/.test(r.innerText || ''));
   const seen = new Set();
-  const rows = [...document.querySelectorAll('[role=row], tr, [class*=row]')]
-    .filter(r => r.querySelector('h2') && /(\d{1,2})\s+(янв|фев|мар|апр|ма[йя]|июн|июл|авг|сен|окт|ноя|дек)/.test(r.innerText || ''));
+  const out = [];
   for (const r of rows) {
-    const title = (r.querySelector('h2').innerText || '').trim();
-    if (!title || seen.has(title)) continue;
-    seen.add(title);
-    const text = (r.innerText || '').replace(/\s+/g, ' ');
-    const date = (text.match(/(\d{1,2})\s+(янв|фев|мар|апр|ма[йя]|июн|июл|авг|сен|окт|ноя|дек)/) || [''])[0];
-    const worm = r.querySelector('[class*=stat-worm__value]');
-    const views = worm ? (parseInt((worm.innerText || '').replace(/\s/g, ''), 10) || 0) : 0;
-    const cells = [...r.querySelectorAll('*')]
-      .filter(el => el.children.length === 0 && /^\d[\d\s]*$/.test((el.innerText || '').trim())
-                    && el.getBoundingClientRect().left > 900)
-      .map(el => ({x: Math.round(el.getBoundingClientRect().left / 10),
-                   v: parseInt((el.innerText || '').replace(/\s/g, ''), 10)}))
-      .filter(o => !isNaN(o.v));
-    const map = {};
-    for (const c of cells) if (!(c.x in map)) map[c.x] = c.v;
-    const nums = Object.keys(map).map(Number).sort((a, b) => a - b).map(k => map[k]);
-    out.push({title, date, views, nums});
+    const text = r.innerText || '';
+    const first = (text.split('\n').map(s => s.trim()).filter(Boolean)[0] || '');
+    if (!first || seen.has(first)) continue;
+    seen.add(first);
+    out.push({title: first, text});
   }
   return JSON.stringify(out);
+})()"""
+
+JS_SUBS = r"""(() => {
+  const m = (document.body.innerText || '').match(/(\d+)\s*[—-]\s*все подписчики/);
+  return m ? parseInt(m[1], 10) : null;
 })()"""
 
 
@@ -89,17 +87,46 @@ def rubric_for(title: str, titles: dict[str, str], rub: dict[str, str]) -> str:
     return "?"
 
 
-def collect(tab, rounds: int = 8) -> list[dict]:
+def parse_row(text: str) -> dict:
+    tail = text.split("Опубликовано")[-1]
+    tail = tail.replace("\t", "\n")
+    nums = []
+    for token in re.split(r"[\n]+", tail):
+        token = token.strip()
+        if token and re.fullmatch(r"[\d\s]+", token):
+            nums.append(int(token.replace(" ", "")))
+    date = re.search(r"(\d{1,2}\s+(?:янв|фев|мар|апр|ма[йя]|июн|июл|авг|сен|окт|ноя|дек))", text)
+    return {
+        "date": date.group(1) if date else "",
+        "views": nums[0] if len(nums) > 0 else 0,
+        "opens": nums[1] if len(nums) > 1 else 0,
+        "reads": nums[2] if len(nums) > 2 else 0,
+        "comments": nums[3] if len(nums) > 3 else 0,
+        "likes": nums[4] if len(nums) > 4 else 0,
+    }
+
+
+def collect(tab, rounds: int = 10) -> tuple[list[dict], int | None]:
+    subs = None
     best: dict[str, dict] = {}
     for i in range(rounds):
-        raw = tab.js(JS)
+        raw = tab.js(JS_ROWS)
         rows = json.loads(raw) if isinstance(raw, str) else (raw or [])
         for r in rows:
-            best.setdefault(r["title"], r)
+            if r["title"] not in best:
+                parsed = parse_row(r["text"])
+                parsed["title"] = r["title"]
+                best[r["title"]] = parsed
+        if i == 0:
+            s = tab.js(JS_SUBS)
+            try:
+                subs = int(s) if s not in (None, "null", "") else None
+            except Exception:
+                subs = None
         if i < rounds - 1:
             tab.js("window.scrollTo(0, document.body.scrollHeight); true")
-            time.sleep(1.4)
-    return list(best.values())
+            time.sleep(1.3)
+    return list(best.values()), subs
 
 
 def main() -> None:
@@ -107,57 +134,61 @@ def main() -> None:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser()
     ap.add_argument("--json", action="store_true")
-    ap.add_argument("--limit", type=int, default=60)
+    ap.add_argument("--top", type=int, default=12)
     a = ap.parse_args()
 
     pages = [t for t in cdp.tabs() if t.get("type") == "page" and "dzen.ru" in (t.get("url") or "")]
     if not pages:
         raise SystemExit("нет вкладки Дзена — откройте Студию в Chrome")
     tab = cdp.Tab(pages[0]["webSocketDebuggerUrl"])
-    tab.goto(URL, wait=7)
-    rows = collect(tab)
+    tab.goto(STATS_URL, wait=8)
+    subs = None
+    try:
+        s = tab.js(JS_SUBS)
+        subs = int(s) if s not in (None, "null", "") else None
+    except Exception:
+        subs = None
+    tab.js(JS_TAB)
+    time.sleep(6)
+    rows, _ = collect(tab)
 
     titles, rub = title_map(), rubric_map()
-    stat = []
     for r in rows:
-        nums = r.get("nums") or []
-        stat.append({
-            "title": r["title"], "date": r.get("date", ""),
-            "views": r.get("views", 0),
-            "opens": nums[0] if len(nums) > 0 else 0,
-            "reads": nums[1] if len(nums) > 1 else 0,
-            "comments": nums[2] if len(nums) > 2 else 0,
-            "likes": nums[3] if len(nums) > 3 else 0,
-            "rubric": rubric_for(r["title"], titles, rub),
-        })
+        r["rubric"] = rubric_for(r["title"], titles, rub)
 
     ANALYTICS.mkdir(exist_ok=True)
     snapshot = {
         "collected": dt.datetime.now().isoformat(timespec="seconds"),
-        "coverage": "последние %d публикаций (таблица Студии без пагинации)" % len(stat),
-        "total": len(stat),
-        "items": stat,
+        "source": "Дзен → Статистика → Публикации",
+        "subscribers": subs,
+        "total": len(rows),
+        "items": rows,
     }
     (ANALYTICS / "dzen_stats.json").write_text(
         json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     with (ANALYTICS / "dzen_history.jsonl").open("a", encoding="utf-8") as f:
-        f.write(json.dumps({"day": dt.date.today().isoformat(),
-                            "collected": snapshot["collected"], "total": len(stat),
-                            "views": sum(x["views"] for x in stat),
-                            "reads": sum(x["reads"] for x in stat),
-                            "opens": sum(x["opens"] for x in stat)}, ensure_ascii=False) + "\n")
+        f.write(json.dumps({
+            "day": dt.date.today().isoformat(),
+            "collected": snapshot["collected"],
+            "subscribers": subs,
+            "total": len(rows),
+            "views": sum(x["views"] for x in rows),
+            "opens": sum(x["opens"] for x in rows),
+            "reads": sum(x["reads"] for x in rows),
+        }, ensure_ascii=False) + "\n")
 
     if a.json:
-        print(json.dumps(stat, ensure_ascii=False, indent=2))
+        print(json.dumps(rows, ensure_ascii=False, indent=2))
         return
 
-    print("Собрано публикаций:", len(stat))
+    print("Публикаций в таблице:", len(rows), "| подписчиков:", subs)
+    print()
     print("Топ по показам:")
-    for x in sorted(stat, key=lambda z: z["views"], reverse=True)[: a.limit - 48]:
-        print("  %6d показов | %4d откр. | %4d дочит. | %s" % (x["views"], x["opens"], x["reads"], x["title"][:60]))
+    for x in sorted(rows, key=lambda z: z["views"], reverse=True)[: a.top]:
+        print("  %6d показов | %4d откр. | %4d дочит. | %s" % (x["views"], x["opens"], x["reads"], x["title"][:58]))
 
     by: dict[str, dict] = {}
-    for x in stat:
+    for x in rows:
         d = by.setdefault(x["rubric"], {"n": 0, "views": 0, "opens": 0, "reads": 0})
         for k in ("views", "opens", "reads"):
             d[k] += x[k]
@@ -166,8 +197,9 @@ def main() -> None:
     print("По рубрикам:")
     for k, v in sorted(by.items(), key=lambda kv: kv[1]["views"], reverse=True):
         pct = (v["reads"] / v["opens"] * 100) if v["opens"] else 0
-        print("  %-16s n=%3d показов=%7d открытий=%5d дочитываний=%5d (%4.1f%%)"
-              % (k, v["n"], v["views"], v["opens"], v["reads"], pct))
+        ctr = (v["opens"] / v["views"] * 100) if v["views"] else 0
+        print("  %-16s n=%3d показов=%7d открытий=%5d (%4.1f%%) дочитываний=%5d (%4.1f%%)"
+              % (k, v["n"], v["views"], v["opens"], ctr, v["reads"], pct))
 
 
 if __name__ == "__main__":
