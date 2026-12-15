@@ -14,6 +14,8 @@ kind: note
 
 ![Проверьте гирлянду до включения](/static/img/girlyanda-proverka-2027-zametka-newyear.png)
 
+![Световая ёлка в торговом центре, Будапешт. Фото: Globetrotter19, CC BY-SA 4.0, Wikimedia Commons](/static/img/novyj-god-girlyanda-crop.jpg)
+
 **Что проверить:**
 
 - **Провод.** Разложите гирлянду на полу, включите на **10–15 минут** и проверьте, нет ли перегрева, запаха и повреждений изоляции.

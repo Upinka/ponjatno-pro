@@ -1759,5 +1759,18 @@
   "cover": "samozanyatye-podrabotka-reklama-2026.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b21035953be6a4ad317cff3",
+  "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
+  "chars": 976,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
+  "slug": "girlyanda-proverka-2027-zametka",
+  "tags": "Новый год, безопасность, ёлка",
+  "cover": "girlyanda-proverka-2027-zametka.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]

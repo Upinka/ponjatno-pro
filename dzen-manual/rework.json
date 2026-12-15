@@ -76,5 +76,31 @@
   "checked_at": "2026-12-07T19:01:04+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b21035953be6a4ad317cff3",
+  "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
+  "slug": "girlyanda-proverka-2027-zametka",
+  "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
+  "cover_file": "girlyanda-proverka-2027-zametka.jpg",
+  "problems": [
+   "сохранение: 400 {\"errors\":[{\"type\":\"validation-error\",\"message\":\"ru.yandex.zen.common.noMoreNode.error.exceptions.InputValidationException\"}]}"
+  ],
+  "checked_at": "2026-12-15T12:07:39+03:00",
+  "source": "create-from-site-fill",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:girlyanda-proverka-2027-zametka",
+  "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
+  "slug": "girlyanda-proverka-2027-zametka",
+  "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
+  "cover_file": "girlyanda-proverka-2027-zametka.jpg",
+  "problems": [
+   "уже в очереди: «Гирлянда на ёлке: 20 минут проверки вместо пожара»"
+  ],
+  "checked_at": "2026-12-15T12:07:42+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]
