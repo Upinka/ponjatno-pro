@@ -1,14 +1,24 @@
 {
-  "collected": "2026-12-15T13:55:19",
+  "collected": "2026-12-15T14:19:56",
   "source": "Дзен → Статистика → Публикации",
   "subscribers": 61,
   "total": 30,
   "items": [
     {
-      "date": "19 апр",
-      "views": 20,
-      "opens": 3,
+      "date": "26 ноя",
+      "views": 0,
+      "opens": 0,
       "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Криптобиржа для новичка: лимит 300 000 ₽ и налог на доход",
+      "rubric": "rabota-i-dohod"
+    },
+    {
+      "date": "19 апр",
+      "views": 36,
+      "opens": 5,
+      "reads": 1,
       "comments": 0,
       "likes": 0,
       "title": "Сантехник в квитанции ЖКХ: за что придётся платить",
@@ -16,7 +26,7 @@
     },
     {
       "date": "1 апр",
-      "views": 15,
+      "views": 18,
       "opens": 0,
       "reads": 0,
       "comments": 0,
@@ -26,7 +36,7 @@
     },
     {
       "date": "1 мар",
-      "views": 16,
+      "views": 21,
       "opens": 0,
       "reads": 0,
       "comments": 0,
@@ -46,7 +56,7 @@
     },
     {
       "date": "1 июл",
-      "views": 24,
+      "views": 25,
       "opens": 1,
       "reads": 0,
       "comments": 0,
@@ -66,7 +76,7 @@
     },
     {
       "date": "1 янв",
-      "views": 102,
+      "views": 116,
       "opens": 4,
       "reads": 0,
       "comments": 0,
@@ -76,7 +86,7 @@
     },
     {
       "date": "1 июл",
-      "views": 1187,
+      "views": 1302,
       "opens": 14,
       "reads": 5,
       "comments": 0,
@@ -86,7 +96,7 @@
     },
     {
       "date": "14 дек",
-      "views": 270,
+      "views": 274,
       "opens": 3,
       "reads": 0,
       "comments": 0,
@@ -96,7 +106,7 @@
     },
     {
       "date": "14 дек",
-      "views": 274,
+      "views": 298,
       "opens": 2,
       "reads": 0,
       "comments": 0,
@@ -106,7 +116,7 @@
     },
     {
       "date": "14 дек",
-      "views": 195,
+      "views": 205,
       "opens": 2,
       "reads": 0,
       "comments": 0,
@@ -116,7 +126,7 @@
     },
     {
       "date": "31 дек",
-      "views": 74,
+      "views": 79,
       "opens": 2,
       "reads": 0,
       "comments": 0,
@@ -126,9 +136,9 @@
     },
     {
       "date": "19 ноя",
-      "views": 851,
-      "opens": 18,
-      "reads": 9,
+      "views": 989,
+      "opens": 22,
+      "reads": 10,
       "comments": 0,
       "likes": 0,
       "title": "GTA 6: 5 ошибок новичков в первые дни — миссии, деньги, карта",
@@ -186,8 +196,8 @@
     },
     {
       "date": "13 дек",
-      "views": 5646,
-      "opens": 17,
+      "views": 5671,
+      "opens": 18,
       "reads": 5,
       "comments": 0,
       "likes": 0,
@@ -206,7 +216,7 @@
     },
     {
       "date": "13 дек",
-      "views": 120,
+      "views": 123,
       "opens": 2,
       "reads": 0,
       "comments": 0,
@@ -292,16 +302,6 @@
       "comments": 0,
       "likes": 0,
       "title": "Какую консоль выбрать в 2027 году: расчёт по цене владения",
-      "rubric": "igry"
-    },
-    {
-      "date": "8 дек",
-      "views": 1642,
-      "opens": 14,
-      "reads": 9,
-      "comments": 0,
-      "likes": 0,
-      "title": "GTA 6, патч 1.003: что исправили, что сломали и что не изменилось",
       "rubric": "igry"
     }
   ]

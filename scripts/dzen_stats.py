@@ -224,6 +224,14 @@ def main() -> None:
             d[k] += x[k]
         d["n"] += 1
     print()
+    print("Комментарии и лайки (топ):")
+    for x in sorted(rows, key=lambda z: (z.get("comments", 0), z.get("likes", 0)), reverse=True)[:8]:
+        if not x.get("comments") and not x.get("likes"):
+            continue
+        print("  %3d комм. | %3d лайк. | %s" % (x.get("comments", 0), x.get("likes", 0), x["title"][:60]))
+    print("  всего: комментариев %d, лайков %d"
+          % (sum(x.get("comments", 0) for x in rows), sum(x.get("likes", 0) for x in rows)))
+    print()
     print("По рубрикам:")
     for k, v in sorted(by.items(), key=lambda kv: kv[1]["views"], reverse=True):
         pct = (v["reads"] / v["opens"] * 100) if v["opens"] else 0
