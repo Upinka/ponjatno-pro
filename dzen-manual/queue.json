@@ -2054,5 +2054,18 @@
   "cover": "suhie-zavtraki-vred-ili-polza.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b2f8738a5451d91b91ec",
+  "title": "Праздник без стресса: план на 7 дней до 31 декабря и смета на 45–50 тыс. ₽",
+  "chars": 11602,
+  "cover_id": "6b21b2ff738a5451d91b9969",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\prazdnik-bez-stressa.md",
+  "slug": "prazdnik-bez-stressa",
+  "tags": "Новый год, планирование, бюджет, гости, стресс",
+  "cover": "prazdnik-bez-stressa.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
