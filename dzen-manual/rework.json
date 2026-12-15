@@ -131,14 +131,14 @@
  },
  {
   "pubid": "",
-  "title": "Обогреватель для дачи: какой безопаснее и дешевле",
-  "slug": "kak-vybrat-obogrevatel-dlya-dachi",
-  "article": "content\\dom-i-byt\\kak-vybrat-obogrevatel-dlya-dachi.md",
-  "cover_file": "kak-vybrat-obogrevatel-dlya-dachi.jpg",
+  "title": "Подросток и разговор: 15 минут без оценки и 3 границы",
+  "slug": "kak-govorit-s-podrostkom",
+  "article": "content\\dom-i-byt\\kak-govorit-s-podrostkom.md",
+  "cover_file": "kak-govorit-s-podrostkom.jpg",
   "problems": [
    "не удалось создать черновик: не удалось создать черновик: меню «Создать» без пункта «Написать статью»"
   ],
-  "checked_at": "2026-12-16T00:39:08+03:00",
+  "checked_at": "2026-12-16T00:43:47+03:00",
   "source": "create-from-site",
   "status": "rework"
  },

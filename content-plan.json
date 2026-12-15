@@ -2154,7 +2154,7 @@
       "title": "Подросток и разговор: как не сорваться",
       "rubric": "dom-i-byt",
       "angle": "слушать, границы, пример",
-      "status": "new",
+      "status": "done",
       "tag": "evergreen"
     },
     {
@@ -2438,5 +2438,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T00:43:21"
+  "updated": "2026-12-16T00:43:47"
 }

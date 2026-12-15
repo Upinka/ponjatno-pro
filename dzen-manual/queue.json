@@ -2262,5 +2262,18 @@
   "cover": "remont-vannoj-komnaty-ceny-2027.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b49f738a5451d91dcf99",
+  "title": "Подросток и разговор: 15 минут без оценки и 3 границы",
+  "chars": 11227,
+  "cover_id": "6b21b4a54c98031e37a4a8df",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-govorit-s-podrostkom.md",
+  "slug": "kak-govorit-s-podrostkom",
+  "tags": "подростки, семья, воспитание, общение, границы",
+  "cover": "kak-govorit-s-podrostkom.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
