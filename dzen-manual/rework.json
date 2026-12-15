@@ -167,5 +167,18 @@
   "checked_at": "2026-12-16T00:40:35+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "6b21b3dcb5c14427cbab4fbe",
+  "title": "Как хранить продукты без холодильника: сроки и ошибки",
+  "slug": "kak-hranit-produkty-bez-holodilnika",
+  "article": "content\\dom-i-byt\\kak-hranit-produkty-bez-holodilnika.md",
+  "cover_file": "kak-hranit-produkty-bez-holodilnika.jpg",
+  "problems": [
+   "сохранение: 400 {\"errors\":[{\"type\":\"validation-error\",\"message\":\"ru.yandex.zen.common.noMoreNode.error.exceptions.InputValidationException\"}]}"
+  ],
+  "checked_at": "2026-12-16T00:40:50+03:00",
+  "source": "create-from-site-fill",
+  "status": "rework"
  }
 ]
