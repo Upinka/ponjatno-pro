@@ -1668,6 +1668,49 @@
   "tags": "ЖКХ, дом, Госуслуги",
   "cover": "uk-cherez-gosuslugi-2026-zametka.jpg",
   "rubric": "dom-i-byt",
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-15T10:01:21+03:00",
+  "url": "",
+  "slot": "2026-12-15 10:01"
+ },
+ {
+  "pubid": "6b20e63f1f115d31ef020150",
+  "title": "«Честный знак» остановит продажи за три дня: как это защитит",
+  "chars": 7086,
+  "cover_id": "6b20e64169292a57b3df9457",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\chestnyj-znak-blokirovka-2027.md",
+  "slug": "chestnyj-znak-blokirovka-2027",
+  "tags": "Честный знак, маркировка, покупки, Роспотребнадзор",
+  "cover": "chestnyj-znak-blokirovka-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b20e657b3918444cbcffae3",
+  "title": "Маркировка товаров для дома с апреля 2027: что проверять",
+  "chars": 7147,
+  "cover_id": "6b20e65aefc0222923df74dc",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\markirovka-tovarov-doma-2027.md",
+  "slug": "markirovka-tovarov-doma-2027",
+  "tags": "маркировка, товары для дома, Честный знак, покупки",
+  "cover": "markirovka-tovarov-doma-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b20e66f0d749520bfa1c1b4",
+  "title": "Сантехник в квитанции ЖКХ: за что придётся платить",
+  "chars": 7631,
+  "cover_id": "6b20e672a76c465c1e92bf10",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\santehnik-v-kvitancii-2026.md",
+  "slug": "santehnik-v-kvitancii-2026",
+  "tags": "ЖКХ, квитанция, управляющая компания, быт",
+  "cover": "santehnik-v-kvitancii-2026.jpg",
+  "rubric": "dom-i-byt",
   "priority": 1
  }
 ]

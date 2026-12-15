@@ -1930,5 +1930,23 @@
   "cover": true,
   "cover_id": "6b2020943df9767d3782cd7c",
   "cover_image": "pub_6b20209175c695363a29f85d_6b2020943df9767d3782cd7c"
+ },
+ "6b209f50f83c6b58dbf4c197": {
+  "pubid": "6b209f50f83c6b58dbf4c197",
+  "title": "УК через Госуслуги: заявка фиксируется и срок ответа виден",
+  "slug": "uk-cherez-gosuslugi-2026-zametka",
+  "article": "content\\dom-i-byt\\uk-cherez-gosuslugi-2026-zametka.md",
+  "url": "",
+  "published_at": "2026-12-15T10:01:21+03:00",
+  "slot": "2026-12-15 10:01",
+  "tags": [],
+  "chars": 1106,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b209f50.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b209f5395acc95f415507f4",
+  "cover_image": "pub_6b209f50f83c6b58dbf4c197_6b209f5395acc95f415507f4"
  }
 }
