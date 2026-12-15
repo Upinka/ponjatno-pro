@@ -154,6 +154,11 @@ def main() -> None:
             print("черновик создан:", pubid)
             q = run(["scripts/queue_from_drafts.py", pubid], check=False)
             print((q.stdout or "").strip().splitlines()[-1] if q.stdout else "очередь: нет вывода")
+            # подборка (папка) по рубрике статьи
+            rub_slug = path.parent.name
+            cl = run(["scripts/dzen_collections.py", "assign", pubid, "--rubric", rub_slug], check=False)
+            line = (cl.stdout or "").strip().splitlines()[-1] if (cl.stdout or "").strip() else "подборка: нет вывода"
+            print("подборка:", line)
         else:
             print("черновик не создан:", txt.strip().splitlines()[-1] if txt.strip() else "нет вывода")
             print("проверьте вручную: python scripts/dzen_create_from_site.py %s" % slug)
