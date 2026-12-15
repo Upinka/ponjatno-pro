@@ -2147,19 +2147,6 @@
   "priority": 1
  },
  {
-  "pubid": "6b21b3c673b73f12a4aa2916",
-  "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
-  "chars": 11943,
-  "cover_id": "",
-  "draft_tags": [],
-  "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
-  "slug": "kak-kopit-na-kvartiru",
-  "tags": "квартира, накопления, ипотека, вклады, семья",
-  "cover": "kak-kopit-na-kvartiru.jpg",
-  "rubric": "rabota-i-dohod",
-  "priority": 3
- },
- {
   "pubid": "6b21b3e533e57e7910f63231",
   "title": "Шумоизоляция в квартире: 3 системы, цены за м² и норматив 52 дБ",
   "chars": 12017,
@@ -2275,5 +2262,57 @@
   "cover": "kak-schitat-sebestoimost-uslug.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b21b4bf33e57e7910f74f7f",
+  "title": "Ламинат в 2027: класс, толщина, подложка и цена за м²",
+  "chars": 10773,
+  "cover_id": "6b21b4c373b73f12a4ab6a9c",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-vybrat-laminat-i-ne-pozhalet.md",
+  "slug": "kak-vybrat-laminat-i-ne-pozhalet",
+  "tags": "ламинат, ремонт, пол, укладка, квартира",
+  "cover": "kak-vybrat-laminat-i-ne-pozhalet.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b4f5e177926a359d4fa4",
+  "title": "Счёт для ИП в 2027: бесплатный тариф и 199 ₽ за каждый платёж",
+  "chars": 11636,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-vybrat-bank-dlya-biznesa.md",
+  "slug": "kak-vybrat-bank-dlya-biznesa",
+  "tags": "банк, ИП, расчётный счёт, тарифы, 2027",
+  "cover": "kak-vybrat-bank-dlya-biznesa.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
+ },
+ {
+  "pubid": "6b21b3c673b73f12a4aa2916",
+  "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
+  "chars": 11943,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
+  "slug": "kak-kopit-na-kvartiru",
+  "tags": "квартира, накопления, ипотека, вклады, семья",
+  "cover": "kak-kopit-na-kvartiru.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
+ },
+ {
+  "pubid": "6b21b4cb13527d157ff875b6",
+  "title": "Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив",
+  "chars": 12024,
+  "cover_id": "6b21b5114d82620abff22dcc",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\konflikt-s-sosedyami-kak-reshat.md",
+  "slug": "konflikt-s-sosedyami-kak-reshat",
+  "tags": "соседи, шум, протечка, ЖКХ, суд",
+  "cover": "konflikt-s-sosedyami-kak-reshat.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

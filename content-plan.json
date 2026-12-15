@@ -2010,7 +2010,7 @@
       "title": "Ламинат в 2027: класс, подложка, укладка",
       "rubric": "dom-i-byt",
       "angle": "толщина, замок, цена за м²",
-      "status": "new",
+      "status": "done",
       "tag": "evergreen"
     },
     {
@@ -2162,7 +2162,7 @@
       "title": "Конфликт с соседями: как решать без крика",
       "rubric": "dom-i-byt",
       "angle": "шум, протечка, полиция",
-      "status": "new",
+      "status": "done",
       "tag": "evergreen"
     },
     {
@@ -2250,7 +2250,7 @@
       "title": "Счёт для ИП: на что смотреть в 2027",
       "rubric": "rabota-i-dohod",
       "angle": "тарифы, переводы, сервис",
-      "status": "new",
+      "status": "done",
       "tag": "trend"
     },
     {
@@ -2438,5 +2438,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T00:44:22"
+  "updated": "2026-12-16T00:45:29"
 }

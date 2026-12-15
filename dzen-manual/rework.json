@@ -167,5 +167,44 @@
   "checked_at": "2026-12-16T00:40:35+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "6b21b4cb13527d157ff875b6",
+  "title": "Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив",
+  "slug": "konflikt-s-sosedyami-kak-reshat",
+  "article": "content\\dom-i-byt\\konflikt-s-sosedyami-kak-reshat.md",
+  "cover_file": "konflikt-s-sosedyami-kak-reshat.jpg",
+  "problems": [
+   "уже в очереди: «Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив»"
+  ],
+  "checked_at": "2026-12-16T00:45:44+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:konflikt-s-sosedyami-kak-reshat",
+  "title": "Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив",
+  "slug": "konflikt-s-sosedyami-kak-reshat",
+  "article": "content\\dom-i-byt\\konflikt-s-sosedyami-kak-reshat.md",
+  "cover_file": "konflikt-s-sosedyami-kak-reshat.jpg",
+  "problems": [
+   "уже в очереди: «Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив»"
+  ],
+  "checked_at": "2026-12-16T00:44:52+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b21b4f5e177926a359d4fa4",
+  "title": "Счёт для ИП в 2027: бесплатный тариф и 199 ₽ за каждый платёж",
+  "slug": "kak-vybrat-bank-dlya-biznesa",
+  "article": "content\\rabota-i-dohod\\kak-vybrat-bank-dlya-biznesa.md",
+  "cover_file": "kak-vybrat-bank-dlya-biznesa.jpg",
+  "problems": [
+   "сохранение: 400 {\"errors\":[{\"type\":\"validation-error\",\"message\":\"ru.yandex.zen.common.noMoreNode.error.exceptions.InputValidationException\"}]}"
+  ],
+  "checked_at": "2026-12-16T00:45:29+03:00",
+  "source": "create-from-site-fill",
+  "status": "rework"
  }
 ]
