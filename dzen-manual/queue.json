@@ -1911,5 +1911,18 @@
   "published_at": "2026-12-16T00:16:21+03:00",
   "url": "",
   "slot": "2026-12-16 00:16"
+ },
+ {
+  "pubid": "6b21b0a67bdc81581b836994",
+  "title": "Бензин в 2027 году: из чего складывается цена литра",
+  "chars": 12580,
+  "cover_id": "6b21b0ad7bdc81581b8371e1",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\ceny-na-benzin-2027.md",
+  "slug": "ceny-na-benzin-2027",
+  "tags": "бензин, цены, акциз, 2027",
+  "cover": "ceny-na-benzin-2027.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
