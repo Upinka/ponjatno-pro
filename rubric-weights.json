@@ -1,0 +1,23 @@
+{
+  "_комментарий": "Веса рубрик по слотам. Правьте здесь — не в коде. После правки: python scripts/next_topic.py --schedule 7",
+  "slots": {
+    "morning": [
+      "dom-i-byt",
+      "dom-i-byt",
+      "rabota-i-dohod"
+    ],
+    "midday": [
+      "dom-i-byt",
+      "rabota-i-dohod",
+      "dom-i-byt"
+    ],
+    "evening": [
+      "igry",
+      "igry",
+      "dom-i-byt"
+    ]
+  },
+  "max_per_day": {
+    "igry": 2
+  }
+}

@@ -2017,5 +2017,28 @@
   "cover": true,
   "cover_id": "6b20e672a76c465c1e92bf10",
   "cover_image": "pub_6b20e66f0d749520bfa1c1b4_6b20e672a76c465c1e92bf10"
+ },
+ "6b2021160d749520bf6d682f": {
+  "pubid": "6b2021160d749520bf6d682f",
+  "title": "Криптобиржа для новичка: лимит 300 000 ₽ и налог на доход",
+  "slug": "kriptobirzha-limity-2027",
+  "article": "content\\rabota-i-dohod\\kriptobirzha-limity-2027.md",
+  "url": "",
+  "published_at": "2026-12-15T14:01:23+03:00",
+  "slot": "2026-12-15 14:01",
+  "tags": [
+   "криптовалюта",
+   "налоги",
+   "инвестиции",
+   "2027"
+  ],
+  "chars": 8626,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b202116.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b20211927c3086eb6486578",
+  "cover_image": "pub_6b2021160d749520bf6d682f_6b20211927c3086eb6486578"
  }
 }

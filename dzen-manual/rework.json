@@ -84,9 +84,9 @@
   "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
   "cover_file": "girlyanda-proverka-2027-zametka.jpg",
   "problems": [
-   "сохранение: 400 {\"errors\":[{\"type\":\"validation-error\",\"message\":\"ru.yandex.zen.common.noMoreNode.error.exceptions.InputValidationException\"}]}"
+   "обложка не закрепилась как preview.image"
   ],
-  "checked_at": "2026-12-15T12:07:39+03:00",
+  "checked_at": "2026-12-15T14:02:40+03:00",
   "source": "create-from-site-fill",
   "status": "rework"
  },

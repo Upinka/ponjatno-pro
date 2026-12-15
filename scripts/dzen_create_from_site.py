@@ -393,6 +393,7 @@ def remove_from_queue(pubid: str) -> None:
 def main() -> None:
     args = sys.argv[1:]
     dry = "--dry" in args
+    force = "--force" in args
     all_articles = "--all" in args
     limit = None
     if "--limit" in args:
@@ -450,12 +451,13 @@ def main() -> None:
         text = state_text(state)
         problems = []
         dup = m.find_duplicate(title, live)
-        if dup:
+        if dup and not force:
             problems.append("дубль с опубликованным: «%s»" % (dup.get("title") or "")[:70])
-        for qt in queued_titles:
-            if m.similar_titles(title, qt):
-                problems.append("уже в очереди: «%s»" % qt[:70])
-                break
+        if not force:
+            for qt in queued_titles:
+                if m.similar_titles(title, qt):
+                    problems.append("уже в очереди: «%s»" % qt[:70])
+                    break
         cover = (fm.get("cover") or "").strip()
         if not cover or not (m.COVERS / cover).exists():
             problems.append("нет обложки в static/covers: %r" % cover)

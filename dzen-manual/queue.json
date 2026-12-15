@@ -1625,7 +1625,11 @@
   "tags": "криптовалюта, налоги, инвестиции, 2027",
   "cover": "kriptobirzha-limity-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-15T14:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-15 14:01"
  },
  {
   "pubid": "6b202130a76c465c1e341f4f",
@@ -1767,7 +1771,7 @@
  {
   "pubid": "6b21035953be6a4ad317cff3",
   "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
-  "chars": 976,
+  "chars": 1072,
   "cover_id": "",
   "draft_tags": [],
   "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",

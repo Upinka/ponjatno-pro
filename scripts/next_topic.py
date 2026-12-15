@@ -214,11 +214,25 @@ def recent_rubric_counts(days: int = 3) -> dict:
 
 
 
-SLOT_RUBRIC_WEIGHTS = {
-    "morning": ["novyj-god", "dom-i-byt", "dom-i-byt"],
-    "midday": ["dom-i-byt", "rabota-i-dohod", "dom-i-byt"],
-    "evening": ["igry", "igry", "dom-i-byt"],
-}
+def _load_weights() -> dict:
+    """Веса рубрик читаются из rubric-weights.json (единый источник правды)."""
+    cfg_path = ROOT / "rubric-weights.json"
+    try:
+        data = json.loads(cfg_path.read_text(encoding="utf-8"))
+        slots = data.get("slots") or {}
+        if not slots:
+            raise ValueError("пустой slots")
+        return slots
+    except Exception as exc:
+        print("не прочитан rubric-weights.json (%s) — резервные веса" % exc, file=sys.stderr)
+        return {
+            "morning": ["dom-i-byt", "dom-i-byt", "rabota-i-dohod"],
+            "midday": ["dom-i-byt", "rabota-i-dohod", "dom-i-byt"],
+            "evening": ["igry", "igry", "dom-i-byt"],
+        }
+
+
+SLOT_RUBRIC_WEIGHTS = _load_weights()
 
 def rubric_for_slot(slot: str, today: date) -> str:
     """Рубрика слота с приоритетом игр и учётом того, что давно не выходило.
@@ -263,6 +277,18 @@ def main() -> None:
 
     args = sys.argv[1:]
     plan = load()
+
+    if "--schedule" in args:
+        from datetime import timedelta as _td
+        bad = sorted({r for v in SLOT_RUBRIC_WEIGHTS.values() for r in v} - set(RUBRICS))
+        if bad:
+            print("ВЕСА ССЫЛАЮТСЯ НА НЕИЗВЕСТНЫЕ РУБРИКИ:", ", ".join(bad))
+        print("Расписание рубрик (веса из rubric-weights.json):")
+        for i in range(7):
+            d = date.today() + _td(days=i)
+            picks = [rubric_for_slot(s, d) for s in ("morning", "midday", "evening")]
+            print("  %s  %s" % (d.strftime("%d.%m"), " · ".join(picks)))
+        return
 
     if "--stats" in args:
         total = len(plan["topics"])
