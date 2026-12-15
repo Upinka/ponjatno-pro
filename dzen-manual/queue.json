@@ -2158,5 +2158,31 @@
   "cover": "kak-kopit-na-kvartiru.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b21b3d6ea71f41dcd64f81f",
+  "title": "Сроки годности: что означает дата на упаковке и что делать с просрочкой",
+  "chars": 13526,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\pamyatka-po-srokam-godnosti.md",
+  "slug": "pamyatka-po-srokam-godnosti",
+  "tags": "срок годности, продукты, маркировка, хранение, безопасность",
+  "cover": "pamyatka-po-srokam-godnosti.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b3dcb5c14427cbab4fbe",
+  "title": "Как хранить продукты без холодильника: сроки и ошибки",
+  "chars": 14100,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-hranit-produkty-bez-holodilnika.md",
+  "slug": "kak-hranit-produkty-bez-holodilnika",
+  "tags": "хранение, продукты, безопасность, Роспотребнадзор, дом",
+  "cover": "kak-hranit-produkty-bez-holodilnika.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
