@@ -203,7 +203,7 @@
   "problems": [
    "сохранение: 400 {\"errors\":[{\"type\":\"validation-error\",\"message\":\"ru.yandex.zen.common.noMoreNode.error.exceptions.InputValidationException\"}]}"
   ],
-  "checked_at": "2026-12-16T00:45:29+03:00",
+  "checked_at": "2026-12-16T00:46:28+03:00",
   "source": "create-from-site-fill",
   "status": "rework"
  }

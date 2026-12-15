@@ -2277,32 +2277,6 @@
   "priority": 1
  },
  {
-  "pubid": "6b21b4f5e177926a359d4fa4",
-  "title": "Счёт для ИП в 2027: бесплатный тариф и 199 ₽ за каждый платёж",
-  "chars": 11636,
-  "cover_id": "",
-  "draft_tags": [],
-  "article": "content\\rabota-i-dohod\\kak-vybrat-bank-dlya-biznesa.md",
-  "slug": "kak-vybrat-bank-dlya-biznesa",
-  "tags": "банк, ИП, расчётный счёт, тарифы, 2027",
-  "cover": "kak-vybrat-bank-dlya-biznesa.jpg",
-  "rubric": "rabota-i-dohod",
-  "priority": 3
- },
- {
-  "pubid": "6b21b3c673b73f12a4aa2916",
-  "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
-  "chars": 11943,
-  "cover_id": "",
-  "draft_tags": [],
-  "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
-  "slug": "kak-kopit-na-kvartiru",
-  "tags": "квартира, накопления, ипотека, вклады, семья",
-  "cover": "kak-kopit-na-kvartiru.jpg",
-  "rubric": "rabota-i-dohod",
-  "priority": 3
- },
- {
   "pubid": "6b21b4cb13527d157ff875b6",
   "title": "Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив",
   "chars": 12024,
@@ -2314,5 +2288,44 @@
   "cover": "konflikt-s-sosedyami-kak-reshat.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b21b3c673b73f12a4aa2916",
+  "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
+  "chars": 11800,
+  "cover_id": "6b21b509690e573d0dcb8b4f",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
+  "slug": "kak-kopit-na-kvartiru",
+  "tags": "квартира, накопления, ипотека, вклады, семья",
+  "cover": "kak-kopit-na-kvartiru.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
+ },
+ {
+  "pubid": "6b21b530e8839740b02aef12",
+  "title": "Уход за пожилыми родителями: 5 шагов, 1 413,86 ₽ и 1,8 балла за год",
+  "chars": 11714,
+  "cover_id": "6b21b5363e76d05ab7c6aaa2",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-uhazhivat-za-pozhilemi-roditelyami.md",
+  "slug": "kak-uhazhivat-za-pozhilemi-roditelyami",
+  "tags": "пожилые родители, уход, пенсия, соцзащита, СФР",
+  "cover": "kak-uhazhivat-za-pozhilemi-roditelyami.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b4f5e177926a359d4fa4",
+  "title": "Счёт для ИП в 2027: бесплатный тариф и 199 ₽ за каждый платёж",
+  "chars": 11572,
+  "cover_id": "6b21b54473b73f12a4ac15de",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-vybrat-bank-dlya-biznesa.md",
+  "slug": "kak-vybrat-bank-dlya-biznesa",
+  "tags": "банк, ИП, расчётный счёт, тарифы, 2027",
+  "cover": "kak-vybrat-bank-dlya-biznesa.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
