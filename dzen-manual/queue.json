@@ -2004,19 +2004,6 @@
   "priority": 1
  },
  {
-  "pubid": "6b21b298c07ea86c0cc721f6",
-  "title": "Фильтры для воды в квартире: какие нужны и сколько стоят",
-  "chars": 12009,
-  "cover_id": "6b21b2a4b5c14427cba99423",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\vodyanye-filtry-dlya-kvartiry.md",
-  "slug": "vodyanye-filtry-dlya-kvartiry",
-  "tags": "фильтры для воды, качество воды, обратный осмос, квартира",
-  "cover": "vodyanye-filtry-dlya-kvartiry.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
   "pubid": "6b21b2be46dc0955d09037cd",
   "title": "Теплица своими руками: каркас, плёнка и цены в 2027 году",
   "chars": 12294,
@@ -2039,6 +2026,32 @@
   "slug": "novogodnie-slasti-na-stol",
   "tags": "Новый год, сладости, шоколад, подарки, состав",
   "cover": "novogodnie-slasti-na-stol.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b21b298c07ea86c0cc721f6",
+  "title": "Как сэкономить на играх в 2027 году: вишлист, скидки и возврат",
+  "chars": 12496,
+  "cover_id": "6b21b29be177926a359a71e5",
+  "draft_tags": [],
+  "article": "content\\igry\\kak-ekonomit-na-igrah-v-2027.md",
+  "slug": "kak-ekonomit-na-igrah-v-2027",
+  "tags": "игры, скидки, Steam, экономия",
+  "cover": "kak-ekonomit-na-igrah-v-2027.jpg",
+  "rubric": "igry",
+  "priority": 0
+ },
+ {
+  "pubid": "6b21b2e8b5c14427cba9f36a",
+  "title": "Сухие завтраки: 30–40% сахара — вред или польза и кому не подходит",
+  "chars": 11044,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\suhie-zavtraki-vred-ili-polza.md",
+  "slug": "suhie-zavtraki-vred-ili-polza",
+  "tags": "сухие завтраки, сахар, дети, состав, завтрак",
+  "cover": "suhie-zavtraki-vred-ili-polza.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
  }
