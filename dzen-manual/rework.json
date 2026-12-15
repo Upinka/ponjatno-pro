@@ -115,5 +115,31 @@
   "checked_at": "2026-12-15T14:00:04+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "6b212c2effc9ec64ae97a5d8",
+  "title": "Больничные для самозанятых: сколько платить, чтобы получить выплату",
+  "slug": "bolnichnye-samozanyatye-2026",
+  "article": "content\\rabota-i-dohod\\bolnichnye-samozanyatye-2026.md",
+  "cover_file": "bolnichnye-samozanyatye-2026.jpg",
+  "problems": [
+   "обложка не закрепилась как preview.image"
+  ],
+  "checked_at": "2026-12-15T15:02:58+03:00",
+  "source": "create-from-site-fill",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:bolnichnye-samozanyatye-2026",
+  "title": "Больничные для самозанятых: сколько платить, чтобы получить выплату",
+  "slug": "bolnichnye-samozanyatye-2026",
+  "article": "content\\rabota-i-dohod\\bolnichnye-samozanyatye-2026.md",
+  "cover_file": "bolnichnye-samozanyatye-2026.jpg",
+  "problems": [
+   "уже в очереди: «Больничные для самозанятых: сколько платить, чтобы получить выплату»"
+  ],
+  "checked_at": "2026-12-15T15:02:20+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]

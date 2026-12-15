@@ -331,7 +331,15 @@ def fill_draft(t: cdp.Tab, pubid: str, row: dict, fm: dict, state: dict) -> dict
         elif not set_cover_from_body(t, pubid, img):
             # ещё одна попытка: повторная перезагрузка и сохранение
             if not set_cover_from_body(t, pubid, img):
-                problems.append("обложка не закрепилась как preview.image")
+                # проверка с задержкой: обложка иногда появляется не сразу
+                time.sleep(4)
+                pub_chk, _, _ = m.get_publication(t, pubid)
+                cimg = ((((pub_chk or {}).get("content") or {}).get("preview") or {})
+                        .get("image") or {})
+                if cimg.get("id") == img.get("id"):
+                    cover_id = img["id"]
+                else:
+                    problems.append("обложка не закрепилась как preview.image")
             else:
                 cover_id = img["id"]
         else:

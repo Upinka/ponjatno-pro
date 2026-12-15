@@ -1780,5 +1780,18 @@
   "cover": "girlyanda-proverka-2027-zametka.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b212c2effc9ec64ae97a5d8",
+  "title": "Больничные для самозанятых: сколько платить, чтобы получить выплату",
+  "chars": 5618,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\bolnichnye-samozanyatye-2026.md",
+  "slug": "bolnichnye-samozanyatye-2026",
+  "tags": "самозанятые, больничный, СФР, деньги",
+  "cover": "bolnichnye-samozanyatye-2026.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
