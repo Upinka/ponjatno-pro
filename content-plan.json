@@ -1061,8 +1061,11 @@
       "title": "НДС 22% и селлеры: как пересчитать цены на маркетплейсе",
       "rubric": "rabota-i-dohod",
       "angle": "маржа, когда налог входит в цену, что успеть до января",
-      "status": "new",
-      "tag": "trend"
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T11:00:20",
+      "slot": "midday",
+      "day": "2026-12-15"
     },
     {
       "slug": "gigachat-max-novye-modeli",
@@ -1702,5 +1705,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-15T07:34:00"
+  "updated": "2026-12-15T11:02:33"
 }
