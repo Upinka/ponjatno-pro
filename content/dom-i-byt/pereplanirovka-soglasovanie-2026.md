@@ -101,6 +101,8 @@ kind: instruction
 
 **4. Внесите изменения в ЕГРН.** Без записи в Росреестре квартира при продаже считается с неузаконенной перепланировкой, и покупатель с банком это увидят.
 
+![Ремонт в квартире. Фото: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Origina, CC BY-SA 4.0, Wikimedia Commons](/static/img/pereplanirovka-soglasovanie-2026-foto.jpg)
+
 ## Кому это не подходит
 
 - **Если у вас уже согласована перепланировка до изменений** — действуют прежние условия; заново согласовывать не нужно.

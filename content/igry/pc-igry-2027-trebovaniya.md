@@ -54,6 +54,8 @@ Attack on Titan 3 в минимуме обходится GeForce GTX 1660 SUPER 
 
 Официальные системные требования и обновления драйверов смотрите у [NVIDIA](https://www.nvidia.com/ru-ru/drivers/) и [AMD](https://www.amd.com/ru/support/download/drivers.html).
 
+![Модули оперативной памяти. Фото: PantheraLeo1359531, CC BY 4.0, Wikimedia Commons](/static/img/pc-igry-2027-trebovaniya-foto.jpg)
+
 ## Кому это не подходит
 
 - **У вас только HDD и нет слота под SSD.** Новая видеокарта не решит проблему загрузок; сначала нужен твердотельный накопитель, а на старых платах может не быть M.2 — тогда придётся довольствоваться SATA SSD или менять платформу.

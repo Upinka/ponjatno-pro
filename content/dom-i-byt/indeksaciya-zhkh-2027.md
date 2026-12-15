@@ -86,3 +86,5 @@ status: published
 3. [Распоряжение Правительства РФ от 27.11.2026 № 3558-р](http://publication.pravo.gov.ru/document/0001202611280014) — официальное опубликование, 28.11.2026.
 4. [Распоряжение № 3558-р: индексы по субъектам](http://government.ru/docs/all/167422/) — Правительство России, 27.11.2026.
 5. [ГИС ЖКХ](https://dom.gosuslugi.ru) — начисления, тарифы и приборы учёта по вашему дому.
+
+![Радиатор отопления в квартире. Фото: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Origina, CC BY-SA 4.0, Wikimedia Commons](/static/img/indeksaciya-zhkh-2027-foto.jpg)

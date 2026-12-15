@@ -62,6 +62,8 @@ PICO PARK 2 на восемь игроков тоже можно запусти�
 
 Каталоги и время выхода игр можно сверить в [магазине Steam](https://store.steampowered.com/) и [PlayStation Store](https://store.playstation.com/).
 
+![Настольная игра за столом. Фото: Samson Ssemakadde, CC0, Wikimedia Commons](/static/img/novogodnie-igry-2026-foto.jpg)
+
 ## Кому это не подходит
 
 - **Нет запасных контроллеров.** Локальный кооператив требует геймпад каждому участнику; клавиатура и мышь на одном ПК не заменят четыре устройства.
