@@ -204,6 +204,33 @@ def check(article) -> tuple[int, list[tuple[str, str]]]:
     if article.kind != "note" and not re.search(r"(например|пример|расч[её]т|посчитаем|считаем|если .{0,40} руб)", low):
         add("low", "нет примера или расчёта", 6)
 
+    # ГЛУБИНА и ЛОГИКА — строгие, по структуре, а не по числу слов
+    if article.kind != "note":
+        low = body.lower()
+        words = max(1, len(body.split()))
+        sections = len(re.findall(r"^## ", body, re.M))
+        # --- глубина: 5 признаков по 20 баллов ---
+        rate = lambda wl: sum(low.count(w) for w in wl) * 1000.0 / words
+        mech = rate(["механизм", "почему", "причина", "следствие", "за счёт", "из-за", "отсюда"])
+        depth = 0
+        depth += 20 if mech >= 1.2 else (10 if mech >= 0.6 else 0)
+        depth += 20 if re.search(r"(однако|с другой стороны|не всегда|не для всех|риск|ограничен|слабое место|контрпример)", low) else 0
+        depth += 20 if re.search(r"(например|пример|расч[её]т|посчитаем|считаем|если .{0,40}(руб|₽|тыс|%))", low) else 0
+        depth += 20 if off >= 2 else (10 if off == 1 else 0)
+        depth += 20 if ("кому" in low and "подходит" in low) or "где способ не работает" in low or "ограничен" in low else 0
+        # --- логика: 5 признаков по 20 баллов ---
+        logic = 0
+        logic += 20 if sections >= 5 else (10 if sections >= 3 else 0)
+        logic += 20 if re.search(r"(поэтому|отсюда|следовательно|в результате|в итоге|это значит)", low) else 0
+        logic += 20 if re.search(r"(шаг 1|шаг 2|первый шаг|второй шаг|что делать|порядок действ)", low) else 0
+        logic += 20 if "## итог" in low else 0
+        logic += 20 if re.search(r"(во-первых|во-вторых|с одной стороны|1\.|2\.)", low) else 0
+        if depth < 80:
+            add("high", "глубина %d/100 (нужно 80+): механизм %.1f/1000 сл., первоисточников %d" % (depth, mech, off), 15)
+        if logic < 80:
+            add("high", "логика %d/100 (нужно 80+): разделов %d" % (logic, sections), 15)
+        issues.append(("info", "глубина=%d логика=%d" % (depth, logic)))
+
     return max(0, score), issues
 
 
