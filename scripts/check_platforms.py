@@ -93,6 +93,33 @@ def main() -> None:
     if len(ready) < 4:
         problems.append("мало готовых в Дзене: %d" % len(ready))
 
+    # Публикатор: последняя запись «ОПУБЛИКОВАНО» в logs/publish.log
+    pub_state = "неизвестно"
+    try:
+        logp = ROOT / "logs" / "publish.log"
+        if logp.exists():
+            last_line = ""
+            for line in logp.read_text(encoding="utf-8", errors="replace").splitlines():
+                if "ОПУБЛИКОВАНО" in line:
+                    last_line = line
+            if last_line:
+                m = re.search(r"\[(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})\]", last_line)
+                if m:
+                    last_pub = dt.datetime.strptime(m.group(1), "%Y-%m-%d %H:%M:%S")
+                    hours = (dt.datetime.now() - last_pub).total_seconds() / 3600
+                    pub_state = "%.1f ч назад (%s)" % (hours, last_pub.strftime("%d.%m %H:%M"))
+                    if 8 <= dt.datetime.now().hour <= 23 and hours > 3:
+                        problems.append("публикатор в Дзен молчит %.1f ч — пробую перезапустить" % hours)
+                        try:
+                            import subprocess as _sp
+                            _sp.run(["schtasks", "/run", "/tn", "DzenPublish"], capture_output=True, timeout=30)
+                            pub_state += " → перезапущен"
+                        except Exception:
+                            pub_state += " → перезапуск не удался"
+    except Exception as exc:
+        pub_state = "ошибка проверки: %s" % str(exc)[:60]
+    lines.append("Публикатор: последний выход %s" % pub_state)
+
     # Telegram
     ok_tg, n_posts, last_date = tg_posts()
     lines.append("Telegram: канал %s, постов в ленте %d, последний %s"
