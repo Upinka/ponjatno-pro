@@ -1578,7 +1578,7 @@
       "title": "В квартире холодно: как добиться перерасчёта за отопление",
       "rubric": "dom-i-byt",
       "angle": "акты, замеры, сроки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-16T05:00:03",
       "slot": "morning",
@@ -2441,5 +2441,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T05:00:03"
+  "updated": "2026-12-16T05:00:33"
 }

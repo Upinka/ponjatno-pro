@@ -163,9 +163,15 @@ def main() -> None:
             print("черновик не создан:", txt.strip().splitlines()[-1] if txt.strip() else "нет вывода")
             print("проверьте вручную: python scripts/dzen_create_from_site.py %s" % slug)
 
-    # 6. отметить done
+    # 6. отметить done (у заметок файл <slug>-zametka.md, тема в плане — <slug>)
     d = run(["scripts/next_topic.py", "--done", slug], check=False)
-    print((d.stdout or "").strip().splitlines()[-1] if d.stdout else "next_topic: нет вывода")
+    out_d = (d.stdout or "").strip()
+    if not out_d or "не найдена" in out_d or "нет темы" in out_d:
+        base_slug = re.sub(r"-(zametka|instrukciya)$", "", slug)
+        if base_slug != slug:
+            d = run(["scripts/next_topic.py", "--done", base_slug], check=False)
+            out_d = (d.stdout or "").strip()
+    print(out_d.splitlines()[-1] if out_d else "next_topic: нет вывода")
     print("готово:", slug)
 
 
