@@ -60,6 +60,8 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--list-ready", action="store_true")
     ap.add_argument("--skip-publish", action="store_true")
+    ap.add_argument("--no-telegram", action="store_true",
+                    help="не дублировать статью в Telegram-канал")
     a = ap.parse_args()
 
     if a.list_ready:
@@ -160,9 +162,12 @@ def main() -> None:
             line = (cl.stdout or "").strip().splitlines()[-1] if (cl.stdout or "").strip() else "подборка: нет вывода"
             print("подборка:", line)
             # Telegram-канал: дублируем анонс с картинкой
-            tg = run(["scripts/publish_to_channel.py", "--slug", slug], check=False)
-            tg_out = (tg.stdout or "").strip().splitlines()
-            print("telegram:", tg_out[-1][:90] if tg_out else "нет вывода")
+            if a.no_telegram:
+                print("telegram: пропуск по --no-telegram")
+            else:
+                tg = run(["scripts/publish_to_channel.py", "--slug", slug], check=False)
+                tg_out = (tg.stdout or "").strip().splitlines()
+                print("telegram:", tg_out[-1][:90] if tg_out else "нет вывода")
         else:
             print("черновик не создан:", txt.strip().splitlines()[-1] if txt.strip() else "нет вывода")
             print("проверьте вручную: python scripts/dzen_create_from_site.py %s" % slug)
