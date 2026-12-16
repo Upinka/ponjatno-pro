@@ -1967,8 +1967,11 @@
       "title": "Что заморозить на зиму: список и упаковка",
       "rubric": "dom-i-byt",
       "angle": "овощи, ягоды, сроки",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-16T15:00:04",
+      "slot": "midday",
+      "day": "2026-12-16"
     },
     {
       "slug": "dachnye-zimnie-raboty",
@@ -2459,5 +2462,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T11:23:41"
+  "updated": "2026-12-16T15:00:04"
 }

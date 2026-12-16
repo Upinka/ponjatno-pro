@@ -156,7 +156,11 @@
   "tags": "рыба, икра, Новый год, выбор продуктов, безопасность",
   "cover": "kak-vybrat-rybu-k-novomu-godu.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-16T13:01:28+03:00",
+  "url": "",
+  "slot": "2026-12-16 13:01"
  },
  {
   "pubid": "6b095eeec77e7d324ba47a62",
@@ -2212,7 +2216,11 @@
   "tags": "хранение, продукты, безопасность, Роспотребнадзор, дом",
   "cover": "kak-hranit-produkty-bez-holodilnika.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-16T14:01:28+03:00",
+  "url": "",
+  "slot": "2026-12-16 14:01"
  },
  {
   "pubid": "6b21b42213527d157ff79201",
@@ -2445,7 +2453,11 @@
   "tags": "возврат товаров, подарки, билеты, права потребителя",
   "cover": "vozvrat-novogodnih-podarkov.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-16T12:01:24+03:00",
+  "url": "",
+  "slot": "2026-12-16 12:01"
  },
  {
   "pubid": "6b224a773e76d05ab78e9b05",

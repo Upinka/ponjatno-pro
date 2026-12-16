@@ -2415,5 +2415,76 @@
   "cover": true,
   "cover_id": "6b221add8049087f0a318ee0",
   "cover_image": "pub_6b22193ee8839740b0952fce_6b221add8049087f0a318ee0"
+ },
+ "6b2248e3b5c14427cb653267": {
+  "pubid": "6b2248e3b5c14427cb653267",
+  "title": "Возврат новогодних подарков и билетов: что можно сдать",
+  "slug": "vozvrat-novogodnih-podarkov",
+  "article": "content\\dom-i-byt\\vozvrat-novogodnih-podarkov.md",
+  "url": "",
+  "published_at": "2026-12-16T12:01:24+03:00",
+  "slot": "2026-12-16 12:01",
+  "tags": [
+   "возврат товаров",
+   "подарки",
+   "билеты",
+   "права потребителя"
+  ],
+  "chars": 12464,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2248e3.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b2248eb6d29a428f84f9752",
+  "cover_image": "pub_6b2248e3b5c14427cb653267_6b2248eb6d29a428f84f9752"
+ },
+ "6b21b430e8839740b029b35c": {
+  "pubid": "6b21b430e8839740b029b35c",
+  "title": "Как выбрать рыбу и икру к Новому году: цены, свежесть и маркировка",
+  "slug": "kak-vybrat-rybu-k-novomu-godu",
+  "article": "content\\dom-i-byt\\kak-vybrat-rybu-k-novomu-godu.md",
+  "url": "",
+  "published_at": "2026-12-16T13:01:28+03:00",
+  "slot": "2026-12-16 13:01",
+  "tags": [
+   "рыба",
+   "икра",
+   "Новый год",
+   "выбор продуктов",
+   "безопасность"
+  ],
+  "chars": 13077,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b430.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b437d680eb42bf693e26",
+  "cover_image": "pub_6b21b430e8839740b029b35c_6b21b437d680eb42bf693e26"
+ },
+ "6b21b3dcb5c14427cbab4fbe": {
+  "pubid": "6b21b3dcb5c14427cbab4fbe",
+  "title": "Как хранить продукты без холодильника: сроки и ошибки",
+  "slug": "kak-hranit-produkty-bez-holodilnika",
+  "article": "content\\dom-i-byt\\kak-hranit-produkty-bez-holodilnika.md",
+  "url": "",
+  "published_at": "2026-12-16T14:01:28+03:00",
+  "slot": "2026-12-16 14:01",
+  "tags": [
+   "хранение",
+   "продукты",
+   "безопасность",
+   "Роспотребнадзор",
+   "дом"
+  ],
+  "chars": 14071,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b3dc.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b423ea71f41dcd655f23",
+  "cover_image": "pub_6b21b3dcb5c14427cbab4fbe_6b21b423ea71f41dcd655f23"
  }
 }

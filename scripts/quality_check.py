@@ -198,7 +198,7 @@ def check(article) -> tuple[int, list[tuple[str, str]]]:
         if article.kind != "note" and len(nums) < 8:
             add("high", "мало цифр с единицами: %d (нужно 8+)" % len(nums), 12)
 
-        official = ("gov.ru", "garant.ru", "rg.ru", "cbr.ru", "kremlin.ru", "consultant.ru", "sfr.gov.ru", "nalog.gov.ru", "minpromtorg.gov.ru", "minstroyrf.gov.ru", "gkhnews", "mos.ru", "duma.gov.ru")
+        official = ("gov.ru", "garant.ru", "rg.ru", "cbr.ru", "kremlin.ru", "consultant.ru", "sfr.gov.ru", "nalog.gov.ru", "minpromtorg.gov.ru", "minstroyrf.gov.ru", "gkhnews", "mos.ru", "duma.gov.ru", "rospotrebnadzor.ru", "rospn.gov.ru", "mchs.gov.ru", "gibdd.ru", "playstation.com", "xbox.com", "store.steampowered.com")
         off = sum(1 for u in re.findall(r"https?://[^\s)]+", body) if any(d in u for d in official))
         if article.kind != "note" and off < 2:
             add("medium", "мало первоисточников (официальных): %d" % off, 10)
