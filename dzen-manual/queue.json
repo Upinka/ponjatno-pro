@@ -2386,5 +2386,18 @@
   "cover": "kvartira-arenda-2027-pravila.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b22193ee8839740b0952fce",
+  "title": "Инвестнадбавка в квитанции ЖКХ: за что теперь доплатим",
+  "chars": 8761,
+  "cover_id": "6b221a20f3691f4baaa7d238",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\investnadbavka-zhkh-2027.md",
+  "slug": "investnadbavka-zhkh-2027",
+  "tags": "ЖКХ, тарифы, инвестиции, квитанция",
+  "cover": "investnadbavka-zhkh-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
