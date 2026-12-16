@@ -2509,5 +2509,23 @@
   "cover": true,
   "cover_id": "6b2246f8690e573d0d9d492a",
   "cover_image": "pub_6b2246f07bdc81581b4a3a29_6b2246f8690e573d0d9d492a"
+ },
+ "6b21b38369b3a915a8c30aa1": {
+  "pubid": "6b21b38369b3a915a8c30aa1",
+  "title": "Кофе дома против кофейни: расчёт за год и когда выгоднее купить чашку",
+  "slug": "kak-svarit-kofe-doma-deshevo",
+  "article": "content\\dom-i-byt\\kak-svarit-kofe-doma-deshevo.md",
+  "url": "",
+  "published_at": "2026-12-16T17:01:19+03:00",
+  "slot": "2026-12-16 17:01",
+  "tags": [],
+  "chars": 11034,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b383.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b21b38aa74f86221e83b433",
+  "cover_image": "pub_6b21b38369b3a915a8c30aa1_6b21b38aa74f86221e83b433"
  }
 }

@@ -1,20 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-16T16:31:19+03:00",
- "pubid": "6b21b38369b3a915a8c30aa1",
- "title": "Кофе дома против кофейни: расчёт за год и когда выгоднее купить чашку",
- "slot": "2026-12-16 16:31",
- "screenshot": "shots\\captcha-20261216-163116-6b21b383.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJLbjJXc2NsSGZmT29fQnlCIiwia2lkIjoiNjgxMzEyOGYtMzQwOC00YmZiLTgzNzEtMzJiNjkwMmNjYzZlIiwidGFnIjoiclpPUW5PdF9sWGJQRklvS3l5ZzJudyIsInppcCI6IkRFRiJ9.7ZLsxwR06J-5-NABfcxn54_yoQqeOgj9okjZ0SmBnhU.5aETMSC89SI-drba.2wRkuCtOllUdL0epxiIFw_uyirJYs6tXlx_3-LfAH_5-8aXHW6zR0fYMJDgtziIEsgPV6XsCoXYLr76T20YS6D9mn_Xg5S_WfH-dmAezyGWAibZ1uGJVPaU6N1CNjyi05dR9A-QfcyQe1bSe_PIOSwYFzGu7VFc8HRIcAteABDXA71O5WQd4jZ5FSA4etekRIAZtiW3kvLGVeLOUBKcGdVCp-QIYq0GoPb-aR8nymG2__gWrLoJoXEmKAYeouSzYL9ctTuMKMGQsI4IusmVUy3njQSqBM0JR2_2xmzYRJTGcIdwIfJLoOpWp7FgVGxixobHXzmjPyHjfPqMBMJVQGQUfiB93Jz0Aau8akbjjgJ7OSqWrOZdPAGECGdoBrkIrBK_dKxvwgYeu7EHF3YYkv9hVo9EjpsvYL0UdViI2Z46NCR5P9rCHKnyTwaK6idRiWIUQy6Km9e2KgDEmdg06IaJOGBPhVbIJaYMpMbg38Z2vFidDhbD2z-i36vofCQ7sdi8Sj0abgHiVDJQYGfu2qjVW0UCfWY--9LHbC4wvode8_5gvNzb4yscrB4T8Vt1_uIt9A95Br8iW4GfFFrf6i0fd1N2CElC33aXCCAOkonJpGezqWt0T079RjHWx8AisNfeqVuGa2rVsomA6KHtQ9iijpS9eOVsGKUJQ6WRArtpEe_d6IKGR9MpCWnjx1ZkDSByRdjZbLACwIoKxdqxQWS5YurxO6IZjG1G9S5KHitSP3lkmsctyZXA22NKmRXmdO2DXIWAIjijS8TYhfa6fp7m6Mi-CPbj1afgiqgvZloWC4AHOtSuQu9vvUA4pNwcvq1B0Xi_rh6asaIfSbgv_kyDARy6KcLxFobcAXfdZv-kw2yHfRcd-fyBNBXkALRt_xdZVBcGXCZhXnWuQeDGvlh07qBK9GX9UVAZGshA7WQIwQLHb49GG_s2-aBv_ADa85bw0IazwyVaJLw0krPgvF2qxX9-8R3NhW67-kQLVQo9tZdAM9sAvFr99aWsDG3WRHfiVo6VFoMhYZVmi_fMxM-JrSWK4cji0n0Zi37WOMqL5o6W_dTgkV4Tv_zWFwPCJTxLOWQ2xleMq4RWX9ra8I1-pxqaH5IrkcNVsO7NCU0yhQwq1utU0iV7gAawOuEvk3Sot_UTX2KO7k0QFLFgVdqUrQ0NFRzgpFbpOztzDaFd5cFbjItwI9b8CczX_z7BxQN1tkiWERVwJ4gfV44iDAax_TH3gbe5iqWP71Leu44U8k8xlCipLs-i-VeOzh_COP_ib-cufawJBZDzB_mAfe-OJHpJBsdfzSX2OrgSGKa4i1O4C.4v5WBJc9fbmheO0D6D86ng&variant=popup&blank=1&expired_at=1797428176&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "ответ API: captcha-required-error",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "updated_at": "2026-12-16T16:31:19+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-16T17:01:19+03:00",
+ "reason": "published"
 }

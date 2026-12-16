@@ -1532,8 +1532,11 @@
       "title": "Главные игровые новости декабря",
       "rubric": "igry",
       "angle": "релизы, патчи, скандалы",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-16T17:00:56",
+      "slot": "evening",
+      "day": "2026-12-16"
     },
     {
       "slug": "konsoli-vs-pk-2027",
@@ -2462,5 +2465,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T15:02:02"
+  "updated": "2026-12-16T17:00:56"
 }
