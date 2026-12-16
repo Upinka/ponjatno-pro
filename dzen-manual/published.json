@@ -2527,5 +2527,23 @@
   "cover": true,
   "cover_id": "6b21b38aa74f86221e83b433",
   "cover_image": "pub_6b21b38369b3a915a8c30aa1_6b21b38aa74f86221e83b433"
+ },
+ "6b229e191f486e2ad36a0135": {
+  "pubid": "6b229e191f486e2ad36a0135",
+  "title": "GTA 6: как поднять деньги быстро после финала",
+  "slug": "gta-6-dengi-bystro",
+  "article": "content\\igry\\gta-6-dengi-bystro.md",
+  "url": "",
+  "published_at": "2026-12-16T19:16:20+03:00",
+  "slot": "2026-12-16 19:16",
+  "tags": [],
+  "chars": 8663,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b229e19.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b229f850b6013598c61881c",
+  "cover_image": "pub_6b229e191f486e2ad36a0135_6b229f850b6013598c61881c"
  }
 }

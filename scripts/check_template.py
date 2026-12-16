@@ -29,7 +29,7 @@ WATER = ["важно отметить", "в современном мире", "�
 OFFICIAL = ("gov.ru", "garant.ru", "rg.ru", "cbr.ru", "kremlin.ru", "consultant.ru",
             "sfr.gov.ru", "nalog.gov.ru", "minpromtorg.gov.ru", "minstroyrf.gov.ru",
             "mos.ru", "duma.gov.ru", "rospotrebnadzor.ru", "mchs.gov.ru",
-            "gibdd.ru", "playstation.com", "xbox.com", "store.steampowered.com")
+            "gibdd.ru", "playstation.com", "xbox.com", "store.steampowered.com", "rockstargames.com")
 
 
 def check(a) -> tuple[bool, list[str]]:

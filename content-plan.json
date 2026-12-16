@@ -1614,8 +1614,11 @@
       "title": "GTA 6: какие машины стоят своих денег",
       "rubric": "igry",
       "angle": "классы, тюнинг, цена",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-16T20:00:31",
+      "slot": "evening",
+      "day": "2026-12-16"
     },
     {
       "slug": "gta-6-sekrety-karty",
@@ -2471,5 +2474,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T17:28:46"
+  "updated": "2026-12-16T20:00:31"
 }
