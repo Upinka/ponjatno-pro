@@ -2486,5 +2486,28 @@
   "cover": true,
   "cover_id": "6b21b423ea71f41dcd655f23",
   "cover_image": "pub_6b21b3dcb5c14427cbab4fbe_6b21b423ea71f41dcd655f23"
+ },
+ "6b2246f07bdc81581b4a3a29": {
+  "pubid": "6b2246f07bdc81581b4a3a29",
+  "title": "Капремонт лифтовых шахт с 1 сентября 2027: что оплатит фонд",
+  "slug": "lifty-kapremont-shakhty",
+  "article": "content\\dom-i-byt\\lifty-kapremont-shakhty.md",
+  "url": "",
+  "published_at": "2026-12-16T15:16:24+03:00",
+  "slot": "2026-12-16 15:16",
+  "tags": [
+   "капремонт",
+   "лифты",
+   "ЖКХ",
+   "шахта"
+  ],
+  "chars": 11458,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2246f0.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b2246f8690e573d0d9d492a",
+  "cover_image": "pub_6b2246f07bdc81581b4a3a29_6b2246f8690e573d0d9d492a"
  }
 }

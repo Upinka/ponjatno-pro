@@ -91,8 +91,23 @@ LIST_PATH = ("/editor-api/v3/publications?state=published&pageSize=100"
              "&publisherId=%s&view=list" % CHANNEL_ID)
 
 MSK = dt.timezone(dt.timedelta(hours=3))
-SLOT_TIMES = tuple(dt.time(h, 0) for h in (8, 10, 12, 14, 16, 18, 20, 22))
-SLOT_LABELS = ("08:00", "09:30", "11:00", "12:30", "14:00", "15:30", "17:00", "18:30", "20:00", "22:00")  # 10 слотов: временно, чтобы накопить запас 8+
+TREND_SLOTS = ("10:00", "20:00")   # в эти слоты первым берётся трендовый материал
+
+
+def trend_slugs() -> set:
+    """Slug тем с тегом trend из content-plan.json."""
+    try:
+        plan = load_json(ROOT / "content-plan.json", {})
+        return {t.get("slug") for t in (plan.get("topics") or []) if t.get("tag") == "trend"}
+    except Exception:
+        return set()
+
+
+def is_trend_row(row: dict) -> bool:
+    return str(row.get("slug") or "") in trend_slugs()
+
+SLOT_TIMES = tuple(dt.time(int(x[:2]), int(x[3:])) for x in SLOT_LABELS)
+SLOT_LABELS = ("08:00", "09:00", "10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00", "18:00", "20:00", "22:00")  # 12 слотов: 10 обычных + 2 трендовых
 SLOT_WINDOW_MIN = 120          # окно догоняющей публикации после начала слота
 MIN_TEXT_CHARS = 400           # правило: текст не короче 400 знаков
 
@@ -1907,7 +1922,7 @@ def cmd_dry_run(args: list[str]) -> dict:
 
 
 def pick_next(t: cdp.Tab, retry_rework: bool = False,
-              skipped: list | None = None) -> tuple[dict | None, list]:
+              skipped: list | None = None, prefer_trend: bool = False) -> tuple[dict | None, list]:
     """Первый материал, прошедший проверки. Возвращает (row, новые_проблемы).
 
     Отбор идёт через build_ready: удалённые, skip, уже опубликованные и
@@ -1924,6 +1939,10 @@ def pick_next(t: cdp.Tab, retry_rework: bool = False,
         skipped.extend(state["skipped"])
     ready = state["ready"]
     if ready:
+        if prefer_trend:
+            for r in ready:
+                if is_trend_row(r):
+                    return r, fresh
         return ready[0], fresh
     return None, fresh
 
@@ -2061,7 +2080,11 @@ def cmd_publish(args: list[str]) -> dict:
         return {"status": "remote_down", "rustdesk": rd}
 
     skipped: list[tuple[dict, str]] = []
-    row, fresh = pick_next(t, retry_rework=retry_rework, skipped=skipped)
+    _trend_slot = slot_label(when) in TREND_SLOTS
+    if _trend_slot:
+        print("трендовый слот %s — сначала берём материал с тегом trend" % slot_label(when))
+    row, fresh = pick_next(t, retry_rework=retry_rework, skipped=skipped,
+                           prefer_trend=_trend_slot)
     notify_rework(fresh)
     if skipped:
         log("исключено из очереди по статусу: %s" % ", ".join(

@@ -2440,7 +2440,11 @@
   "tags": "капремонт, лифты, ЖКХ, шахта",
   "cover": "lifty-kapremont-shakhty.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-16T15:16:24+03:00",
+  "url": "",
+  "slot": "2026-12-16 15:16"
  },
  {
   "pubid": "6b2248e3b5c14427cb653267",
@@ -2469,6 +2473,19 @@
   "slug": "ceny-na-kuricu-yaica-2027",
   "tags": "цены, продукты, яйца, курица",
   "cover": "ceny-na-kuricu-yaica-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b227da71e47ef72b5e12a98",
+  "title": "Что заморозить на зиму: список продуктов, сроки и упаковка",
+  "chars": 5925,
+  "cover_id": "6b227dacea71f41dcda9cb7e",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kakie-produkty-zamorozit-na-zimu.md",
+  "slug": "kakie-produkty-zamorozit-na-zimu",
+  "tags": "заморозка, продукты, зима, хранение",
+  "cover": "kakie-produkty-zamorozit-na-zimu.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
  }
