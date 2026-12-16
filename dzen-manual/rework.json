@@ -1,210 +1,223 @@
 [
-  {
-    "pubid": "6b095eeada40f44389afa74e",
-    "title": "\"7 бесплатных ИИ-сервисов: бесплатный тариф кончается раньше, чем кажется\"",
-    "slug": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka",
-    "article": "content\\ii-instrumenty\\besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.md",
-    "cover_file": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.jpg",
-    "problems": [
-      "дубль с уже опубликованным: «\"7 бесплатных ИИ-сервисов: бесплатный тариф кончается раньше, чем кажется\"»"
-    ],
-    "checked_at": "2026-12-06T14:01:08+03:00",
-    "source": "publish",
-    "status": "rework"
-  },
-  {
-    "pubid": "6b095ee82680b012bd2d1004",
-    "title": "Бесплатные модели против платных: когда подписка окупается",
-    "slug": "besplatnye-protiv-platnyh-modelej",
-    "article": "content\\ii-instrumenty\\besplatnye-protiv-platnyh-modelej.md",
-    "cover_file": "ii-tarify.jpg",
-    "problems": [
-      "дубль с уже опубликованным: «Бесплатные модели против платных: когда подписка окупается»"
-    ],
-    "checked_at": "2026-12-06T14:01:08+03:00",
-    "source": "publish",
-    "status": "rework"
-  },
-  {
-    "pubid": "6b095eee34e0bf79e48e4889",
-    "title": "Как проверить факты, которые выдала модель: три приёма",
-    "slug": "kak-proverit-fakty-nejroseti",
-    "article": "content\\ii-instrumenty\\kak-proverit-fakty-nejroseti.md",
-    "cover_file": "ii-proverka-faktov.jpg",
-    "problems": [
-      "дубль с уже опубликованным: «Как проверить факты, которые выдала модель: три приёма»"
-    ],
-    "checked_at": "2026-12-06T15:46:03+03:00",
-    "source": "publish",
-    "status": "rework"
-  },
-  {
-    "pubid": "6b095ee82680b012bd2d1006",
-    "title": "Как выбрать наушники: 7 параметров, которые реально важны",
-    "slug": "muzyka-kak-vybrat-naushniki",
-    "article": "content\\muzyka\\muzyka-kak-vybrat-naushniki.md",
-    "cover_file": "muzyka-naushniki.jpg",
-    "problems": [
-      "дубль с уже опубликованным: «Как выбрать наушники: 7 параметров, которые реально важны»"
-    ],
-    "checked_at": "2026-12-07T06:31:03+03:00",
-    "source": "publish",
-    "status": "rework"
-  },
-  {
-    "pubid": "6b0de9c62680b012bd471457",
-    "title": "GTA 6 против Red Dead Redemption 2: где детализация сильнее",
-    "slug": "gta-6-protiv-rdr2-detalizaciya",
-    "article": "content\\igry\\gta-6-protiv-rdr2-detalizaciya.md",
-    "cover_file": "gta-6-protiv-rdr2-detalizaciya.jpg",
-    "problems": [
-      "дубль с уже опубликованным: «GTA 6 против Red Dead Redemption 2: где детализация сильнее»"
-    ],
-    "checked_at": "2026-12-07T06:46:02+03:00",
-    "source": "publish",
-    "status": "rework"
-  },
-  {
-    "pubid": "6b13466a2680b012bd68b363",
-    "title": "Подарки без переплаты: 7 идей до 2000 рублей, которые не выбрасывают",
-    "slug": "podarki-bez-pereplaty",
-    "article": "content\\dom-i-byt\\podarki-bez-pereplaty.md",
-    "cover_file": "podarki-bez-pereplaty.jpg",
-    "problems": [
-      "дубль с уже опубликованным: «Подарки без переплаты: 7 идей до 2000 рублей, которые не выбрасывают»"
-    ],
-    "checked_at": "2026-12-07T19:01:04+03:00",
-    "source": "publish",
-    "status": "rework"
-  },
-  {
-    "pubid": "6b21035953be6a4ad317cff3",
-    "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
-    "slug": "girlyanda-proverka-2027-zametka",
-    "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
-    "cover_file": "girlyanda-proverka-2027-zametka.jpg",
-    "problems": [
-      "обложка не закрепилась как preview.image"
-    ],
-    "checked_at": "2026-12-15T14:02:40+03:00",
-    "source": "create-from-site-fill",
-    "status": "rework"
-  },
-  {
-    "pubid": "pending:girlyanda-proverka-2027-zametka",
-    "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
-    "slug": "girlyanda-proverka-2027-zametka",
-    "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
-    "cover_file": "girlyanda-proverka-2027-zametka.jpg",
-    "problems": [
-      "уже в очереди: «Гирлянда на ёлке: 20 минут проверки вместо пожара»"
-    ],
-    "checked_at": "2026-12-15T12:07:42+03:00",
-    "source": "create-from-site",
-    "status": "rework"
-  },
-  {
-    "pubid": "pending:istoria-chit-kodov-gta",
-    "title": "Чит-коды GTA: полная история — от отладочных команд до награды за сюжет",
-    "slug": "istoria-chit-kodov-gta",
-    "article": "content\\igry\\istoria-chit-kodov-gta.md",
-    "cover_file": "cheats-4.jpg",
-    "problems": [
-      "дубль с опубликованным: «Чит-коды GTA: полная история — от отладочных команд до награды за сюже»"
-    ],
-    "checked_at": "2026-12-15T14:00:04+03:00",
-    "source": "create-from-site",
-    "status": "rework"
-  },
-  {
-    "pubid": "pending:podarki-kollegam-bjudzhet",
-    "title": "Подарки коллегам: лимит 1500 рублей, пять правил и что не дарить",
-    "slug": "podarki-kollegam-bjudzhet",
-    "article": "content\\rabota-i-dohod\\podarki-kollegam-bjudzhet.md",
-    "cover_file": "podarki-kollegam-bjudzhet.jpg",
-    "problems": [
-      "дубль с опубликованным: «Подарки коллегам: лимит 1500 рублей, пять правил и что не дарить»"
-    ],
-    "checked_at": "2026-12-16T00:16:01+03:00",
-    "source": "create-from-site",
-    "status": "rework"
-  },
-  {
-    "pubid": "",
-    "title": "Подросток и разговор: 15 минут без оценки и 3 границы",
-    "slug": "kak-govorit-s-podrostkom",
-    "article": "content\\dom-i-byt\\kak-govorit-s-podrostkom.md",
-    "cover_file": "kak-govorit-s-podrostkom.jpg",
-    "problems": [
-      "не удалось создать черновик: не удалось создать черновик: меню «Создать» без пункта «Написать статью»"
-    ],
-    "checked_at": "2026-12-16T00:43:47+03:00",
-    "source": "create-from-site",
-    "status": "rework"
-  },
-  {
-    "pubid": "6b21b3c673b73f12a4aa2916",
-    "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
-    "slug": "kak-kopit-na-kvartiru",
-    "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
-    "cover_file": "kak-kopit-na-kvartiru.jpg",
-    "problems": [
-      "обложка не загрузилась через add-image"
-    ],
-    "checked_at": "2026-12-16T00:40:30+03:00",
-    "source": "create-from-site-fill",
-    "status": "rework"
-  },
-  {
-    "pubid": "pending:kak-kopit-na-kvartiru",
-    "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
-    "slug": "kak-kopit-na-kvartiru",
-    "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
-    "cover_file": "kak-kopit-na-kvartiru.jpg",
-    "problems": [
-      "уже в очереди: «Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%»"
-    ],
-    "checked_at": "2026-12-16T00:40:35+03:00",
-    "source": "create-from-site",
-    "status": "rework"
-  },
-  {
-    "pubid": "6b21b4cb13527d157ff875b6",
-    "title": "Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив",
-    "slug": "konflikt-s-sosedyami-kak-reshat",
-    "article": "content\\dom-i-byt\\konflikt-s-sosedyami-kak-reshat.md",
-    "cover_file": "konflikt-s-sosedyami-kak-reshat.jpg",
-    "problems": [
-      "уже в очереди: «Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив»"
-    ],
-    "checked_at": "2026-12-16T00:45:44+03:00",
-    "source": "create-from-site",
-    "status": "rework"
-  },
-  {
-    "pubid": "pending:konflikt-s-sosedyami-kak-reshat",
-    "title": "Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив",
-    "slug": "konflikt-s-sosedyami-kak-reshat",
-    "article": "content\\dom-i-byt\\konflikt-s-sosedyami-kak-reshat.md",
-    "cover_file": "konflikt-s-sosedyami-kak-reshat.jpg",
-    "problems": [
-      "уже в очереди: «Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив»"
-    ],
-    "checked_at": "2026-12-16T00:44:52+03:00",
-    "source": "create-from-site",
-    "status": "rework"
-  },
-  {
-    "pubid": "6b21b4f5e177926a359d4fa4",
-    "title": "Счёт для ИП в 2027: бесплатный тариф и 199 ₽ за каждый платёж",
-    "slug": "kak-vybrat-bank-dlya-biznesa",
-    "article": "content\\rabota-i-dohod\\kak-vybrat-bank-dlya-biznesa.md",
-    "cover_file": "kak-vybrat-bank-dlya-biznesa.jpg",
-    "problems": [
-      "сохранение: 400 {\"errors\":[{\"type\":\"validation-error\",\"message\":\"ru.yandex.zen.common.noMoreNode.error.exceptions.InputValidationException\"}]}"
-    ],
-    "checked_at": "2026-12-16T00:46:28+03:00",
-    "source": "create-from-site-fill",
-    "status": "rework"
-  }
+ {
+  "pubid": "6b095eeada40f44389afa74e",
+  "title": "\"7 бесплатных ИИ-сервисов: бесплатный тариф кончается раньше, чем кажется\"",
+  "slug": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka",
+  "article": "content\\ii-instrumenty\\besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.md",
+  "cover_file": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «\"7 бесплатных ИИ-сервисов: бесплатный тариф кончается раньше, чем кажется\"»"
+  ],
+  "checked_at": "2026-12-06T14:01:08+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b095ee82680b012bd2d1004",
+  "title": "Бесплатные модели против платных: когда подписка окупается",
+  "slug": "besplatnye-protiv-platnyh-modelej",
+  "article": "content\\ii-instrumenty\\besplatnye-protiv-platnyh-modelej.md",
+  "cover_file": "ii-tarify.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Бесплатные модели против платных: когда подписка окупается»"
+  ],
+  "checked_at": "2026-12-06T14:01:08+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b095eee34e0bf79e48e4889",
+  "title": "Как проверить факты, которые выдала модель: три приёма",
+  "slug": "kak-proverit-fakty-nejroseti",
+  "article": "content\\ii-instrumenty\\kak-proverit-fakty-nejroseti.md",
+  "cover_file": "ii-proverka-faktov.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Как проверить факты, которые выдала модель: три приёма»"
+  ],
+  "checked_at": "2026-12-06T15:46:03+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b095ee82680b012bd2d1006",
+  "title": "Как выбрать наушники: 7 параметров, которые реально важны",
+  "slug": "muzyka-kak-vybrat-naushniki",
+  "article": "content\\muzyka\\muzyka-kak-vybrat-naushniki.md",
+  "cover_file": "muzyka-naushniki.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Как выбрать наушники: 7 параметров, которые реально важны»"
+  ],
+  "checked_at": "2026-12-07T06:31:03+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b0de9c62680b012bd471457",
+  "title": "GTA 6 против Red Dead Redemption 2: где детализация сильнее",
+  "slug": "gta-6-protiv-rdr2-detalizaciya",
+  "article": "content\\igry\\gta-6-protiv-rdr2-detalizaciya.md",
+  "cover_file": "gta-6-protiv-rdr2-detalizaciya.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «GTA 6 против Red Dead Redemption 2: где детализация сильнее»"
+  ],
+  "checked_at": "2026-12-07T06:46:02+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b13466a2680b012bd68b363",
+  "title": "Подарки без переплаты: 7 идей до 2000 рублей, которые не выбрасывают",
+  "slug": "podarki-bez-pereplaty",
+  "article": "content\\dom-i-byt\\podarki-bez-pereplaty.md",
+  "cover_file": "podarki-bez-pereplaty.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Подарки без переплаты: 7 идей до 2000 рублей, которые не выбрасывают»"
+  ],
+  "checked_at": "2026-12-07T19:01:04+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b21035953be6a4ad317cff3",
+  "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
+  "slug": "girlyanda-proverka-2027-zametka",
+  "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
+  "cover_file": "girlyanda-proverka-2027-zametka.jpg",
+  "problems": [
+   "обложка не закрепилась как preview.image"
+  ],
+  "checked_at": "2026-12-15T14:02:40+03:00",
+  "source": "create-from-site-fill",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:girlyanda-proverka-2027-zametka",
+  "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
+  "slug": "girlyanda-proverka-2027-zametka",
+  "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
+  "cover_file": "girlyanda-proverka-2027-zametka.jpg",
+  "problems": [
+   "уже в очереди: «Гирлянда на ёлке: 20 минут проверки вместо пожара»"
+  ],
+  "checked_at": "2026-12-15T12:07:42+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:istoria-chit-kodov-gta",
+  "title": "Чит-коды GTA: полная история — от отладочных команд до награды за сюжет",
+  "slug": "istoria-chit-kodov-gta",
+  "article": "content\\igry\\istoria-chit-kodov-gta.md",
+  "cover_file": "cheats-4.jpg",
+  "problems": [
+   "дубль с опубликованным: «Чит-коды GTA: полная история — от отладочных команд до награды за сюже»"
+  ],
+  "checked_at": "2026-12-15T14:00:04+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:podarki-kollegam-bjudzhet",
+  "title": "Подарки коллегам: лимит 1500 рублей, пять правил и что не дарить",
+  "slug": "podarki-kollegam-bjudzhet",
+  "article": "content\\rabota-i-dohod\\podarki-kollegam-bjudzhet.md",
+  "cover_file": "podarki-kollegam-bjudzhet.jpg",
+  "problems": [
+   "дубль с опубликованным: «Подарки коллегам: лимит 1500 рублей, пять правил и что не дарить»"
+  ],
+  "checked_at": "2026-12-16T00:16:01+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "",
+  "title": "Подросток и разговор: 15 минут без оценки и 3 границы",
+  "slug": "kak-govorit-s-podrostkom",
+  "article": "content\\dom-i-byt\\kak-govorit-s-podrostkom.md",
+  "cover_file": "kak-govorit-s-podrostkom.jpg",
+  "problems": [
+   "не удалось создать черновик: не удалось создать черновик: меню «Создать» без пункта «Написать статью»"
+  ],
+  "checked_at": "2026-12-16T00:43:47+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b21b3c673b73f12a4aa2916",
+  "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
+  "slug": "kak-kopit-na-kvartiru",
+  "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
+  "cover_file": "kak-kopit-na-kvartiru.jpg",
+  "problems": [
+   "обложка не загрузилась через add-image"
+  ],
+  "checked_at": "2026-12-16T00:40:30+03:00",
+  "source": "create-from-site-fill",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:kak-kopit-na-kvartiru",
+  "title": "Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%",
+  "slug": "kak-kopit-na-kvartiru",
+  "article": "content\\rabota-i-dohod\\kak-kopit-na-kvartiru.md",
+  "cover_file": "kak-kopit-na-kvartiru.jpg",
+  "problems": [
+   "уже в очереди: «Как копить на квартиру: вклад 13%, ипотека 18,75% и взнос 20%»"
+  ],
+  "checked_at": "2026-12-16T00:40:35+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b21b4cb13527d157ff875b6",
+  "title": "Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив",
+  "slug": "konflikt-s-sosedyami-kak-reshat",
+  "article": "content\\dom-i-byt\\konflikt-s-sosedyami-kak-reshat.md",
+  "cover_file": "konflikt-s-sosedyami-kak-reshat.jpg",
+  "problems": [
+   "уже в очереди: «Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив»"
+  ],
+  "checked_at": "2026-12-16T00:45:44+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:konflikt-s-sosedyami-kak-reshat",
+  "title": "Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив",
+  "slug": "konflikt-s-sosedyami-kak-reshat",
+  "article": "content\\dom-i-byt\\konflikt-s-sosedyami-kak-reshat.md",
+  "cover_file": "konflikt-s-sosedyami-kak-reshat.jpg",
+  "problems": [
+   "уже в очереди: «Конфликт с соседями: 4 шага, штрафы до 80 000 ₽ и 117 000 ₽ за залив»"
+  ],
+  "checked_at": "2026-12-16T00:44:52+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b21b4f5e177926a359d4fa4",
+  "title": "Счёт для ИП в 2027: бесплатный тариф и 199 ₽ за каждый платёж",
+  "slug": "kak-vybrat-bank-dlya-biznesa",
+  "article": "content\\rabota-i-dohod\\kak-vybrat-bank-dlya-biznesa.md",
+  "cover_file": "kak-vybrat-bank-dlya-biznesa.jpg",
+  "problems": [
+   "сохранение: 400 {\"errors\":[{\"type\":\"validation-error\",\"message\":\"ru.yandex.zen.common.noMoreNode.error.exceptions.InputValidationException\"}]}"
+  ],
+  "checked_at": "2026-12-16T00:46:28+03:00",
+  "source": "create-from-site-fill",
+  "status": "rework"
+ },
+ {
+  "pubid": "pending:konsoli-vs-pk-2027",
+  "title": "Консоль или ПК в 2027: что выгоднее",
+  "slug": "konsoli-vs-pk-2027",
+  "article": "content\\igry\\konsoli-vs-pk-2027.md",
+  "cover_file": "konsoli-vs-pk-2027.jpg",
+  "problems": [
+   "уже в очереди: «Консоль или ПК в 2027: что выгоднее»"
+  ],
+  "checked_at": "2026-12-16T17:19:13+03:00",
+  "source": "create-from-site",
+  "status": "rework"
+ }
 ]
