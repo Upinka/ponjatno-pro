@@ -1578,8 +1578,11 @@
       "title": "В квартире холодно: как добиться перерасчёта за отопление",
       "rubric": "dom-i-byt",
       "angle": "акты, замеры, сроки",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-16T05:00:03",
+      "slot": "morning",
+      "day": "2026-12-16"
     },
     {
       "slug": "remont-podezd-zheu",
@@ -2438,5 +2441,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T00:47:07"
+  "updated": "2026-12-16T05:00:03"
 }

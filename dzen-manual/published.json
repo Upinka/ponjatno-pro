@@ -2259,5 +2259,96 @@
   "cover": true,
   "cover_id": "6b21ae0530a815300e3584b7",
   "cover_image": "pub_6b21ae02a74f86221e7b6776_6b21ae0530a815300e3584b7"
+ },
+ "6b21adea3e76d05ab7bcc149": {
+  "pubid": "6b21adea3e76d05ab7bcc149",
+  "title": "Игры декабря 2026: 7 релизов, которые стоит проверить",
+  "slug": "igry-dekabrya-2026",
+  "article": "content\\igry\\igry-dekabrya-2026.md",
+  "url": "",
+  "published_at": "2026-12-16T01:16:24+03:00",
+  "slot": "2026-12-16 01:16",
+  "tags": [
+   "игры",
+   "релизы",
+   "декабрь"
+  ],
+  "chars": 4428,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21adea.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21adedfa85655451310303",
+  "cover_image": "pub_6b21adea3e76d05ab7bcc149_6b21adedfa85655451310303"
+ },
+ "6b21b25b8049087f0ac20308": {
+  "pubid": "6b21b25b8049087f0ac20308",
+  "title": "Игры на двоих в 2027: цены, Friend's Pass и сколько это часов",
+  "slug": "igry-dlja-dvuh-2027",
+  "article": "content\\igry\\igry-dlja-dvuh-2027.md",
+  "url": "",
+  "published_at": "2026-12-16T02:16:22+03:00",
+  "slot": "2026-12-16 02:16",
+  "tags": [
+   "игры",
+   "кооператив",
+   "PS5",
+   "Steam"
+  ],
+  "chars": 13055,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b25b.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b260dd15d7090ee72c38",
+  "cover_image": "pub_6b21b25b8049087f0ac20308_6b21b260dd15d7090ee72c38"
+ },
+ "6b21b5f313527d157ffa03fa": {
+  "pubid": "6b21b5f313527d157ffa03fa",
+  "title": "Как сэкономить на играх в 2027 году: вишлист, скидки и возврат",
+  "slug": "kak-ekonomit-na-igrah-v-2027",
+  "article": "content\\igry\\kak-ekonomit-na-igrah-v-2027.md",
+  "url": "",
+  "published_at": "2026-12-16T03:16:22+03:00",
+  "slot": "2026-12-16 03:16",
+  "tags": [
+   "игры",
+   "скидки",
+   "Steam",
+   "экономия"
+  ],
+  "chars": 12460,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b5f3.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b5f769b3a915a8c6252e",
+  "cover_image": "pub_6b21b5f313527d157ffa03fa_6b21b5f769b3a915a8c6252e"
+ },
+ "6b21b0a67bdc81581b836994": {
+  "pubid": "6b21b0a67bdc81581b836994",
+  "title": "Бензин в 2027 году: из чего складывается цена литра",
+  "slug": "ceny-na-benzin-2027",
+  "article": "content\\karta-i-put\\ceny-na-benzin-2027.md",
+  "url": "",
+  "published_at": "2026-12-16T04:16:21+03:00",
+  "slot": "2026-12-16 04:16",
+  "tags": [
+   "бензин",
+   "цены",
+   "акциз",
+   "2027"
+  ],
+  "chars": 12580,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b0a6.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b0ad7bdc81581b8371e1",
+  "cover_image": "pub_6b21b0a67bdc81581b836994_6b21b0ad7bdc81581b8371e1"
  }
 }
