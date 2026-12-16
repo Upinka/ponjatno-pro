@@ -219,5 +219,18 @@
   "checked_at": "2026-12-16T17:23:26+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "pending:gta-6-dengi-bystro",
+  "title": "GTA 6: как поднять деньги быстро после финала",
+  "slug": "gta-6-dengi-bystro",
+  "article": "content\\igry\\gta-6-dengi-bystro.md",
+  "cover_file": "gta-6-dengi-bystro.jpg",
+  "problems": [
+   "уже в очереди: «GTA 6: как поднять деньги быстро после финала»"
+  ],
+  "checked_at": "2026-12-16T17:26:03+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]
