@@ -1710,8 +1710,11 @@
       "title": "Капремонт лифтовых шахт: что теперь оплатит фонд",
       "rubric": "dom-i-byt",
       "angle": "что можно ремонтировать за счёт фонда капремонта и как оформить решение собственникам",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-16T11:00:29",
+      "slot": "midday",
+      "day": "2026-12-16"
     },
     {
       "slug": "vozvrat-novogodnih-podarkov",
@@ -2450,5 +2453,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T08:07:08"
+  "updated": "2026-12-16T11:00:29"
 }

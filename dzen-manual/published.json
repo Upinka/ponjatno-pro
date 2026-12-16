@@ -2374,5 +2374,46 @@
   "cover": true,
   "cover_id": "6b21b277e8839740b02764b9",
   "cover_image": "pub_6b21b270e177926a359a3a0a_6b21b277e8839740b02764b9"
+ },
+ "6b2214b81ed00a3318509135": {
+  "pubid": "6b2214b81ed00a3318509135",
+  "title": "Аренда квартиры в 2027: 6 000 ₽ за регистрацию и налог собственника",
+  "slug": "kvartira-arenda-2027-pravila",
+  "article": "content\\dom-i-byt\\kvartira-arenda-2027-pravila.md",
+  "url": "",
+  "published_at": "2026-12-16T10:01:25+03:00",
+  "slot": "2026-12-16 10:01",
+  "tags": [],
+  "chars": 8425,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2214b8.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2218c430a815300eaa3a89",
+  "cover_image": "pub_6b2214b81ed00a3318509135_6b2218c430a815300eaa3a89"
+ },
+ "6b22193ee8839740b0952fce": {
+  "pubid": "6b22193ee8839740b0952fce",
+  "title": "Инвестнадбавка в квитанции ЖКХ: за что теперь доплатим",
+  "slug": "investnadbavka-zhkh-2027",
+  "article": "content\\dom-i-byt\\investnadbavka-zhkh-2027.md",
+  "url": "",
+  "published_at": "2026-12-16T11:01:28+03:00",
+  "slot": "2026-12-16 11:01",
+  "tags": [
+   "ЖКХ",
+   "тарифы",
+   "инвестиции",
+   "квитанция"
+  ],
+  "chars": 8816,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b22193e.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b221add8049087f0a318ee0",
+  "cover_image": "pub_6b22193ee8839740b0952fce_6b221add8049087f0a318ee0"
  }
 }

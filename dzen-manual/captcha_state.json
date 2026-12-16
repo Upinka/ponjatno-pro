@@ -1,20 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-16T08:01:19+03:00",
- "pubid": "6b2214b81ed00a3318509135",
- "title": "Аренда квартиры в 2027: 6 000 ₽ за регистрацию и налог собственника",
- "slot": "2026-12-16 08:01",
- "screenshot": "shots\\captcha-20261216-080117-6b2214b8.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJTTHFjRjBaN2dQVk5NaEpHIiwia2lkIjoiODExNGI4ZDEtYWI0YS00ZDMzLTk4NTQtNjdkZTczM2RjMzMzIiwidGFnIjoiczgwZml4TFIyZWczMlgwREZLRjVZZyIsInppcCI6IkRFRiJ9.AYRl9IVrAbohHV7lscDcvYTuvldim5NpUoQ0RPhCnjg.ZVOXMEx_9iIO4AJ9.kHByWVZMxjDLXbv60E7jeBsBgqq9uZXKzKL0GWzZPm-rDONNV28GjBZfX8rWgOIwW29WKBc8xmkQwSSFIvBxY3aVX-rFtIBDg3Jzr3zgnb25_koiL91gPALmYoXNpcideQEKOkwU_v-eWYkDACK8denp1OvjPJBMBfH0eZIU-0wTsAzhczVHaDhKFUp86c6INzjDBXJ3KvC3YITdssnOTUBQVAx6dRoljCQo_SdyoHqTms-MUjSrOKTergXDqpD4uqr3e-4BnRkk7mUFk5CKxJcA4bciw9kcurhZCMZVHE5JEn0s5bvENmFZFfJkvqahhGsFdqMJeUwrCvX9iRA0yftz62vAsxrl-EhDfnJ6RGyb3pLaCq4xWFlcyrTagFj2k1bwlHVTTeEqq7wFXGf2nm6tO_ETc7sienOEzuoNsbFoqOxhe1xvzNh8gFgBLC2oiE-MPGjqrPDMGpVCfeH9hFQhXj2jkCqAcVNX-kWfM_vmqtKSRlNaA7e_oEWQfIc1wdzjREMQsZ7cgblCtoNSDD8ESPXt6nuAmVUz2c1js0t1xTltWVFXEUbU-TVgysDR6VfjIZNrcGtZtuhnoytuumKP2AYJgFFgQnRDMfJWDVSLE7y_sn5iwckDxU_iY6pnBnrM37VrAAb2jRxE156YXynPDTQpUdk_rzJRk-Ba2gHLv5Bdb0Za5EjcVauLxEoSVebuEJiCWq2WVYNsY1TqcibdsnRutxw_fCDnEEE2Py3Uw81PpWq3SV65tG3ZHEB41x2v4UjvqJx5v0sevpKB8oUyTQpHQCyhVcCR5M7bXCevUyrc978VKSi_AlQyPpckikwjVF1UpRtYc_yhvOhmmS3nWl3rfZa70DwqqqRh2vRrXVs_aoDM6s1JFehz7_WNJ3OuPcADFH6QPl1PT4ROPDyCBXVTgQgijeaTZxfS4jSdYSYdbYKbhi0lxhgn6JxSIm0B17Bf-5IbxFSq6cMqSrI_Dt_had2Z6ohRviPoApn5l7AS0nR71tdP_P1lz2ZBNs-LQbnfQPbex0OFJVlPaOlDY1ypUXgwre3OdQc0nskRHbEDwHvsCWmm2hiFZmFZEs-tPJv8h2YmJZ0Yw_dcqtD76fTWsv4Cc6uxrj9vIIaBN4yDvYlV_Y_15yR731M32VnQBx-OkcYL2s8H1t0cBlhcREYdlspW3GPiKl3gIak4AOm8zPwb19NybJGDLGFH1Y3a-tRAyJs-eV3wBf2zgvfvhirDcILwER7YWaJR_KIVJfW7a77KE_JM1fL9Jt9hi9XTy2HQL_MzhqywTM8TISDaBtgGx9-if3Y_e1lRgyzZUDnkYyOBxzH4.1POS06CTX66wbgKA73nynQ&variant=popup&blank=1&expired_at=1797397576&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "ответ API: captcha-required-error",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "updated_at": "2026-12-16T08:01:19+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-16T11:01:28+03:00",
+ "reason": "published"
 }

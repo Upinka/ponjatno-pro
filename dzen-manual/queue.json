@@ -2385,7 +2385,11 @@
   "tags": "аренда, договор найма, госпошлина, налог",
   "cover": "kvartira-arenda-2027-pravila.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-16T10:01:25+03:00",
+  "url": "",
+  "slot": "2026-12-16 10:01"
  },
  {
   "pubid": "6b22193ee8839740b0952fce",
@@ -2398,7 +2402,11 @@
   "tags": "ЖКХ, тарифы, инвестиции, квитанция",
   "cover": "investnadbavka-zhkh-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-16T11:01:28+03:00",
+  "url": "",
+  "slot": "2026-12-16 11:01"
  },
  {
   "pubid": "6b221bc1b5c14427cb8e3583",
