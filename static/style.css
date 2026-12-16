@@ -765,3 +765,48 @@ img { max-width: 100%; height: auto; display: block; }
 .toc li { margin: 4px 0; font-size: 15px; }
 .toc a { color: #b45309; text-decoration: none; }
 .toc a:hover { text-decoration: underline; }
+
+
+/* --- Новогоднее оформление (статьи и раздел «Новый год») --- */
+body.ny {
+  background-color: #fff7f2;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(220, 38, 38, .10) 0 6px, transparent 7px),
+    radial-gradient(circle at 86% 12%, rgba(220, 38, 38, .08) 0 8px, transparent 9px),
+    radial-gradient(circle at 72% 78%, rgba(251, 191, 36, .14) 0 5px, transparent 6px),
+    radial-gradient(circle at 22% 84%, rgba(220, 38, 38, .07) 0 7px, transparent 8px),
+    radial-gradient(circle at 50% 45%, rgba(251, 191, 36, .07) 0 4px, transparent 5px);
+  background-attachment: fixed;
+}
+body.ny::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 10px;
+  z-index: 9999;
+  background: repeating-linear-gradient(90deg,
+    #fbbf24 0 10px, #dc2626 10px 20px, #16a34a 20px 30px, #dc2626 30px 40px);
+  box-shadow: 0 2px 8px rgba(220, 38, 38, .25);
+}
+body.ny::after {
+  content: "❄";
+  position: fixed;
+  right: 14px;
+  bottom: 14px;
+  font-size: 28px;
+  color: #dc2626;
+  opacity: .35;
+  pointer-events: none;
+}
+body.ny .site-header {
+  border-bottom: 2px solid rgba(220, 38, 38, .25);
+}
+body.ny .post__title::after {
+  content: " ❄";
+  color: #dc2626;
+  font-size: .7em;
+}
+@media (max-width: 640px) {
+  body.ny::after { display: none; }
+  body.ny::before { height: 7px; }
+}

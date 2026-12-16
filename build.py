@@ -395,7 +395,8 @@ def head_html(cfg: dict, title: str, description: str, canonical: str,
 
 def page_html(cfg: dict, title: str, description: str, canonical: str,
               content: str, active: str | None = None, og_type: str = "website",
-              cover_url: str = "", ad_top: str = "", ad_bottom: str = "") -> str:
+              cover_url: str = "", ad_top: str = "", ad_bottom: str = "",
+              body_class: str = "") -> str:
     base = cfg["site"]["base_url"].rstrip("/")
     site = cfg["site"]
     links = cfg.get("links", {})
@@ -405,8 +406,8 @@ def page_html(cfg: dict, title: str, description: str, canonical: str,
                if links.get("telegram") else "")
     return (
         head_html(cfg, title, description, canonical, og_type, cover_url)
-        + "<body>\n"
-        '<header class="site-header">\n'
+        + ("<body class=\"%s\">\n" % ea(body_class) if body_class else "<body>\n")
+        + '<header class="site-header">\n'
         '<a class="logo" href="%s">%s</a>\n'
         '<p class="tagline">%s</p>\n'
         '<nav class="nav">%s</nav>\n'
@@ -587,6 +588,9 @@ def build(clean: bool = False) -> None:
                 'как у вас, — на самые интересные истории отвечаем разбором.</p>'
                 '<p class="cta__links">%s</p></aside>' % " · ".join(cta_links)
             )
+        NY_PAGE = bool(__import__("re").search(
+            r"новогод|новый год|новому году|новом году|ёлк|елк|подарк|празднич|каникул",
+            (a.title + " " + (a.description or "") + " " + a.slug).lower()))
         content = (
             '<article class="post">\n'
             '<h1 class="post__title">%s</h1>\n'
@@ -605,7 +609,8 @@ def build(clean: bool = False) -> None:
         out.write_text(
             page_html(cfg, "%s — %s" % (a.title, cfg["site"]["title"]), a.description,
                       base + a.url_path, content, active=a.rubric, og_type="article",
-                      cover_url=cover_abs, ad_top=ad_top, ad_bottom=ad_bottom),
+                      cover_url=cover_abs, ad_top=ad_top,
+                      body_class="ny" if NY_PAGE else "", ad_bottom=ad_bottom),
             encoding="utf-8",
         )
 
@@ -647,7 +652,8 @@ def build(clean: bool = False) -> None:
         out.write_text(
             page_html(cfg, "%s — %s" % (r["title"], cfg["site"]["title"]),
                       r.get("description", ""), "%s/%s/" % (base, slug),
-                      content, active=slug, ad_top=ad_top),
+                      content, active=slug, ad_top=ad_top,
+                      body_class="ny" if slug == "novyj-god" else ""),
             encoding="utf-8",
         )
 
