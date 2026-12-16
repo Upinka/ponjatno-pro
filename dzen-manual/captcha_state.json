@@ -1,6 +1,20 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-16T04:16:22+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-16T06:16:21+03:00",
+ "pubid": "6b21b430e8839740b029b35c",
+ "title": "Как выбрать рыбу и икру к Новому году: цены, свежесть и маркировка",
+ "slot": "2026-12-16 06:16",
+ "screenshot": "shots\\captcha-20261216-061618-6b21b430.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJjN050UV8yWGg1Y29RWUVPIiwia2lkIjoiZTMyYjM5NDgtNWU2YS00NmYwLTkwZTgtNzcxNTVkN2Q1OTc5IiwidGFnIjoiNVBFZnR5Ml9NQ1kyemN6OTF4eEtwQSIsInppcCI6IkRFRiJ9.zZpqqSW7bbsBxaeGl902MR7BSzhjmN07ozsGDciXLhc.sikESg1VskdjCLuZ.FpGANUyXln4tTFMtwY2vGPxsN9TrzdV-K3JmbOFP3UjPmZPBEp2QqpjsbkWXpp5Uz7xiOkTazFAs_76WPHVHCAWEmmuTfFadzZ6ZxcWpPSBh3tO30fu3kVHohYh3-WiKFYPYzhDtDbWVTwXO9KLnQ5_iFvvp-cx29I8EQnLUBubstrHRqUzCVIdRqm-_Umd_gz9BpfWJTvUzPp-P2WKoFKPSnRngJo9Aw44SukewSPRJFvSNF0wgvHGvGg_E5x4wSyHyM3Zwnwim15xDPtxUSSEK45mX92N84LxCBv4S7GRg0uGdkN69sKTcu6b2g7LgGxN9QFPo7Z_5s6LxO6sxW-qX1ch0Z4JKjqjy13-brmPEWbRyBpUR8CRJj5ByMzXh75yEybgQ-E2a9_XRruGn9IVVbnZ1xJqgp1w1_3vUKBghRQvO6EZyay5oGkhC3RG4AC34Tp-bN_CfQiCF4jDeewu3BMDSp1XB2LlmQZa4z9bpZS1A_8eSdoJN1UK23OGXOFdpNZKP9Untvdlu4wLC4gq_N2iaIH9fIkb8S0BUK8nGn_8qIZSHchzY2B7fcnn9K9a-uzRG9mrhsrbclPyEFzOor0Wtyotd0ZfMy1c_2tYYtBhvo_dTflfyLgZLbqNMbiq99ieJr2BWZhg5BfYZ9N83cOmdDmw8NL-AqLBaO8324oCUNw-LEyff33BKg8NwHwMQ0JY_f14cEC_g9V1mzbA-_l_dwEibWSimJ0Lse_EBNXa0Q0Fwct-k83Va5QVPoh2PijvzqNGIxdgXnmjiCNh1Lodpz1UVGiNSPZvfxJxFAJ-1ohVvvU3UIk95mhDbUhd3xWN2_TMZSnp-ImrggsUoT_jfgcGzJob4dsNYg7QrDgiu0kKwIzH2D4eUhbNzEqiDpujDJeKnLSU42F5JgVelijXR0GFnI1dJHkU9Y0FEFSD-5uaTCYhcpWIWdfhgXNrVxh3D2lDVOho-l-YI4-bo5s5EGX3dDgQYLSYlI0wLOvqpppeTKL5P_YE7u7Yn28Ly5QhnsxrZh8FsbD9diLXVd6KQDee1KE6xM_Q43vpo-Vg6z7jsL54rtd55ptIXYyD6U70dB5HPnLMprHPWmS1Tcy7aJeQUxhcyS2AokiOVTpbRSM2PvdZF4XFZLLjhT54qWHnDkqUUFTjw7XXXzI9PeY7nEvZKwPP-5NoOUuZ-oe6E87JuCV_PtV1QSafvwWM5VBaJYNErrmwJASldlRmF3Exbmuc773kQWefo801LwBzWbrQeVcDGLUCvWmXZCx2IhkbKj24omqQpt67QRnXj3skZajCVKiqkJeNERCDgVGAr.lBXxS9Rh7Fo5NdghuZ12Vg&variant=popup&blank=1&expired_at=1797391277&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "ответ API: captcha-required-error",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "updated_at": "2026-12-16T06:16:21+03:00"
 }

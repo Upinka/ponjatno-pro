@@ -1629,8 +1629,11 @@
       "title": "Аренда квартиры в 2027: что проверять в договоре",
       "rubric": "dom-i-byt",
       "angle": "договор, залог, риски",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-16T07:30:12",
+      "slot": "morning",
+      "day": "2026-12-16"
     },
     {
       "slug": "samozanyatye-menshe-mrot",
@@ -2441,5 +2444,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T05:00:33"
+  "updated": "2026-12-16T07:30:12"
 }

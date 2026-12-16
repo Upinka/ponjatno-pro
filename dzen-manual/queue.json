@@ -100,7 +100,11 @@
   "tags": "Новый год, закупка, продукты, морозилка, цены",
   "cover": "zakupka-k-novomu-godu-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-16T05:16:24+03:00",
+  "url": "",
+  "slot": "2026-12-16 05:16"
  },
  {
   "pubid": "6b21b2aec07ea86c0cc7409e",

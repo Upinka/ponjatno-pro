@@ -2350,5 +2350,29 @@
   "cover": true,
   "cover_id": "6b21b0ad7bdc81581b8371e1",
   "cover_image": "pub_6b21b0a67bdc81581b836994_6b21b0ad7bdc81581b8371e1"
+ },
+ "6b21b270e177926a359a3a0a": {
+  "pubid": "6b21b270e177926a359a3a0a",
+  "title": "Закупка к Новому году — 2027: что купить до 20 декабря и что не доживёт до 31-го",
+  "slug": "zakupka-k-novomu-godu-2027",
+  "article": "content\\dom-i-byt\\zakupka-k-novomu-godu-2027.md",
+  "url": "",
+  "published_at": "2026-12-16T05:16:24+03:00",
+  "slot": "2026-12-16 05:16",
+  "tags": [
+   "Новый год",
+   "закупка",
+   "продукты",
+   "морозилка",
+   "цены"
+  ],
+  "chars": 10340,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b270.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b277e8839740b02764b9",
+  "cover_image": "pub_6b21b270e177926a359a3a0a_6b21b277e8839740b02764b9"
  }
 }
