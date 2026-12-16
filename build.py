@@ -657,6 +657,26 @@ def build(clean: bool = False) -> None:
             encoding="utf-8",
         )
 
+    # --- редиректы со старых адресов (перенос статей в новую рубрику) ------
+    redir = load_json_file(ROOT / "redirects.json") if "load_json_file" in globals() else None
+    if redir is None:
+        try:
+            import json as _json
+            redir = _json.loads((ROOT / "redirects.json").read_text(encoding="utf-8"))
+        except Exception:
+            redir = {}
+    for r_slug, old_rubric in (redir or {}).items():
+        old_dir = PUBLIC_DIR / old_rubric / r_slug
+        old_dir.mkdir(parents=True, exist_ok=True)
+        new_url = "/novyj-god/%s/" % r_slug
+        html = ('<!doctype html><html lang="ru"><head><meta charset="utf-8">'
+                '<meta http-equiv="refresh" content="0; url=%s">'
+                '<link rel="canonical" href="%s%s">'
+                '<title>Переход…</title></head><body>'
+                '<p>Статья переехала: <a href="%s">%s</a></p></body></html>'
+                % (new_url, base, new_url, new_url, new_url))
+        (old_dir / "index.html").write_text(html, encoding="utf-8")
+
     # --- RSS --------------------------------------------------------------
     feed_cfg = cfg["feed"]
     window_days = int(feed_cfg.get("window_days", 3))
