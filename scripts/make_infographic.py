@@ -63,7 +63,13 @@ def font(cands, size):
 
 
 def rubric_of(slug: str) -> str:
+    import re as _re
     for p in (ROOT / "content").rglob(slug + ".md"):
+        txt = p.read_text(encoding="utf-8", errors="replace")
+        m = _re.search(r"^title:\s*(.+)$", txt, _re.M)
+        title = (m.group(1) if m else "")
+        if _re.search(r"новогод|новый год|ёлк|елк|подарк|празднич|каникул|оливье", title.lower()):
+            return "novyj-god"
         return p.parent.name
     return ""
 

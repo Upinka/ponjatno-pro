@@ -325,7 +325,17 @@ def main() -> None:
         if article is None:
             raise SystemExit("Статья не найдена: " + slug)
         cover = article.cover or (slug + ".jpg")
-        print("обложка:", make(article.rubric, cover, article.slug))
+        import re as _re
+        NY_SLUGS = {"prazdnik-bez-stressa", "kak-sostavit-novogodnee-menu", "novogodnie-slasti-na-stol",
+                    "zakupka-k-novomu-godu-2027", "pirog-k-novomu-godu-recept", "kak-vybrat-rybu-k-novomu-godu",
+                    "novogodnie-igry-2026", "podarki-kollegam-bjudzhet", "podarki-bez-pereplaty",
+                    "novogodnij-bjudzhet-instrukciya", "novogodnie-girlyandy-bez-pozhara",
+                    "girlyanda-proverka-2027-zametka", "novogodnie-plejlisty-kak-sobrat",
+                    "vozvrat-novogodnih-podarkov"}
+        ny = article.slug in NY_SLUGS or bool(_re.search(r"новогод|новый год|ёлк|елк|подарк|празднич|каникул",
+                                                           article.title.lower()))
+        style = "novyj-god" if ny else article.rubric
+        print("обложка:", make(style, cover, article.slug), "| стиль:", style)
         return
 
     if "--all" in args or "--list" in args:
