@@ -2454,5 +2454,18 @@
   "cover": "igrovye-novosti-dekabr.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b229cbdc8846914b48eeea6",
+  "title": "Консоль или ПК в 2027: что выгоднее",
+  "chars": 8673,
+  "cover_id": "6b229cc4cfa2c47aff1977b4",
+  "draft_tags": [],
+  "article": "content\\igry\\konsoli-vs-pk-2027.md",
+  "slug": "konsoli-vs-pk-2027",
+  "tags": "игры, консоли, ПК, цены",
+  "cover": "konsoli-vs-pk-2027.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
