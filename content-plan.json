@@ -1721,7 +1721,7 @@
       "title": "Возврат новогодних подарков и билетов: что можно сдать",
       "rubric": "dom-i-byt",
       "angle": "какие товары подлежат возврату, сроки и что не примут обратно после праздников",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-16T11:08:47",
       "slot": "midday",
@@ -1932,8 +1932,11 @@
       "title": "Почему яйца и курица дорожают: что делать",
       "rubric": "dom-i-byt",
       "angle": "причины, аналоги, закупка",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-16T11:17:02",
+      "slot": "midday",
+      "day": "2026-12-16"
     },
     {
       "slug": "kak-vybrat-bytovuyu-tehniku-na-kuhnyu",
@@ -2456,5 +2459,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T11:08:47"
+  "updated": "2026-12-16T11:17:02"
 }

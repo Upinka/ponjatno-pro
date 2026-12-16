@@ -2433,5 +2433,18 @@
   "cover": "lifty-kapremont-shakhty.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b2248e3b5c14427cb653267",
+  "title": "Возврат новогодних подарков и билетов: что можно сдать",
+  "chars": 12464,
+  "cover_id": "6b2248eb6d29a428f84f9752",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\vozvrat-novogodnih-podarkov.md",
+  "slug": "vozvrat-novogodnih-podarkov",
+  "tags": "возврат товаров, подарки, билеты, права потребителя",
+  "cover": "vozvrat-novogodnih-podarkov.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
