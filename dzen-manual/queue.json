@@ -2420,5 +2420,18 @@
   "cover": "platnye-meduslugi-2026.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b2246f07bdc81581b4a3a29",
+  "title": "Капремонт лифтовых шахт с 1 сентября 2027: что оплатит фонд",
+  "chars": 11458,
+  "cover_id": "6b2246f8690e573d0d9d492a",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\lifty-kapremont-shakhty.md",
+  "slug": "lifty-kapremont-shakhty",
+  "tags": "капремонт, лифты, ЖКХ, шахта",
+  "cover": "lifty-kapremont-shakhty.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
