@@ -2441,5 +2441,18 @@
   "cover": "kak-sostavit-novogodnee-menu.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b229b61edfc691e09aa041e",
+  "title": "Главные игровые новости декабря: 8 наград GTA 6, релиз Path of Exile 2 и утечка EVE Online",
+  "chars": 10466,
+  "cover_id": "6b229b67cfa2c47aff14c4f1",
+  "draft_tags": [],
+  "article": "content\\igry\\igrovye-novosti-dekabr.md",
+  "slug": "igrovye-novosti-dekabr",
+  "tags": "игры, GTA 6, Path of Exile 2, EVE Online",
+  "cover": "igrovye-novosti-dekabr.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]

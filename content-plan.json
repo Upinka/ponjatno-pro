@@ -1532,7 +1532,7 @@
       "title": "Главные игровые новости декабря",
       "rubric": "igry",
       "angle": "релизы, патчи, скандалы",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-16T17:00:56",
       "slot": "evening",
@@ -1543,8 +1543,11 @@
       "title": "Консоль или ПК в 2027: что выгоднее",
       "rubric": "igry",
       "angle": "цена, эксклюзивы, апгрейд",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-16T17:09:11",
+      "slot": "evening",
+      "day": "2026-12-16"
     },
     {
       "slug": "igry-dlja-detej-2027",
@@ -2465,5 +2468,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T17:00:56"
+  "updated": "2026-12-16T17:09:11"
 }
