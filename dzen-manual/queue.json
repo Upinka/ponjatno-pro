@@ -1,18 +1,5 @@
 [
  {
-  "pubid": "6b13466a2680b012bd68b363",
-  "title": "Подарки без переплаты: 7 идей до 2000 рублей, которые не выбрасывают",
-  "chars": 9260,
-  "cover_id": "6b13466a87851a5c7de33e18",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\podarki-bez-pereplaty.md",
-  "slug": "podarki-bez-pereplaty",
-  "tags": "подарки, Новый год, экономия, бюджет",
-  "cover": "podarki-bez-pereplaty.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
   "pubid": "6b14bb13f1ac4a675381fbe4",
   "title": "Новогодний бюджет: 37 300 ₽ в среднем и 7 300 ₽ сверху, если брать в кредит",
   "chars": 6842,
@@ -64,32 +51,6 @@
   "slot": "2026-12-14 23:46"
  },
  {
-  "pubid": "6b21035953be6a4ad317cff3",
-  "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
-  "chars": 1072,
-  "cover_id": "",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
-  "slug": "girlyanda-proverka-2027-zametka",
-  "tags": "Новый год, безопасность, ёлка",
-  "cover": "girlyanda-proverka-2027-zametka.jpg",
-  "rubric": "novyj-god",
-  "priority": 9
- },
- {
-  "pubid": "6b21b237e8839740b0271034",
-  "title": "Пирог к Новому году: 3 рецепта и расчёт стоимости по ценам Росстата",
-  "chars": 8991,
-  "cover_id": "6b21b23dfa8565545136d41f",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\pirog-k-novomu-godu-recept.md",
-  "slug": "pirog-k-novomu-godu-recept",
-  "tags": "Новый год, рецепты, выпечка, бюджет, пирог",
-  "cover": "pirog-k-novomu-godu-recept.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
   "pubid": "6b21b270e177926a359a3a0a",
   "title": "Закупка к Новому году — 2027: что купить до 20 декабря и что не доживёт до 31-го",
   "chars": 10340,
@@ -105,45 +66,6 @@
   "published_at": "2026-12-16T05:16:24+03:00",
   "url": "",
   "slot": "2026-12-16 05:16"
- },
- {
-  "pubid": "6b21b2aec07ea86c0cc7409e",
-  "title": "Конфеты и сладости к Новому году: цена за килограмм и 5 проверок на коробке",
-  "chars": 11465,
-  "cover_id": "6b21b2b56d29a428f85fbe99",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\novogodnie-slasti-na-stol.md",
-  "slug": "novogodnie-slasti-na-stol",
-  "tags": "Новый год, сладости, шоколад, подарки, состав",
-  "cover": "novogodnie-slasti-na-stol.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
-  "pubid": "6b21b2f8738a5451d91b91ec",
-  "title": "Праздник без стресса: план на 7 дней до 31 декабря и смета на 45–50 тыс. ₽",
-  "chars": 11602,
-  "cover_id": "6b21b2ff738a5451d91b9969",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\prazdnik-bez-stressa.md",
-  "slug": "prazdnik-bez-stressa",
-  "tags": "Новый год, планирование, бюджет, гости, стресс",
-  "cover": "prazdnik-bez-stressa.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
-  "pubid": "6b21b32bc07ea86c0cc7eac4",
-  "title": "Новогоднее меню на 6 человек: сколько продуктов и во сколько обойдётся",
-  "chars": 10588,
-  "cover_id": "6b21b3326d29a428f8606f44",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\kak-sostavit-novogodnee-menu.md",
-  "slug": "kak-sostavit-novogodnee-menu",
-  "tags": "Новый год, меню, продукты, расчёт, экономия",
-  "cover": "kak-sostavit-novogodnee-menu.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
  },
  {
   "pubid": "6b21b430e8839740b029b35c",
@@ -2488,5 +2410,83 @@
   "cover": "kakie-produkty-zamorozit-na-zimu.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b13466a2680b012bd68b363",
+  "title": "Подарки без переплаты: 7 идей до 2000 рублей, которые не выбрасывают",
+  "chars": 7988,
+  "cover_id": "6b229113d2f8205f4ccf09df",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\podarki-bez-pereplaty.md",
+  "slug": "podarki-bez-pereplaty",
+  "tags": "подарки, Новый год, экономия, бюджет",
+  "cover": "podarki-bez-pereplaty.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
+ },
+ {
+  "pubid": "6b21035953be6a4ad317cff3",
+  "title": "Гирлянда на ёлке: 20 минут проверки вместо пожара",
+  "chars": 1243,
+  "cover_id": "6b229127fe4bc704b3ae6fee",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\girlyanda-proverka-2027-zametka.md",
+  "slug": "girlyanda-proverka-2027-zametka",
+  "tags": "Новый год, безопасность, ёлка",
+  "cover": "girlyanda-proverka-2027-zametka.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
+ },
+ {
+  "pubid": "6b21b237e8839740b0271034",
+  "title": "Пирог к Новому году: 3 рецепта и расчёт стоимости по ценам Росстата",
+  "chars": 8991,
+  "cover_id": "6b22913ab5c14427cb2da9a8",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\pirog-k-novomu-godu-recept.md",
+  "slug": "pirog-k-novomu-godu-recept",
+  "tags": "Новый год, рецепты, выпечка, бюджет, пирог",
+  "cover": "pirog-k-novomu-godu-recept.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
+ },
+ {
+  "pubid": "6b21b2aec07ea86c0cc7409e",
+  "title": "Конфеты и сладости к Новому году: цена за килограмм и 5 проверок на коробке",
+  "chars": 11465,
+  "cover_id": "6b22914f4d82620abfe16929",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodnie-slasti-na-stol.md",
+  "slug": "novogodnie-slasti-na-stol",
+  "tags": "Новый год, сладости, шоколад, подарки, состав",
+  "cover": "novogodnie-slasti-na-stol.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
+ },
+ {
+  "pubid": "6b21b2f8738a5451d91b91ec",
+  "title": "Праздник без стресса: план на 7 дней до 31 декабря и смета на 45–50 тыс. ₽",
+  "chars": 11602,
+  "cover_id": "6b229163edd5972796b7bde0",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\prazdnik-bez-stressa.md",
+  "slug": "prazdnik-bez-stressa",
+  "tags": "Новый год, планирование, бюджет, гости, стресс",
+  "cover": "prazdnik-bez-stressa.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
+ },
+ {
+  "pubid": "6b21b32bc07ea86c0cc7eac4",
+  "title": "Новогоднее меню на 6 человек: сколько продуктов и во сколько обойдётся",
+  "chars": 10704,
+  "cover_id": "6b229177189c827dcce58f90",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\kak-sostavit-novogodnee-menu.md",
+  "slug": "kak-sostavit-novogodnee-menu",
+  "tags": "Новый год, меню, продукты, расчёт, экономия",
+  "cover": "kak-sostavit-novogodnee-menu.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
