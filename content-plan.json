@@ -1289,8 +1289,11 @@
       "title": "Маткапитал с февраля 2027: больше миллиона — на что хватит",
       "rubric": "rabota-i-dohod",
       "angle": "новый размер, кто получает и на что хватит миллиона",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-17T07:34:26",
+      "slot": "morning",
+      "day": "2026-12-17"
     },
     {
       "slug": "mincifry-ii-pomoshchniki-2027",
@@ -2480,5 +2483,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-17T07:31:44"
+  "updated": "2026-12-17T07:34:26"
 }
