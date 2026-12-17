@@ -2152,7 +2152,7 @@
       "title": "Подарочные карты: где теряются деньги",
       "rubric": "dom-i-byt",
       "angle": "срок, комиссии, возврат",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-17T11:20:44",
       "slot": "midday",
@@ -2575,5 +2575,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-17T11:20:44"
+  "updated": "2026-12-17T11:30:37"
 }

@@ -2582,5 +2582,18 @@
   "cover": "podgotovka-kvartyry-k-prodazhe.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b239d98972e6d3d28d3b659",
+  "title": "Подарочные карты: где теряются деньги",
+  "chars": 10138,
+  "cover_id": "6b239d9e881d5f46f611b8b0",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\podarochnye-karty-vygoda.md",
+  "slug": "podarochnye-karty-vygoda",
+  "tags": "подарочные карты, возврат, потребитель, деньги",
+  "cover": "podarochnye-karty-vygoda.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
