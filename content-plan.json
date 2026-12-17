@@ -2074,8 +2074,11 @@
       "title": "Утепление квартиры: что даёт эффект, а что нет",
       "rubric": "dom-i-byt",
       "angle": "стены, окна, вентиляция",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-17T11:00:07",
+      "slot": "midday",
+      "day": "2026-12-17"
     },
     {
       "slug": "mebel-na-zakaz-ili-gotovaya",
@@ -2566,5 +2569,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-17T08:05:22"
+  "updated": "2026-12-17T11:00:07"
 }

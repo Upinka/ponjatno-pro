@@ -2039,7 +2039,11 @@
   "tags": "обогреватель, дача, электричество, безопасность, зима",
   "cover": "kak-vybrat-obogrevatel-dlya-dachi.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T10:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-17 10:46"
  },
  {
   "pubid": "6b21b3e533e57e7910f63231",
@@ -2160,7 +2164,11 @@
   "tags": "ламинат, ремонт, пол, укладка, квартира",
   "cover": "kak-vybrat-laminat-i-ne-pozhalet.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T09:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-17 09:46"
  },
  {
   "pubid": "6b21b4cb13527d157ff875b6",
@@ -2487,7 +2495,11 @@
   "tags": "игры, консоли, ПК, цены",
   "cover": "konsoli-vs-pk-2027.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-17T08:46:19+03:00",
+  "url": "",
+  "slot": "2026-12-17 08:46"
  },
  {
   "pubid": "6b22c46047f1581240aea398",

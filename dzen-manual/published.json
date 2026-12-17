@@ -2586,5 +2586,71 @@
   "cover": true,
   "cover_id": "6b229b67cfa2c47aff14c4f1",
   "cover_image": "pub_6b229b61edfc691e09aa041e_6b229b67cfa2c47aff14c4f1"
+ },
+ "6b229cbdc8846914b48eeea6": {
+  "pubid": "6b229cbdc8846914b48eeea6",
+  "title": "Консоль или ПК в 2027: что выгоднее",
+  "slug": "konsoli-vs-pk-2027",
+  "article": "content\\igry\\konsoli-vs-pk-2027.md",
+  "url": "",
+  "published_at": "2026-12-17T08:46:19+03:00",
+  "slot": "2026-12-17 08:46",
+  "tags": [],
+  "chars": 8685,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b229cbd.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b22a022f1507e080b02a8f5",
+  "cover_image": "pub_6b229cbdc8846914b48eeea6_6b22a022f1507e080b02a8f5"
+ },
+ "6b21b4bf33e57e7910f74f7f": {
+  "pubid": "6b21b4bf33e57e7910f74f7f",
+  "title": "Ламинат в 2027: класс, толщина, подложка и цена за м²",
+  "slug": "kak-vybrat-laminat-i-ne-pozhalet",
+  "article": "content\\dom-i-byt\\kak-vybrat-laminat-i-ne-pozhalet.md",
+  "url": "",
+  "published_at": "2026-12-17T09:46:23+03:00",
+  "slot": "2026-12-17 09:46",
+  "tags": [
+   "ламинат",
+   "ремонт",
+   "пол",
+   "укладка",
+   "квартира"
+  ],
+  "chars": 10773,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b4bf.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b4c373b73f12a4ab6a9c",
+  "cover_image": "pub_6b21b4bf33e57e7910f74f7f_6b21b4c373b73f12a4ab6a9c"
+ },
+ "6b21b3993e76d05ab7c4947a": {
+  "pubid": "6b21b3993e76d05ab7c4947a",
+  "title": "Обогреватель для дачи: какой безопаснее и дешевле",
+  "slug": "kak-vybrat-obogrevatel-dlya-dachi",
+  "article": "content\\dom-i-byt\\kak-vybrat-obogrevatel-dlya-dachi.md",
+  "url": "",
+  "published_at": "2026-12-17T10:46:24+03:00",
+  "slot": "2026-12-17 10:46",
+  "tags": [
+   "обогреватель",
+   "дача",
+   "электричество",
+   "безопасность",
+   "зима"
+  ],
+  "chars": 11829,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b399.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b3a04c98031e37a33bcb",
+  "cover_image": "pub_6b21b3993e76d05ab7c4947a_6b21b3a04c98031e37a33bcb"
  }
 }
