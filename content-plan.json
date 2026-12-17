@@ -2101,7 +2101,7 @@
       "title": "Подготовка квартиры к продаже: что окупается",
       "rubric": "dom-i-byt",
       "angle": "косметика, документы, цена",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-17T11:15:59",
       "slot": "midday",
@@ -2152,8 +2152,11 @@
       "title": "Подарочные карты: где теряются деньги",
       "rubric": "dom-i-byt",
       "angle": "срок, комиссии, возврат",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-17T11:20:44",
+      "slot": "midday",
+      "day": "2026-12-17"
     },
     {
       "slug": "kak-vybrat-stiralnuyu-mashinu",
@@ -2572,5 +2575,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-17T11:15:59"
+  "updated": "2026-12-17T11:20:44"
 }

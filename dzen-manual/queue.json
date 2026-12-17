@@ -2569,5 +2569,18 @@
   "cover": "kak-uteplit-kvartiru-ekonomno.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b239b429e081c371fa79c3f",
+  "title": "Подготовка квартиры к продаже: что окупается",
+  "chars": 11232,
+  "cover_id": "6b239b49f906203f3a3ffe79",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\podgotovka-kvartyry-k-prodazhe.md",
+  "slug": "podgotovka-kvartyry-k-prodazhe",
+  "tags": "продажа квартиры, ремонт, недвижимость, документы",
+  "cover": "podgotovka-kvartyry-k-prodazhe.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
