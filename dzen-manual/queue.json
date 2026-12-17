@@ -2453,7 +2453,11 @@
   "tags": "игры, GTA 6, Path of Exile 2, EVE Online",
   "cover": "igrovye-novosti-dekabr.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-17T07:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-17 07:46"
  },
  {
   "pubid": "6b229e191f486e2ad36a0135",

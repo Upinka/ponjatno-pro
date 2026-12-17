@@ -2563,5 +2563,28 @@
   "cover": true,
   "cover_id": "6b22c464f8ec111fb6108999",
   "cover_image": "pub_6b22c46047f1581240aea398_6b22c464f8ec111fb6108999"
+ },
+ "6b229b61edfc691e09aa041e": {
+  "pubid": "6b229b61edfc691e09aa041e",
+  "title": "Главные игровые новости декабря: 8 наград GTA 6, релиз Path of Exile 2 и утечка EVE Online",
+  "slug": "igrovye-novosti-dekabr",
+  "article": "content\\igry\\igrovye-novosti-dekabr.md",
+  "url": "",
+  "published_at": "2026-12-17T07:46:24+03:00",
+  "slot": "2026-12-17 07:46",
+  "tags": [
+   "игры",
+   "GTA 6",
+   "Path of Exile 2",
+   "EVE Online"
+  ],
+  "chars": 10466,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b229b61.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b229b67cfa2c47aff14c4f1",
+  "cover_image": "pub_6b229b61edfc691e09aa041e_6b229b67cfa2c47aff14c4f1"
  }
 }

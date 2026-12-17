@@ -2484,7 +2484,87 @@
       "angle": "вишлист, распродажи, возврат",
       "status": "done",
       "tag": "evergreen"
+    },
+    {
+      "slug": "nalog-na-imushchestvo-2027-pereraschet",
+      "title": "Налог на имущество 2027: перерасчёт за 2025 год и новые льготы",
+      "rubric": "dom-i-byt",
+      "angle": "10%-й предел роста, беззаявительный пересчёт, льготы родителям участников СВО",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "semeynaya-ipoteka-2027-stavka-deti",
+      "title": "Семейная ипотека 2027: от 2% до 12% — как ставка зависит от детей",
+      "rubric": "dom-i-byt",
+      "angle": "1 ребёнок — 12%, 5 и более — 2%, лимит зависит от региона, программа действует до 2030 года",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "sosulki-s-kryshi-kto-zaplatit",
+      "title": "Сосульки с крыши: кто заплатит за разбитую машину и травму",
+      "rubric": "dom-i-byt",
+      "angle": "УК отвечает за кровлю и фасад, фиксация ущерба, жалоба в ГЖИ и иск",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "edinoe-posobie-2027-prozhitochnyy-minimum",
+      "title": "Единое пособие 2027: прожиточный минимум 20 227 ₽ и +6,8%",
+      "rubric": "rabota-i-dohod",
+      "angle": "индексация с 1 января, 50–100% регионального прожиточного минимума, перерасчёт без заявления",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "bolnichnyy-2027-maksimum-7860",
+      "title": "Больничный в 2027: максимум 7 860 ₽ в день и как не потерять выплату",
+      "rubric": "rabota-i-dohod",
+      "angle": "предельная база 2025–2026 годов, стаж, минимум 951 ₽ и расчёт за день",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "rtx-50-super-otmenena-ceny",
+      "title": "RTX 50 Super отменили: что будет с ценами на видеокарты в 2027",
+      "rubric": "igry",
+      "angle": "дефицит памяти, цены выше рекомендованных на 650–1 200 $, стоит ли ждать апгрейд",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "igry-yanvarya-2027",
+      "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
+      "rubric": "igry",
+      "angle": "Pathologic 3, Ananta, Witchbrook и Broken Sword — даты, платформы и что брать на старте",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "samokaty-16-let-2027-shtrafy",
+      "title": "Самокаты с 16 лет с 1 марта 2027: где штраф 45 000 ₽ и что с правами",
+      "rubric": "karta-i-put",
+      "angle": "СИМ до 0,25 кВт, права для мощных, штраф 45 000 ₽ за пьяную езду, ответственность родителей",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gemini-agent-google-workspace",
+      "title": "Gemini Agent в Google Workspace: ИИ выполнит задачу в Gmail и Docs",
+      "rubric": "ii-instrumenty",
+      "angle": "что умеет агент в Gmail, Docs и Sheets, кому доступен, что не стоит ему поручать",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "saluty-2027-zaprety-shtrafy",
+      "title": "Салюты на Новый год 2027: где запретили и штраф до 30 000 ₽",
+      "rubric": "novyj-god",
+      "angle": "запреты по регионам, штрафы до 30 000 ₽, безопасная площадка и что можно запускать",
+      "status": "new",
+      "tag": "season"
     }
   ],
-  "updated": "2026-12-17T07:42:32"
+  "updated": "2026-12-17T08:05:22"
 }
