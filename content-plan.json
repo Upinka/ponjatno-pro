@@ -1267,8 +1267,11 @@
       "title": "Спецрежим для платформенных занятых: что готовят таксистам и курьерам",
       "rubric": "rabota-i-dohod",
       "angle": "зачем обсуждают отдельный налог вместо НПД, сроки 2027 и что проверить самозанятому",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-17T05:00:05",
+      "slot": "morning",
+      "day": "2026-12-17"
     },
     {
       "slug": "pensii-dvojnaya-indeksaciya-2027",
@@ -1614,7 +1617,7 @@
       "title": "GTA 6: какие машины стоят своих денег",
       "rubric": "igry",
       "angle": "классы, тюнинг, цена",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-16T20:00:31",
       "slot": "evening",
@@ -2474,5 +2477,5 @@
       "tag": "evergreen"
     }
   ],
-  "updated": "2026-12-16T20:00:31"
+  "updated": "2026-12-17T05:00:05"
 }

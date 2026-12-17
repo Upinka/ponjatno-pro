@@ -2545,5 +2545,23 @@
   "cover": true,
   "cover_id": "6b229f850b6013598c61881c",
   "cover_image": "pub_6b229e191f486e2ad36a0135_6b229f850b6013598c61881c"
+ },
+ "6b22c46047f1581240aea398": {
+  "pubid": "6b22c46047f1581240aea398",
+  "title": "GTA 6: какие машины стоят своих денег",
+  "slug": "gta-6-luchshie-talchki",
+  "article": "content\\igry\\gta-6-luchshie-talchki.md",
+  "url": "",
+  "published_at": "2026-12-16T23:01:38+03:00",
+  "slot": "2026-12-16 23:01",
+  "tags": [],
+  "chars": 8109,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b22c460.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b22c464f8ec111fb6108999",
+  "cover_image": "pub_6b22c46047f1581240aea398_6b22c464f8ec111fb6108999"
  }
 }

@@ -2484,5 +2484,22 @@
   "cover": "konsoli-vs-pk-2027.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b22c46047f1581240aea398",
+  "title": "GTA 6: какие машины стоят своих денег",
+  "chars": 8109,
+  "cover_id": "6b22c464f8ec111fb6108999",
+  "draft_tags": [],
+  "article": "content\\igry\\gta-6-luchshie-talchki.md",
+  "slug": "gta-6-luchshie-talchki",
+  "tags": "игры, GTA 6, машины, гайд",
+  "cover": "gta-6-luchshie-talchki.jpg",
+  "rubric": "igry",
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-16T23:01:38+03:00",
+  "url": "",
+  "slot": "2026-12-16 23:01"
  }
 ]
