@@ -2527,5 +2527,18 @@
   "cover": "matkapital-2027-million.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2367a93420f74fdd4b45a2",
+  "title": "Самозанятые в среднем 32 000 ₽: почему больше половины ниже МРОТ",
+  "chars": 8320,
+  "cover_id": "6b2368212a5c210e023c09c3",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\samozanyatye-menshe-mrot.md",
+  "slug": "samozanyatye-menshe-mrot",
+  "tags": "самозанятые, НПД, доход, МРОТ",
+  "cover": "samozanyatye-menshe-mrot.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
