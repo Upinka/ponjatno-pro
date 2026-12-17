@@ -2652,5 +2652,93 @@
   "cover": true,
   "cover_id": "6b21b3a04c98031e37a33bcb",
   "cover_image": "pub_6b21b3993e76d05ab7c4947a_6b21b3a04c98031e37a33bcb"
+ },
+ "6b221bc1b5c14427cb8e3583": {
+  "pubid": "6b221bc1b5c14427cb8e3583",
+  "title": "Платные медуслуги по новым правилам: что проверить в договоре",
+  "slug": "platnye-meduslugi-2026",
+  "article": "content\\dom-i-byt\\platnye-meduslugi-2026.md",
+  "url": "",
+  "published_at": "2026-12-17T11:46:24+03:00",
+  "slot": "2026-12-17 11:46",
+  "tags": [
+   "медицина",
+   "платные услуги",
+   "договор",
+   "лицензия"
+  ],
+  "chars": 10000,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b221bc1.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b221c671ed00a33185be8f4",
+  "cover_image": "pub_6b221bc1b5c14427cb8e3583_6b221c671ed00a33185be8f4"
+ },
+ "6b239d98972e6d3d28d3b659": {
+  "pubid": "6b239d98972e6d3d28d3b659",
+  "title": "Подарочные карты: где теряются деньги",
+  "slug": "podarochnye-karty-vygoda",
+  "article": "content\\dom-i-byt\\podarochnye-karty-vygoda.md",
+  "url": "",
+  "published_at": "2026-12-17T12:46:20+03:00",
+  "slot": "2026-12-17 12:46",
+  "tags": [],
+  "chars": 10138,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b239d98.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b239d9e881d5f46f611b8b0",
+  "cover_image": "pub_6b239d98972e6d3d28d3b659_6b239d9e881d5f46f611b8b0"
+ },
+ "6b239b429e081c371fa79c3f": {
+  "pubid": "6b239b429e081c371fa79c3f",
+  "title": "Подготовка квартиры к продаже: что окупается",
+  "slug": "podgotovka-kvartyry-k-prodazhe",
+  "article": "content\\dom-i-byt\\podgotovka-kvartyry-k-prodazhe.md",
+  "url": "",
+  "published_at": "2026-12-17T13:46:24+03:00",
+  "slot": "2026-12-17 13:46",
+  "tags": [
+   "продажа квартиры",
+   "ремонт",
+   "недвижимость",
+   "документы"
+  ],
+  "chars": 11232,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b239b42.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b239b49f906203f3a3ffe79",
+  "cover_image": "pub_6b239b429e081c371fa79c3f_6b239b49f906203f3a3ffe79"
+ },
+ "6b21b49f738a5451d91dcf99": {
+  "pubid": "6b21b49f738a5451d91dcf99",
+  "title": "Подросток и разговор: 15 минут без оценки и 3 границы",
+  "slug": "kak-govorit-s-podrostkom",
+  "article": "content\\dom-i-byt\\kak-govorit-s-podrostkom.md",
+  "url": "",
+  "published_at": "2026-12-17T14:46:24+03:00",
+  "slot": "2026-12-17 14:46",
+  "tags": [
+   "подростки",
+   "семья",
+   "воспитание",
+   "общение",
+   "границы"
+  ],
+  "chars": 11227,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b49f.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b4a54c98031e37a4a8df",
+  "cover_image": "pub_6b21b49f738a5451d91dcf99_6b21b4a54c98031e37a4a8df"
  }
 }

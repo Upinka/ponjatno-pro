@@ -2138,7 +2138,11 @@
   "tags": "подростки, семья, воспитание, общение, границы",
   "cover": "kak-govorit-s-podrostkom.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T14:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-17 14:46"
  },
  {
   "pubid": "6b21b466e177926a359c9ea7",
@@ -2310,7 +2314,11 @@
   "tags": "медицина, платные услуги, договор, лицензия",
   "cover": "platnye-meduslugi-2026.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T11:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-17 11:46"
  },
  {
   "pubid": "6b2246f07bdc81581b4a3a29",
@@ -2581,7 +2589,11 @@
   "tags": "продажа квартиры, ремонт, недвижимость, документы",
   "cover": "podgotovka-kvartyry-k-prodazhe.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T13:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-17 13:46"
  },
  {
   "pubid": "6b239d98972e6d3d28d3b659",
@@ -2594,6 +2606,10 @@
   "tags": "подарочные карты, возврат, потребитель, деньги",
   "cover": "podarochnye-karty-vygoda.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T12:46:20+03:00",
+  "url": "",
+  "slot": "2026-12-17 12:46"
  }
 ]
