@@ -1901,7 +1901,11 @@
   "tags": "ремонт, подрядчик, договор, смета, защита прав потребителей",
   "cover": "kak-proverit-podryadchika-remont.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T16:46:28+03:00",
+  "url": "",
+  "slot": "2026-12-17 16:46"
  },
  {
   "pubid": "6b21b1db3e76d05ab7c24414",
@@ -2611,5 +2615,22 @@
   "published_at": "2026-12-17T12:46:20+03:00",
   "url": "",
   "slot": "2026-12-17 12:46"
+ },
+ {
+  "pubid": "6b23cf33f8ec111fb64f140c",
+  "title": "Аренда квартиры: что проверить в договоре, чтобы не потерять залог",
+  "chars": 6653,
+  "cover_id": "6b23cf385b6de87926e99d97",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-vybrat-kvartiru-v-arendu.md",
+  "slug": "kak-vybrat-kvartiru-v-arendu",
+  "tags": "аренда, квартира, договор, залог",
+  "cover": "kak-vybrat-kvartiru-v-arendu.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T15:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-17 15:46"
  }
 ]

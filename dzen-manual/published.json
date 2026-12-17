@@ -2740,5 +2740,52 @@
   "cover": true,
   "cover_id": "6b21b4a54c98031e37a4a8df",
   "cover_image": "pub_6b21b49f738a5451d91dcf99_6b21b4a54c98031e37a4a8df"
+ },
+ "6b23cf33f8ec111fb64f140c": {
+  "pubid": "6b23cf33f8ec111fb64f140c",
+  "title": "Аренда квартиры: что проверить в договоре, чтобы не потерять залог",
+  "slug": "kak-vybrat-kvartiru-v-arendu",
+  "article": "content\\dom-i-byt\\kak-vybrat-kvartiru-v-arendu.md",
+  "url": "",
+  "published_at": "2026-12-17T15:46:23+03:00",
+  "slot": "2026-12-17 15:46",
+  "tags": [
+   "аренда",
+   "квартира",
+   "договор",
+   "залог"
+  ],
+  "chars": 6653,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b23cf33.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b23cf385b6de87926e99d97",
+  "cover_image": "pub_6b23cf33f8ec111fb64f140c_6b23cf385b6de87926e99d97"
+ },
+ "6b21b0faf3691f4baa37950e": {
+  "pubid": "6b21b0faf3691f4baa37950e",
+  "title": "Подрядчик на ремонт: 8 проверок, которые занимают 15 минут",
+  "slug": "kak-proverit-podryadchika-remont",
+  "article": "content\\dom-i-byt\\kak-proverit-podryadchika-remont.md",
+  "url": "",
+  "published_at": "2026-12-17T16:46:28+03:00",
+  "slot": "2026-12-17 16:46",
+  "tags": [
+   "ремонт",
+   "подрядчик",
+   "договор",
+   "смета",
+   "защита прав потребителей"
+  ],
+  "chars": 12792,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b0fa.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b100690e573d0dc5c013",
+  "cover_image": "pub_6b21b0faf3691f4baa37950e_6b21b100690e573d0dc5c013"
  }
 }

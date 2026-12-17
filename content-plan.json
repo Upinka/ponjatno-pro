@@ -1634,8 +1634,11 @@
       "title": "GTA 6: 10 мест на карте, которые все пропускают",
       "rubric": "igry",
       "angle": "пасхалки, локации",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-17T17:00:07",
+      "slot": "evening",
+      "day": "2026-12-17"
     },
     {
       "slug": "gta-6-prohozhdenie-na-100",
@@ -2187,7 +2190,7 @@
       "title": "Аренда квартиры: что проверить в договоре",
       "rubric": "dom-i-byt",
       "angle": "залог, ремонт, коммуналка",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-17T15:00:05",
       "slot": "midday",
@@ -2578,5 +2581,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-17T15:00:05"
+  "updated": "2026-12-17T17:00:07"
 }
