@@ -1634,7 +1634,7 @@
       "title": "GTA 6: 10 мест на карте, которые все пропускают",
       "rubric": "igry",
       "angle": "пасхалки, локации",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-17T17:00:07",
       "slot": "evening",
@@ -2545,8 +2545,11 @@
       "title": "RTX 50 Super отменили: что будет с ценами на видеокарты в 2027",
       "rubric": "igry",
       "angle": "дефицит памяти, цены выше рекомендованных на 650–1 200 $, стоит ли ждать апгрейд",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-17T17:05:33",
+      "slot": "evening",
+      "day": "2026-12-17"
     },
     {
       "slug": "igry-yanvarya-2027",
@@ -2581,5 +2584,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-17T17:00:07"
+  "updated": "2026-12-17T17:05:33"
 }
