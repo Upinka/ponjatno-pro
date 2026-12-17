@@ -2556,5 +2556,18 @@
   "cover": "samozanyatye-menshe-mrot.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2399ff3420f74fddaf6905",
+  "title": "Утепление квартиры: что даёт эффект, а что нет",
+  "chars": 10065,
+  "cover_id": "6b239a061f62143209d9b45d",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-uteplit-kvartiru-ekonomno.md",
+  "slug": "kak-uteplit-kvartiru-ekonomno",
+  "tags": "утепление, квартира, окна, вентиляция",
+  "cover": "kak-uteplit-kvartiru-ekonomno.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
