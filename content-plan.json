@@ -2101,8 +2101,11 @@
       "title": "Подготовка квартиры к продаже: что окупается",
       "rubric": "dom-i-byt",
       "angle": "косметика, документы, цена",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-17T11:15:59",
+      "slot": "midday",
+      "day": "2026-12-17"
     },
     {
       "slug": "kak-schitat-vremya-na-dorogu",
@@ -2569,5 +2572,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-17T11:15:20"
+  "updated": "2026-12-17T11:15:59"
 }
