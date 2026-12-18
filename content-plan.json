@@ -2268,8 +2268,11 @@
       "title": "Отпуск в 2027: когда брать и сколько копить",
       "rubric": "dom-i-byt",
       "angle": "сезон, цены, расчёт",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-18T17:02:54",
+      "slot": "evening",
+      "day": "2026-12-18"
     },
     {
       "slug": "kak-rabotat-s-emociyami",
@@ -2559,7 +2562,7 @@
       "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
       "rubric": "igry",
       "angle": "Pathologic 3, Ananta, Witchbrook и Broken Sword — даты, платформы и что брать на старте",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-17T17:12:54",
       "slot": "evening",
@@ -2590,5 +2593,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-18T15:01:57"
+  "updated": "2026-12-18T17:02:54"
 }
