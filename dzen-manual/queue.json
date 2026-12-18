@@ -2712,19 +2712,6 @@
   "priority": 3
  },
  {
-  "pubid": "6b253ce9e43e9a39fe948500",
-  "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
-  "chars": 8144,
-  "cover_id": "6b253ceface7204c98c376c5",
-  "draft_tags": [],
-  "article": "content\\igry\\igry-yanvarya-2027.md",
-  "slug": "igry-yanvarya-2027",
-  "tags": "игры, январь 2027, релизы, календарь",
-  "cover": "igry-yanvarya-2027.jpg",
-  "rubric": "igry",
-  "priority": 0
- },
- {
   "pubid": "6b253db9e43e9a39fe968629",
   "title": "Отпуск в 2027: когда брать и сколько копить",
   "chars": 8971,
@@ -2773,6 +2760,19 @@
   "slug": "rtx-50-super-otmenena-ceny",
   "tags": "RTX 50 Super, видеокарты, NVIDIA, цены",
   "cover": "rtx-50-super-otmenena-ceny.jpg",
+  "rubric": "igry",
+  "priority": 0
+ },
+ {
+  "pubid": "6b253ce9e43e9a39fe948500",
+  "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
+  "chars": 10416,
+  "cover_id": "6b253f3d260f1565b557411b",
+  "draft_tags": [],
+  "article": "content\\igry\\igry-yanvarya-2027.md",
+  "slug": "igry-yanvarya-2027",
+  "tags": "игры, январь 2027, релизы, календарь",
+  "cover": "igry-yanvarya-2027.jpg",
   "rubric": "igry",
   "priority": 0
  }
