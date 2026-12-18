@@ -245,5 +245,18 @@
   "checked_at": "2026-12-17T17:10:27+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "pending:rtx-50-super-otmenena-ceny",
+  "title": "RTX 50 Super не вышла: что будет с ценами на видеокарты в 2027",
+  "slug": "rtx-50-super-otmenena-ceny",
+  "article": "content\\igry\\rtx-50-super-otmenena-ceny.md",
+  "cover_file": "rtx-50-super-otmenena-ceny.jpg",
+  "problems": [
+   "уже в очереди: «RTX 50 Super отменили: что будет с ценами на видеокарты в 2027»"
+  ],
+  "checked_at": "2026-12-18T17:11:40+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]

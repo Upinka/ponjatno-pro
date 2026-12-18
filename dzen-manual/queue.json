@@ -2699,23 +2699,6 @@
   "slot": "2026-12-17 17:46"
  },
  {
-  "pubid": "6b23edcb82b7a03a98e02402",
-  "title": "RTX 50 Super отменили: что будет с ценами на видеокарты в 2027",
-  "chars": 8170,
-  "cover_id": "6b23edd30b46d26f1aab6ce0",
-  "draft_tags": [],
-  "article": "content\\igry\\rtx-50-super-otmenena-ceny.md",
-  "slug": "rtx-50-super-otmenena-ceny",
-  "tags": "RTX 50 Super, видеокарты, NVIDIA, цены",
-  "cover": "rtx-50-super-otmenena-ceny.jpg",
-  "rubric": "igry",
-  "priority": 0,
-  "status": "published",
-  "published_at": "2026-12-17T18:46:22+03:00",
-  "url": "",
-  "slot": "2026-12-17 18:46"
- },
- {
   "pubid": "6b25209f972e6d3d2805e9d2",
   "title": "Микрозайм самозанятому: что изменится в 2027 году и как не переплатить",
   "chars": 5392,
@@ -2779,5 +2762,18 @@
   "cover": "semeynaya-ipoteka-2027-stavka-deti.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b23edcb82b7a03a98e02402",
+  "title": "RTX 50 Super не вышла: что будет с ценами на видеокарты в 2027",
+  "chars": 9178,
+  "cover_id": "6b253f1fe43e9a39fe99f7f1",
+  "draft_tags": [],
+  "article": "content\\igry\\rtx-50-super-otmenena-ceny.md",
+  "slug": "rtx-50-super-otmenena-ceny",
+  "tags": "RTX 50 Super, видеокарты, NVIDIA, цены",
+  "cover": "rtx-50-super-otmenena-ceny.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
