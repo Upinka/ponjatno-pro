@@ -1675,8 +1675,11 @@
       "title": "Микрозайм самозанятому: новые правила с 2027 года",
       "rubric": "rabota-i-dohod",
       "angle": "какие займы теперь идут по правилам потребкредитования, что проверить в договоре и чем грозит просрочка",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-18T15:00:14",
+      "slot": "midday",
+      "day": "2026-12-18"
     },
     {
       "slug": "byudzhetniki-indeksaciya-2027",
@@ -2545,7 +2548,7 @@
       "title": "RTX 50 Super отменили: что будет с ценами на видеокарты в 2027",
       "rubric": "igry",
       "angle": "дефицит памяти, цены выше рекомендованных на 650–1 200 $, стоит ли ждать апгрейд",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-17T17:05:33",
       "slot": "evening",
@@ -2556,8 +2559,11 @@
       "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
       "rubric": "igry",
       "angle": "Pathologic 3, Ananta, Witchbrook и Broken Sword — даты, платформы и что брать на старте",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-17T17:12:54",
+      "slot": "evening",
+      "day": "2026-12-17"
     },
     {
       "slug": "samokaty-16-let-2027-shtrafy",
@@ -2584,5 +2590,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-17T17:10:28"
+  "updated": "2026-12-18T15:00:14"
 }

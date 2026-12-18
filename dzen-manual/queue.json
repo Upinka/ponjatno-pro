@@ -1961,7 +1961,11 @@
   "tags": "теплица, дача, поликарбонат, стройка, бюджет",
   "cover": "teplica-vesnoj-iz-byudzheta.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-18T03:01:25+03:00",
+  "url": "",
+  "slot": "2026-12-18 03:01"
  },
  {
   "pubid": "6b21b2e8b5c14427cba9f36a",
@@ -1974,7 +1978,11 @@
   "tags": "сухие завтраки, сахар, дети, состав, завтрак",
   "cover": "suhie-zavtraki-vred-ili-polza.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-18T00:46:26+03:00",
+  "url": "",
+  "slot": "2026-12-18 00:46"
  },
  {
   "pubid": "6b21b317e177926a359b187c",
@@ -2000,7 +2008,11 @@
   "tags": "продукты, экономия, бюджет, расчёт, покупки",
   "cover": "kupit-produkty-na-nedelyu-deshevo.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T21:46:22+03:00",
+  "url": "",
+  "slot": "2026-12-17 21:46"
  },
  {
   "pubid": "6b21b379690e573d0dc94aa0",
@@ -2013,7 +2025,11 @@
   "tags": "зима, овощи, цены, продукты, хранение",
   "cover": "ceny-na-ovoshchi-zimoj-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T19:46:22+03:00",
+  "url": "",
+  "slot": "2026-12-17 19:46"
  },
  {
   "pubid": "6b21b38369b3a915a8c30aa1",
@@ -2073,7 +2089,11 @@
   "tags": "срок годности, продукты, маркировка, хранение, безопасность",
   "cover": "pamyatka-po-srokam-godnosti.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T23:46:27+03:00",
+  "url": "",
+  "slot": "2026-12-17 23:46"
  },
  {
   "pubid": "6b21b40046dc0955d091c50d",
@@ -2116,7 +2136,11 @@
   "tags": "тревога, психическое здоровье, самопомощь, дыхание, стресс",
   "cover": "kak-spravlyatsya-s-trevogoj.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-18T12:31:20+03:00",
+  "url": "",
+  "slot": "2026-12-18 12:31"
  },
  {
   "pubid": "6b21b441690e573d0dca6efc",
@@ -2215,7 +2239,11 @@
   "tags": "пожилые родители, уход, пенсия, соцзащита, СФР",
   "cover": "kak-uhazhivat-za-pozhilemi-roditelyami.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-18T14:31:23+03:00",
+  "url": "",
+  "slot": "2026-12-18 14:31"
  },
  {
   "pubid": "6b21b4f5e177926a359d4fa4",
@@ -2254,7 +2282,11 @@
   "tags": "ремонт, ванная, смета, 2027, цены",
   "cover": "remont-vannoj-komnaty-ceny-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T22:46:22+03:00",
+  "url": "",
+  "slot": "2026-12-17 22:46"
  },
  {
   "pubid": "6b21b5f313527d157ffa03fa",
@@ -2369,7 +2401,11 @@
   "tags": "цены, продукты, яйца, курица",
   "cover": "ceny-na-kuricu-yaica-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-17T20:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-17 20:46"
  },
  {
   "pubid": "6b227da71e47ef72b5e12a98",
@@ -2580,7 +2616,11 @@
   "tags": "утепление, квартира, окна, вентиляция",
   "cover": "kak-uteplit-kvartiru-ekonomno.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-18T13:31:27+03:00",
+  "url": "",
+  "slot": "2026-12-18 13:31"
  },
  {
   "pubid": "6b239b429e081c371fa79c3f",
@@ -2644,6 +2684,27 @@
   "tags": "GTA 6, секреты, карта, пасхалки",
   "cover": "gta-6-sekrety-karty.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-17T17:46:22+03:00",
+  "url": "",
+  "slot": "2026-12-17 17:46"
+ },
+ {
+  "pubid": "6b23edcb82b7a03a98e02402",
+  "title": "RTX 50 Super отменили: что будет с ценами на видеокарты в 2027",
+  "chars": 8170,
+  "cover_id": "6b23edd30b46d26f1aab6ce0",
+  "draft_tags": [],
+  "article": "content\\igry\\rtx-50-super-otmenena-ceny.md",
+  "slug": "rtx-50-super-otmenena-ceny",
+  "tags": "RTX 50 Super, видеокарты, NVIDIA, цены",
+  "cover": "rtx-50-super-otmenena-ceny.jpg",
+  "rubric": "igry",
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-17T18:46:22+03:00",
+  "url": "",
+  "slot": "2026-12-17 18:46"
  }
 ]
