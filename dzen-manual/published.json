@@ -3059,5 +3059,46 @@
   "cover": true,
   "cover_id": "6b21b5363e76d05ab7c6aaa2",
   "cover_image": "pub_6b21b530e8839740b02aef12_6b21b5363e76d05ab7c6aaa2"
+ },
+ "6b21b298c07ea86c0cc721f6": {
+  "pubid": "6b21b298c07ea86c0cc721f6",
+  "title": "Фильтры для воды в квартире: какие нужны и сколько стоят",
+  "slug": "vodyanye-filtry-dlya-kvartiry",
+  "article": "content\\dom-i-byt\\vodyanye-filtry-dlya-kvartiry.md",
+  "url": "",
+  "published_at": "2026-12-18T15:31:23+03:00",
+  "slot": "2026-12-18 15:31",
+  "tags": [
+   "фильтры для воды",
+   "качество воды",
+   "обратный осмос",
+   "квартира"
+  ],
+  "chars": 12009,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b298.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b590d680eb42bf6ba1cf",
+  "cover_image": "pub_6b21b298c07ea86c0cc721f6_6b21b590d680eb42bf6ba1cf"
+ },
+ "6b227da71e47ef72b5e12a98": {
+  "pubid": "6b227da71e47ef72b5e12a98",
+  "title": "Что заморозить на зиму: список продуктов, сроки и упаковка",
+  "slug": "kakie-produkty-zamorozit-na-zimu",
+  "article": "content\\dom-i-byt\\kakie-produkty-zamorozit-na-zimu.md",
+  "url": "",
+  "published_at": "2026-12-18T16:31:20+03:00",
+  "slot": "2026-12-18 16:31",
+  "tags": [],
+  "chars": 5925,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b227da7.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b227dacea71f41dcda9cb7e",
+  "cover_image": "pub_6b227da71e47ef72b5e12a98_6b227dacea71f41dcda9cb7e"
  }
 }

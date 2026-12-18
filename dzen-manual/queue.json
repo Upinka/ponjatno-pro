@@ -2269,7 +2269,11 @@
   "tags": "фильтры для воды, качество воды, обратный осмос, квартира",
   "cover": "vodyanye-filtry-dlya-kvartiry.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-18T15:31:23+03:00",
+  "url": "",
+  "slot": "2026-12-18 15:31"
  },
  {
   "pubid": "6b21b5d7dc3dcb0a79863e7a",
@@ -2418,7 +2422,11 @@
   "tags": "заморозка, продукты, зима, хранение",
   "cover": "kakie-produkty-zamorozit-na-zimu.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-18T16:31:20+03:00",
+  "url": "",
+  "slot": "2026-12-18 16:31"
  },
  {
   "pubid": "6b13466a2680b012bd68b363",
@@ -2706,5 +2714,18 @@
   "published_at": "2026-12-17T18:46:22+03:00",
   "url": "",
   "slot": "2026-12-17 18:46"
+ },
+ {
+  "pubid": "6b25209f972e6d3d2805e9d2",
+  "title": "Микрозайм самозанятому: что изменится в 2027 году и как не переплатить",
+  "chars": 5392,
+  "cover_id": "6b2520a48c9ed62824e660f7",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\mikrozajm-samozanyatom-2027.md",
+  "slug": "mikrozajm-samozanyatom-2027",
+  "tags": "самозанятые, микрозайм, МФО, деньги",
+  "cover": "mikrozajm-samozanyatom-2027.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
