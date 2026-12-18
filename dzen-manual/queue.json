@@ -2708,19 +2708,6 @@
   "priority": 1
  },
  {
-  "pubid": "6b253e4ed6a9da440187ec93",
-  "title": "Налог на имущество 2027: перерасчёт за 2025 год и новые льготы",
-  "chars": 8519,
-  "cover_id": "6b253e5505453b2904e14699",
-  "draft_tags": [],
-  "article": "content\\dom-i-byt\\nalog-na-imushchestvo-2027-pereraschet.md",
-  "slug": "nalog-na-imushchestvo-2027-pereraschet",
-  "tags": "налог на имущество, 2027, ФНС, льготы",
-  "cover": "nalog-na-imushchestvo-2027-pereraschet.jpg",
-  "rubric": "dom-i-byt",
-  "priority": 1
- },
- {
   "pubid": "6b253eece0efde7340ce1ab9",
   "title": "Семейная ипотека 2027: от 2% до 12% — как ставка зависит от детей",
   "chars": 8142,
@@ -2771,5 +2758,18 @@
   "cover": "gta-6-sekrety-karty.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b253e4ed6a9da440187ec93",
+  "title": "Налог на имущество 2027: перерасчёт за 2025 год и новые льготы",
+  "chars": 9860,
+  "cover_id": "6b253fc152c1294c592db155",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\nalog-na-imushchestvo-2027-pereraschet.md",
+  "slug": "nalog-na-imushchestvo-2027-pereraschet",
+  "tags": "налог на имущество, 2027, ФНС, льготы",
+  "cover": "nalog-na-imushchestvo-2027-pereraschet.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

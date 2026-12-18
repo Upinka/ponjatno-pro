@@ -271,5 +271,18 @@
   "checked_at": "2026-12-18T17:12:51+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "pending:nalog-na-imushchestvo-2027-pereraschet",
+  "title": "Налог на имущество 2027: перерасчёт за 2025 год и новые льготы",
+  "slug": "nalog-na-imushchestvo-2027-pereraschet",
+  "article": "content\\dom-i-byt\\nalog-na-imushchestvo-2027-pereraschet.md",
+  "cover_file": "nalog-na-imushchestvo-2027-pereraschet.jpg",
+  "problems": [
+   "уже в очереди: «Налог на имущество 2027: перерасчёт за 2025 год и новые льготы»"
+  ],
+  "checked_at": "2026-12-18T17:14:19+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]
