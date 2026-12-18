@@ -284,5 +284,18 @@
   "checked_at": "2026-12-18T17:14:19+03:00",
   "source": "create-from-site",
   "status": "rework"
+ },
+ {
+  "pubid": "pending:semeynaya-ipoteka-2027-stavka-deti",
+  "title": "Семейная ипотека 2027: от 2% до 12% — как ставка зависит от детей",
+  "slug": "semeynaya-ipoteka-2027-stavka-deti",
+  "article": "content\\dom-i-byt\\semeynaya-ipoteka-2027-stavka-deti.md",
+  "cover_file": "semeynaya-ipoteka-2027-stavka-deti.jpg",
+  "problems": [
+   "уже в очереди: «Семейная ипотека 2027: от 2% до 12% — как ставка зависит от детей»"
+  ],
+  "checked_at": "2026-12-18T17:15:32+03:00",
+  "source": "create-from-site",
+  "status": "rework"
  }
 ]
