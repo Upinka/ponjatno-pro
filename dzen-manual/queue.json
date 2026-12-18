@@ -2682,23 +2682,6 @@
   "slot": "2026-12-17 15:46"
  },
  {
-  "pubid": "6b23ec135b6de879263b009d",
-  "title": "GTA 6: 10 мест на карте, которые все пропускают",
-  "chars": 10598,
-  "cover_id": "6b23ed59ea2cfa5063a90be2",
-  "draft_tags": [],
-  "article": "content\\igry\\gta-6-sekrety-karty.md",
-  "slug": "gta-6-sekrety-karty",
-  "tags": "GTA 6, секреты, карта, пасхалки",
-  "cover": "gta-6-sekrety-karty.jpg",
-  "rubric": "igry",
-  "priority": 0,
-  "status": "published",
-  "published_at": "2026-12-17T17:46:22+03:00",
-  "url": "",
-  "slot": "2026-12-17 17:46"
- },
- {
   "pubid": "6b25209f972e6d3d2805e9d2",
   "title": "Микрозайм самозанятому: что изменится в 2027 году и как не переплатить",
   "chars": 5392,
@@ -2773,6 +2756,19 @@
   "slug": "igry-yanvarya-2027",
   "tags": "игры, январь 2027, релизы, календарь",
   "cover": "igry-yanvarya-2027.jpg",
+  "rubric": "igry",
+  "priority": 0
+ },
+ {
+  "pubid": "6b23ec135b6de879263b009d",
+  "title": "GTA 6: 10 мест на карте, которые все пропускают",
+  "chars": 11825,
+  "cover_id": "6b253f89a9c63177012367c1",
+  "draft_tags": [],
+  "article": "content\\igry\\gta-6-sekrety-karty.md",
+  "slug": "gta-6-sekrety-karty",
+  "tags": "GTA 6, секреты, карта, пасхалки",
+  "cover": "gta-6-sekrety-karty.jpg",
   "rubric": "igry",
   "priority": 0
  }
