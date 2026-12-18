@@ -2268,7 +2268,7 @@
       "title": "Отпуск в 2027: когда брать и сколько копить",
       "rubric": "dom-i-byt",
       "angle": "сезон, цены, расчёт",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-18T17:02:54",
       "slot": "evening",
@@ -2511,8 +2511,11 @@
       "title": "Налог на имущество 2027: перерасчёт за 2025 год и новые льготы",
       "rubric": "dom-i-byt",
       "angle": "10%-й предел роста, беззаявительный пересчёт, льготы родителям участников СВО",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-18T17:06:12",
+      "slot": "evening",
+      "day": "2026-12-18"
     },
     {
       "slug": "semeynaya-ipoteka-2027-stavka-deti",
@@ -2593,5 +2596,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-18T17:02:54"
+  "updated": "2026-12-18T17:06:12"
 }

@@ -2740,5 +2740,18 @@
   "cover": "igry-yanvarya-2027.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b253db9e43e9a39fe968629",
+  "title": "Отпуск в 2027: когда брать и сколько копить",
+  "chars": 8971,
+  "cover_id": "6b253dbfd6a9da440184bbc3",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-planirat-otpusk-2027.md",
+  "slug": "kak-planirat-otpusk-2027",
+  "tags": "отпуск, 2027, отдых, деньги",
+  "cover": "kak-planirat-otpusk-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
