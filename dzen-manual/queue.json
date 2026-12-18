@@ -2721,19 +2721,6 @@
   "priority": 0
  },
  {
-  "pubid": "6b253ce9e43e9a39fe948500",
-  "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
-  "chars": 10439,
-  "cover_id": "6b253f68529bba0ed12f0925",
-  "draft_tags": [],
-  "article": "content\\igry\\igry-yanvarya-2027.md",
-  "slug": "igry-yanvarya-2027",
-  "tags": "игры, январь 2027, релизы, календарь",
-  "cover": "igry-yanvarya-2027.jpg",
-  "rubric": "igry",
-  "priority": 0
- },
- {
   "pubid": "6b23ec135b6de879263b009d",
   "title": "GTA 6: 10 мест на карте, которые все пропускают",
   "chars": 11825,
@@ -2757,7 +2744,11 @@
   "tags": "налог на имущество, 2027, ФНС, льготы",
   "cover": "nalog-na-imushchestvo-2027-pereraschet.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-18T18:46:26+03:00",
+  "url": "",
+  "slot": "2026-12-18 18:46"
  },
  {
   "pubid": "6b253eece0efde7340ce1ab9",
@@ -2771,5 +2762,22 @@
   "cover": "semeynaya-ipoteka-2027-stavka-deti.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b253ce9e43e9a39fe948500",
+  "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
+  "chars": 10815,
+  "cover_id": "6b25415a82830171d6b42902",
+  "draft_tags": [],
+  "article": "content\\igry\\igry-yanvarya-2027.md",
+  "slug": "igry-yanvarya-2027",
+  "tags": "игры, январь 2027, релизы, календарь",
+  "cover": "igry-yanvarya-2027.jpg",
+  "rubric": "igry",
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-18T17:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-18 17:46"
  }
 ]

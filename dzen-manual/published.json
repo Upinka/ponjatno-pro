@@ -3100,5 +3100,46 @@
   "cover": true,
   "cover_id": "6b227dacea71f41dcda9cb7e",
   "cover_image": "pub_6b227da71e47ef72b5e12a98_6b227dacea71f41dcda9cb7e"
+ },
+ "6b253ce9e43e9a39fe948500": {
+  "pubid": "6b253ce9e43e9a39fe948500",
+  "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
+  "slug": "igry-yanvarya-2027",
+  "article": "content\\igry\\igry-yanvarya-2027.md",
+  "url": "",
+  "published_at": "2026-12-18T17:46:24+03:00",
+  "slot": "2026-12-18 17:46",
+  "tags": [],
+  "chars": 10815,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b253ce9.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b25415a82830171d6b42902",
+  "cover_image": "pub_6b253ce9e43e9a39fe948500_6b25415a82830171d6b42902"
+ },
+ "6b253e4ed6a9da440187ec93": {
+  "pubid": "6b253e4ed6a9da440187ec93",
+  "title": "Налог на имущество 2027: перерасчёт за 2025 год и новые льготы",
+  "slug": "nalog-na-imushchestvo-2027-pereraschet",
+  "article": "content\\dom-i-byt\\nalog-na-imushchestvo-2027-pereraschet.md",
+  "url": "",
+  "published_at": "2026-12-18T18:46:26+03:00",
+  "slot": "2026-12-18 18:46",
+  "tags": [
+   "налог на имущество",
+   "2027",
+   "ФНС",
+   "льготы"
+  ],
+  "chars": 9860,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b253e4e.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b253fc152c1294c592db155",
+  "cover_image": "pub_6b253e4ed6a9da440187ec93_6b253fc152c1294c592db155"
  }
 }
