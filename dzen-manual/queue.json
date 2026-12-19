@@ -2868,5 +2868,18 @@
   "cover": "kak-vybrat-plitku.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b26113b06240030dd9ab80d",
+  "title": "Накипь в чайнике: чем убрать и почему она возвращается",
+  "chars": 7981,
+  "cover_id": "6b26122006240030dd9c85ed",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\nakip-v-chajnike.md",
+  "slug": "nakip-v-chajnike",
+  "tags": "чайник, накипь, жёсткость воды, фильтр",
+  "cover": "nakip-v-chajnike.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
