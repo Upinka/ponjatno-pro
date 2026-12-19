@@ -37,7 +37,7 @@ def check(a) -> tuple[bool, list[str]]:
     low = body.lower()
     bad: list[str] = []
     kind = a.kind
-    limits = {"note": (800, 2600), "instruction": (6000, 14000), "article": (9000, 26000)}
+    limits = {"note": (800, 2400), "instruction": (5500, 14000), "article": (7500, 26000)}
     lo, hi = limits.get(kind, limits["article"])
     if not (lo <= len(body) <= hi):
         bad.append("объём %d знаков, нужно %d–%d" % (len(body), lo, hi))

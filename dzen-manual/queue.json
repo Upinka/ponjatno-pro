@@ -2828,7 +2828,11 @@
   "tags": "стиральная машина, бытовая техника, выбор, покупка",
   "cover": "kak-vybrat-stiralnuju-mashinu.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T09:16:22+03:00",
+  "url": "",
+  "slot": "2026-12-19 09:16"
  },
  {
   "pubid": "6b260b3e1c2f000c1c09ba41",
