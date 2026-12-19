@@ -3030,5 +3030,18 @@
   "cover": "mikrotransakcii.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b268fc5a9c63177014af824",
+  "title": "Игры для детей: на что смотреть родителям",
+  "chars": 6559,
+  "cover_id": "6b268fcd983f4b32650644d7",
+  "draft_tags": [],
+  "article": "content\\igry\\igry-dlja-detej.md",
+  "slug": "igry-dlja-detej",
+  "tags": "игры для детей, PEGI, родительский контроль, покупки",
+  "cover": "igry-dlja-detej.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]

@@ -794,7 +794,7 @@
       "title": "Игры для детей: на что смотреть родителям",
       "rubric": "igry",
       "angle": "возраст, онлайн, покупки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-19T17:07:03",
       "slot": "evening",
@@ -2695,5 +2695,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-19T17:07:03"
+  "updated": "2026-12-19T17:08:27"
 }
