@@ -24,6 +24,8 @@ import pathlib
 import re
 import subprocess
 import sys
+import time
+import random
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PY = sys.executable
@@ -181,6 +183,8 @@ def main() -> None:
             d = run(["scripts/next_topic.py", "--done", base_slug], check=False)
             out_d = (d.stdout or "").strip()
     print(out_d.splitlines()[-1] if out_d else "next_topic: нет вывода")
+    # небольшая пауза перед следующей статьёй — темп как при ручной работе
+    time.sleep(random.uniform(90.0, 240.0))
     print("готово:", slug)
 
 

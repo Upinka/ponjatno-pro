@@ -338,6 +338,8 @@ def fill_draft(t: cdp.Tab, pubid: str, row: dict, fm: dict, state: dict) -> dict
     if live_chars < m.MIN_TEXT_CHARS:
         problems.append("тело не сохранилось: %d зн." % live_chars)
 
+    time.sleep(random.uniform(4.0, 9.0))  # пауза перед загрузкой обложки — как при ручной вёрстке
+
     # 2) обложка: загрузка add-image → atomic:image первым блоком → reload → save
     cover_name = (fm.get("cover") or "").strip()
     cover_path = m.COVERS / cover_name
@@ -569,7 +571,7 @@ def main() -> None:
         print("создан %s | %s | %d зн. | обложка=%s" % (
             a["slug"], pubid, res["chars"], res["cover_id"] or "НЕТ"))
         m.log("черновик из статьи сайта: %s | %s | %s" % (pubid, a["slug"], row["title"]))
-        time.sleep(1)
+        time.sleep(random.uniform(30.0, 75.0))  # пауза между черновиками, как будто верстаем вручную
     print("создано черновиков:", created)
 
 

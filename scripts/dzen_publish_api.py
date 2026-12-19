@@ -53,6 +53,7 @@ import os
 import re
 import subprocess
 import sys
+import random
 import time
 import traceback
 import urllib.parse
@@ -2388,7 +2389,8 @@ def cmd_queue(args: list[str]) -> dict:
                 notify_rework([(row, res.get("problems") or [])])
             break
         done += 1
-        time.sleep(2)
+        # небольшая пауза между публикациями в ручном режиме, как будто публикуем вручную
+        time.sleep(random.uniform(90.0, 240.0))
     print("итого опубликовано:", done)
     return {"published": done}
 

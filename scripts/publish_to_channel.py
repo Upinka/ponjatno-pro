@@ -17,6 +17,8 @@
 from __future__ import annotations
 
 import json
+import time
+import random
 import pathlib
 import os
 import re
@@ -513,6 +515,7 @@ def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int,
     else:
         result = send_photo(token, channel, images[0], caption)
         after = verify_sent("photo", result, 1)
+        time.sleep(random.uniform(2.5, 6.0))  # пауза как при ручной отправке
 
     if result.get("ok"):
         mid = (result.get("result") or {}).get("message_id")
@@ -525,6 +528,8 @@ def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int,
                           reply_to=(mid if i == 0 and mid else None))
             if r.get("ok"):
                 sent += 1
+                if i < len(parts) - 1:
+                    time.sleep(random.uniform(2.5, 6.0))  # небольшая пауза между частями
             else:
                 after.append("не отправлена часть %d: %s" % (i + 2, str(r.get("error"))[:120]))
                 break
