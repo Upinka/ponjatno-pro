@@ -1,19 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-18T19:47:01+03:00",
- "pubid": "6b253db9e43e9a39fe968629",
- "title": "Отпуск в 2027: когда брать и сколько копить",
- "slot": "2026-12-18 19:46",
- "screenshot": "shots\\captcha-20261218-194659-6b253db9.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJWVDIxOXQ1ZFpMbm9FS3dhIiwia2lkIjoiM2E5NTUyNWItZmE2OC00Y2RjLTg1ODktYjc4NzhlODkzYjYyIiwidGFnIjoiRWJFRVhEMU04ZEtacmRhamhYaTNXZyIsInppcCI6IkRFRiJ9.UarJ8dFHSxxz8H-S4kDRXmyHEv5eRGg16GuhDZg-FRU.Wzo_gyJYD01waF99.4bF-ottE0F_vTuXd2SAOdCT-8ey6um8R37YcCe7f35xUHuKhktTvOPlQLAH3YW2g6cSuPTE7xe4ybEwE8L7DbM1TGjBjjPh29QzrcOI8d70kwjb_dHbJpw1Rn2u7WDXhPjyP1tiRkCNQqnIR5tRg9TsxBPcTSLiZLYzFm2lzvoLmZp9VtJPmKw5D8w7ozBMsD8hTHbcupY4L50JtLP2j9xOhscmP3j3cw6rcwAA_J3nuEz1oR4eeEtkCz3v1_Nhu3sFRsVrpyJHSudtlTR-f8I3egIMcQCGnlyL8dbqZcI4fQuq1HrOskB_7uXriVkAT-lskKij_mT7CFiH0PDmglBsk4qOoFiaLTYsxlZOoKVquiYNpQ61JtfbtCRIknMJUcwbeuRx9DD3WkQAmQ76yq59A4wEzlm9zGDDGn3kNJyZDX6Yvw9OU-z_E8skltR7r2UIYzZCful87lunRQnV3UQgSJys4aZ1arHx2zgzLYyc2MhCaLC0VjECVaPc1asZeO_B5acLqgsUzj-f-rKX3DWTxCmU4s3UGr5tpBt6YqwzYMXn_E9SauISrhc_R09KMZnA78-TYXGEC6V0S3teyuo-CG0Kr_AICGHmPD1-7YeczqT8nz7oJD4mV_d9E7LjuJ5TB5d_7fVQ0cSGRmQKjs0ZKc8_zDWUt3r0FEQ1inZWosNvpFIItk0HJxZKHdzIfGWLCDcpUKB9Q2K2w2YYYUtpVkh-3S6gc85xGhfgBQYGzaAzJ_3lVPojlwMMIoEW4PcrfQvFtrwBPuY4Lo_BEyfghxSKDQ4067Eyw_dVsp5t4GrK0JGscCksmZ6YzrhTe-PZvBDoJmQxuVrvXcMEeBgkmiz6ss4r_1HCcRqIF0LALKCv9lo37Pg0sAfazD9nv8tN_iLJ5yfy8WviWkEYU8PYzOjONXHGNjS2AzB1i0LPUkxHK3qFs6HVN9zqsPvPie71S2g1bows5nlDrPBPyfzkMIG8qc806bm9cTeNodjEQqEfQ4j5Z7X47dfnlcv2iuKJYqGQRHqe27ogWc8cl2FzR-q_tY2yyhWad3lBLVGiLeM4D-kGCHdXlKVDnG6CxTq817esYhaoNiWTX3m7CGdretm5NvPYVySLgy40uddysICiJ2i16yPcRX5eUBOs-OKk1Rm747XGMszPxzrh1PP9xsCOYFNMEF0dKGvXGJaFCW3Scvop7L_zziawiy8JyWcp6wxw3woz1fb8nSY1UEMM3Q0Ctj96vDOMWVQnqnYhmvuEmDmFStP4JRyAhF9nvHQ2aN2ILwYsJG0wzDmAuGNShB0yLmZho3tkc3yFVR07Mr_K8aw.7vhkp9bD0SYCoTB3IzgD9w&variant=popup&blank=1&expired_at=1797612667",
- "signals": [
-  "ответ API: captcha-required-error"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "updated_at": "2026-12-18T19:47:01+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-19T04:31:24+03:00",
+ "reason": "published"
 }

@@ -1931,7 +1931,11 @@
   "tags": "дача, зима, сад, инструменты, безопасность",
   "cover": "dachnye-zimnie-raboty.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T04:31:24+03:00",
+  "url": "",
+  "slot": "2026-12-19 04:31"
  },
  {
   "pubid": "6b21b25b8049087f0ac20308",
@@ -2705,7 +2709,11 @@
   "tags": "отпуск, 2027, отдых, деньги",
   "cover": "kak-planirat-otpusk-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-18T20:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-18 20:01"
  },
  {
   "pubid": "6b23edcb82b7a03a98e02402",
@@ -2761,7 +2769,11 @@
   "tags": "семейная ипотека, 2027, дети, ипотека",
   "cover": "semeynaya-ipoteka-2027-stavka-deti.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T02:31:20+03:00",
+  "url": "",
+  "slot": "2026-12-19 02:31"
  },
  {
   "pubid": "6b253ce9e43e9a39fe948500",
@@ -2779,5 +2791,22 @@
   "published_at": "2026-12-18T17:46:24+03:00",
   "url": "",
   "slot": "2026-12-18 17:46"
+ },
+ {
+  "pubid": "6b2566e1c4aa5d6ababb0bda",
+  "title": "Сосульки с крыши: кто заплатит за разбитую машину и травму",
+  "chars": 8005,
+  "cover_id": "6b2566e5eb0bc27a53cb6b89",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\sosulki-s-kryshi-kto-zaplatit.md",
+  "slug": "sosulki-s-kryshi-kto-zaplatit",
+  "tags": "ЖКХ, сосульки, ущерб, суд",
+  "cover": "sosulki-s-kryshi-kto-zaplatit.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T03:31:22+03:00",
+  "url": "",
+  "slot": "2026-12-19 03:31"
  }
 ]
