@@ -260,7 +260,7 @@ MOTIFS = {
 }
 
 
-def make(rubric: str, filename: str, seed: str = "") -> Path:
+def make(rubric: str, filename: str, seed: str = "", headline: str = "") -> Path:
     top, bottom, accent = RUBRIC_STYLE.get(rubric, DEFAULT_STYLE)
     rnd = random.Random(int(hashlib.md5((seed or filename).encode("utf-8")).hexdigest()[:12], 16))
 
@@ -288,7 +288,41 @@ def make(rubric: str, filename: str, seed: str = "") -> Path:
     d = ImageDraw.Draw(img)
     d.text((80, 62), BRAND, font=font(REG, 30), fill=(255, 255, 255, 200))
     title = RUBRIC_TITLES.get(rubric)
-    if title:
+    if headline:
+        # крупная надпись-заголовок на обложке: 2–3 строки, шрифт подбирается по ширине
+        maxw = w - 160
+
+        def _wrap(text: str, fnt, width: int) -> list[str]:
+            words = text.split()
+            lines: list[str] = []
+            cur = ""
+            for wd in words:
+                cand = (cur + " " + wd).strip()
+                if d.textlength(cand, font=fnt) <= width or not cur:
+                    cur = cand
+                else:
+                    lines.append(cur)
+                    cur = wd
+            if cur:
+                lines.append(cur)
+            return lines
+
+        size = 86
+        lines: list[str] = [headline]
+        while size > 42:
+            f_big = font(BOLD, size)
+            lines = _wrap(headline, f_big, maxw)
+            if len(lines) <= 3:
+                break
+            size -= 6
+        line_h = int(size * 1.16)
+        y0 = h - 70 - 44 - len(lines) * line_h
+        for ln in lines:
+            d.text((80, y0), ln, font=f_big, fill=(255, 255, 255))
+            y0 += line_h
+        if title:
+            d.text((80, h - 70), title.upper(), font=font(REG, 30), fill=(255, 255, 255, 215))
+    elif title:
         d.text((80, h - 176), title, font=font(BOLD, 74), fill=(255, 255, 255))
 
     COVERS.mkdir(parents=True, exist_ok=True)
@@ -336,7 +370,7 @@ def main() -> None:
         ny = article.slug in NY_SLUGS or bool(_re.search(r"новогод|новый год|ёлк|елк|подарк|празднич|каникул",
                                                            article.title.lower()))
         style = "novyj-god" if ny else article.rubric
-        print("обложка:", make(style, cover, article.slug), "| стиль:", style)
+        print("обложка:", make(style, cover, article.slug, headline=article.title), "| стиль:", style)
         return
 
     if "--all" in args or "--list" in args:
@@ -348,7 +382,7 @@ def main() -> None:
                 continue
             if (COVERS / a.cover).exists() and not rebuild_all:
                 continue
-            make(a.rubric, a.cover, a.slug)
+            make(a.rubric, a.cover, a.slug, headline=a.title)
             print("обложка:", "static/covers/" + a.cover)
             made += 1
         print("готово, обновлено: %d" % made)
