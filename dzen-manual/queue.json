@@ -2879,7 +2879,11 @@
   "tags": "ванная, плесень, влажность, вентиляция",
   "cover": "plesen-v-vannoj.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T16:31:18+03:00",
+  "url": "",
+  "slot": "2026-12-19 16:31"
  },
  {
   "pubid": "6b260ed1983f4b32650719cf",
@@ -2909,7 +2913,11 @@
   "tags": "чайник, накипь, жёсткость воды, фильтр",
   "cover": "nakip-v-chajnike.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T15:16:18+03:00",
+  "url": "",
+  "slot": "2026-12-19 15:16"
  },
  {
   "pubid": "6b26131808435167641554e9",
@@ -2948,7 +2956,11 @@
   "tags": "кухня, заморозка, готовка, время",
   "cover": "kulinarnye-lajfhaki-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T14:01:25+03:00",
+  "url": "",
+  "slot": "2026-12-19 14:01"
  },
  {
   "pubid": "6b263bdec4aa5d6aba2cddad",
