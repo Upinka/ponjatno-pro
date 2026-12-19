@@ -108,7 +108,7 @@ RUBRICS: dict[str, tuple[str, str, str]] = {
     ),
 }
 RUBRIC_ORDER = ["rabota-i-dohod", "ii-instrumenty", "dom-i-byt",
-                "karta-i-put", "igry", "muzyka"]
+                "karta-i-put", "igry", "muzyka", "novyj-god", "novosti"]
 
 # запасной определитель рубрики по заголовку, если файла в content/ нет
 KEYWORDS: dict[str, tuple[str, ...]] = {

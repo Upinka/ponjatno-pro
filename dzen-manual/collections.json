@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T13:32:17",
+ "updated_at": "2026-12-20T01:27:44",
  "channel_id": "6b03b148397a0d2ee6fd26d9",
  "rubrics": {
   "rabota-i-dohod": {
@@ -17,7 +17,7 @@
   "dom-i-byt": {
    "name": "Дом и быт",
    "suite_id": "4c47c1b4-99dd-4bd9-b930-5256d9c30068",
-   "publication_count": 71,
+   "publication_count": 77,
    "url": "https://dzen.ru/suite/4c47c1b4-99dd-4bd9-b930-5256d9c30068"
   },
   "karta-i-put": {
@@ -29,7 +29,7 @@
   "igry": {
    "name": "Игры",
    "suite_id": "6144c0ae-501b-411d-83c7-3d07b357c61a",
-   "publication_count": 52,
+   "publication_count": 56,
    "url": "https://dzen.ru/suite/6144c0ae-501b-411d-83c7-3d07b357c61a"
   },
   "muzyka": {
@@ -37,6 +37,18 @@
    "suite_id": "994ff96f-ef39-46b2-81f5-9372ab561dcb",
    "publication_count": 5,
    "url": "https://dzen.ru/suite/994ff96f-ef39-46b2-81f5-9372ab561dcb"
+  },
+  "novyj-god": {
+   "name": "Новый год",
+   "suite_id": "33efa178-9a4e-4507-900d-4a9576c3fd30",
+   "publication_count": 8,
+   "url": "https://dzen.ru/suite/33efa178-9a4e-4507-900d-4a9576c3fd30"
+  },
+  "novosti": {
+   "name": "Новости",
+   "suite_id": "395e7839-8f08-47bb-9439-01bf6956859a",
+   "publication_count": 0,
+   "url": "https://dzen.ru/suite/395e7839-8f08-47bb-9439-01bf6956859a"
   }
  }
 }

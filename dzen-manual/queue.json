@@ -3071,5 +3071,18 @@
   "published_at": "2026-12-19T17:46:23+03:00",
   "url": "",
   "slot": "2026-12-19 17:46"
+ },
+ {
+  "pubid": "6b2704b4ace7204c98bf5325",
+  "title": "Что меняется с 1 января 2027 года: МРОТ, пенсии, пособия и налоги",
+  "chars": 6556,
+  "cover_id": "6b2704bde0efde7340122feb",
+  "draft_tags": [],
+  "article": "content\\novosti\\novosti-yanvarya-2027-zakony.md",
+  "slug": "novosti-yanvarya-2027-zakony",
+  "tags": "новости, 2027, налоги, пенсии, МРОТ",
+  "cover": "novosti-yanvarya-2027-zakony.jpg",
+  "rubric": "novosti",
+  "priority": 9
  }
 ]
