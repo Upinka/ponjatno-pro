@@ -483,6 +483,24 @@ def main() -> None:
                 "Напишите в комментариях, как у вас, — на самые частые вопросы "
                 "отвечаем отдельным разбором."
             )
+        # серия: 2 ссылки на соседние материалы рубрики, чтобы подписчик читал дальше
+        if (fm.get("kind") or "").strip() != "note" and "Читайте также" not in body:
+            _rub = path.parent.name
+            _cand = []
+            for _p in (ROOT / "content" / _rub).glob("*.md"):
+                if _p.stem == path.stem:
+                    continue
+                _ft = _p.read_text(encoding="utf-8", errors="replace")
+                _ffm = _ft.split("---")[1] if _ft.startswith("---") else ""
+                if "kind: note" in _ffm:
+                    continue
+                _m = re.search(r"^title:\s*(.+)$", _ffm, re.M)
+                if _m:
+                    _cand.append((_p.stat().st_mtime, _m.group(1).strip(), _p.stem))
+            _cand.sort(reverse=True)
+            if _cand:
+                _links = ["- [%s](https://ponjatno-pro.ru/%s/%s/)" % (ttl, _rub, sl) for _, ttl, sl in _cand[:2]]
+                body = body.rstrip() + "\n\n**Читайте также:**\n" + "\n".join(_links)
         if (fm.get("kind") or "").strip() == "note" and not force:
             print("%-36s заметка — в Дзен не отправляем (формат уходит в rework)" % a["slug"])
             continue
