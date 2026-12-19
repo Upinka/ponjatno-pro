@@ -772,7 +772,7 @@
       "title": "Микротранзакции: как не потратить лишнего",
       "rubric": "igry",
       "angle": "баттлпассы, лутбоксы, бюджет",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-19T17:05:00",
       "slot": "evening",
@@ -794,8 +794,11 @@
       "title": "Игры для детей: на что смотреть родителям",
       "rubric": "igry",
       "angle": "возраст, онлайн, покупки",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T17:07:03",
+      "slot": "evening",
+      "day": "2026-12-19"
     },
     {
       "slug": "vybor-konsoli-2027",
@@ -2692,5 +2695,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-19T17:05:00"
+  "updated": "2026-12-19T17:07:03"
 }

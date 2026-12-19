@@ -3017,5 +3017,18 @@
   "cover": "igry-korotkie-sessii.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b268f6705453b2904f5e4ea",
+  "title": "Микротранзакции: как не потратить лишнего",
+  "chars": 7208,
+  "cover_id": "6b268f759fb49e6c278ab84e",
+  "draft_tags": [],
+  "article": "content\\igry\\mikrotransakcii.md",
+  "slug": "mikrotransakcii",
+  "tags": "микротранзакции, battle pass, лутбоксы, бюджет",
+  "cover": "mikrotransakcii.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
