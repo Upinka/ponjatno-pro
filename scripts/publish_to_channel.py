@@ -114,14 +114,15 @@ def plain(html: str) -> str:
 
 
 def footer(rubric: str = "") -> str:
+    # без ссылок: в Telegram ничего не рекламируем и не даём внешних ссылок
     tags = RUBRIC_TAGS.get(rubric, "")
-    tag_line = ("\n" + tags + " #понятнопро") if tags else ""
-    return "\n\n🌐 Сайт: %s\n✈️ Telegram: %s%s" % (SITE_LINK, TG_LINK, tag_line)
+    tag_line = ("\n\n" + tags + " #понятнопро") if tags else ""
+    return tag_line
 
 
 def build_full(article: dict) -> tuple[str, bool]:
     body = plain(article["body"])
-    tail = footer(article["rubric"]) + "\n\nПодробнее: " + article["url"]
+    tail = footer(article["rubric"])
     head = article["title"] + "\n\n"
     budget = TG_TEXT_LIMIT - len(head) - len(tail) - 40
     truncated = len(body) > budget
@@ -143,8 +144,7 @@ def compose_body_footer(article: dict) -> tuple[str, str, str]:
     """Возвращает (заголовок, тело, подвал со ссылками)."""
     head = article["title"]
     body = plain(article["body"])
-    tail = (footer(article["rubric"]) +
-            "\n\nПолная версия: " + article["url"])
+    tail = footer(article["rubric"])
     return head, body, tail
 
 
@@ -183,7 +183,7 @@ def build_series(article: dict) -> list[tuple[str, str]]:
     """
     head = article["title"]
     body = plain(article["body"])
-    tail = footer(article["rubric"]) + "\n\nПолная версия: " + article["url"]
+    tail = footer(article["rubric"])
     budget = TG_CAPTION_LIMIT - len(head) - len(tail) - 60
 
     paragraphs = [p for p in body.split("\n\n") if p.strip()]
@@ -222,7 +222,7 @@ def build_series(article: dict) -> list[tuple[str, str]]:
             kept.append(para)
         text = "\n\n".join(kept) if kept else paragraphs[0]
         if len(kept) < len(paragraphs):
-            text += "\n\nДальше — по ссылке ниже."
+            text += "\n\nПродолжение — в следующей части."
         return [(head + "\n\n" + text + tail)]
 
     total = len(chunks)
@@ -241,6 +241,8 @@ RICH_LIMIT = 32000
 def build_rich_html(article: dict) -> str:
     """Полная статья одним rich-сообщением: заголовок, картинка, текст, ссылки."""
     body = article["body"]
+    # без ссылок: якоря оставляем текстом
+    body = re.sub(r'<a [^>]*>(.*?)</a>', r'\1', body, flags=re.S)
     body = body.replace("<p>", "<p>")
     cover_url = ("https://ponjatno-pro.ru/static/covers/" + Path(article["cover"]).name
                  if article.get("cover") else "")
@@ -248,10 +250,7 @@ def build_rich_html(article: dict) -> str:
     lead = ("<p><i>%s</i></p>" % article["lead"]) if article.get("lead") else ""
     image = ('<img src="%s"/>' % cover_url) if cover_url else ""
     tags = RUBRIC_TAGS.get(article["rubric"], "")
-    tail = ('<p><a href="%s">Сайт</a> · <a href="%s">Telegram</a> · '
-            '<a href="%s">Полная версия</a></p>' % (SITE_LINK, TG_LINK, article["url"]))
-    if tags:
-        tail = "<p>%s</p>" % tags + tail
+    tail = ("<p>%s</p>" % tags) if tags else ""
     html = head + image + lead + body + tail
     return html[:RICH_LIMIT]
 
@@ -314,7 +313,7 @@ def make_quote_card(article: dict, index: int) -> Path | None:
     for i, bullet in enumerate(bullets[index:index + 3], start=1):
         d.text((70, y), "%d. %s" % (i, bullet[:58]), font=load(bold, 40), fill=(255, 255, 255))
         y += 92
-    d.text((70, h - 60), "ponjatno-pro.ru", font=load(reg, 22), fill=(148, 163, 184))
+    d.text((70, h - 60), "Понятно про", font=load(reg, 22), fill=(148, 163, 184))
 
     out = ROOT / "dzen-manual" / "cards"
     out.mkdir(parents=True, exist_ok=True)
