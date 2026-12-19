@@ -60,7 +60,7 @@ def by_priority(topics: list) -> list:
     return sorted(topics, key=lambda x: TAG_PRIORITY.get(x.get("tag", "evergreen"), 1))
 
 
-RUBRICS = ["rabota-i-dohod", "ii-instrumenty", "dom-i-byt", "karta-i-put", "igry", "novyj-god"]
+RUBRICS = ["rabota-i-dohod", "ii-instrumenty", "dom-i-byt", "karta-i-put", "igry", "novyj-god", "novosti", "muzyka"]
 SLOT_OFFSET = {"morning": 0, "midday": 1, "evening": 2}
 
 
