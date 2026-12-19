@@ -3,21 +3,21 @@
   "slots": {
     "morning": [
       "dom-i-byt",
-      "dom-i-byt",
-      "rabota-i-dohod"
+      "novyj-god",
+      "karta-i-put"
     ],
     "midday": [
-      "dom-i-byt",
       "rabota-i-dohod",
+      "igry",
       "dom-i-byt"
     ],
     "evening": [
       "igry",
-      "igry",
+      "novyj-god",
       "dom-i-byt"
     ]
   },
   "max_per_day": {
-    "igry": 2
+    "igry": 3
   }
 }
