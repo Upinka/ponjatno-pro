@@ -2945,5 +2945,18 @@
   "cover": "hleb-v-magazine-vs-domashnij.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b263c8806240030dd025d09",
+  "title": "Как уменьшить расход воды без потери комфорта",
+  "chars": 9363,
+  "cover_id": "6b263c90d6c54d2adc824aed",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-umenshit-vodu-v-kvartire.md",
+  "slug": "kak-umenshit-vodu-v-kvartire",
+  "tags": "вода, ЖКХ, экономия, счётчики",
+  "cover": "kak-umenshit-vodu-v-kvartire.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

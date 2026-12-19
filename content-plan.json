@@ -1968,7 +1968,7 @@
       "title": "Как уменьшить расход воды без потери комфорта",
       "rubric": "dom-i-byt",
       "angle": "счётчики, насадки, привычки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-19T11:10:32",
       "slot": "midday",
@@ -2635,5 +2635,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-19T11:10:32"
+  "updated": "2026-12-19T11:13:20"
 }
