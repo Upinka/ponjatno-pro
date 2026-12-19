@@ -2906,5 +2906,18 @@
   "cover": "remont-kraski-sten.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b263a41eb0bc27a5353fe6a",
+  "title": "Ремонт подъезда: кто платит и как заставить УК",
+  "chars": 7963,
+  "cover_id": "6b263a46a5b8bd103a1702b3",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\remont-podezd-zheu.md",
+  "slug": "remont-podezd-zheu",
+  "tags": "подъезд, ЖКХ, управляющая компания, ремонт",
+  "cover": "remont-podezd-zheu.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

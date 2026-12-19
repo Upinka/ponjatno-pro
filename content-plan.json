@@ -1625,7 +1625,7 @@
       "title": "Ремонт подъезда: кто платит и как заставить УК",
       "rubric": "dom-i-byt",
       "angle": "смета, собрание, сроки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-19T11:00:22",
       "slot": "midday",
@@ -1898,8 +1898,11 @@
       "title": "Кухонные лайфхаки, которые реально экономят время",
       "rubric": "dom-i-byt",
       "angle": "5–7 приёмов, проверенных на кухне",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T11:03:38",
+      "slot": "midday",
+      "day": "2026-12-19"
     },
     {
       "slug": "suhie-zavtraki-vred-ili-polza",
@@ -2626,5 +2629,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-19T11:00:22"
+  "updated": "2026-12-19T11:03:38"
 }
