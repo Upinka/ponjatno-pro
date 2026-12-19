@@ -3353,5 +3353,23 @@
   "cover": true,
   "cover_id": "6b263c90d6c54d2adc824aed",
   "cover_image": "pub_6b263c8806240030dd025d09_6b263c90d6c54d2adc824aed"
+ },
+ "6b264eb918013141bd1f4c88": {
+  "pubid": "6b264eb918013141bd1f4c88",
+  "title": "Новогодний стол 2027: что приготовить 31 декабря, а что оставить на 1 января",
+  "slug": "novogodnij-stol-2027-trendy",
+  "article": "content\\novyj-god\\novogodnij-stol-2027-trendy.md",
+  "url": "",
+  "published_at": "2026-12-19T12:46:19+03:00",
+  "slot": "2026-12-19 12:46",
+  "tags": [],
+  "chars": 7471,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b264eb9.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b264ebd05453b29049dcad1",
+  "cover_image": "pub_6b264eb918013141bd1f4c88_6b264ebd05453b29049dcad1"
  }
 }
