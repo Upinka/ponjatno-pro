@@ -489,8 +489,11 @@
       "title": "Накипь в чайнике: чем убрать и почему она возвращается",
       "rubric": "dom-i-byt",
       "angle": "лимонная кислота, фильтры, жёсткость воды",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T08:06:44",
+      "slot": "morning",
+      "day": "2026-12-19"
     },
     {
       "slug": "novogodnie-girlandy-bezopasnost",
@@ -2617,5 +2620,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-19T08:01:50"
+  "updated": "2026-12-19T08:06:44"
 }
