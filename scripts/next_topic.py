@@ -323,6 +323,21 @@ def main() -> None:
         print(json.dumps(current, ensure_ascii=False, indent=2))
         return
 
+    if "--rubric" in args:
+        want = args[args.index("--rubric") + 1]
+        today = date.today()
+        topic = pick_for_rubric(plan, want)
+        if topic is None:
+            print("Тем в рубрике %s не осталось — пополните content-plan.json" % want)
+            sys.exit(2)
+        topic["status"] = "in_progress"
+        topic["taken_at"] = datetime.now().isoformat(timespec="seconds")
+        topic["slot"] = "news"
+        topic["day"] = today.isoformat()
+        save(plan)
+        print(json.dumps(topic, ensure_ascii=False, indent=2))
+        return
+
     if "--slot" in args:
         slot = args[args.index("--slot") + 1]
         if slot not in SLOT_OFFSET:

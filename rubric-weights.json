@@ -7,9 +7,9 @@
       "rabota-i-dohod"
     ],
     "midday": [
+      "dom-i-byt",
       "rabota-i-dohod",
-      "novosti",
-      "dom-i-byt"
+      "igry"
     ],
     "evening": [
       "igry",
@@ -19,7 +19,6 @@
   },
   "max_per_day": {
     "igry": 1,
-    "novyj-god": 2,
-    "novosti": 1
+    "novyj-god": 2
   }
 }

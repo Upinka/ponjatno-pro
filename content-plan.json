@@ -2693,6 +2693,102 @@
       "angle": "отпуска, выплаты и удалёнка",
       "status": "new",
       "tag": "news"
+    },
+    {
+      "slug": "matkapital-2027-novye-sumy",
+      "title": "Материнский капитал в 2027 году: новые суммы и как их потратить",
+      "rubric": "novosti",
+      "angle": "индексация с 1 февраля, направления, документы",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "nalog-na-vklady-2027",
+      "title": "Налог на вклады в 2027 году: как считать и когда платить",
+      "rubric": "novosti",
+      "angle": "необлагаемый минимум, ставка, уведомление ФНС",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "klyuchevaya-stavka-2027-prognoz",
+      "title": "Ключевая ставка ЦБ: что ждать в 2027 году",
+      "rubric": "novosti",
+      "angle": "решение ЦБ, вклады, кредиты и ипотека",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "novogodnie-kanikuly-2027-vyhodnye",
+      "title": "Новогодние каникулы 2027: как отдыхаем в январе",
+      "rubric": "novosti",
+      "angle": "выходные, переносы и короткие недели",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "benzin-2027-ceny",
+      "title": "Цены на бензин в 2027 году: что будет с топливом",
+      "rubric": "novosti",
+      "angle": "акцизы, сезон, прогнозы",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "ege-2027-izmeneniya",
+      "title": "ЕГЭ-2027: даты, изменения и что готовить",
+      "rubric": "novosti",
+      "angle": "расписание, новые правила, апелляции",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "samozanyatye-2027-pravila",
+      "title": "Самозанятые в 2027 году: что меняется в правилах",
+      "rubric": "novosti",
+      "angle": "лимиты, налог, взносы и вычеты",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "chto-podorozhaet-2027",
+      "title": "Что подорожает в 2027 году: продукты, ЖКХ, топливо",
+      "rubric": "novosti",
+      "angle": "прогнозы и как защитить бюджет",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "nalogovye-vychety-2027",
+      "title": "Налоговые вычеты в 2027 году: что изменилось",
+      "rubric": "novosti",
+      "angle": "лимиты, сроки, какие документы нужны",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "tarify-zhkh-s-iyulya-2027",
+      "title": "Тарифы ЖКХ с 1 июля 2027: что изменится в квитанции",
+      "rubric": "novosti",
+      "angle": "индексация и новые строки",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "novye-pravila-voditeley-2027",
+      "title": "Новые правила для водителей с 2027 года",
+      "rubric": "novosti",
+      "angle": "штрафы, ОСАГО, техосмотр",
+      "status": "new",
+      "tag": "news"
+    },
+    {
+      "slug": "vyplaty-semjam-2027",
+      "title": "Выплаты семьям с детьми в 2027 году: что выросло",
+      "rubric": "novosti",
+      "angle": "единое пособие, маткапитал, сроки",
+      "status": "new",
+      "tag": "news"
     }
   ],
   "updated": "2026-12-20T01:27:24"
