@@ -3271,5 +3271,28 @@
   "cover": true,
   "cover_id": "6b21b3eb7bdc81581b87d2ac",
   "cover_image": "pub_6b21b3e533e57e7910f63231_6b21b3eb7bdc81581b87d2ac"
+ },
+ "6b260ed1983f4b32650719cf": {
+  "pubid": "6b260ed1983f4b32650719cf",
+  "title": "Как выбрать плитку для кухни: 6 параметров",
+  "slug": "kak-vybrat-plitku",
+  "article": "content\\dom-i-byt\\kak-vybrat-plitku.md",
+  "url": "",
+  "published_at": "2026-12-19T08:16:22+03:00",
+  "slot": "2026-12-19 08:16",
+  "tags": [
+   "плитка",
+   "кухня",
+   "ремонт",
+   "выбор"
+  ],
+  "chars": 8754,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b260ed1.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b261050245a6706cdccc7b5",
+  "cover_image": "pub_6b260ed1983f4b32650719cf_6b261050245a6706cdccc7b5"
  }
 }

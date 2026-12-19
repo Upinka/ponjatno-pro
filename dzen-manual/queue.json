@@ -2867,7 +2867,11 @@
   "tags": "плитка, кухня, ремонт, выбор",
   "cover": "kak-vybrat-plitku.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T08:16:22+03:00",
+  "url": "",
+  "slot": "2026-12-19 08:16"
  },
  {
   "pubid": "6b26113b06240030dd9ab80d",
@@ -2879,6 +2883,19 @@
   "slug": "nakip-v-chajnike",
   "tags": "чайник, накипь, жёсткость воды, фильтр",
   "cover": "nakip-v-chajnike.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
+ },
+ {
+  "pubid": "6b26131808435167641554e9",
+  "title": "Покраска стен своими руками: что купить и как не испортить",
+  "chars": 8574,
+  "cover_id": "6b2613d78bae4d514c279c27",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\remont-kraski-sten.md",
+  "slug": "remont-kraski-sten",
+  "tags": "ремонт, покраска стен, краска, инструменты",
+  "cover": "remont-kraski-sten.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
  }
