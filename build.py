@@ -614,8 +614,26 @@ def build(clean: bool = False) -> None:
             encoding="utf-8",
         )
 
-    # --- главная ----------------------------------------------------------
-    cards = "".join(article_card(a, cfg) for a in articles[:cfg.get("index_limit", 12)])
+    # --- главная: свежие, но без перекоса в одну рубрику -------------------
+    _limit = cfg.get("index_limit", 12)
+    _cap = max(2, _limit // 4)          # не больше 3 материалов одной рубрики из 12
+    _picked: list = []
+    _cnt: dict = {}
+    for _a in articles:                 # articles отсортированы от новых к старым
+        if len(_picked) >= _limit:
+            break
+        if _cnt.get(_a.rubric, 0) >= _cap:
+            continue
+        _picked.append(_a)
+        _cnt[_a.rubric] = _cnt.get(_a.rubric, 0) + 1
+    if len(_picked) < _limit:            # если рубрик мало — добираем свежими
+        for _a in articles:
+            if len(_picked) >= _limit:
+                break
+            if _a not in _picked:
+                _picked.append(_a)
+    _picked.sort(key=lambda z: z.date, reverse=True)
+    cards = "".join(article_card(a, cfg) for a in _picked)
     index_content = (
         '<h1 class="page-title">%s</h1>\n<p class="page-lead">%s</p>\n<div class="cards">%s</div>'
         % (ep(cfg["site"]["title"]), ep(cfg["site"].get("description", "")), cards)
