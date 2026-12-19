@@ -1625,8 +1625,11 @@
       "title": "Ремонт подъезда: кто платит и как заставить УК",
       "rubric": "dom-i-byt",
       "angle": "смета, собрание, сроки",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T11:00:22",
+      "slot": "midday",
+      "day": "2026-12-19"
     },
     {
       "slug": "gta-6-dengi-bystro",
@@ -2623,5 +2626,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-19T08:19:41"
+  "updated": "2026-12-19T11:00:22"
 }

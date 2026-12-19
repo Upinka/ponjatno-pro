@@ -3317,5 +3317,23 @@
   "cover": true,
   "cover_id": "6b260a6f64685411ed817319",
   "cover_image": "pub_6b2608b7d6a9da440187afb7_6b260a6f64685411ed817319"
+ },
+ "6b260b3e1c2f000c1c09ba41": {
+  "pubid": "6b260b3e1c2f000c1c09ba41",
+  "title": "Квартира к зиме: окна, отопление, влажность",
+  "slug": "kvartira-k-zime",
+  "article": "content\\dom-i-byt\\kvartira-k-zime.md",
+  "url": "",
+  "published_at": "2026-12-19T10:31:23+03:00",
+  "slot": "2026-12-19 10:31",
+  "tags": [],
+  "chars": 8453,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b260b3e.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b260cf7245a6706cdc87197",
+  "cover_image": "pub_6b260b3e1c2f000c1c09ba41_6b260cf7245a6706cdc87197"
  }
 }
