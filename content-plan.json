@@ -388,7 +388,7 @@
       "title": "Сколько стоит играть легально: подписки, распродажи, регионы",
       "rubric": "igry",
       "angle": "где переплата, где экономия",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-19T17:00:15",
       "slot": "evening",
@@ -761,8 +761,11 @@
       "title": "Игры на 20–30 минут: что выбрать для короткой сессии",
       "rubric": "igry",
       "angle": "жанры, прогресс, цена",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T17:02:35",
+      "slot": "evening",
+      "day": "2026-12-19"
     },
     {
       "slug": "mikrotransakcii",
@@ -2686,5 +2689,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-19T17:00:15"
+  "updated": "2026-12-19T17:02:35"
 }

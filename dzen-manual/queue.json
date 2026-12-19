@@ -2991,5 +2991,18 @@
   "published_at": "2026-12-19T11:46:17+03:00",
   "url": "",
   "slot": "2026-12-19 11:46"
+ },
+ {
+  "pubid": "6b268e62e43e9a39feceb6a0",
+  "title": "Сколько стоит играть легально: подписки, распродажи, регионы",
+  "chars": 7055,
+  "cover_id": "6b268e68245a6706cdc3c92a",
+  "draft_tags": [],
+  "article": "content\\igry\\skolko-stoit-igrat-legalno.md",
+  "slug": "skolko-stoit-igrat-legalno",
+  "tags": "игры, подписки, цены, экономия",
+  "cover": "skolko-stoit-igrat-legalno.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
