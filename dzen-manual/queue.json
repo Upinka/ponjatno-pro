@@ -3004,5 +3004,18 @@
   "cover": "skolko-stoit-igrat-legalno.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b268ef5ace7204c98e7fc2c",
+  "title": "Игры на 20–30 минут: что выбрать для короткой сессии",
+  "chars": 6794,
+  "cover_id": "6b268efc82830171d6e8d3bb",
+  "draft_tags": [],
+  "article": "content\\igry\\igry-korotkie-sessii.md",
+  "slug": "igry-korotkie-sessii",
+  "tags": "игры, короткие сессии, roguelike, цены",
+  "cover": "igry-korotkie-sessii.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]

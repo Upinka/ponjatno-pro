@@ -761,7 +761,7 @@
       "title": "Игры на 20–30 минут: что выбрать для короткой сессии",
       "rubric": "igry",
       "angle": "жанры, прогресс, цена",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-19T17:02:35",
       "slot": "evening",
@@ -772,8 +772,11 @@
       "title": "Микротранзакции: как не потратить лишнего",
       "rubric": "igry",
       "angle": "баттлпассы, лутбоксы, бюджет",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T17:05:00",
+      "slot": "evening",
+      "day": "2026-12-19"
     },
     {
       "slug": "podarochnye-karty-steam",
@@ -2689,5 +2692,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-19T17:02:35"
+  "updated": "2026-12-19T17:05:00"
 }
