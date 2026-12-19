@@ -1,6 +1,6 @@
 {
   "day": "2026-12-19",
-  "computed": "2026-12-20T01:23:49",
+  "computed": "2026-12-20T01:24:14",
   "totals": {
     "views": 27280,
     "opens": 1073,
@@ -34,6 +34,17 @@
       "opens": 2
     },
     {
+      "rubric": "igry",
+      "score": 0.362,
+      "n": 29,
+      "views": 2802,
+      "reads": 37,
+      "comments": 0,
+      "likes": 1,
+      "subs": 1,
+      "opens": 109
+    },
+    {
       "rubric": "novyj-god",
       "score": 0.353,
       "n": 10,
@@ -43,28 +54,6 @@
       "likes": 1,
       "subs": 1,
       "opens": 31
-    },
-    {
-      "rubric": "igry",
-      "score": 0.348,
-      "n": 28,
-      "views": 2775,
-      "reads": 33,
-      "comments": 0,
-      "likes": 1,
-      "subs": 1,
-      "opens": 98
-    },
-    {
-      "rubric": "?",
-      "score": 0.014,
-      "n": 1,
-      "views": 27,
-      "reads": 4,
-      "comments": 0,
-      "likes": 0,
-      "subs": 0,
-      "opens": 11
     },
     {
       "rubric": "rabota-i-dohod",
@@ -575,7 +564,7 @@
       "comments": 0,
       "subs": 0,
       "likes": 0,
-      "rubric": "?"
+      "rubric": "igry"
     },
     {
       "title": "GTA 6: 10 мест на карте, которые все пропускают",

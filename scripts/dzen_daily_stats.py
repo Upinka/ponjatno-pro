@@ -137,6 +137,17 @@ def annotate(items: list[dict]) -> None:
             nt = ds.normalize(t)
             if nt[:18] and (nt[:18] in n or n[:18] in nt):
                 return rub.get(slug, "?")
+        # ещё мягче: пересечение слов заголовка (Дзен иногда меняет формулировку)
+        stop = {"что", "и", "в", "на", "с", "как", "год", "года", "для", "по", "не"}
+        tw = set(n.split()) - stop
+        best, best_s = None, 0.0
+        for t, slug in titles.items():
+            ow = (set(ds.normalize(t).split()) - stop) | tw
+            ov = len(tw & (set(ds.normalize(t).split()) - stop)) / max(1, len(ow))
+            if ov > best_s:
+                best, best_s = slug, ov
+        if best and best_s >= 0.5:
+            return rub.get(best, "?")
         return "?"
 
     for it in items:
