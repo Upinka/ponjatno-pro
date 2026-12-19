@@ -1665,14 +1665,6 @@
       "day": "2026-12-17"
     },
     {
-      "slug": "gta-6-prohozhdenie-na-100",
-      "title": "GTA 6: как пройти на 100% без гринда",
-      "rubric": "igry",
-      "angle": "чек-лист, порядок",
-      "status": "new",
-      "tag": "evergreen"
-    },
-    {
       "slug": "kvartira-arenda-2027-pravila",
       "title": "Аренда квартиры в 2027: что проверять в договоре",
       "rubric": "dom-i-byt",
@@ -2633,6 +2625,14 @@
       "angle": "запреты по регионам, штрафы до 30 000 ₽, безопасная площадка и что можно запускать",
       "status": "new",
       "tag": "season"
+    },
+    {
+      "slug": "gta-6-prohozhdenie-na-100",
+      "title": "GTA 6: как пройти на 100% без гринда",
+      "rubric": "igry",
+      "angle": "чек-лист, порядок",
+      "status": "new",
+      "tag": "evergreen"
     }
   ],
   "updated": "2026-12-19T11:13:20"

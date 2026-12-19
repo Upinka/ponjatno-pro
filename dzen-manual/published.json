@@ -3335,5 +3335,23 @@
   "cover": true,
   "cover_id": "6b260cf7245a6706cdc87197",
   "cover_image": "pub_6b260b3e1c2f000c1c09ba41_6b260cf7245a6706cdc87197"
+ },
+ "6b263c8806240030dd025d09": {
+  "pubid": "6b263c8806240030dd025d09",
+  "title": "Как уменьшить расход воды без потери комфорта",
+  "slug": "kak-umenshit-vodu-v-kvartire",
+  "article": "content\\dom-i-byt\\kak-umenshit-vodu-v-kvartire.md",
+  "url": "",
+  "published_at": "2026-12-19T11:46:17+03:00",
+  "slot": "2026-12-19 11:46",
+  "tags": [],
+  "chars": 9363,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b263c88.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b263c90d6c54d2adc824aed",
+  "cover_image": "pub_6b263c8806240030dd025d09_6b263c90d6c54d2adc824aed"
  }
 }
