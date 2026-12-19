@@ -2829,5 +2829,18 @@
   "cover": "kak-vybrat-stiralnuju-mashinu.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b260b3e1c2f000c1c09ba41",
+  "title": "Квартира к зиме: окна, отопление, влажность",
+  "chars": 8372,
+  "cover_id": "6b260c12d6c54d2adc37d9ac",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kvartira-k-zime.md",
+  "slug": "kvartira-k-zime",
+  "tags": "квартира, зима, отопление, влажность",
+  "cover": "kvartira-k-zime.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
