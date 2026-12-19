@@ -463,19 +463,72 @@ def fit_caption(payload: str, limit: int = TG_CAPTION_LIMIT) -> str:
     return cut.rstrip() + " …"
 
 
+def _split_long_text(text: str, limit: int = 3600) -> list[str]:
+    """Делит полный текст статьи на сообщения Telegram (лимит 4096 знаков)."""
+    paras = [p.strip() for p in text.split("\n\n") if p.strip()]
+    chunks: list[str] = []
+    cur = ""
+    for para in paras:
+        cand = (cur + "\n\n" + para) if cur else para
+        if len(cand) <= limit:
+            cur = cand
+            continue
+        if cur:
+            chunks.append(cur)
+        while len(para) > limit:
+            cut = para[:limit]
+            sp = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "), cut.rfind(" "))
+            if sp <= 0:
+                sp = limit
+            chunks.append(para[:sp].strip())
+            para = para[sp:].strip()
+        cur = para
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
 def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int, list[str]]:
-    """Один пост: фото + подпись с целыми абзацами и ссылками."""
-    captions = build_series(article)
-    caption = captions[0]
+    """Фото + короткая подпись, затем ПОЛНЫЙ текст статьи (частями по ~3600 знаков).
+
+    Раньше отправлялась только captions[0] из build_series — первая часть
+    («часть 1 из N»), а остальное терялось. Теперь досылаем весь текст.
+    """
+    body = plain(article["body"])
+    first = body.split("\n\n")[0] if body else ""
+    teaser = first if len(first) <= 300 else (first[:300].rsplit(" ", 1)[0].rstrip(",.;:") + "…")
+    caption = article["title"] + ("\n\n" + teaser if teaser else "")
     cover = Path(article["cover"]) if article.get("cover") else None
     images = [cover] if cover and cover.exists() else []
 
-    problems = preflight(article, caption, images)
+    # проверяем ПОЛНЫЙ текст (он уйдёт частями), а не короткую подпись к фото
+    problems = preflight(article, caption + "\n\n" + body, images)
     if problems:
         return {"ok": False, "stage": "preflight", "problems": problems}, 0, problems
 
-    result = send_photo(token, channel, images[0], caption)
-    after = verify_sent("photo", result, 1)
+    if not images:
+        # без обложки — отправляем сразу текстом
+        result = {"ok": False, "error": "нет обложки"}
+        after: list[str] = ["нет обложки"]
+    else:
+        result = send_photo(token, channel, images[0], caption)
+        after = verify_sent("photo", result, 1)
+
+    if result.get("ok"):
+        mid = (result.get("result") or {}).get("message_id")
+        parts = _split_long_text(body)
+        if parts:
+            parts[-1] = parts[-1] + (footer(article["rubric"]) or "")
+        sent = 0
+        for i, part in enumerate(parts):
+            r = send_text(token, channel, part, preview=False,
+                          reply_to=(mid if i == 0 and mid else None))
+            if r.get("ok"):
+                sent += 1
+            else:
+                after.append("не отправлена часть %d: %s" % (i + 2, str(r.get("error"))[:120]))
+                break
+        print("Telegram: полный текст — %d частей из %d" % (sent, len(parts)))
     return result, 1, after
 
 

@@ -3551,5 +3551,23 @@
   "cover": true,
   "cover_id": "6b263be6df18c8497de0a23e",
   "cover_image": "pub_6b263bdec4aa5d6aba2cddad_6b263be6df18c8497de0a23e"
+ },
+ "6b2707ec05453b29042812e4": {
+  "pubid": "6b2707ec05453b29042812e4",
+  "title": "Моргенштерн* выступил в Ереване: последний концерт, гости и хиты",
+  "slug": "morgenshtern-erevan-koncert-2026",
+  "article": "content\\novosti\\morgenshtern-erevan-koncert-2026.md",
+  "url": "",
+  "published_at": "2026-12-20T01:46:17+03:00",
+  "slot": "2026-12-20 01:46",
+  "tags": [],
+  "chars": 6544,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2707ec.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2707f0a5b8bd103a925c6c",
+  "cover_image": "pub_6b2707ec05453b29042812e4_6b2707f0a5b8bd103a925c6c"
  }
 }

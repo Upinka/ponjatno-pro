@@ -1,5 +1,35 @@
 [
  {
+  "pubid": "6b2704b4ace7204c98bf5325",
+  "title": "Что меняется с 1 января 2027 года: МРОТ, пенсии, пособия и налоги",
+  "chars": 6556,
+  "cover_id": "6b2705b1eb0bc27a53e5d982",
+  "draft_tags": [],
+  "article": "content\\novosti\\novosti-yanvarya-2027-zakony.md",
+  "slug": "novosti-yanvarya-2027-zakony",
+  "tags": "новости, 2027, налоги, пенсии, МРОТ",
+  "cover": "novosti-yanvarya-2027-zakony.jpg",
+  "rubric": "novosti",
+  "priority": 0
+ },
+ {
+  "pubid": "6b2707ec05453b29042812e4",
+  "title": "Моргенштерн* выступил в Ереване: последний концерт, гости и хиты",
+  "chars": 6544,
+  "cover_id": "6b2707f0a5b8bd103a925c6c",
+  "draft_tags": [],
+  "article": "content\\novosti\\morgenshtern-erevan-koncert-2026.md",
+  "slug": "morgenshtern-erevan-koncert-2026",
+  "tags": "новости, Моргенштерн, концерт, Ереван, иноагент",
+  "cover": "morgenshtern-erevan-koncert-2026.jpg",
+  "rubric": "novosti",
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-20T01:46:17+03:00",
+  "url": "",
+  "slot": "2026-12-20 01:46"
+ },
+ {
   "pubid": "6b264eb918013141bd1f4c88",
   "title": "Новогодний стол 2027: что приготовить 31 декабря, а что оставить на 1 января",
   "chars": 7471,
@@ -3071,18 +3101,5 @@
   "published_at": "2026-12-19T17:46:23+03:00",
   "url": "",
   "slot": "2026-12-19 17:46"
- },
- {
-  "pubid": "6b2704b4ace7204c98bf5325",
-  "title": "Что меняется с 1 января 2027 года: МРОТ, пенсии, пособия и налоги",
-  "chars": 6556,
-  "cover_id": "6b2705b1eb0bc27a53e5d982",
-  "draft_tags": [],
-  "article": "content\\novosti\\novosti-yanvarya-2027-zakony.md",
-  "slug": "novosti-yanvarya-2027-zakony",
-  "tags": "новости, 2027, налоги, пенсии, МРОТ",
-  "cover": "novosti-yanvarya-2027-zakony.jpg",
-  "rubric": "novosti",
-  "priority": 9
  }
 ]
