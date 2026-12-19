@@ -107,8 +107,8 @@ def trend_slugs() -> set:
 def is_trend_row(row: dict) -> bool:
     return str(row.get("slug") or "") in trend_slugs()
 
-SLOT_TIMES = tuple(dt.time(h, 0) for h in (8, 10, 12, 14, 16, 18, 20, 22))
-SLOT_LABELS = ("08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00")  # 8 слотов: каждые 2 часа (было 12)х
+SLOT_TIMES = tuple(dt.time(h, 0) for h in (8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 20, 22))
+SLOT_LABELS = ("08:00", "09:00", "10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00", "18:00", "20:00", "22:00")  # 12 слотов: 10 обычных + 2 трендовых
 SLOT_WINDOW_MIN = 120          # окно догоняющей публикации после начала слота
 MIN_TEXT_CHARS = 400           # правило: текст не короче 400 знаков
 
@@ -407,7 +407,7 @@ def clear_captcha_state(reason: str) -> None:
     atomic_write_json(CAPTCHA_STATE, data)
 
 
-CAPTCHA_COOLDOWN_MIN = 150  # пауза после эпизода капчи: Дзен не трогаем 2,5 часа
+CAPTCHA_COOLDOWN_MIN = 60  # пауза после эпизода капчи: Дзен не трогаем 1 час
 
 
 def captcha_cooldown_left() -> float:
@@ -1993,7 +1993,7 @@ def notify_rework(items: list[tuple[dict, list[str]]]) -> None:
     notify("\n".join(lines))
 
 
-MIN_GAP_MINUTES = 100   # пауза между публикациями (анти-спам); было 55
+MIN_GAP_MINUTES = 55   # пауза между публикациями (анти-спам)
 
 
 def last_published_at():
