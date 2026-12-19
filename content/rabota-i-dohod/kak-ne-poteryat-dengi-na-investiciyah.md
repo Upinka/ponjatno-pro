@@ -124,3 +124,5 @@ kind: article
 16. [Комиссии УК в ЗПИФ](https://www.tbank.ru/invest/social/profile/Property_Bits/84b6fa5c-995b-48b5-9f44-1e73a0e40018/) — T-Банк Инвестиции, 03.08.2026; комиссии от 0 до 9,8% СЧА в год.
 17. [Доходности длинных ОФЗ на максимумах](https://fomag.ru/news/dokhodnosti-dlinnykh-ofz-na-maksimumakh-davlenie-na-kotirovki-do-kontsa-goda-vpolne-mozhet-sokhranit/) — Fomag, 15.12.2026; годовая инфляция выше 7,5%.
 18. [Налоговый кодекс РФ, часть вторая](https://www.consultant.ru/document/cons_doc_LAW_28165/) — КонсультантПлюс, 2026; порядок налогообложения доходов.
+
+Материал не является инвестиционной рекомендацией.

@@ -65,3 +65,5 @@ kind: article
 - [Роспотребнадзор по Курганской области — что должно быть в домашней аптечке](https://www.45.rospotrebnadzor.ru/495/-/asset_publisher/T2kS/content/chto-dolzhno-byt-v-domashnej-aptechke)
 - [Роспотребнадзор по Республике Коми — аптечка первой помощи и базовые средства](https://16.rospotrebnadzor.ru/news/-/asset_publisher/x9Eb/content/pervaya-pomoshch-aptechka-dlya-dachi-i-piknika)
 - [Правила домашней аптечки: состав, хранение, сроки](https://rosapteki.ru/stati/v-mire-meditsini/pravila-domashney-aptechki/)
+
+Материал носит информационный характер и не заменяет консультацию врача.

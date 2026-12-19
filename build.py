@@ -415,12 +415,34 @@ def page_html(cfg: dict, title: str, description: str, canonical: str,
         '<footer class="site-footer">\n'
         '<p>%s &middot; <a href="%s">RSS</a>%s%s</p>\n'
         '<p class="muted">%s</p>\n'
-        '</footer>\n%s</body>\n</html>\n'
+        '<p class="muted legal">Материалы носят информационный характер и не являются '
+        'юридической, медицинской или инвестиционной консультацией. '
+        '<a href="/disclaimer/">Дисклеймер</a> · <a href="/privacy/">Политика конфиденциальности</a></p>\n'
+        '</footer>\n%s%s</body>\n</html>\n'
         % (rel("/"), ep(site["title"]), ep(site.get("tagline", "")),
            nav_html(cfg["rubrics"], active), ad_top, content, ad_bottom,
            ep(site["title"]), rel("/" + cfg["feed"]["path"].lstrip("/")),
            dzen_link, tg_link,
-           ep(site.get("copyright", "")), events_script(cfg))
+           ep(site.get("copyright", "")), events_script(cfg), cookie_banner())
+    )
+
+
+def cookie_banner() -> str:
+    """Уведомление о cookie и Яндекс.Метрике (152-ФЗ)."""
+    return (
+        '<div id="cookie-banner" role="dialog" aria-label="Использование cookie" '
+        'style="position:fixed;left:0;right:0;bottom:0;z-index:9998;background:#1f2937;color:#fff;'
+        'padding:12px 16px;font-size:14px;line-height:1.4;display:flex;gap:12px;align-items:center;'
+        'flex-wrap:wrap;justify-content:center;">'
+        '<span>Мы используем cookie и Яндекс.Метрику, чтобы понимать, какие материалы читают. '
+        'Продолжая пользоваться сайтом, вы соглашаетесь с этим. '
+        '<a href="/privacy/" style="color:#fbbf24;text-decoration:underline">Политика конфиденциальности</a></span>'
+        '<button type="button" onclick="localStorage.setItem(\'cookie-ok\',\'1\');'
+        'document.getElementById(\'cookie-banner\').style.display=\'none\';" '
+        'style="background:#fbbf24;color:#111827;border:0;border-radius:6px;padding:6px 14px;'
+        'font-weight:600;cursor:pointer">Понятно</button></div>'
+        '<script>try{if(localStorage.getItem(\'cookie-ok\')===\'1\')'
+        'document.getElementById(\'cookie-banner\').style.display=\'none\';}catch(e){}</script>'
     )
 
 
@@ -652,6 +674,63 @@ def build(clean: bool = False) -> None:
                   index_content, active="index", ad_top=ad_top),
         encoding="utf-8",
     )
+
+    # --- правовые страницы ------------------------------------------------
+    _privacy = (
+        '<p>Сайт «Понятно про» (ponjatno-pro.ru) — информационный проект о ЖКХ, деньгах, '
+        'ремонте и быте. Эта политика описывает, какие данные образуются при использовании сайта.</p>'
+        '<h2>Какие данные мы получаем</h2>'
+        '<p>На сайте нет регистрации, форм подписки и полей ввода — персональные данные через него '
+        'мы не собираем. Для оценки посещаемости используется <b>Яндекс.Метрика</b> (ООО «ЯНДЕКС»): '
+        'обезличенные cookie, IP-адрес, тип браузера и устройства, просмотренные страницы. '
+        'Эти данные обрабатываются только для статистики.</p>'
+        '<h2>Cookie</h2>'
+        '<p>Cookie можно отключить в настройках браузера — часть статистики при этом работать не будет. '
+        'Продолжая пользоваться сайтом, вы соглашаетесь на использование cookie и Яндекс.Метрики.</p>'
+        '<h2>Обращения</h2>'
+        '<p>Если вы пишете нам через Telegram, мы получаем ваш ник, имя и текст сообщения и используем '
+        'их только для ответа. Персональные данные не продаются и не передаются третьим лицам, '
+        'кроме случаев, предусмотренных законодательством РФ.</p>'
+        '<h2>Ваши права</h2>'
+        '<p>Вы вправе запросить сведения об обработке ваших данных, их уточнение или удаление — '
+        'напишите в Telegram-канал проекта: <a href="%s" rel="noopener">@ponjatnopro</a>. '
+        'Мы ответим в разумный срок.</p>'
+        '<p>Дата последнего обновления: 19 декабря 2026 года.</p>'
+    ) % ep(cfg.get("links", {}).get("telegram", "https://t.me/ponjatnopro"))
+    _disclaimer = (
+        '<p>Материалы «Понятно про» носят <b>информационный характер</b> и не являются индивидуальной '
+        'юридической, медицинской, инвестиционной или налоговой рекомендацией.</p>'
+        '<h2>Что важно помнить</h2>'
+        '<ul>'
+        '<li>Тарифы, пособия, налоги, правила и цены меняются. Проверяйте актуальные значения '
+        'в первоисточниках — ссылки есть в каждой статье.</li>'
+        '<li>Решение о кредите, займе, ремонте, лечении или сделке принимайте с учётом своей ситуации; '
+        'при необходимости обратитесь к профильному специалисту.</li>'
+        '<li>Статьи о здоровье не заменяют консультацию врача: не занимайтесь самолечением.</li>'
+        '<li>Мы не размещаем рекламу в Telegram-канале и не публикуем платные материалы. '
+        'Упоминания брендов — информационные, а не рекламные.</li>'
+        '<li>Цифры в статьях — на дату публикации. Мы исправляем ошибки, если о них сообщили.</li>'
+        '</ul>'
+        '<h2>Перепечатка</h2>'
+        '<p>Использовать материалы можно с указанием источника и ссылкой на страницу статьи. '
+        'Фотографии с Wikimedia Commons используются по лицензиям с указанием автора в подписи.</p>'
+        '<h2>Обратная связь</h2>'
+        '<p>Нашли неточность или нарушение — напишите в Telegram-канал проекта: '
+        '<a href="%s" rel="noopener">@ponjatnopro</a>.</p>'
+        '<p>Дата последнего обновления: 19 декабря 2026 года.</p>'
+    ) % ep(cfg.get("links", {}).get("telegram", "https://t.me/ponjatnopro"))
+    for _p_slug, _p_title, _p_body in (
+            ("privacy", "Политика конфиденциальности", _privacy),
+            ("disclaimer", "Дисклеймер", _disclaimer)):
+        _p_html = ('<article class="post"><h1 class="post__title">%s</h1>\n%s</article>'
+                   % (ep(_p_title), _p_body))
+        _p_dir = PUBLIC_DIR / _p_slug
+        _p_dir.mkdir(parents=True, exist_ok=True)
+        (_p_dir / "index.html").write_text(
+            page_html(cfg, "%s — %s" % (_p_title, cfg["site"]["title"]),
+                      _p_title, "%s/%s/" % (base, _p_slug), _p_html,
+                      active=None, ad_top=ad_top, ad_bottom=ad_bottom),
+            encoding="utf-8")
 
     # --- рубрики ----------------------------------------------------------
     NY_SLUGS = {
