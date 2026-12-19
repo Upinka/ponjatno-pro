@@ -1,6 +1,20 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-19T04:31:24+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-19T07:31:22+03:00",
+ "pubid": "6b21b441690e573d0dca6efc",
+ "title": "Вычет за лечение: как вернуть 13% за 2026 год и какие нужны документы",
+ "slot": "2026-12-19 07:31",
+ "screenshot": "shots\\captcha-20261219-073119-6b21b441.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJRTWVWUWprZU1Vckc0MDA1Iiwia2lkIjoiYzk2OTZhMTUtZTFmZS00NjE5LWExYjUtZjhkMzVmMmNmZGI0IiwidGFnIjoiOVEyVWlFaThZTm9pdGRoLTNFR3Q4QSIsInppcCI6IkRFRiJ9.m8at1jANPoNOCbqqhQMr-kOekf9j8RZgSMyOKkTzj9Y.u2pidGNctt29yA9Z.q2Rjb9YCtlMCBTP27K6PTmnFaCNrSvi0QHg_27KbnboEDUuQGv_Qz6YbgY9ExVSTkA-VM2UUpEN3kz6DOVZyOAWcs_-14pKYb2Rid3OtbrstflhONtn47YPHLy8XwnwmQALolsd4qlnxwJpKnT2lka3BVphAJBXel72F-IYG8kuuvZXnj5XTtxbX2fkvm8YBxK9CMl-cw8U_MOch_vBNySnGq9jMrlQ36EYBuqsWJjtrCsG14hI2ELQJ37Ih3gM_OXT34OcL2kBqoGVXKVakx-olne52p2WMAQNQGEsgCHrQXptb9py956q13eL6HTpCCICBSFnaBM58tsrPjhCWzLfwPrAwH_8VIgCoqjKrvgWijBKWOrdg3gwc7f9oOPoeHCssLAG8ej55h2cy5utzR8Lr3Q5OgWDIq2uCAJSFaz0KLkUJFIlGk1Yu-uX4cCk_9jDDa_nhNUME0oobAP7r3KHLbGVXfv927m6NCagVFEIyuVGu--6nCyRs4C116RltWx3U0lcM1TCekZalUhr_utJ3yy_ruliiyJ7xlE7SxXqj0JQUa8nKQ1IrKc44pRVWULU5wID30vlLauFG8mfQCVqEWzDcwMN3vrpz6bh2xKGQlWYo8EgOKCGfxuDOfTKJkP5_aTrzd_RQF0svJzkidXuDjq3TxD1A7S03UEXh74bcfhlJVOQCxY5GepeP9TzGZ04ZZAEqoCUo9j-H5JgJ9pGX6sPUK4gRoAqiREwzDVeB_ExuilWmcylrfMZLmj8sdT7oDTUNm_FvIf32ZrU9OjsNR77TKW4-keL2NY3YvVXIAKKbNyPkyG9AuUKH9T3RhTKf43GbSOk1eZny_AKYrMfmQXwi6D10F14WQUM7nJgeuuWueztmA0GTKZj0bsv9A4OvD65OykbAnYucf9qsfOZ0cMi_s07FubhZOha6-9xkG5LdZXbaDgVqzUcyoBK7aAQWAYJoyVxIL39U5F7GtSv7G6cZlYf_9WuCoNQt5zNcDB7AeIITORPz4dprFApeYAjDDecM0UjwySCaokNs9v2BgBtWEL29_bWScdkLu_iICPGAPapJGuB2DuAqF8Zo0Lc39Vj_tbvwS-kdyYfwhhg9asQUHxSnBr82_I2Ovdaqq052NHxnV1e4HyONDJ3Gs6v55QZbxRka5KB8k52KlrAaug6_070C82HkMZbECb63xhq3mxFjskZnLWN7z95C9NmGsw7R_8Owp8pob6KsVVk2o3WNfdC9t6kusE0BSYQgUhRRIm5mpaz7Wxr1adXQ-3fTHbCYHSQUE5dlD78B6Gz_9rFSVlWq2d9E-CmRKw_sToQPClijPxM.BfelxBWXmuf_S7z_IhFUFw&variant=popup&blank=1&expired_at=1797654978&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "ответ API: captcha-required-error",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "updated_at": "2026-12-19T07:31:22+03:00"
 }

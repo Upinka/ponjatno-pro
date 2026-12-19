@@ -3224,5 +3224,52 @@
   "cover": true,
   "cover_id": "6b21b20be8839740b026ce06",
   "cover_image": "pub_6b21b205e8839740b026c56f_6b21b20be8839740b026ce06"
+ },
+ "6b21b1db3e76d05ab7c24414": {
+  "pubid": "6b21b1db3e76d05ab7c24414",
+  "title": "Штрафы зимой: что ловит камера, а за что остановит инспектор",
+  "slug": "kak-ne-popast-na-shtrafy-zimoj",
+  "article": "content\\karta-i-put\\kak-ne-popast-na-shtrafy-zimoj.md",
+  "url": "",
+  "published_at": "2026-12-19T05:31:22+03:00",
+  "slot": "2026-12-19 05:31",
+  "tags": [
+   "штрафы",
+   "ГИБДД",
+   "зима",
+   "авто"
+  ],
+  "chars": 13721,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b1db.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b1e06d29a428f85e84e5",
+  "cover_image": "pub_6b21b1db3e76d05ab7c24414_6b21b1e06d29a428f85e84e5"
+ },
+ "6b21b3e533e57e7910f63231": {
+  "pubid": "6b21b3e533e57e7910f63231",
+  "title": "Шумоизоляция в квартире: 3 системы, цены за м² и норматив 52 дБ",
+  "slug": "shumovye-peregorodki-v-kvartire",
+  "article": "content\\dom-i-byt\\shumovye-peregorodki-v-kvartire.md",
+  "url": "",
+  "published_at": "2026-12-19T06:31:26+03:00",
+  "slot": "2026-12-19 06:31",
+  "tags": [
+   "шумоизоляция",
+   "ремонт",
+   "соседи",
+   "тишина",
+   "квартира"
+  ],
+  "chars": 12017,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b3e5.png",
+  "source": "api",
+  "cover": true,
+  "cover_id": "6b21b3eb7bdc81581b87d2ac",
+  "cover_image": "pub_6b21b3e533e57e7910f63231_6b21b3eb7bdc81581b87d2ac"
  }
 }

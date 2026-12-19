@@ -117,7 +117,7 @@
       "title": "Хранение вещей: система, при которой ничего не теряется",
       "rubric": "dom-i-byt",
       "angle": "зоны, подписи, ревизия раз в сезон",
-      "status": "in_progress",
+      "status": "done",
       "taken_at": "2026-12-19T05:00:06",
       "slot": "morning",
       "day": "2026-12-19"
@@ -151,7 +151,10 @@
       "title": "Как выбрать стиральную машину: 6 важных параметров",
       "rubric": "dom-i-byt",
       "angle": "загрузка, отжим, класс, гарантия сервиса",
-      "status": "new"
+      "status": "in_progress",
+      "taken_at": "2026-12-19T07:30:29",
+      "slot": "morning",
+      "day": "2026-12-19"
     },
     {
       "slug": "osago-kasko-chto-nuzhno",
@@ -2605,5 +2608,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-19T05:00:06"
+  "updated": "2026-12-19T07:30:29"
 }

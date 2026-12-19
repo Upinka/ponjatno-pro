@@ -1918,7 +1918,11 @@
   "tags": "штрафы, ГИБДД, зима, авто",
   "cover": "kak-ne-popast-na-shtrafy-zimoj.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T05:31:22+03:00",
+  "url": "",
+  "slot": "2026-12-19 05:31"
  },
  {
   "pubid": "6b21b205e8839740b026c56f",
@@ -2080,7 +2084,11 @@
   "tags": "шумоизоляция, ремонт, соседи, тишина, квартира",
   "cover": "shumovye-peregorodki-v-kvartire.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T06:31:26+03:00",
+  "url": "",
+  "slot": "2026-12-19 06:31"
  },
  {
   "pubid": "6b21b3d6ea71f41dcd64f81f",
