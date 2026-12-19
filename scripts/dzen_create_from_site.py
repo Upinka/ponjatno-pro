@@ -475,6 +475,14 @@ def main() -> None:
         path = ROOT / a["path"]
         fm, body = parse_md(path)
         title = (fm.get("title") or a["title"]).strip().strip('"')
+        # подписной CTA: в Дзене нет сайтового блока подписки, добавляем в текст
+        if "подпис" not in body.lower() and (fm.get("kind") or "").strip() != "note":
+            body = body.rstrip() + (
+                "\n\n**Подпишитесь на канал «Понятно про»** — каждый день разбираем "
+                "ЖКХ, деньги и быт: что изменилось, кто платит и как проверить. "
+                "Напишите в комментариях, как у вас, — на самые частые вопросы "
+                "отвечаем отдельным разбором."
+            )
         if (fm.get("kind") or "").strip() == "note" and not force:
             print("%-36s заметка — в Дзен не отправляем (формат уходит в rework)" % a["slug"])
             continue
