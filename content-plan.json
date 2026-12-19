@@ -1898,7 +1898,7 @@
       "title": "Кухонные лайфхаки, которые реально экономят время",
       "rubric": "dom-i-byt",
       "angle": "5–7 приёмов, проверенных на кухне",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-19T11:03:38",
       "slot": "midday",
@@ -1957,8 +1957,11 @@
       "title": "Хлеб в магазине или свой: считаем себестоимость",
       "rubric": "dom-i-byt",
       "angle": "мука, энергия, время",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T11:06:56",
+      "slot": "midday",
+      "day": "2026-12-19"
     },
     {
       "slug": "kak-umenshit-vodu-v-kvartire",
@@ -2629,5 +2632,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-19T11:03:38"
+  "updated": "2026-12-19T11:06:56"
 }

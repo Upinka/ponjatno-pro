@@ -2919,5 +2919,18 @@
   "cover": "remont-podezd-zheu.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b263b06260f1565b5c5555f",
+  "title": "Кухонные лайфхаки, которые реально экономят время",
+  "chars": 9345,
+  "cover_id": "6b263b0d5c7a0b2b1f117b3c",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kulinarnye-lajfhaki-2027.md",
+  "slug": "kulinarnye-lajfhaki-2027",
+  "tags": "кухня, заморозка, готовка, время",
+  "cover": "kulinarnye-lajfhaki-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
