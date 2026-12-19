@@ -2842,5 +2842,18 @@
   "cover": "kvartira-k-zime.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b260d4a5c7a0b2b1fce39f8",
+  "title": "Плесень в ванной: почему возвращается и как убрать навсегда",
+  "chars": 7917,
+  "cover_id": "6b260dff8bae4d514c20d2e9",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\plesen-v-vannoj.md",
+  "slug": "plesen-v-vannoj",
+  "tags": "ванная, плесень, влажность, вентиляция",
+  "cover": "plesen-v-vannoj.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
