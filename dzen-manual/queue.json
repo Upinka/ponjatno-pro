@@ -2930,7 +2930,11 @@
   "tags": "ремонт, покраска стен, краска, инструменты",
   "cover": "remont-kraski-sten.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T22:01:32+03:00",
+  "url": "",
+  "slot": "2026-12-19 22:01"
  },
  {
   "pubid": "6b263a41eb0bc27a5353fe6a",
@@ -2943,7 +2947,11 @@
   "tags": "подъезд, ЖКХ, управляющая компания, ремонт",
   "cover": "remont-podezd-zheu.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-19T23:31:22+03:00",
+  "url": "",
+  "slot": "2026-12-19 23:31"
  },
  {
   "pubid": "6b263b06260f1565b5c5555f",
@@ -2973,7 +2981,11 @@
   "tags": "хлеб, готовка, экономия, бюджет",
   "cover": "hleb-v-magazine-vs-domashnij.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-20T00:46:18+03:00",
+  "url": "",
+  "slot": "2026-12-20 00:46"
  },
  {
   "pubid": "6b263c8806240030dd025d09",
@@ -3003,7 +3015,11 @@
   "tags": "игры, подписки, цены, экономия",
   "cover": "skolko-stoit-igrat-legalno.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-19T21:01:17+03:00",
+  "url": "",
+  "slot": "2026-12-19 21:01"
  },
  {
   "pubid": "6b268ef5ace7204c98e7fc2c",
@@ -3016,7 +3032,11 @@
   "tags": "игры, короткие сессии, roguelike, цены",
   "cover": "igry-korotkie-sessii.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-19T18:46:18+03:00",
+  "url": "",
+  "slot": "2026-12-19 18:46"
  },
  {
   "pubid": "6b268f6705453b2904f5e4ea",
@@ -3029,7 +3049,11 @@
   "tags": "микротранзакции, battle pass, лутбоксы, бюджет",
   "cover": "mikrotransakcii.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-19T20:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-19 20:01"
  },
  {
   "pubid": "6b268fc5a9c63177014af824",
@@ -3042,6 +3066,10 @@
   "tags": "игры для детей, PEGI, родительский контроль, покупки",
   "cover": "igry-dlja-detej.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-19T17:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-19 17:46"
  }
 ]

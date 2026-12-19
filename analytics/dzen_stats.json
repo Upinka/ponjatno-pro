@@ -1,308 +1,588 @@
 {
-  "collected": "2026-12-15T14:19:56",
+  "collected": "2026-12-20T01:21:36",
   "source": "Дзен → Статистика → Публикации",
-  "subscribers": 61,
-  "total": 30,
+  "subscribers": 74,
+  "total": 58,
   "items": [
     {
-      "date": "26 ноя",
-      "views": 0,
-      "opens": 0,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Криптобиржа для новичка: лимит 300 000 ₽ и налог на доход",
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "date": "19 апр",
-      "views": 36,
-      "opens": 5,
-      "reads": 1,
-      "comments": 0,
-      "likes": 0,
-      "title": "Сантехник в квитанции ЖКХ: за что придётся платить",
-      "rubric": "dom-i-byt"
-    },
-    {
-      "date": "1 апр",
-      "views": 18,
-      "opens": 0,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Маркировка товаров для дома с апреля 2027: что проверять",
-      "rubric": "dom-i-byt"
-    },
-    {
-      "date": "1 мар",
-      "views": 21,
-      "opens": 0,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "«Честный знак» остановит продажи за три дня: как это защитит",
-      "rubric": "dom-i-byt"
-    },
-    {
-      "date": "15 дек",
-      "views": 9,
+      "date": "20 дек",
+      "views": 2,
       "opens": 1,
       "reads": 0,
       "comments": 0,
       "likes": 0,
-      "title": "УК через Госуслуги: заявка фиксируется и срок ответа виден",
+      "title": "Хлеб в магазине или свой: считаем себестоимость",
       "rubric": "dom-i-byt"
     },
     {
-      "date": "1 июл",
-      "views": 25,
-      "opens": 1,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Субсидия на ЖКХ: как посчитать право и оформить без ошибок",
-      "rubric": "dom-i-byt"
-    },
-    {
-      "date": "1 июл",
-      "views": 21,
+      "date": "19 дек",
+      "views": 8,
       "opens": 2,
       "reads": 0,
       "comments": 0,
       "likes": 0,
-      "title": "Перепланировка в 2026: что действительно обязаны согласовать и чем грозит самовольная",
+      "title": "Ремонт подъезда: кто платит и как заставить УК",
       "rubric": "dom-i-byt"
     },
     {
-      "date": "1 янв",
-      "views": 116,
-      "opens": 4,
+      "date": "19 мар",
+      "views": 40,
+      "opens": 1,
       "reads": 0,
       "comments": 0,
       "likes": 0,
-      "title": "НДС 22% на зарубежные посылки: что подорожает с 2027 года",
-      "rubric": "dom-i-byt"
+      "title": "Микротранзакции: как не потратить лишнего",
+      "rubric": "igry"
     },
     {
-      "date": "1 июл",
-      "views": 1302,
-      "opens": 14,
-      "reads": 5,
+      "date": "12 мар",
+      "views": 35,
+      "opens": 1,
+      "reads": 0,
       "comments": 0,
       "likes": 0,
-      "title": "ЖКХ с 1 июля 2027: платёж вырастет на 11% в среднем, по регионам — до 20,5%",
+      "title": "Игры для детей: на что смотреть родителям",
+      "rubric": "igry"
+    },
+    {
+      "date": "19 дек",
+      "views": 14,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Игры на 20–30 минут: что выбрать для короткой сессии",
+      "rubric": "igry"
+    },
+    {
+      "date": "21 апр",
+      "views": 69,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Сколько стоит играть легально: подписки, распродажи, регионы",
+      "rubric": "igry"
+    },
+    {
+      "date": "19 дек",
+      "views": 7,
+      "opens": 3,
+      "reads": 1,
+      "comments": 0,
+      "likes": 0,
+      "title": "Плесень в ванной: почему возвращается и как убрать навсегда",
       "rubric": "dom-i-byt"
     },
     {
-      "date": "14 дек",
-      "views": 274,
+      "date": "19 дек",
+      "views": 64,
       "opens": 3,
       "reads": 0,
       "comments": 0,
       "likes": 0,
-      "title": "Игры 2027 года на ПК: 16 или 32 ГБ, SSD и видеопамять",
-      "rubric": "igry"
+      "title": "Накипь в чайнике: чем убрать и почему она возвращается",
+      "rubric": "dom-i-byt"
     },
     {
-      "date": "14 дек",
-      "views": 298,
-      "opens": 2,
-      "reads": 0,
+      "date": "19 дек",
+      "views": 108,
+      "opens": 4,
+      "reads": 1,
       "comments": 0,
       "likes": 0,
-      "title": "Игровые подписки в 2027: Game Pass, PS Plus и что выгодно на самом деле",
-      "rubric": "igry"
-    },
-    {
-      "date": "14 дек",
-      "views": 205,
-      "opens": 2,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "НДФЛ с вкладов и дивидендов в 2027: как считается новая ставка",
-      "rubric": "rabota-i-dohod"
+      "title": "Кухонные лайфхаки, которые реально экономят время",
+      "rubric": "dom-i-byt"
     },
     {
       "date": "31 дек",
-      "views": 79,
+      "views": 95,
+      "opens": 13,
+      "reads": 4,
+      "comments": 0,
+      "likes": 0,
+      "title": "Новогодний стол 2027: что приготовить 31 декабря, а что оставить на 1 января",
+      "rubric": "novyj-god"
+    },
+    {
+      "date": "31 дек",
+      "views": 21,
       "opens": 2,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Новогодние игры для компании: что запустить на 20–30 минут",
-      "rubric": "igry"
-    },
-    {
-      "date": "19 ноя",
-      "views": 989,
-      "opens": 22,
-      "reads": 10,
-      "comments": 0,
-      "likes": 0,
-      "title": "GTA 6: 5 ошибок новичков в первые дни — миссии, деньги, карта",
-      "rubric": "igry"
-    },
-    {
-      "date": "14 дек",
-      "views": 38,
-      "opens": 1,
-      "reads": 1,
-      "comments": 0,
-      "likes": 0,
-      "title": "Удалённая работа: 7 вопросов к вакансии до отклика",
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "date": "13 авг",
-      "views": 375,
-      "opens": 3,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Удалёнка в 2026: 5% вакансий и 15% желающих",
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "date": "13 ноя",
-      "views": 871,
-      "opens": 7,
       "reads": 2,
       "comments": 0,
       "likes": 0,
-      "title": "Тринадцатая зарплата: куда деть, чтобы не растворилась",
-      "rubric": "rabota-i-dohod"
+      "title": "Новогодний стол 2027: что приготовить 31 декабря, а что оставить на 1 января · часть 1 из 12",
+      "rubric": "novyj-god"
     },
     {
-      "date": "13 дек",
-      "views": 531,
-      "opens": 7,
-      "reads": 5,
-      "comments": 0,
-      "likes": 0,
-      "title": "Резюме в 2027: что убрать, что добавить, чтобы вас прочитали",
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "date": "13 дек",
-      "views": 199,
+      "date": "24 мая",
+      "views": 21,
       "opens": 2,
       "reads": 1,
       "comments": 0,
       "likes": 0,
-      "title": "Первый заказ на фрилансе: где искать, когда портфолио ещё нет",
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "date": "13 дек",
-      "views": 5671,
-      "opens": 18,
-      "reads": 5,
-      "comments": 0,
-      "likes": 0,
-      "title": "Новогодний бюджет: 37 300 ₽ в среднем и 7 300 ₽ сверху, если брать в кредит",
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "date": "13 дек",
-      "views": 345,
-      "opens": 2,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Новогодние плейлисты: как собрать музыку, которая не надоест к полуночи",
-      "rubric": "muzyka"
-    },
-    {
-      "date": "13 дек",
-      "views": 123,
-      "opens": 2,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Налоговый вычет за обучение: как вернуть 13% и не потерять документы",
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "date": "13 дек",
-      "views": 297,
-      "opens": 2,
-      "reads": 1,
-      "comments": 0,
-      "likes": 0,
-      "title": "Как слушать много музыки легально и платить меньше",
-      "rubric": "muzyka"
-    },
-    {
-      "date": "13 дек",
-      "views": 181,
-      "opens": 4,
-      "reads": 2,
-      "comments": 0,
-      "likes": 0,
-      "title": "Как отвечать на вопрос о зарплате на собеседовании: вилка и три цифры",
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "date": "1 янв",
-      "views": 54,
-      "opens": 1,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Эвакуация по-новому: 15 минут через Госуслуги, чтобы успеть забрать машину",
-      "rubric": "karta-i-put"
-    },
-    {
-      "date": "13 дек",
-      "views": 5,
-      "opens": 2,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Хранение овощей зимой: температуры, ящики и ошибки на балконе",
+      "title": "Как уменьшить расход воды без потери комфорта",
       "rubric": "dom-i-byt"
     },
     {
-      "date": "13 дек",
-      "views": 371,
-      "opens": 2,
-      "reads": 1,
+      "date": "19 дек",
+      "views": 22,
+      "opens": 1,
+      "reads": 0,
       "comments": 0,
       "likes": 0,
-      "title": "Зимняя дорога: 8 правил, которые реально спасают",
+      "title": "Квартира к зиме: окна, отопление, влажность",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "19 дек",
+      "views": 13,
+      "opens": 2,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Покраска стен своими руками: что купить и как не испортить",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "19 дек",
+      "views": 54,
+      "opens": 2,
+      "reads": 2,
+      "comments": 0,
+      "likes": 0,
+      "title": "Как выбрать стиральную машину: 6 важных параметров",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "19 дек",
+      "views": 9,
+      "opens": 0,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Как выбрать плитку для кухни: 6 параметров",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "14 янв",
+      "views": 15,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Шумоизоляция в квартире: 3 системы, цены за м² и норматив 52 дБ",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "19 дек",
+      "views": 7,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Штрафы зимой: что ловит камера, а за что остановит инспектор",
       "rubric": "karta-i-put"
     },
     {
-      "date": "13 дек",
+      "date": "19 дек",
       "views": 8,
       "opens": 1,
       "reads": 0,
       "comments": 0,
       "likes": 0,
-      "title": "Домашняя аптечка: что должно быть, что просрочено и как хранить",
+      "title": "Что сделать на даче зимой: снег, обрезка и проверка печи",
       "rubric": "dom-i-byt"
     },
     {
-      "date": "17 дек",
-      "views": 880,
-      "opens": 0,
-      "reads": 0,
-      "comments": 0,
-      "likes": 0,
-      "title": "Подарочные карты и распродажи Steam: где реально экономия, а где потеря",
-      "rubric": "igry"
-    },
-    {
-      "date": "18 дек",
-      "views": 38,
+      "date": "19 дек",
+      "views": 3,
       "opens": 2,
       "reads": 0,
       "comments": 0,
       "likes": 0,
-      "title": "Какую консоль выбрать в 2027 году: расчёт по цене владения",
+      "title": "Сосульки с крыши: кто заплатит за разбитую машину и травму",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "1 окт",
+      "views": 9,
+      "opens": 2,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Семейная ипотека 2027: от 2% до 12% — как ставка зависит от детей",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "18 дек",
+      "views": 2,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Сосульки с крыши: кто заплатит за разбитую машину и травму · часть 1 из 13",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "28 сен",
+      "views": 68,
+      "opens": 2,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Отпуск в 2027: когда брать и сколько копить",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "30 ноя",
+      "views": 46,
+      "opens": 4,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Налог на имущество 2027: перерасчёт за 2025 год и новые льготы",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "9 янв",
+      "views": 57,
+      "opens": 2,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
       "rubric": "igry"
+    },
+    {
+      "date": "29 июл",
+      "views": 40,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Фильтры для воды в квартире: какие нужны и сколько стоят",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "1 июл",
+      "views": 242,
+      "opens": 2,
+      "reads": 2,
+      "comments": 0,
+      "likes": 0,
+      "title": "Микрозайм самозанятому: что изменится в 2027 году и как не переплатить · часть 1 из 9",
+      "rubric": "rabota-i-dohod"
+    },
+    {
+      "date": "1 янв",
+      "views": 20,
+      "opens": 0,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Уход за пожилыми родителями: 5 шагов, 1 413,86 ₽ и 1,8 балла за год",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "18 дек",
+      "views": 138,
+      "opens": 3,
+      "reads": 1,
+      "comments": 0,
+      "likes": 0,
+      "title": "Утепление квартиры: что даёт эффект, а что нет",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "27 сен",
+      "views": 32,
+      "opens": 2,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Тревога: 5 техник, которые работают за 5 минут, и когда нужен врач",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "18 дек",
+      "views": 118,
+      "opens": 2,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Теплица своими руками: каркас, плёнка и цены в 2027 году",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "18 дек",
+      "views": 9710,
+      "opens": 29,
+      "reads": 2,
+      "comments": 0,
+      "likes": 0,
+      "title": "Сухие завтраки: 30–40% сахара — вред или польза и кому не подходит",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "17 дек",
+      "views": 7,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Сроки годности: что означает дата на упаковке и что делать с просрочкой",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "17 дек",
+      "views": 33829,
+      "opens": 286,
+      "reads": 51,
+      "comments": 0,
+      "likes": 1,
+      "title": "Ремонт ванной в 2027: из чего складывается смета",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "1 янв",
+      "views": 19139,
+      "opens": 939,
+      "reads": 357,
+      "comments": 1,
+      "likes": 3,
+      "title": "Продукты на неделю: как уложиться в 5 000 ₽ и где бюджет утекает",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "30 ноя",
+      "views": 6,
+      "opens": 0,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Почему яйца и курица дорожают: 114,62 ₽ за десяток и чем заменить",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "7 дек",
+      "views": 2322,
+      "opens": 10,
+      "reads": 2,
+      "comments": 0,
+      "likes": 0,
+      "title": "Почему зимой овощи дорожают: что покупать выгодно",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "5 фев",
+      "views": 143,
+      "opens": 31,
+      "reads": 17,
+      "comments": 0,
+      "likes": 0,
+      "title": "RTX 50 Super отменили: что будет с ценами на видеокарты в 2027",
+      "rubric": "?"
+    },
+    {
+      "date": "19 ноя",
+      "views": 3706,
+      "opens": 142,
+      "reads": 37,
+      "comments": 0,
+      "likes": 1,
+      "title": "GTA 6: 10 мест на карте, которые все пропускают",
+      "rubric": "igry"
+    },
+    {
+      "date": "17 дек",
+      "views": 5370,
+      "opens": 21,
+      "reads": 6,
+      "comments": 0,
+      "likes": 0,
+      "title": "Подрядчик на ремонт: 8 проверок, которые занимают 15 минут",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "17 дек",
+      "views": 53,
+      "opens": 2,
+      "reads": 1,
+      "comments": 0,
+      "likes": 0,
+      "title": "Аренда квартиры: что проверить в договоре, чтобы не потерять залог",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "17 дек",
+      "views": 4,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Аренда квартиры: что проверить в договоре, чтобы не потерять залог · часть 1 из 11",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "13 ноя",
+      "views": 17135,
+      "opens": 411,
+      "reads": 58,
+      "comments": 0,
+      "likes": 1,
+      "title": "Подросток и разговор: 15 минут без оценки и 3 границы",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "17 дек",
+      "views": 205,
+      "opens": 0,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Подготовка квартиры к продаже: что окупается",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "17 дек",
+      "views": 107,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Подарочные карты: где теряются деньги",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "1 сен",
+      "views": 66,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Платные медуслуги по новым правилам: что проверить в договоре",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "17 дек",
+      "views": 45,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Обогреватель для дачи: какой безопаснее и дешевле",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "17 дек",
+      "views": 1775,
+      "opens": 16,
+      "reads": 8,
+      "comments": 0,
+      "likes": 0,
+      "title": "Ламинат в 2027: класс, толщина, подложка и цена за м²",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "11 дек",
+      "views": 478,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Главные игровые новости декабря: 8 наград GTA 6, релиз Path of Exile 2 и утечка EVE Online",
+      "rubric": "igry"
+    },
+    {
+      "date": "1 фев",
+      "views": 90,
+      "opens": 2,
+      "reads": 2,
+      "comments": 0,
+      "likes": 0,
+      "title": "Пенсии в 2027: двойная индексация 6,8% и 3,3% — сколько добавится · часть 1 из 16",
+      "rubric": "rabota-i-dohod"
+    },
+    {
+      "date": "16 дек",
+      "views": 111,
+      "opens": 3,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "GTA 6: какие машины стоят своих денег",
+      "rubric": "igry"
+    },
+    {
+      "date": "16 дек",
+      "views": 45,
+      "opens": 2,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "GTA 6: какие машины стоят своих денег · часть 1 из 13",
+      "rubric": "igry"
+    },
+    {
+      "date": "18 ноя",
+      "views": 176,
+      "opens": 6,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "GTA 6: как поднять деньги быстро после финала",
+      "rubric": "igry"
+    },
+    {
+      "date": "26 ноя",
+      "views": 88,
+      "opens": 3,
+      "reads": 2,
+      "comments": 0,
+      "likes": 0,
+      "title": "Консоль или ПК в 2027: что выгоднее",
+      "rubric": "igry"
+    },
+    {
+      "date": "16 дек",
+      "views": 40,
+      "opens": 2,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Кофе дома против кофейни: расчёт за год и когда выгоднее купить чашку",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "16 дек",
+      "views": 12,
+      "opens": 1,
+      "reads": 0,
+      "comments": 0,
+      "likes": 0,
+      "title": "Что заморозить на зиму: список продуктов, сроки и упаковка · часть 1 из 10",
+      "rubric": "dom-i-byt"
+    },
+    {
+      "date": "15 дек",
+      "views": 77,
+      "opens": 2,
+      "reads": 2,
+      "comments": 0,
+      "likes": 0,
+      "title": "Конфеты и сладости к Новому году: цена за килограмм и 5 проверок на коробке",
+      "rubric": "novyj-god"
+    },
+    {
+      "date": "1 сен",
+      "views": 74,
+      "opens": 3,
+      "reads": 1,
+      "comments": 0,
+      "likes": 0,
+      "title": "Капремонт лифтовых шахт с 1 сентября 2027: что оплатит фонд",
+      "rubric": "dom-i-byt"
     }
   ]
 }
