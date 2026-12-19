@@ -106,8 +106,8 @@ def trend_slugs() -> set:
 def is_trend_row(row: dict) -> bool:
     return str(row.get("slug") or "") in trend_slugs()
 
-SLOT_TIMES = tuple(dt.time(h, 0) for h in (8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 20, 22))
-SLOT_LABELS = ("08:00", "09:00", "10:00", "11:00", "12:00", "14:00", "15:00", "16:00", "17:00", "18:00", "20:00", "22:00")  # 12 слотов: 10 обычных + 2 трендовых
+SLOT_TIMES = tuple(dt.time(h, 0) for h in (8, 10, 12, 14, 16, 18, 20, 22))
+SLOT_LABELS = ("08:00", "10:00", "12:00", "14:00", "16:00", "18:00", "20:00", "22:00")  # 8 слотов: каждые 2 часа (было 12)х
 SLOT_WINDOW_MIN = 120          # окно догоняющей публикации после начала слота
 MIN_TEXT_CHARS = 400           # правило: текст не короче 400 знаков
 
@@ -391,14 +391,37 @@ def write_captcha_state(**fields) -> dict:
     if prev.get("resume_count") and "resume_count" not in fields:
         data["resume_count"] = prev["resume_count"]
     data.update({k: v for k, v in fields.items() if v is not None})
+    data["last_captcha_at"] = now
     data["updated_at"] = now
     atomic_write_json(CAPTCHA_STATE, data)
     return data
 
 
 def clear_captcha_state(reason: str) -> None:
-    atomic_write_json(CAPTCHA_STATE, {"state": CLEAR, "state_ru": "нет ожидания",
-                                      "cleared_at": iso_now(), "reason": reason})
+    prev = load_captcha_state()
+    data = {"state": CLEAR, "state_ru": "нет ожидания",
+            "cleared_at": iso_now(), "reason": reason}
+    if prev.get("last_captcha_at"):
+        data["last_captcha_at"] = prev["last_captcha_at"]
+    atomic_write_json(CAPTCHA_STATE, data)
+
+
+CAPTCHA_COOLDOWN_MIN = 150  # пауза после эпизода капчи: Дзен не трогаем 2,5 часа
+
+
+def captcha_cooldown_left() -> float:
+    """Сколько минут ещё действует пауза после последней капчи."""
+    st = load_captcha_state()
+    la = st.get("last_captcha_at")
+    if not la:
+        return 0.0
+    try:
+        when = dt.datetime.fromisoformat(la)
+        now = dt.datetime.now(when.tzinfo) if when.tzinfo else dt.datetime.now()
+        mins = (now - when).total_seconds() / 60.0
+    except Exception:
+        return 0.0
+    return max(0.0, CAPTCHA_COOLDOWN_MIN - mins)
 
 
 # --- Telegram ----------------------------------------------------------------
@@ -1969,7 +1992,7 @@ def notify_rework(items: list[tuple[dict, list[str]]]) -> None:
     notify("\n".join(lines))
 
 
-MIN_GAP_MINUTES = 55   # пауза между публикациями (анти-спам)
+MIN_GAP_MINUTES = 100   # пауза между публикациями (анти-спам); было 55
 
 
 def last_published_at():
@@ -2064,6 +2087,12 @@ def cmd_publish(args: list[str]) -> dict:
         print("капча ждёт подтверждения (pubid %s). Сначала: "
               "python scripts/dzen_publish_api.py resume" % pend)
         return {"status": "blocked_captcha", "waiting": pend}
+
+    if not force:
+        _cd = captcha_cooldown_left()
+        if _cd > 0:
+            print("пауза после капчи: ещё %.0f мин — Дзен не трогаем" % _cd)
+            return {"status": "captcha_cooldown", "left_min": round(_cd)}
 
     if slot_used(when) and not force:
         used = slot_used(when)
