@@ -95,6 +95,12 @@ RUBRICS: dict[str, tuple[str, str, str]] = {
         "не переплачивая за подписки.",
         "muzyka",
     ),
+    "novyj-god": (
+        "Новый год",
+        "Новогодний стол, подарки, гирлянды и бюджет: что приготовить, что подарить "
+        "и как встретить праздник без долгов и хлопот.",
+        "novyj-god",
+    ),
 }
 RUBRIC_ORDER = ["rabota-i-dohod", "ii-instrumenty", "dom-i-byt",
                 "karta-i-put", "igry", "muzyka"]

@@ -1,6 +1,20 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-19T11:46:17+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-19T12:32:58+03:00",
+ "pubid": "6b264eb918013141bd1f4c88",
+ "title": "Новогодний стол 2027: что приготовить 31 декабря, а что оставить на 1 января",
+ "slot": "2026-12-19 12:32",
+ "screenshot": "shots\\captcha-20261219-123255-6b264eb9.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJSR2x5SllydVgycXlXdkVYIiwia2lkIjoiZjg0ODFkNWUtMjNlNy00MzE1LThjNjQtOWE2M2UwNGU1MjNjIiwidGFnIjoicHdNVk9IbHJXc3l3MzdHdE9nRDlGdyIsInppcCI6IkRFRiJ9.rkjcOV51Zju5qgnwxLsqBWiQKHSWFkcOuWry_HvpUfw.342MYBIBvz7-M31p.ic0yV-dKf7xuC27Ufg4_AGf2aLrc6X1BOsdrBf1YdU76b9HFRvp0_m55QhuV-QiVKcgQNrfDYCmvEbSTBENysPhTYMAJ6qYLSkvaOBS8PL40e5g1ww-D3i3-VQ6lAZzZwwDy2ErC_ccfnxgCb7pmcTkb16YO0KJdKz0sRnKGkC6AUK6QeO0s9iBN4RareJdTkeGk-XeMqQ6xn30CMvETZhP65W97ujhlukDDo7QrLSd_yEe5UhYe0qOxLDBEx88S7x0-g3zNacvOQE0fQVOaqUL5_N6Dj5A3cbjv4WiX1gON6GIqgbUsOdG0F_aK1CKucKe8syegsyZprBgcyvpFKC0tChQAkjHjYFsz4MiAE8miWpcosITanbt7YU02vc9K5QQDHaE4Ttx1K2csWPabtmQry9RZtOofXQ3pxXTiVtnKuUiC_Oz1DezVrCOD176NVluE0Vqafa_YBmzYTyrigCIDndDUWz771N4nItbKgsd0cJZzLBnxC0lh3dSAoixCaJwc2wusOd5UoWHqKAkDCOFTbpcZ-w-TIukMsQQvBV6MTAKqOa0SGE029PZjDIUAwsMnHg1jiIwm5Yd3ql1yEOhdFaYHE6ZaZEOFZCfBC0P3iMGHEjHsc5bEOFdBcXVtZK1GWvEItwQbBFJpYO01Xmjzka6TbLdzJboADQOKh2thzW_MV2jJLGnxMkZQN0gn_AnF7zbyUTCasn1rJfQaZFIiAQhpqvQolz8xAaWjAMvc8TVRUr9GLaj0UfA8a3Ba9rTc1rGSgceqDPsLdT41QGHhN3-KqiQR7GCgbKcHUhY-MiltFOGglkqChZtm701eus0vk6TVGGT0lI3uvQvWeqd_DcEhPatKBFt9k_jVZYaOHzyY5eIswWArR7h26uXa1FlghaLjJytM_fDDi9TikwoH_kavCSKasXs5DrT4eC9Dg8iw7y8rDEdWDRbpnr8ek83lwubBngQqhljhZi6T7UR_xRdwhI3cmPUuKJivA7AFsutnb9Zv0p97SzkzOiY6ClJ3nlYyQqG_lKDJR1BI-2zGdSkGztC2XWv_zKbbyjwIhrjEeKJt8MFXXMc9RaTcXWoyDx09D0SwoTDsqdfNdVznW5nseADgjvyrJwdncZ5E9F8DeaJ0BoUAxuy-szGC4xtfHky9UxBLI6k7WEWQnqhqmH3jWZ_wNtXO2mnfaJxiqEm0NcRFgpxCufkb63BwO4wrvx3_mZTpsS00Y-6J2bE-kcvNPFSvbUCvz8-qDW8R-qd34BTLanSgdklFj3ZNy5q1dDw4kh7fl_t8KsM8cjoQVtAz_nCI2dyW4Yxp2hkEH424Fg.KrZ99B487FF_h0S8wmTE5A&variant=popup&blank=1&expired_at=1797673074&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "ответ API: captcha-required-error",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "updated_at": "2026-12-19T12:32:58+03:00"
 }
