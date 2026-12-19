@@ -198,10 +198,10 @@ def check(article) -> tuple[int, list[tuple[str, str]]]:
         if article.kind != "note" and len(nums) < 8:
             add("high", "мало цифр с единицами: %d (нужно 8+)" % len(nums), 12)
 
-        official = ("gov.ru", "garant.ru", "rg.ru", "cbr.ru", "kremlin.ru", "consultant.ru", "sfr.gov.ru", "nalog.gov.ru", "minpromtorg.gov.ru", "minstroyrf.gov.ru", "gkhnews", "mos.ru", "duma.gov.ru", "rospotrebnadzor.ru", "rospn.gov.ru", "mchs.gov.ru", "gibdd.ru", "playstation.com", "xbox.com", "store.steampowered.com", "rockstargames.com")
+        official = ("gov.ru", "garant.ru", "rg.ru", "cbr.ru", "kremlin.ru", "consultant.ru", "sfr.gov.ru", "nalog.gov.ru", "minpromtorg.gov.ru", "minstroyrf.gov.ru", "gkhnews", "mos.ru", "duma.gov.ru", "rospotrebnadzor.ru", "rospn.gov.ru", "mchs.gov.ru", "gibdd.ru", "playstation.com", "xbox.com", "store.steampowered.com", "rockstargames.com", "pravo.gov.ru", "government.ru", "mintrud.gov.ru", "rosstat.gov.ru", "rkn.gov.ru", "gosuslugi.ru", "rostrud.gov.ru", "minfin.gov.ru", "economy.gov.ru", "мвд.рф", "fssp.gov.ru", "nalog.ru", "gosduma.gov.ru")
         off = sum(1 for u in re.findall(r"https?://[^\s)]+", body) if any(d in u for d in official))
-        if article.kind != "note" and off < 2:
-            add("medium", "мало первоисточников (официальных): %d" % off, 10)
+        if article.kind != "note" and off < 3:
+            add("medium", "мало первоисточников (официальных): %d (нужно 3+)" % off, 10)
 
         if article.kind != "note" and not re.search(r"(например|пример|расч[её]т|посчитаем|считаем|если .{0,40} руб)", low):
             add("low", "нет примера или расчёта", 6)

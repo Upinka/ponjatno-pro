@@ -29,7 +29,10 @@ WATER = ["важно отметить", "в современном мире", "�
 OFFICIAL = ("gov.ru", "garant.ru", "rg.ru", "cbr.ru", "kremlin.ru", "consultant.ru",
             "sfr.gov.ru", "nalog.gov.ru", "minpromtorg.gov.ru", "minstroyrf.gov.ru",
             "mos.ru", "duma.gov.ru", "rospotrebnadzor.ru", "mchs.gov.ru",
-            "gibdd.ru", "playstation.com", "xbox.com", "store.steampowered.com", "rockstargames.com")
+            "gibdd.ru", "playstation.com", "xbox.com", "store.steampowered.com", "rockstargames.com",
+            "pravo.gov.ru", "government.ru", "mintrud.gov.ru", "rosstat.gov.ru", "rkn.gov.ru",
+            "gosuslugi.ru", "rostrud.gov.ru", "minfin.gov.ru", "economy.gov.ru", "мвд.рф",
+            "fssp.gov.ru", "nalog.ru", "gosduma.gov.ru")
 
 
 def check(a) -> tuple[bool, list[str]]:
@@ -65,8 +68,8 @@ def check(a) -> tuple[bool, list[str]]:
         if len(links) < 4:
             bad.append("ссылок на источники %d, нужно 4+" % len(links))
         off = sum(1 for u in links if any(d in u for d in OFFICIAL))
-        if off < 2:
-            bad.append("официальных источников %d, нужно 2+" % off)
+        if off < 3:
+            bad.append("официальных источников %d, нужно 3+" % off)
         if not re.search(r"!\[[^\]]*\]\(/static/[^)]+\)", body):
             bad.append("нет картинки в теле")
     water = [w for w in WATER if w in low]
