@@ -614,9 +614,9 @@ def build(clean: bool = False) -> None:
             encoding="utf-8",
         )
 
-    # --- главная: свежие, но без перекоса в одну рубрику -------------------
-    _limit = cfg.get("index_limit", 12)
-    _cap = max(2, _limit // 4)          # не больше 3 материалов одной рубрики из 12
+    # --- главная: свежее сверху + блоки по рубрикам без перекоса -----------
+    _limit = 6
+    _cap = 2
     _picked: list = []
     _cnt: dict = {}
     for _a in articles:                 # articles отсортированы от новых к старым
@@ -626,17 +626,25 @@ def build(clean: bool = False) -> None:
             continue
         _picked.append(_a)
         _cnt[_a.rubric] = _cnt.get(_a.rubric, 0) + 1
-    if len(_picked) < _limit:            # если рубрик мало — добираем свежими
-        for _a in articles:
-            if len(_picked) >= _limit:
-                break
-            if _a not in _picked:
-                _picked.append(_a)
-    _picked.sort(key=lambda z: z.date, reverse=True)
     cards = "".join(article_card(a, cfg) for a in _picked)
+
+    _by_rub: dict = {}
+    for _a in articles:
+        _by_rub.setdefault(_a.rubric, []).append(_a)
+    _blocks = []
+    for _slug in sorted(_by_rub, key=lambda s: _by_rub[s][0].date, reverse=True):
+        _items = _by_rub[_slug][:3]
+        _cards = "".join(article_card(a, cfg) for a in _items)
+        _blocks.append(
+            '<section class="home-block"><h2 class="home-block__title">'
+            '<a href="%s">%s</a></h2><div class="cards">%s</div></section>'
+            % (rel("/%s/" % _slug), ep(rubrics[_slug]["title"]), _cards))
+
     index_content = (
-        '<h1 class="page-title">%s</h1>\n<p class="page-lead">%s</p>\n<div class="cards">%s</div>'
-        % (ep(cfg["site"]["title"]), ep(cfg["site"].get("description", "")), cards)
+        '<h1 class="page-title">%s</h1>\n<p class="page-lead">%s</p>\n'
+        '<div class="cards">%s</div>\n%s'
+        % (ep(cfg["site"]["title"]), ep(cfg["site"].get("description", "")),
+           cards, "\n".join(_blocks))
     )
     (PUBLIC_DIR / "index.html").write_text(
         page_html(cfg, "%s — %s" % (cfg["site"]["title"], cfg["site"].get("tagline", "")),
