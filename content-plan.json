@@ -457,8 +457,11 @@
       "title": "Плесень в ванной: почему возвращается и как убрать навсегда",
       "rubric": "dom-i-byt",
       "angle": "влажность, вентиляция, обработка",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T07:50:21",
+      "slot": "morning",
+      "day": "2026-12-19"
     },
     {
       "slug": "kak-vybrat-plitku",
@@ -2611,5 +2614,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-19T07:46:31"
+  "updated": "2026-12-19T07:50:21"
 }
