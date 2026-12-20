@@ -1714,8 +1714,11 @@
       "title": "Бюджетникам индексация 6,8% с января 2027: кому прибавят",
       "rubric": "rabota-i-dohod",
       "angle": "кому индексируют с 1 января, кому +4% с октября, как проверить прибавку в расчётке",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-20T07:30:07",
+      "slot": "morning",
+      "day": "2026-12-20"
     },
     {
       "slug": "gpt-6-3-astra-audio-video",
@@ -2670,7 +2673,7 @@
       "title": "Пособия и выплаты с 1 января 2027 года: что нового",
       "rubric": "novosti",
       "angle": "кому, сколько и как оформить",
-      "status": "in_progress",
+      "status": "done",
       "tag": "news",
       "taken_at": "2026-12-20T05:05:20",
       "slot": "news",
@@ -2797,5 +2800,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T05:05:20"
+  "updated": "2026-12-20T07:30:07"
 }
