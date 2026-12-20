@@ -417,7 +417,7 @@ def page_html(cfg: dict, title: str, description: str, canonical: str,
         '<p class="muted">%s</p>\n'
         '<p class="muted legal">Материалы носят информационный характер и не являются '
         'юридической, медицинской или инвестиционной консультацией. '
-        '<a href="/disclaimer/">Дисклеймер</a> · <a href="/privacy/">Политика конфиденциальности</a></p>\n'
+        '<a href="/redakciya/">Редакция и контакты</a> · <a href="/disclaimer/">Дисклеймер</a> · <a href="/privacy/">Политика конфиденциальности</a></p>\n'
         '</footer>\n%s%s</body>\n</html>\n'
         % (rel("/"), ep(site["title"]), ep(site.get("tagline", "")),
            nav_html(cfg["rubrics"], active), ad_top, content, ad_bottom,
@@ -719,9 +719,29 @@ def build(clean: bool = False) -> None:
         '<a href="%s" rel="noopener">@ponjatnopro</a>.</p>'
         '<p>Дата последнего обновления: 19 декабря 2026 года.</p>'
     ) % ep(cfg.get("links", {}).get("telegram", "https://t.me/ponjatnopro"))
+    _redakciya = (
+        '<p>«Понятно про» — информационный проект о ЖКХ, деньгах, ремонте, быте, играх и технологиях. '
+        'Мы разбираем законы, тарифы и правила со ссылками на первоисточники.</p>'
+        '<h2>Выходные данные</h2>'
+        '<ul>'
+        '<li>Издание: «Понятно про»</li>'
+        '<li>Сайт: <a href="https://ponjatno-pro.ru/">ponjatno-pro.ru</a></li>'
+        '<li>Канал в Дзене: dzen.ru/ponjatno-pro.ru</li>'
+        '<li>Телеграм-канал: <a href="%s" rel="noopener">@ponjatnopro</a></li>'
+        '</ul>'
+        '<h2>Контакты редакции</h2>'
+        '<p>Связь с редакцией — через Телеграм-канал <a href="%s" rel="noopener">@ponjatnopro</a> '
+        '(сообщения читаются). Электронная почта и сведения об учредителе — по запросу через Telegram.</p>'
+        '<h2>Как мы работаем</h2>'
+        '<p>Материалы готовит редакция «Понятно про». В каждой статье — ссылки на источники с датами. '
+        'Нашли неточность — напишите в Telegram, мы исправим и укажем дату правки.</p>'
+        '<p>Дата последнего обновления: 21 декабря 2026 года.</p>'
+    ) % (ep(cfg.get("links", {}).get("telegram", "https://t.me/ponjatnopro")),
+          ep(cfg.get("links", {}).get("telegram", "https://t.me/ponjatnopro")))
     for _p_slug, _p_title, _p_body in (
             ("privacy", "Политика конфиденциальности", _privacy),
-            ("disclaimer", "Дисклеймер", _disclaimer)):
+            ("disclaimer", "Дисклеймер", _disclaimer),
+            ("redakciya", "Редакция и контакты", _redakciya)):
         _p_html = ('<article class="post"><h1 class="post__title">%s</h1>\n%s</article>'
                    % (ep(_p_title), _p_body))
         _p_dir = PUBLIC_DIR / _p_slug
