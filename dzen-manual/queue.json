@@ -3302,5 +3302,18 @@
   "cover": "novogodnij-stol-2026-ceny.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b27e42445e6973def48f6f4",
+  "title": "Концерты в 2026–2027: на что смотреть и как не переплатить",
+  "chars": 6720,
+  "cover_id": "6b27e431245a6706cd10d3c7",
+  "draft_tags": [],
+  "article": "content\\muzyka\\muzyka-koncerty-2026.md",
+  "slug": "muzyka-koncerty-2026",
+  "tags": "концерты, билеты, Пушкинская карта, переплата",
+  "cover": "muzyka-koncerty-2026.jpg",
+  "rubric": "muzyka",
+  "priority": 3
  }
 ]
