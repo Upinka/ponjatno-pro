@@ -888,7 +888,7 @@
       "title": "Апгрейд компьютера: что менять первым",
       "rubric": "igry",
       "angle": "процессор или диск, когда пора",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-20T11:15:13",
       "slot": "midday",
@@ -1992,8 +1992,11 @@
       "title": "Ужин за 30 минут: 7 блюд из простых продуктов",
       "rubric": "dom-i-byt",
       "angle": "список, себестоимость, замена",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T11:22:38",
+      "slot": "midday",
+      "day": "2026-12-20"
     },
     {
       "slug": "kak-ne-pereplachivat-za-dostavku-edy",
@@ -2818,5 +2821,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T11:15:13"
+  "updated": "2026-12-20T11:22:38"
 }

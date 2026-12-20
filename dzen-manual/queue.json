@@ -3204,5 +3204,18 @@
   "cover": "kak-otkryt-ip-i-ne-popast-na-shtrafy.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b278f22d6c54d2adc9f3fdb",
+  "title": "Апгрейд компьютера: что менять первым",
+  "chars": 11076,
+  "cover_id": "6b278f2ea5b8bd103a2d30a3",
+  "draft_tags": [],
+  "article": "content\\igry\\apgrejd-pk.md",
+  "slug": "apgrejd-pk",
+  "tags": "апгрейд, ПК, видеокарта, SSD",
+  "cover": "apgrejd-pk.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
