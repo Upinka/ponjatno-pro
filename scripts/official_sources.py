@@ -41,6 +41,8 @@ PLATFORMS = (
     "playstation.com", "xbox.com", "store.steampowered.com", "rockstargames.com",
     "nintendo.com", "epicgames.com", "ea.com", "ubisoft.com", "cdprojektred.com",
     "store.epicgames.com", "news.xbox.com",
+    # Российские ИИ-платформы и их разработчики — первоисточники по моделям
+    "giga.chat", "sber.ru", "cloud.ru",
     # Производители техники — первоисточники по характеристикам
     "nvidia.com", "amd.com", "intel.com", "microsoft.com", "apple.com", "samsung.com",
 )

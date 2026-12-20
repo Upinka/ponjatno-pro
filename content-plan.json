@@ -988,8 +988,11 @@
       "title": "GigaChat 4: нейросеть, которая работает часами без вас",
       "rubric": "ii-instrumenty",
       "angle": "что значит агентный режим, кому он нужен и что не стоит ему доверять",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-20T13:30:29",
+      "slot": "news",
+      "day": "2026-12-20"
     },
     {
       "slug": "gigachat-4-37b-lokalno",
@@ -2821,5 +2824,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T11:30:25"
+  "updated": "2026-12-20T13:30:29"
 }
