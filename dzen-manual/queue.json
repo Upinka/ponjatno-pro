@@ -3289,5 +3289,18 @@
   "cover": "kak-ne-pereplachivat-za-dostavku-edy.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b27e2dd06240030ddd740d4",
+  "title": "Новогодний стол — 2027: сколько стоит и как сэкономить",
+  "chars": 6678,
+  "cover_id": "6b27e2ea983f4b326585a67b",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodnij-stol-2026-ceny.md",
+  "slug": "novogodnij-stol-2026-ceny",
+  "tags": "Новый год, продукты, бюджет, экономия",
+  "cover": "novogodnij-stol-2026-ceny.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]

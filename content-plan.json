@@ -423,8 +423,11 @@
       "title": "Концерты в 2026: на что смотреть и как не переплатить",
       "rubric": "muzyka",
       "angle": "перепродажа, акустика зала, время покупки",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-20T17:18:48",
+      "slot": "evening",
+      "day": "2026-12-20"
     },
     {
       "slug": "muzyka-kak-podderzhat-artista",
@@ -1821,7 +1824,7 @@
       "title": "Новогодний стол 2026: сколько стоит и как сэкономить",
       "rubric": "novyj-god",
       "angle": "бюджет, меню, закупки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-20T17:12:45",
       "slot": "evening",
@@ -2833,5 +2836,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T17:12:45"
+  "updated": "2026-12-20T17:18:48"
 }
