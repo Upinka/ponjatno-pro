@@ -3785,5 +3785,41 @@
   "cover": true,
   "cover_id": "6b22913ab5c14427cb2da9a8",
   "cover_image": "pub_6b21b237e8839740b0271034_6b22913ab5c14427cb2da9a8"
+ },
+ "6b278dd5245a6706cd4d01c2": {
+  "pubid": "6b278dd5245a6706cd4d01c2",
+  "title": "ИП: открытие и первые отчёты без ошибок",
+  "slug": "kak-otkryt-ip-i-ne-popast-na-shtrafy",
+  "article": "content\\rabota-i-dohod\\kak-otkryt-ip-i-ne-popast-na-shtrafy.md",
+  "url": "",
+  "published_at": "2026-12-20T22:46:17+03:00",
+  "slot": "2026-12-20 22:46",
+  "tags": [],
+  "chars": 10334,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b278dd5.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b278ddf18013141bdf502ca",
+  "cover_image": "pub_6b278dd5245a6706cd4d01c2_6b278ddf18013141bdf502ca"
+ },
+ "6b21b2aec07ea86c0cc7409e": {
+  "pubid": "6b21b2aec07ea86c0cc7409e",
+  "title": "Конфеты и сладости к Новому году: цена за килограмм и 5 проверок на коробке",
+  "slug": "novogodnie-slasti-na-stol",
+  "article": "content\\novyj-god\\novogodnie-slasti-na-stol.md",
+  "url": "",
+  "published_at": "2026-12-20T23:46:18+03:00",
+  "slot": "2026-12-20 23:46",
+  "tags": [],
+  "chars": 11465,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b2ae.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b22914f4d82620abfe16929",
+  "cover_image": "pub_6b21b2aec07ea86c0cc7409e_6b22914f4d82620abfe16929"
  }
 }

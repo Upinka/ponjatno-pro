@@ -61,7 +61,11 @@
   "tags": "Новый год, сладости, шоколад, подарки, состав",
   "cover": "novogodnie-slasti-na-stol.jpg",
   "rubric": "novyj-god",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-20T23:46:18+03:00",
+  "url": "",
+  "slot": "2026-12-20 23:46"
  },
  {
   "pubid": "6b21b2f8738a5451d91b91ec",
@@ -3219,7 +3223,11 @@
   "tags": "ИП, УСН, налоги, взносы",
   "cover": "kak-otkryt-ip-i-ne-popast-na-shtrafy.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-20T22:46:17+03:00",
+  "url": "",
+  "slot": "2026-12-20 22:46"
  },
  {
   "pubid": "6b278f22d6c54d2adc9f3fdb",

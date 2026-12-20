@@ -8,7 +8,8 @@
 Возвращает код 0 при PASS и 1 при FAIL. Пункты:
   объём, число H2, обязательные блоки, цифры с единицами, источники
   (всего и официальные), картинки, вопрос читателю, CTA, фразы-вода,
-  отсылка к следующей статье, порядок разделов, дубль темы.
+  отсылка к следующей статье, порядок разделов, дубль темы, требования Дзена
+  к заголовку/обложке/лиду/картинкам (card-preview).
 """
 from __future__ import annotations
 
@@ -89,6 +90,56 @@ def check(a) -> tuple[bool, list[str]]:
     water = [w for w in WATER if w in low]
     if water:
         bad.append("фразы-вода: " + ", ".join(water))
+
+    # --- Дзен: требования к карточке и публикации --------------------------
+    # (dzen.ru/help/ru/channel/article.html, requirements/card-preview.html)
+    title = (a.title or "").strip()
+    if len(title) > 140:
+        bad.append("заголовок %d знаков — максимум 140 (Дзен)" % len(title))
+    if len(title) < 15:
+        bad.append("заголовок %d знаков — Дзен рекомендует 15–25" % len(title))
+    if re.search(r"https?://|www\.", title):
+        bad.append("в заголовке ссылка — Дзен запрещает")
+    if title.count("!") + title.count("?") > 1:
+        bad.append("в заголовке больше одного «!»/«?» — Дзен относит это к кликбейту")
+    _letters = re.findall(r"[А-ЯЁA-Zа-яёa-z]", title)
+    _upper = re.findall(r"[А-ЯЁA-Z]", title)
+    if _letters and len(_upper) / len(_letters) > 0.5 and len(_letters) >= 12:
+        bad.append("заголовок капсом — Дзен не рекомендует")
+    for w in ("шок", "жесть", "вы не поверите", "не поверите", "сенсац", "скандал", "срочно", "ужас"):
+        if w in title.lower():
+            bad.append("кликбейт в заголовке: «%s»" % w)
+    if len(body) > 100000:
+        bad.append("текст %d знаков — максимум Дзена 100 000" % len(body))
+    _imgs = re.findall(r"!\[([^\]]*)\]\((/static/[^)]+)\)", body)
+    if len(_imgs) > 100:
+        bad.append("вложений %d — максимум Дзена 100" % len(_imgs))
+    try:
+        from PIL import Image as _Image
+        for _alt, _src in _imgs:
+            _f = ROOT / _src.lstrip("/")
+            if _f.exists():
+                with _Image.open(_f) as _im:
+                    if _im.width < 300:
+                        bad.append("картинка уже 300 px: %s (%d)" % (_src, _im.width))
+            if len(_alt) > 2000:
+                bad.append("подпись к картинке длиннее 2000 знаков")
+        _cover = getattr(a, "cover", None)
+        if _cover:
+            _cf = ROOT / "static" / "covers" / _cover
+            if _cf.exists():
+                with _Image.open(_cf) as _im:
+                    if _im.width < 300:
+                        bad.append("обложка уже 300 px: %d" % _im.width)
+    except Exception:
+        pass
+    if kind in ("article", "instruction"):
+        _blocks = [x.strip() for x in body.split("\n\n") if x.strip()]
+        _paras = [x for x in _blocks
+                  if not (x.startswith(("#", "!", "|", ">")) or re.match(r"^[-*] |^\d+\. ", x))]
+        _lead = re.sub(r"[*_`]", "", _paras[0]) if _paras else ""
+        if not (100 <= len(_lead) <= 600):
+            bad.append("первый абзац (описание карточки Дзена) %d знаков — нужно 100–600" % len(_lead))
     return (not bad), bad
 
 
