@@ -1821,8 +1821,11 @@
       "title": "Новогодний стол 2026: сколько стоит и как сэкономить",
       "rubric": "novyj-god",
       "angle": "бюджет, меню, закупки",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-20T17:12:45",
+      "slot": "evening",
+      "day": "2026-12-20"
     },
     {
       "slug": "podarki-2027-idei",
@@ -2009,7 +2012,7 @@
       "title": "Доставка еды: где наценка и когда выгоднее готовить",
       "rubric": "dom-i-byt",
       "angle": "сравнение цен, время, доставка",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-20T17:07:15",
       "slot": "evening",
@@ -2830,5 +2833,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T17:07:15"
+  "updated": "2026-12-20T17:12:45"
 }

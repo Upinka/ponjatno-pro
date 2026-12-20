@@ -3276,5 +3276,18 @@
   "cover": "noutbuk-dlja-uchyoby.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b27e1638bae4d514c0e864b",
+  "title": "Доставка еды: где наценка и когда выгоднее готовить",
+  "chars": 6745,
+  "cover_id": "6b27e17006240030ddd2ab76",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-ne-pereplachivat-za-dostavku-edy.md",
+  "slug": "kak-ne-pereplachivat-za-dostavku-edy",
+  "tags": "доставка еды, цены, готовка, бюджет",
+  "cover": "kak-ne-pereplachivat-za-dostavku-edy.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
