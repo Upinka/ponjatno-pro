@@ -110,6 +110,14 @@ def main() -> None:
         print((val.stderr or "")[-800:])
         raise SystemExit("валидатор не пройден — исправьте замечания")
 
+    # 3б. ОТК — обязательный шаблон (check_template), а не только совет в промпте
+    ct = run(["scripts/check_template.py", slug], check=False)
+    ct_lines = (ct.stdout or "").strip().splitlines()
+    print(ct_lines[-1] if ct_lines else "ОТК: нет вывода")
+    if ct.returncode != 0:
+        print("\n".join(ct_lines[-12:]))
+        raise SystemExit("ОТК (check_template) не пройден — исправьте статью и запустите снова")
+
     qc = run(["-c", (
         "import sys; sys.path.insert(0,'scripts');"
         "import quality_check as qc, build;"
