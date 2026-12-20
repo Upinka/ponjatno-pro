@@ -2659,8 +2659,11 @@
       "title": "Тарифы ЖКХ с 2027 года: что изменится в квитанции",
       "rubric": "novosti",
       "angle": "индексация, новые строки и как проверить начисление",
-      "status": "new",
-      "tag": "news"
+      "status": "in_progress",
+      "tag": "news",
+      "taken_at": "2026-12-20T05:00:04",
+      "slot": "news",
+      "day": "2026-12-20"
     },
     {
       "slug": "posobiya-vyplaty-2027-izmeneniya",
@@ -2791,5 +2794,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T01:27:24"
+  "updated": "2026-12-20T05:00:04"
 }

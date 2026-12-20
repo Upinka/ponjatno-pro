@@ -10,7 +10,11 @@
   "tags": "новости, 2027, налоги, пенсии, МРОТ",
   "cover": "novosti-yanvarya-2027-zakony.jpg",
   "rubric": "novosti",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-20T02:46:17+03:00",
+  "url": "",
+  "slot": "2026-12-20 02:46"
  },
  {
   "pubid": "6b2707ec05453b29042812e4",
