@@ -3263,5 +3263,18 @@
   "cover": "gigachat-4-avtonomnye-zadachi.jpg",
   "rubric": "ii-instrumenty",
   "priority": 2
+ },
+ {
+  "pubid": "6b27dfd606240030ddce4fe2",
+  "title": "Ноутбук для учёбы: на что смотреть",
+  "chars": 6938,
+  "cover_id": "6b27dfe41c2f000c1c94ad68",
+  "draft_tags": [],
+  "article": "content\\igry\\noutbuk-dlja-uchyoby.md",
+  "slug": "noutbuk-dlja-uchyoby",
+  "tags": "ноутбук, учёба, выбор, цена",
+  "cover": "noutbuk-dlja-uchyoby.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]

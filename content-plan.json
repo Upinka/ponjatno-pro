@@ -899,7 +899,7 @@
       "title": "Ноутбук для учёбы: на что смотреть",
       "rubric": "igry",
       "angle": "экран, батарея, вес",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-20T17:00:07",
       "slot": "evening",
@@ -2009,8 +2009,11 @@
       "title": "Доставка еды: где наценка и когда выгоднее готовить",
       "rubric": "dom-i-byt",
       "angle": "сравнение цен, время, доставка",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T17:07:15",
+      "slot": "evening",
+      "day": "2026-12-20"
     },
     {
       "slug": "ceny-na-kuricu-yaica-2027",
@@ -2827,5 +2830,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T17:00:07"
+  "updated": "2026-12-20T17:07:15"
 }
