@@ -491,10 +491,13 @@ def _split_long_text(text: str, limit: int = 3600) -> list[str]:
 
 
 def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int, list[str]]:
-    """Фото + короткая подпись, затем ПОЛНЫЙ текст статьи (частями по ~3600 знаков).
+    """Один пост: фото (обложка) + короткая подпись (заголовок + лид).
 
-    Раньше отправлялась только captions[0] из build_series — первая часть
-    («часть 1 из N»), а остальное терялось. Теперь досылаем весь текст.
+    Полный текст частями в канал НЕ отправляем: Дзен-кросспостинг
+    (@zen_sync_bot) забирает каждое сообщение канала как отдельную публикацию.
+    Текстовые части превращались в посты без обложки («В ответ на пост»),
+    а подпись с фото — в дубль. Один пост с обложкой на статью: у всех
+    публикаций в Дзене есть обложка. Полный текст — на сайте и в Дзене.
     """
     body = plain(article["body"])
     first = body.split("\n\n")[0] if body else ""
@@ -518,22 +521,12 @@ def publish_checked(token: str, channel: str, article: dict) -> tuple[dict, int,
         time.sleep(random.uniform(2.5, 6.0))  # пауза как при ручной отправке
 
     if result.get("ok"):
-        mid = (result.get("result") or {}).get("message_id")
-        parts = _split_long_text(body)
-        if parts:
-            parts[-1] = parts[-1] + (footer(article["rubric"]) or "")
-        sent = 0
-        for i, part in enumerate(parts):
-            r = send_text(token, channel, part, preview=False,
-                          reply_to=(mid if i == 0 and mid else None))
-            if r.get("ok"):
-                sent += 1
-                if i < len(parts) - 1:
-                    time.sleep(random.uniform(2.5, 6.0))  # небольшая пауза между частями
-            else:
-                after.append("не отправлена часть %d: %s" % (i + 2, str(r.get("error"))[:120]))
-                break
-        print("Telegram: полный текст — %d частей из %d" % (sent, len(parts)))
+        # ВАЖНО: только фото + подпись, без текстовых «частей».
+        # Дзен-кросспостинг (@zen_sync_bot) забирает каждое сообщение канала
+        # отдельной публикацией: текстовые части уходили в Дзен как посты
+        # БЕЗ обложки («В ответ на пост»), а подпись с фото — как дубль.
+        # Один пост с обложкой на статью — так у всех публикаций есть обложка.
+        print("Telegram: фото + подпись (один пост на статью, без частей)")
     return result, 1, after
 
 
