@@ -108,7 +108,7 @@ H2: 5–12; обязательные блоки: «Кому это не подх
 субагент-проверяющий — только при FAIL
 ```
 
-Официальные домены (32+): gov.ru (все поддомены), kremlin.ru, government.ru, pravo.gov.ru, cbr.ru, nalog.gov.ru,
+Официальные домены (86, единый список scripts/official_sources.py — общий для check_template и quality_check): gov.ru (все поддомены), kremlin.ru, government.ru, pravo.gov.ru, cbr.ru, nalog.gov.ru,
 sfr.gov.ru, rg.ru, consultant.ru, garant.ru, duma.gov.ru, mintrud.gov.ru, rosstat.gov.ru, rospn.gov.ru,
 rospotrebnadzor.ru, mchs.gov.ru, gibdd.ru, rkn.gov.ru, gosuslugi.ru, fssp.gov.ru, мвд.рф, mos.ru, playstation.com,
 xbox.com, store.steampowered.com, rockstargames.com и др.

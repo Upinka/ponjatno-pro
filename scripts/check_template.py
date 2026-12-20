@@ -26,13 +26,12 @@ import build  # noqa: E402
 
 WATER = ["важно отметить", "в современном мире", "стоит отметить", "не секрет",
          "как известно", "в заключение", "играет важную роль", "на сегодняшний день"]
-OFFICIAL = ("gov.ru", "garant.ru", "rg.ru", "cbr.ru", "kremlin.ru", "consultant.ru",
-            "sfr.gov.ru", "nalog.gov.ru", "minpromtorg.gov.ru", "minstroyrf.gov.ru",
-            "mos.ru", "duma.gov.ru", "rospotrebnadzor.ru", "mchs.gov.ru",
-            "gibdd.ru", "playstation.com", "xbox.com", "store.steampowered.com", "rockstargames.com",
-            "pravo.gov.ru", "government.ru", "mintrud.gov.ru", "rosstat.gov.ru", "rkn.gov.ru",
-            "gosuslugi.ru", "rostrud.gov.ru", "minfin.gov.ru", "economy.gov.ru", "мвд.рф",
-            "fssp.gov.ru", "nalog.ru", "gosduma.gov.ru")
+try:
+    from official_sources import OFFICIAL  # noqa: E402
+except ImportError:
+    import sys as _sys, pathlib as _pl
+    _sys.path.insert(0, str(_pl.Path(__file__).resolve().parent))
+    from official_sources import OFFICIAL  # noqa: E402
 
 
 def check(a) -> tuple[bool, list[str]]:
