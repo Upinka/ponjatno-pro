@@ -1714,7 +1714,7 @@
       "title": "Бюджетникам индексация 6,8% с января 2027: кому прибавят",
       "rubric": "rabota-i-dohod",
       "angle": "кому индексируют с 1 января, кому +4% с октября, как проверить прибавку в расчётке",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-20T07:30:07",
       "slot": "morning",
@@ -2383,8 +2383,11 @@
       "title": "Самозанятость в 2027: регистрация и первый доход",
       "rubric": "rabota-i-dohod",
       "angle": "приложение, чеки, налог",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-20T07:33:18",
+      "slot": "morning",
+      "day": "2026-12-20"
     },
     {
       "slug": "kakie-vychety-polozheny-rabotayushchim",
@@ -2800,5 +2803,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T07:30:07"
+  "updated": "2026-12-20T07:33:18"
 }
