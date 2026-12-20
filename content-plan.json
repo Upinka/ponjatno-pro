@@ -816,8 +816,11 @@
       "title": "Игры для двоих: как выбрать и не поссориться",
       "rubric": "igry",
       "angle": "кооп, сложность, время",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T11:00:13",
+      "slot": "midday",
+      "day": "2026-12-20"
     },
     {
       "slug": "novogodnie-plejlisty",
@@ -2809,5 +2812,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T07:45:04"
+  "updated": "2026-12-20T11:00:13"
 }

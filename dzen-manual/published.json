@@ -3605,5 +3605,23 @@
   "cover": true,
   "cover_id": "6b27381f529bba0ed1be59bb",
   "cover_image": "pub_6b273815d6c54d2adc2de8b9_6b27381f529bba0ed1be59bb"
+ },
+ "6b2736f2245a6706cdd304d0": {
+  "pubid": "6b2736f2245a6706cdd304d0",
+  "title": "Тарифы ЖКХ с 2027 года: что изменится в квитанции",
+  "slug": "tarify-zhkh-2027-izmeneniya",
+  "article": "content\\novosti\\tarify-zhkh-2027-izmeneniya.md",
+  "url": "",
+  "published_at": "2026-12-20T10:46:17+03:00",
+  "slot": "2026-12-20 10:46",
+  "tags": [],
+  "chars": 6838,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2736f2.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2737005569eb09c317a5ee",
+  "cover_image": "pub_6b2736f2245a6706cdd304d0_6b2737005569eb09c317a5ee"
  }
 }

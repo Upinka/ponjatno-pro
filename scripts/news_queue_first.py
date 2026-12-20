@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Балансировка очереди Дзена: готовые материалы чередуются по рубрикам.
+"""Очередь Дзена — хронологически (по времени создания материалов).
 
     python scripts/news_queue_first.py
 
-Раньше скрипт поднимал все новости в начало очереди (priority=0) — из-за этого
-новости перекрывали другие рубрики. Теперь готовые материалы выстраиваются
-по кругу: игры → дом и быт → ИИ → работа → Новый год → новости → снова игры…
-Так ни одна рубрика не занимает очередь целиком, а свежие новости попадают
-в первые слоты вместе с остальными.
+Возвращено «как раньше»: готовые материалы выстраиваются по времени создания
+(pubid начинается с hex-метки времени) — старые уходят первыми, новые в конец.
+Никакого ручного чередования рубрик. Рубрики в течение дня обеспечивает
+ротация next_topic (утро — дом и быт/работа, день — дом/работа/игры,
+вечер — игры/дом/Новый год).
 """
 from __future__ import annotations
 
@@ -19,6 +19,14 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 QUEUE = ROOT / "dzen-manual" / "queue.json"
 PUBLISHED = ROOT / "dzen-manual" / "published.json"
+REWORK = ROOT / "dzen-manual" / "rework.json"
+
+
+def _ts(r: dict) -> int:
+    try:
+        return int(str(r.get("pubid"))[:8], 16)
+    except Exception:
+        return 0
 
 
 def main() -> None:
@@ -33,38 +41,26 @@ def main() -> None:
         elif isinstance(pj, dict):
             pub = set(pj.keys())
     except Exception:
-        pub = set()
+        pass
+    rework: set = set()
+    try:
+        rw = json.loads(REWORK.read_text(encoding="utf-8"))
+        if isinstance(rw, list):
+            rework = {x.get("pubid") for x in rw if isinstance(x, dict)}
+    except Exception:
+        pass
 
     ready = [r for r in q if r.get("pubid") and r.get("pubid") not in pub
+             and r.get("pubid") not in rework
              and r.get("status") not in ("deleted", "skip", "published")]
-    others = [r for r in q if r not in ready]
-
-    groups: dict[str, list] = {}
-    for r in ready:
-        groups.setdefault(r.get("rubric") or "?", []).append(r)
-
-    order = ["novosti", "dom-i-byt", "rabota-i-dohod", "novyj-god",
-             "ii-instrumenty", "igry", "karta-i-put", "muzyka"]
-    order += [k for k in groups if k not in order]
-
-    interleaved: list = []
-    while True:
-        added = False
-        for rub in order:
-            g = groups.get(rub) or []
-            if g:
-                interleaved.append(g.pop(0))
-                added = True
-        if not added:
-            break
-
-    for i, r in enumerate(interleaved):
+    ready.sort(key=_ts)
+    for i, r in enumerate(ready):
         r["priority"] = i
-
-    QUEUE.write_text(json.dumps(interleaved + others, ensure_ascii=False, indent=2) + "\n",
-                     encoding="utf-8")
-    print("готовые материалы переставлены по кругу рубрик:", len(interleaved))
-    print("первые 6:", [f'{r.get("rubric")} (p{i})' for i, r in enumerate(interleaved[:6])])
+    rest = [r for r in q if r not in ready]
+    QUEUE.write_text(json.dumps(ready + rest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print("очередь по времени (pubid):", len(ready))
+    for r in ready[:5]:
+        print("  ", r["priority"], r.get("rubric"), (r.get("title") or "")[:50])
 
 
 if __name__ == "__main__":
