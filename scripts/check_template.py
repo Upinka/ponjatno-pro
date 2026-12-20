@@ -67,9 +67,23 @@ def check(a) -> tuple[bool, list[str]]:
         links = re.findall(r"https?://[^\s)]+", body)
         if len(links) < 4:
             bad.append("ссылок на источники %d, нужно 4+" % len(links))
-        off = sum(1 for u in links if any(d in u for d in OFFICIAL))
-        if off < 3:
-            bad.append("официальных источников %d, нужно 3+" % off)
+        # считаем РАЗНЫЕ официальные домены, а не количество ссылок: три ссылки
+        # на один и тот же сайт не дают трёх независимых первоисточников
+        def _dom(u: str) -> str:
+            m = re.match(r"https?://([^/]+)", u)
+            return (m.group(1) if m else u).lower().lstrip("www.")
+
+        off_domains = sorted({_dom(u) for u in links if any(d in u for d in OFFICIAL)})
+        if len(off_domains) < 3:
+            bad.append("официальных источников (разных доменов) %d, нужно 3+" % len(off_domains))
+        all_domains = {_dom(u) for u in links}
+        if len(all_domains) < 4:
+            bad.append("разных доменов-источников %d, нужно 4+" % len(all_domains))
+        for u in links:
+            if any(x in u for x in ("instagram.com", "facebook.com", "fb.com", "meta.com")):
+                bad.append("ссылка на заблокированный в РФ ресурс: " + u[:60])
+            if u.startswith("http://") and any(d in u for d in OFFICIAL):
+                bad.append("официальный источник по http (нужен https): " + u[:60])
         if not re.search(r"!\[[^\]]*\]\(/static/[^)]+\)", body):
             bad.append("нет картинки в теле")
     water = [w for w in WATER if w in low]

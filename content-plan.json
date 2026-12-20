@@ -816,7 +816,7 @@
       "title": "Игры для двоих: как выбрать и не поссориться",
       "rubric": "igry",
       "angle": "кооп, сложность, время",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-20T11:00:13",
       "slot": "midday",
@@ -2812,5 +2812,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T11:00:13"
+  "updated": "2026-12-20T11:03:38"
 }

@@ -50,6 +50,10 @@ status: published
 
 **Шаг 6. Подведите итог после вечера.** Одной фразой скажите, что понравилось и что раздражало. Если игра оказалась слишком сложной, переходите к более простой; если слишком лёгкой — к Split Fiction или It Takes Two. Если хочется коротких сессий, держите под рукой [разбор игр на 20–30 минут](/igry/igry-korotkie-sessii/).
 
+
+
+**Официальные страницы игр:** [Hazelight Collection в PlayStation Store](https://store.playstation.com/en-gb/product/EP0006-PPSA02423_00-HAZELIGHTCOLBUEU) · [It Takes Two на Xbox Wire](https://news.xbox.com/en-us/2021/03/25/it-takes-two-is-now-available-for-xbox-one-and-xbox-series-xs/).
+
 ## Кому это не подходит
 
 - Тем, кто хочет победить другого: кооператив — про общую цель, а не про соперничество; для азарта лучше выбрать файтинг или гонки.
