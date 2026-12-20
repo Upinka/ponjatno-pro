@@ -4,21 +4,25 @@
     "morning": [
       "dom-i-byt",
       "dom-i-byt",
-      "rabota-i-dohod"
+      "rabota-i-dohod",
+      "karta-i-put"
     ],
     "midday": [
       "dom-i-byt",
       "rabota-i-dohod",
-      "igry"
+      "ii-instrumenty",
+      "dom-i-byt"
     ],
     "evening": [
       "igry",
       "dom-i-byt",
-      "novyj-god"
+      "novyj-god",
+      "muzyka"
     ]
   },
   "max_per_day": {
     "igry": 1,
     "novyj-god": 2
-  }
+  },
+  "_порядок": "утро: дом, дом, работа, авто · день: дом, работа, ИИ, дом · вечер: игры, дом, Новый год, музыка; новости — 05:00"
 }

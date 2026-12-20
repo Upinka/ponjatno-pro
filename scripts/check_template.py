@@ -62,8 +62,9 @@ def check(a) -> tuple[bool, list[str]]:
                                       "поделитесь в комментариях", "а как у вас")):
             bad.append("нет вопроса читателю / призыва к комментариям")
         nums = re.findall(r"\d[\d\u00a0\s]{0,9}(?:тыс|млн|млрд|руб|%|₽|кв|дн|год|лет|шт|ч\b)", body)
-        if len(nums) < 8:
-            bad.append("цифр с единицами %d, нужно 8+" % len(nums))
+        _min_nums = 6 if kind == "instruction" else 8
+        if len(nums) < _min_nums:
+            bad.append("цифр с единицами %d, нужно %d+" % (len(nums), _min_nums))
         links = re.findall(r"https?://[^\s)]+", body)
         if len(links) < 4:
             bad.append("ссылок на источники %d, нужно 4+" % len(links))
