@@ -297,31 +297,5 @@
   "checked_at": "2026-12-18T17:17:55+03:00",
   "source": "create-from-site",
   "status": "rework"
- },
- {
-  "pubid": "6b278bd59fb49e6c2727e6e2",
-  "title": "Игры для двоих: как выбрать и не поссориться",
-  "slug": "prohozhdenie-vdvoem",
-  "article": "content\\igry\\prohozhdenie-vdvoem.md",
-  "cover_file": "prohozhdenie-vdvoem.jpg",
-  "problems": [
-   "сохранение: 400 {\"errors\":[{\"type\":\"validation-error\",\"message\":\"ru.yandex.zen.common.noMoreNode.error.exceptions.InputValidationException\"}]}"
-  ],
-  "checked_at": "2026-12-20T11:03:37+03:00",
-  "source": "create-from-site-fill",
-  "status": "rework"
- },
- {
-  "pubid": "pending:prohozhdenie-vdvoem",
-  "title": "Игры для двоих: как выбрать и не поссориться",
-  "slug": "prohozhdenie-vdvoem",
-  "article": "content\\igry\\prohozhdenie-vdvoem.md",
-  "cover_file": "prohozhdenie-vdvoem.jpg",
-  "problems": [
-   "уже в очереди: «Игры для двоих: как выбрать и не поссориться»"
-  ],
-  "checked_at": "2026-12-20T11:05:43+03:00",
-  "source": "create-from-site",
-  "status": "rework"
  }
 ]
