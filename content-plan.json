@@ -2531,8 +2531,11 @@
       "title": "ИП: открытие и первые отчёты без ошибок",
       "rubric": "rabota-i-dohod",
       "angle": "регистрация, взносы, отчётность",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-20T11:08:16",
+      "slot": "midday",
+      "day": "2026-12-20"
     },
     {
       "slug": "kak-prodat-uslugu-dorozhe",
@@ -2812,5 +2815,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T11:03:38"
+  "updated": "2026-12-20T11:08:16"
 }
