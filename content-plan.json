@@ -2383,7 +2383,7 @@
       "title": "Самозанятость в 2027: регистрация и первый доход",
       "rubric": "rabota-i-dohod",
       "angle": "приложение, чеки, налог",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-20T07:33:18",
       "slot": "morning",
@@ -2410,8 +2410,11 @@
       "title": "Аренда офиса или коворкинг: что выбрать",
       "rubric": "rabota-i-dohod",
       "angle": "цена за м², договор, скрытые платежи",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-20T07:37:17",
+      "slot": "morning",
+      "day": "2026-12-20"
     },
     {
       "slug": "kak-poluchit-kompensaciyu-za-otpusk",
@@ -2803,5 +2806,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T07:33:18"
+  "updated": "2026-12-20T07:37:17"
 }
