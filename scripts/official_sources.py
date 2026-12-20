@@ -28,8 +28,31 @@ STATE = (
     "rosreestr.gov.ru", "customs.gov.ru", "rosavtodor.gov.ru", "rosguard.gov.ru",
     "mil.ru", "mid.ru", "rospatent.gov.ru", "roskachestvo.gov.ru",
     "rostransnadzor.gov.ru", "roszdravnadzor.gov.ru", "minjust.gov.ru",
-    # Региональные органы власти
+    # Региональные органы власти — крупнейшие регионы (домены проверены: существуют и отвечают)
     "mos.ru", "mosreg.ru", "gov.spb.ru",
+    # Татарстан, Башкортостан, Удмуртия, Чувашия, Марий Эл, Коми, Карелия
+    "tatarstan.ru", "bashkortostan.ru", "udmurt.ru", "cap.ru", "mari-el.gov.ru",
+    "rkomi.ru", "gov.karelia.ru",
+    # Свердловская, Нижегородская, Самарская, Ростовская, Челябинская, Новосибирская,
+    # Омская, Томская, Кемеровская, Иркутская, Тюменская, Оренбургская, Волгоградская,
+    # Саратовская, Ульяновская, Тульская, Ярославская, Ленинградская, Калининградская,
+    # Мурманская, Архангельская, Вологодская, Амурская, Сахалинская
+    "midural.ru", "government.nnov.ru", "samregion.ru", "donland.ru", "pravmin74.ru",
+    "nso.ru", "omskportal.ru", "tomsk.gov.ru", "ako.ru", "irkobl.ru", "admtyumen.ru",
+    "orenburg.ru", "volgograd.ru", "saratov.gov.ru", "ulgov.ru", "tularegion.ru",
+    "yarregion.ru", "lenobl.ru", "gov39.ru", "gov-murman.ru", "dvinaland.ru",
+    "vologda-oblast.ru", "amurobl.ru", "sakhalin.gov.ru",
+    # Краснодарский, Красноярский, Пермский, Хабаровский, Приморский, Ставропольский,
+    # Алтайский края; Крым, Севастополь; ХМАО, ЯНАО, Саха, Бурятия, Дагестан, Чечня, Камчатка
+    "admkrai.krasnodar.ru", "krskstate.ru", "permkrai.ru", "khabkrai.ru", "primorsky.ru",
+    "stavregion.ru", "altairegion22.ru", "crimea.gov.ru", "sev.gov.ru", "admhmao.ru",
+    "yanao.ru", "sakha.gov.ru", "egov-buryatia.ru", "e-dag.ru", "chechnya.gov.ru",
+    "kamgov.ru",
+    # Белгородская, Воронежская, Брянская, Курская, Липецкая, Рязанская, Тамбовская,
+    # Владимирская, Ивановская, Калужская, Костромская, Смоленская, Тверская, Мордовия
+    "belregion.ru", "govvrn.ru", "bryanskobl.ru", "kursk.ru", "admlip.ru", "ryazan.gov.ru",
+    "tambov.gov.ru", "avo.ru", "ivanovoobl.ru", "admoblkaluga.ru", "adm44.ru",
+    "admin-smolensk.ru", "region.tver.ru", "e-mordovia.ru",
     # Официальные правовые базы и государственные издания
     "garant.ru", "consultant.ru", "rg.ru", "pnp.ru",
     # Государственные информагентства
