@@ -3623,5 +3623,41 @@
   "cover": true,
   "cover_id": "6b2737005569eb09c317a5ee",
   "cover_image": "pub_6b2736f2245a6706cdd304d0_6b2737005569eb09c317a5ee"
+ },
+ "6b278f22d6c54d2adc9f3fdb": {
+  "pubid": "6b278f22d6c54d2adc9f3fdb",
+  "title": "Апгрейд компьютера: что менять первым",
+  "slug": "apgrejd-pk",
+  "article": "content\\igry\\apgrejd-pk.md",
+  "url": "",
+  "published_at": "2026-12-20T12:01:22+03:00",
+  "slot": "2026-12-20 12:01",
+  "tags": [],
+  "chars": 11076,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b278f22.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b278f2ea5b8bd103a2d30a3",
+  "cover_image": "pub_6b278f22d6c54d2adc9f3fdb_6b278f2ea5b8bd103a2d30a3"
+ },
+ "6b278bd59fb49e6c2727e6e2": {
+  "pubid": "6b278bd59fb49e6c2727e6e2",
+  "title": "Игры для двоих: как выбрать и не поссориться",
+  "slug": "prohozhdenie-vdvoem",
+  "article": "content\\igry\\prohozhdenie-vdvoem.md",
+  "url": "",
+  "published_at": "2026-12-20T13:01:17+03:00",
+  "slot": "2026-12-20 13:01",
+  "tags": [],
+  "chars": 8953,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b278bd5.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b278c9dc4aa5d6aba700a78",
+  "cover_image": "pub_6b278bd59fb49e6c2727e6e2_6b278c9dc4aa5d6aba700a78"
  }
 }

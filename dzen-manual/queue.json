@@ -3190,7 +3190,11 @@
   "tags": "игры, кооператив, вдвоём, геймпад",
   "cover": "prohozhdenie-vdvoem.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-20T13:01:17+03:00",
+  "url": "",
+  "slot": "2026-12-20 13:01"
  },
  {
   "pubid": "6b278dd5245a6706cd4d01c2",
@@ -3216,7 +3220,11 @@
   "tags": "апгрейд, ПК, видеокарта, SSD",
   "cover": "apgrejd-pk.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-20T12:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-20 12:01"
  },
  {
   "pubid": "6b2791ce06240030dde99e9b",
