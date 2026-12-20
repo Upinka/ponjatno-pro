@@ -10,7 +10,11 @@
   "tags": "работа, фриланс, самозанятость, карьера",
   "cover": "frilans-ili-najm-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-20T14:16:17+03:00",
+  "url": "",
+  "slot": "2026-12-20 14:16"
  },
  {
   "pubid": "6b20f552b5e9b84ca9c4d407",
@@ -23,7 +27,11 @@
   "tags": "самозанятые, НПД, подработка, налоги",
   "cover": "samozanyatye-podrabotka-reklama-2026.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-20T15:31:22+03:00",
+  "url": "",
+  "slot": "2026-12-20 15:31"
  },
  {
   "pubid": "6b21b237e8839740b0271034",
@@ -3237,7 +3245,11 @@
   "tags": "ужин, рецепты, экономия, продукты",
   "cover": "prostye-blyuda-za-30-minut.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-20T16:46:16+03:00",
+  "url": "",
+  "slot": "2026-12-20 16:46"
  },
  {
   "pubid": "6b27ae9452c1294c59fc060d",

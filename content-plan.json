@@ -899,8 +899,11 @@
       "title": "Ноутбук для учёбы: на что смотреть",
       "rubric": "igry",
       "angle": "экран, батарея, вес",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T17:00:07",
+      "slot": "evening",
+      "day": "2026-12-20"
     },
     {
       "slug": "pk-shumit",
@@ -2824,5 +2827,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T13:33:07"
+  "updated": "2026-12-20T17:00:07"
 }
