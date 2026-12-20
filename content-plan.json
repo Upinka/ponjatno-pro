@@ -2659,7 +2659,7 @@
       "title": "Тарифы ЖКХ с 2027 года: что изменится в квитанции",
       "rubric": "novosti",
       "angle": "индексация, новые строки и как проверить начисление",
-      "status": "in_progress",
+      "status": "done",
       "tag": "news",
       "taken_at": "2026-12-20T05:00:04",
       "slot": "news",
@@ -2670,8 +2670,11 @@
       "title": "Пособия и выплаты с 1 января 2027 года: что нового",
       "rubric": "novosti",
       "angle": "кому, сколько и как оформить",
-      "status": "new",
-      "tag": "news"
+      "status": "in_progress",
+      "tag": "news",
+      "taken_at": "2026-12-20T05:05:20",
+      "slot": "news",
+      "day": "2026-12-20"
     },
     {
       "slug": "nalogi-2027-izmeneniya",
@@ -2794,5 +2797,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T05:00:04"
+  "updated": "2026-12-20T05:05:20"
 }
