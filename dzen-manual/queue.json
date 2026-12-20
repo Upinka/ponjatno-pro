@@ -3157,5 +3157,18 @@
   "cover": "ceny-na-arendu-ofisa-2027.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b275cf0d6a9da4401701165",
+  "title": "Рынок труда 2027: как понять свою ставку",
+  "chars": 7639,
+  "cover_id": "6b275cfca9c631770175c3d2",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-uznat-svoyu-rynoc-2027.md",
+  "slug": "kak-uznat-svoyu-rynoc-2027",
+  "tags": "зарплата, рынок труда, регионы, навыки",
+  "cover": "kak-uznat-svoyu-rynoc-2027.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
