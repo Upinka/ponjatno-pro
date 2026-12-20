@@ -1992,7 +1992,7 @@
       "title": "Ужин за 30 минут: 7 блюд из простых продуктов",
       "rubric": "dom-i-byt",
       "angle": "список, себестоимость, замена",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-20T11:22:38",
       "slot": "midday",
@@ -2821,5 +2821,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T11:22:38"
+  "updated": "2026-12-20T11:30:25"
 }

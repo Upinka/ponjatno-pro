@@ -3217,5 +3217,18 @@
   "cover": "apgrejd-pk.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b2791ce06240030dde99e9b",
+  "title": "Ужин за 30 минут: 7 блюд из простых продуктов",
+  "chars": 9825,
+  "cover_id": "6b2791ddd6c54d2adca49623",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\prostye-blyuda-za-30-minut.md",
+  "slug": "prostye-blyuda-za-30-minut",
+  "tags": "ужин, рецепты, экономия, продукты",
+  "cover": "prostye-blyuda-za-30-minut.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
