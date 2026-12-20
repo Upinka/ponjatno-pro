@@ -3238,5 +3238,18 @@
   "cover": "prostye-blyuda-za-30-minut.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b27ae9452c1294c59fc060d",
+  "title": "GigaChat 4: нейросеть, которая работает часами без вас",
+  "chars": 6696,
+  "cover_id": "6b27ae9ee43e9a39fe97cbb8",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\gigachat-4-avtonomnye-zadachi.md",
+  "slug": "gigachat-4-avtonomnye-zadachi",
+  "tags": "новости, ИИ, GigaChat, агенты",
+  "cover": "gigachat-4-avtonomnye-zadachi.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]
