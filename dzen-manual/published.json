@@ -3587,5 +3587,23 @@
   "cover": true,
   "cover_id": "6b2705b1eb0bc27a53e5d982",
   "cover_image": "pub_6b2704b4ace7204c98bf5325_6b2705b1eb0bc27a53e5d982"
+ },
+ "6b273815d6c54d2adc2de8b9": {
+  "pubid": "6b273815d6c54d2adc2de8b9",
+  "title": "Пособия и выплаты с 1 января 2027 года: что нового",
+  "slug": "posobiya-vyplaty-2027-izmeneniya",
+  "article": "content\\novosti\\posobiya-vyplaty-2027-izmeneniya.md",
+  "url": "",
+  "published_at": "2026-12-20T09:23:15+03:00",
+  "slot": "2026-12-20 07:46",
+  "tags": [],
+  "chars": 6895,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b273815.png",
+  "source": "resume",
+  "cover": true,
+  "cover_id": "6b27381f529bba0ed1be59bb",
+  "cover_image": "pub_6b273815d6c54d2adc2de8b9_6b27381f529bba0ed1be59bb"
  }
 }

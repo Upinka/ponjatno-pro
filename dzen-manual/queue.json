@@ -1,15 +1,15 @@
 [
   {
-    "pubid": "6b0de9c62680b012bd471457",
-    "title": "GTA 6 против Red Dead Redemption 2: где детализация сильнее",
-    "chars": 9208,
-    "cover_id": "6b0de9c79d327f0eb0473e6b",
+    "pubid": "6b2736f2245a6706cdd304d0",
+    "title": "Тарифы ЖКХ с 2027 года: что изменится в квитанции",
+    "chars": 6838,
+    "cover_id": "6b2737005569eb09c317a5ee",
     "draft_tags": [],
-    "article": "content\\igry\\gta-6-protiv-rdr2-detalizaciya.md",
-    "slug": "gta-6-protiv-rdr2-detalizaciya",
-    "tags": "GTA6 RDR2 детализация Rockstar сравнение",
-    "cover": "gta-6-protiv-rdr2-detalizaciya.jpg",
-    "rubric": "igry",
+    "article": "content\\novosti\\tarify-zhkh-2027-izmeneniya.md",
+    "slug": "tarify-zhkh-2027-izmeneniya",
+    "tags": "новости, ЖКХ, тарифы, счётчики, 2027",
+    "cover": "tarify-zhkh-2027-izmeneniya.jpg",
+    "rubric": "novosti",
     "priority": 0
   },
   {
@@ -26,19 +26,6 @@
     "priority": 1
   },
   {
-    "pubid": "6b095eeada40f44389afa74e",
-    "title": "\"7 бесплатных ИИ-сервисов: бесплатный тариф кончается раньше, чем кажется\"",
-    "chars": 740,
-    "cover_id": "6b095eeb9d327f0eb0468418",
-    "draft_tags": [],
-    "article": "content\\ii-instrumenty\\besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.md",
-    "slug": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka",
-    "tags": "ИИ, бесплатно, лимиты",
-    "cover": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.jpg",
-    "rubric": "ii-instrumenty",
-    "priority": 2
-  },
-  {
     "pubid": "6b2020fcf8bd3307a86d8b2b",
     "title": "Фриланс или найм в 2027: арифметика выбора после курсов",
     "chars": 7943,
@@ -49,7 +36,7 @@
     "tags": "работа, фриланс, самозанятость, карьера",
     "cover": "frilans-ili-najm-2027.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 3
+    "priority": 2
   },
   {
     "pubid": "6b13466a2680b012bd68b363",
@@ -62,19 +49,32 @@
     "tags": "подарки, Новый год, экономия, бюджет",
     "cover": "podarki-bez-pereplaty.jpg",
     "rubric": "novyj-god",
+    "priority": 3
+  },
+  {
+    "pubid": "6b095eeada40f44389afa74e",
+    "title": "\"7 бесплатных ИИ-сервисов: бесплатный тариф кончается раньше, чем кажется\"",
+    "chars": 740,
+    "cover_id": "6b095eeb9d327f0eb0468418",
+    "draft_tags": [],
+    "article": "content\\ii-instrumenty\\besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.md",
+    "slug": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka",
+    "tags": "ИИ, бесплатно, лимиты",
+    "cover": "besplatnye-ii-servisy-kotorye-stoit-probovat-zametka.jpg",
+    "rubric": "ii-instrumenty",
     "priority": 4
   },
   {
-    "pubid": "6b2736f2245a6706cdd304d0",
-    "title": "Тарифы ЖКХ с 2027 года: что изменится в квитанции",
-    "chars": 6838,
-    "cover_id": "6b2737005569eb09c317a5ee",
+    "pubid": "6b0de9c62680b012bd471457",
+    "title": "GTA 6 против Red Dead Redemption 2: где детализация сильнее",
+    "chars": 9208,
+    "cover_id": "6b0de9c79d327f0eb0473e6b",
     "draft_tags": [],
-    "article": "content\\novosti\\tarify-zhkh-2027-izmeneniya.md",
-    "slug": "tarify-zhkh-2027-izmeneniya",
-    "tags": "новости, ЖКХ, тарифы, счётчики, 2027",
-    "cover": "tarify-zhkh-2027-izmeneniya.jpg",
-    "rubric": "novosti",
+    "article": "content\\igry\\gta-6-protiv-rdr2-detalizaciya.md",
+    "slug": "gta-6-protiv-rdr2-detalizaciya",
+    "tags": "GTA6 RDR2 детализация Rockstar сравнение",
+    "cover": "gta-6-protiv-rdr2-detalizaciya.jpg",
+    "rubric": "igry",
     "priority": 5
   },
   {
@@ -91,19 +91,6 @@
     "priority": 6
   },
   {
-    "pubid": "6b095ee82680b012bd2d1004",
-    "title": "Бесплатные модели против платных: когда подписка окупается",
-    "chars": 1915,
-    "cover_id": "6b095ee8670c6f3420c71bb0",
-    "draft_tags": [],
-    "article": "content\\ii-instrumenty\\besplatnye-protiv-platnyh-modelej.md",
-    "slug": "besplatnye-protiv-platnyh-modelej",
-    "tags": "нейросети, подписки, экономия",
-    "cover": "ii-tarify.jpg",
-    "rubric": "ii-instrumenty",
-    "priority": 7
-  },
-  {
     "pubid": "6b20f552b5e9b84ca9c4d407",
     "title": "Самозанятым предлагают подработку на 150% чаще: где искать смены",
     "chars": 8429,
@@ -114,7 +101,7 @@
     "tags": "самозанятые, НПД, подработка, налоги",
     "cover": "samozanyatye-podrabotka-reklama-2026.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 8
+    "priority": 7
   },
   {
     "pubid": "6b21035953be6a4ad317cff3",
@@ -127,33 +114,20 @@
     "tags": "Новый год, безопасность, ёлка",
     "cover": "girlyanda-proverka-2027-zametka.jpg",
     "rubric": "novyj-god",
-    "priority": 9
+    "priority": 8
   },
   {
-    "pubid": "6b273815d6c54d2adc2de8b9",
-    "title": "Пособия и выплаты с 1 января 2027 года: что нового",
-    "chars": 6895,
-    "cover_id": "6b27381f529bba0ed1be59bb",
+    "pubid": "6b095ee82680b012bd2d1004",
+    "title": "Бесплатные модели против платных: когда подписка окупается",
+    "chars": 1915,
+    "cover_id": "6b095ee8670c6f3420c71bb0",
     "draft_tags": [],
-    "article": "content\\novosti\\posobiya-vyplaty-2027-izmeneniya.md",
-    "slug": "posobiya-vyplaty-2027-izmeneniya",
-    "tags": "новости, пособия, выплаты, маткапитал, Соцфонд",
-    "cover": "posobiya-vyplaty-2027-izmeneniya.jpg",
-    "rubric": "novosti",
-    "priority": 10
-  },
-  {
-    "pubid": "6b095eee34e0bf79e48e4889",
-    "title": "Как проверить факты, которые выдала модель: три приёма",
-    "chars": 1775,
-    "cover_id": "6b095eeea0e9c15ea2718497",
-    "draft_tags": [],
-    "article": "content\\ii-instrumenty\\kak-proverit-fakty-nejroseti.md",
-    "slug": "kak-proverit-fakty-nejroseti",
-    "tags": "нейросети, факты, проверка",
-    "cover": "ii-proverka-faktov.jpg",
+    "article": "content\\ii-instrumenty\\besplatnye-protiv-platnyh-modelej.md",
+    "slug": "besplatnye-protiv-platnyh-modelej",
+    "tags": "нейросети, подписки, экономия",
+    "cover": "ii-tarify.jpg",
     "rubric": "ii-instrumenty",
-    "priority": 11
+    "priority": 9
   },
   {
     "pubid": "6b21b317e177926a359b187c",
@@ -166,7 +140,7 @@
     "tags": "инвестиции, вклады, налоги, 2027",
     "cover": "kak-ne-poteryat-dengi-na-investiciyah.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 12
+    "priority": 10
   },
   {
     "pubid": "6b21b237e8839740b0271034",
@@ -179,7 +153,20 @@
     "tags": "Новый год, рецепты, выпечка, бюджет, пирог",
     "cover": "pirog-k-novomu-godu-recept.jpg",
     "rubric": "novyj-god",
-    "priority": 13
+    "priority": 11
+  },
+  {
+    "pubid": "6b095eee34e0bf79e48e4889",
+    "title": "Как проверить факты, которые выдала модель: три приёма",
+    "chars": 1775,
+    "cover_id": "6b095eeea0e9c15ea2718497",
+    "draft_tags": [],
+    "article": "content\\ii-instrumenty\\kak-proverit-fakty-nejroseti.md",
+    "slug": "kak-proverit-fakty-nejroseti",
+    "tags": "нейросети, факты, проверка",
+    "cover": "ii-proverka-faktov.jpg",
+    "rubric": "ii-instrumenty",
+    "priority": 12
   },
   {
     "pubid": "6b21b40046dc0955d091c50d",
@@ -192,7 +179,7 @@
     "tags": "ИП, самозанятость, налоги, взносы, 2027",
     "cover": "ip-ili-samozanyatyj-2027.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 14
+    "priority": 13
   },
   {
     "pubid": "6b21b2aec07ea86c0cc7409e",
@@ -205,7 +192,7 @@
     "tags": "Новый год, сладости, шоколад, подарки, состав",
     "cover": "novogodnie-slasti-na-stol.jpg",
     "rubric": "novyj-god",
-    "priority": 15
+    "priority": 14
   },
   {
     "pubid": "6b21b441690e573d0dca6efc",
@@ -218,7 +205,7 @@
     "tags": "налоги, вычет, лечение, НДФЛ, документы",
     "cover": "kak-vernut-nalog-za-lechenie.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 16
+    "priority": 15
   },
   {
     "pubid": "6b21b2f8738a5451d91b91ec",
@@ -231,7 +218,7 @@
     "tags": "Новый год, планирование, бюджет, гости, стресс",
     "cover": "prazdnik-bez-stressa.jpg",
     "rubric": "novyj-god",
-    "priority": 17
+    "priority": 16
   },
   {
     "pubid": "6b21b466e177926a359c9ea7",
@@ -244,7 +231,7 @@
     "tags": "себестоимость, цены, услуги, ИП, расчёты",
     "cover": "kak-schitat-sebestoimost-uslug.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 18
+    "priority": 17
   },
   {
     "pubid": "6b21b32bc07ea86c0cc7eac4",
@@ -257,7 +244,7 @@
     "tags": "Новый год, меню, продукты, расчёт, экономия",
     "cover": "kak-sostavit-novogodnee-menu.jpg",
     "rubric": "novyj-god",
-    "priority": 19
+    "priority": 18
   },
   {
     "pubid": "6b21b3c673b73f12a4aa2916",
@@ -270,7 +257,7 @@
     "tags": "квартира, накопления, ипотека, вклады, семья",
     "cover": "kak-kopit-na-kvartiru.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 20
+    "priority": 19
   },
   {
     "pubid": "6b21b4f5e177926a359d4fa4",
@@ -283,7 +270,7 @@
     "tags": "банк, ИП, расчётный счёт, тарифы, 2027",
     "cover": "kak-vybrat-bank-dlya-biznesa.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 21
+    "priority": 20
   },
   {
     "pubid": "6b23659a87ace359a40e310d",
@@ -296,7 +283,7 @@
     "tags": "пенсии, индексация, СФР, 2027",
     "cover": "pensii-dvojnaya-indeksaciya-2027.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 22
+    "priority": 21
   },
   {
     "pubid": "6b2366b3b522cf7884e82b47",
@@ -309,7 +296,7 @@
     "tags": "материнский капитал, семьи, выплаты, 2027",
     "cover": "matkapital-2027-million.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 23
+    "priority": 22
   },
   {
     "pubid": "6b2367a93420f74fdd4b45a2",
@@ -322,7 +309,7 @@
     "tags": "самозанятые, НПД, доход, МРОТ",
     "cover": "samozanyatye-menshe-mrot.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 24
+    "priority": 23
   },
   {
     "pubid": "6b25209f972e6d3d2805e9d2",
@@ -335,7 +322,7 @@
     "tags": "самозанятые, микрозайм, МФО, деньги",
     "cover": "mikrozajm-samozanyatom-2027.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 25
+    "priority": 24
   },
   {
     "pubid": "6b275ac6e43e9a39fefeef3c",
@@ -348,7 +335,7 @@
     "tags": "самозанятость, НПД, налог, регистрация",
     "cover": "kak-otkryt-samozanyatost-2027.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 26
+    "priority": 25
   },
   {
     "pubid": "6b275bd79fb49e6c27d39e43",
@@ -361,7 +348,7 @@
     "tags": "офис, коворкинг, аренда, бизнес",
     "cover": "ceny-na-arendu-ofisa-2027.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 27
+    "priority": 26
   },
   {
     "pubid": "6b275cf0d6a9da4401701165",
@@ -374,7 +361,24 @@
     "tags": "зарплата, рынок труда, регионы, навыки",
     "cover": "kak-uznat-svoyu-rynoc-2027.jpg",
     "rubric": "rabota-i-dohod",
-    "priority": 28
+    "priority": 27
+  },
+  {
+    "pubid": "6b273815d6c54d2adc2de8b9",
+    "title": "Пособия и выплаты с 1 января 2027 года: что нового",
+    "chars": 6895,
+    "cover_id": "6b27381f529bba0ed1be59bb",
+    "draft_tags": [],
+    "article": "content\\novosti\\posobiya-vyplaty-2027-izmeneniya.md",
+    "slug": "posobiya-vyplaty-2027-izmeneniya",
+    "tags": "новости, пособия, выплаты, маткапитал, Соцфонд",
+    "cover": "posobiya-vyplaty-2027-izmeneniya.jpg",
+    "rubric": "novosti",
+    "priority": 10,
+    "status": "published",
+    "published_at": "2026-12-20T09:23:15+03:00",
+    "url": "",
+    "slot": "2026-12-20 07:46"
   },
   {
     "pubid": "6b2704b4ace7204c98bf5325",

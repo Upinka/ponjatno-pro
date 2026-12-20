@@ -250,9 +250,9 @@ def rubric_for_slot(slot: str, today: date, offset: int = 0) -> str:
             order = sorted((r for r in RUBRICS if r != "igry"), key=lambda r: counts.get(r, 0))
             return order[today.toordinal() % len(order)]
 
-    # offset — сколько тем в этом слоте уже взято сегодня: внутри блока
-    # рубрики чередуются (dom → dom → rabota → dom), а не повторяются все 4 раза
-    idx = (today.toordinal() + SLOT_OFFSET[slot] + offset) % len(weights)
+    # offset — сколько тем в этом слоте уже взято сегодня. Порядок дня:
+    # новости → дом и быт → работа → Новый год → ИИ → игры → повтор.
+    idx = offset % len(weights)
     preferred = weights[idx]
     # приоритет соблюдаем всегда; ограничение — не больше 2 игр в день выше
     return preferred

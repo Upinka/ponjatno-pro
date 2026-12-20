@@ -3,22 +3,26 @@
   "slots": {
     "morning": [
       "dom-i-byt",
-      "dom-i-byt",
-      "rabota-i-dohod"
+      "rabota-i-dohod",
+      "novyj-god",
+      "ii-instrumenty"
     ],
     "midday": [
-      "dom-i-byt",
-      "rabota-i-dohod",
-      "igry"
-    ],
-    "evening": [
       "igry",
       "dom-i-byt",
+      "rabota-i-dohod",
       "novyj-god"
+    ],
+    "evening": [
+      "ii-instrumenty",
+      "igry",
+      "dom-i-byt",
+      "rabota-i-dohod"
     ]
   },
   "max_per_day": {
-    "igry": 1,
+    "igry": 2,
     "novyj-god": 2
-  }
+  },
+  "_порядок": "День: новости (05:00) → дом и быт → работа → Новый год → ИИ → игры → повтор"
 }

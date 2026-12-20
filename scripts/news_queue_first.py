@@ -43,8 +43,8 @@ def main() -> None:
     for r in ready:
         groups.setdefault(r.get("rubric") or "?", []).append(r)
 
-    order = ["igry", "dom-i-byt", "ii-instrumenty", "rabota-i-dohod",
-             "novyj-god", "novosti", "karta-i-put", "muzyka"]
+    order = ["novosti", "dom-i-byt", "rabota-i-dohod", "novyj-god",
+             "ii-instrumenty", "igry", "karta-i-put", "muzyka"]
     order += [k for k in groups if k not in order]
 
     interleaved: list = []
