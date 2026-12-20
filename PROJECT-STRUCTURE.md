@@ -1,4 +1,27 @@
-# «Понятно про» — структура и настройки (срез 20.12.2026, ~13:20 МСК)
+# «Понятно про» — структура и настройки
+
+<!-- STATS:START -->
+
+## Актуально
+
+```
+срез: 20.12.2026 13:45 МСК (обновлено scripts/structure_stats.py)
+статей 230: article 169 · instruction 26 · note 35
+рубрики: Дом и быт 76 · Игры 59 · Работа и доход 37 · Авто и путь 18 · ИИ и инструменты 16 · Новый год 16 · Новости 4 · Музыка 4
+за сегодня (2026-12-20): 13 материалов
+банк тем: 304 (done 177, new 127), новостных новых — 15
+очередь Дзена: всего 199 · опубликовано 170 · готовы 20 · rework 22 · исключено 2
+готовые по рубрикам: Работа и доход 14 · Новый год 4 · Дом и быт 1 · ИИ и инструменты 1
+официальных доменов: 89
+капча: clear
+монетизация: 10 мин из 30 ч (осталось 29 ч 50 мин)
+```
+
+Чтобы обновить цифры: `python scripts/structure_stats.py`.
+
+<!-- STATS:END -->
+
+Цифры — в блоке «Актуально» ниже; он пересчитывается скриптом `scripts/structure_stats.py`.
 
 ## 1. Площадки
 
@@ -13,15 +36,8 @@ Telegram    @ponjatnopro  (channel id -1005936256478, бот; отчёты — �
 
 ## 2. Контент
 
-```
-статей 229: article 168 · instruction 26 · note 35
-рубрики: дом и быт 76 · игры 59 · работа и доход 37 · авто и путь 18 · Новый год 16
-         ИИ и инструменты 15 · новости 4 · музыка 4
-за 20.12: 12 материалов
-```
-
 `content/<рубрика>/<slug>.md` — front matter: title, slug, date, description, author, tags, cover, status, kind.
-Банк тем `content-plan.json`: 304 темы (done 176, new 128), новостных новых — 15.
+Банк тем — `content-plan.json` (живые цифры — в блоке «Актуально»).
 Рубрики сайта: Новости, Работа и доход, ИИ и инструменты, Дом и быт, Авто и путь, Игры, Музыка, Новый год.
 
 ## 3. Расписание DSH (10 активных задач)
@@ -108,7 +124,7 @@ H2: 5–12; обязательные блоки: «Кому это не подх
 субагент-проверяющий — только при FAIL
 ```
 
-Официальные домены (86, единый список scripts/official_sources.py — общий для check_template и quality_check): gov.ru (все поддомены), kremlin.ru, government.ru, pravo.gov.ru, cbr.ru, nalog.gov.ru,
+Официальные домены (единый список scripts/official_sources.py — общий для check_template и quality_check; полный перечень и число — там же): gov.ru (все поддомены), kremlin.ru, government.ru, pravo.gov.ru, cbr.ru, nalog.gov.ru,
 sfr.gov.ru, rg.ru, consultant.ru, garant.ru, duma.gov.ru, mintrud.gov.ru, rosstat.gov.ru, rospn.gov.ru,
 rospotrebnadzor.ru, mchs.gov.ru, gibdd.ru, rkn.gov.ru, gosuslugi.ru, fssp.gov.ru, мвд.рф, mos.ru, playstation.com,
 xbox.com, store.steampowered.com, rockstargames.com и др.
@@ -124,7 +140,7 @@ EDITORIAL.md — 18 разделов: задача материала, конк�
 инфографика: make_infographic.py — тёмный градиент в палитре рубрики
 фото: fetch_image.py (Wikimedia Commons: CC0/PD/CC BY/CC BY-SA, без NC/ND; подпись с автором и лицензией)
 новогодние: make_newyear_card.py, палитра novyj-god (красный)
-у всех 229 статей есть обложка; в теле 1–2 картинки
+у всех статей есть обложка; в теле 1–2 картинки
 ```
 
 ## 10. Telegram
@@ -137,7 +153,7 @@ EDITORIAL.md — 18 разделов: задача материала, конк�
 ## 11. Аналитика
 
 - `dzen_daily_stats.py` → XLS-отчёт Дзена за вчера (по дате события): показы, открытия, дочитывания, комментарии, лайки, подписки → `analytics/dzen_daily.json`, история; «рубрика дня» = максимум суммы долей по 4 критериям;
-- `monetization_status.py` → остаток до 30 ч подписчицкого просмотра (сейчас 10 мин из 30 ч; подписчиков ~74);
+- `monetization_status.py` → остаток до 30 ч подписчицкого просмотра (последний снимок — в блоке «Актуально»);
 - `dzen_stats.py` — старый сборщик (таблица, 30 строк; после смены интерфейса может быть нестабилен);
 - `check_platforms.py` — доступность сайта/Дзена/Telegram, очередь, публикатор, капча.
 
@@ -145,7 +161,7 @@ EDITORIAL.md — 18 разделов: задача материала, конк�
 
 ```
 build.py · site.config.json · EDITORIAL.md · rubric-weights.json · content-plan.json
-content/ (229 .md) · static/covers · static/img · templates? (встроены в build.py)
+content/ (*.md) · static/covers · static/img · templates? (встроены в build.py)
 dzen-manual/ queue.json · published.json · rework.json · captcha_state.json · slots.json · collections.json
 analytics/ dzen_daily.json · reports/*.xlsx · monetization_history.jsonl
 scripts/ next_topic.py · pipeline.py · check_template.py · quality_check.py · make_cover.py · make_infographic.py
@@ -166,8 +182,9 @@ redirects.json (старые адреса новогодних статей → 
 
 ## 14. Известные ограничения
 
-- капча Дзена — периодически блокирует публикатор (последняя снята 10:46 20.12; сейчас clear);
-- 23 строки в rework (дубли уже опубликованного и пр.);
-- очередь: 19 готовых, перекос в работу и доход (14) — новые блоки добавят игры/дом/ИИ;
-- монетизация: нужно 30 ч просмотра подписчиками за 30 дней — сейчас 10 мин;
-- новости: 15 свободных тем, 2 в день.
+- капча Дзена — периодически блокирует публикатор (состояние — в блоке «Актуально»);
+- rework — дубли уже опубликованного и пр. (число — в блоке «Актуально»);
+- очередь может быть перекошена в одну рубрику после чистки дублей — новые блоки добирают остальные;
+- монетизация: нужно 30 ч просмотра подписчиками за 30 дней (остаток — в блоке «Актуально»);
+- новости: 2 в день, свободные темы — в блоке «Актуально»;
+- `structure_stats.py` обновляет только блок «Актуально»; нормативные настройки (веса, слоты, лимиты) правятся вручную.
