@@ -20,9 +20,6 @@
 Чтобы обновить цифры: `python scripts/structure_stats.py`.
 
 <!-- STATS:END -->
-
-Цифры — в блоке «Актуально» ниже; он пересчитывается скриптом `scripts/structure_stats.py`.
-
 ## 1. Площадки
 
 ```
