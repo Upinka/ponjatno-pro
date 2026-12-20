@@ -888,8 +888,11 @@
       "title": "Апгрейд компьютера: что менять первым",
       "rubric": "igry",
       "angle": "процессор или диск, когда пора",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T11:15:13",
+      "slot": "midday",
+      "day": "2026-12-20"
     },
     {
       "slug": "noutbuk-dlja-uchyoby",
@@ -2531,7 +2534,7 @@
       "title": "ИП: открытие и первые отчёты без ошибок",
       "rubric": "rabota-i-dohod",
       "angle": "регистрация, взносы, отчётность",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-20T11:08:16",
       "slot": "midday",
@@ -2815,5 +2818,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T11:08:16"
+  "updated": "2026-12-20T11:15:13"
 }

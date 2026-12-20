@@ -3191,5 +3191,18 @@
   "cover": "prohozhdenie-vdvoem.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b278dd5245a6706cd4d01c2",
+  "title": "ИП: открытие и первые отчёты без ошибок",
+  "chars": 10334,
+  "cover_id": "6b278ddf18013141bdf502ca",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-otkryt-ip-i-ne-popast-na-shtrafy.md",
+  "slug": "kak-otkryt-ip-i-ne-popast-na-shtrafy",
+  "tags": "ИП, УСН, налоги, взносы",
+  "cover": "kak-otkryt-ip-i-ne-popast-na-shtrafy.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
