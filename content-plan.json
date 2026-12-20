@@ -2410,7 +2410,7 @@
       "title": "Аренда офиса или коворкинг: что выбрать",
       "rubric": "rabota-i-dohod",
       "angle": "цена за м², договор, скрытые платежи",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-20T07:37:17",
       "slot": "morning",
@@ -2509,8 +2509,11 @@
       "title": "Рынок труда 2027: как понять свою ставку",
       "rubric": "rabota-i-dohod",
       "angle": "зарплаты, навыки, регионы",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-20T07:42:33",
+      "slot": "morning",
+      "day": "2026-12-20"
     },
     {
       "slug": "kak-ne-vygorat-na-udalenke",
@@ -2806,5 +2809,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-20T07:37:17"
+  "updated": "2026-12-20T07:42:33"
 }
