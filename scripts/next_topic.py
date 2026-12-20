@@ -234,7 +234,7 @@ def _load_weights() -> dict:
 
 SLOT_RUBRIC_WEIGHTS = _load_weights()
 
-def rubric_for_slot(slot: str, today: date) -> str:
+def rubric_for_slot(slot: str, today: date, offset: int = 0) -> str:
     """Рубрика слота с приоритетом игр и учётом того, что давно не выходило.
 
     У игр приоритет (лучше всего читаются), остальные рубрики получают
@@ -250,7 +250,9 @@ def rubric_for_slot(slot: str, today: date) -> str:
             order = sorted((r for r in RUBRICS if r != "igry"), key=lambda r: counts.get(r, 0))
             return order[today.toordinal() % len(order)]
 
-    idx = (today.toordinal() + SLOT_OFFSET[slot]) % len(weights)
+    # offset — сколько тем в этом слоте уже взято сегодня: внутри блока
+    # рубрики чередуются (dom → dom → rabota → dom), а не повторяются все 4 раза
+    idx = (today.toordinal() + SLOT_OFFSET[slot] + offset) % len(weights)
     preferred = weights[idx]
     # приоритет соблюдаем всегда; ограничение — не больше 2 игр в день выше
     return preferred
@@ -343,7 +345,9 @@ def main() -> None:
         if slot not in SLOT_OFFSET:
             raise SystemExit("Слот должен быть morning, midday или evening")
         today = date.today()
-        rubric = rubric_for_slot(slot, today)
+        _taken = sum(1 for _t in plan["topics"]
+                     if _t.get("day") == today.isoformat() and _t.get("slot") == slot)
+        rubric = rubric_for_slot(slot, today, offset=_taken)
         topic = pick_for_rubric(plan, rubric)
         if topic is None:
             topic = pick(plan)
