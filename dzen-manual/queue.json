@@ -44,7 +44,11 @@
   "tags": "Новый год, рецепты, выпечка, бюджет, пирог",
   "cover": "pirog-k-novomu-godu-recept.jpg",
   "rubric": "novyj-god",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-20T21:31:17+03:00",
+  "url": "",
+  "slot": "2026-12-20 21:31"
  },
  {
   "pubid": "6b21b2aec07ea86c0cc7409e",
@@ -3262,7 +3266,11 @@
   "tags": "новости, ИИ, GigaChat, агенты",
   "cover": "gigachat-4-avtonomnye-zadachi.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-20T20:16:17+03:00",
+  "url": "",
+  "slot": "2026-12-20 20:16"
  },
  {
   "pubid": "6b27dfd606240030ddce4fe2",
@@ -3275,7 +3283,11 @@
   "tags": "ноутбук, учёба, выбор, цена",
   "cover": "noutbuk-dlja-uchyoby.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-20T18:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-20 18:01"
  },
  {
   "pubid": "6b27e1638bae4d514c0e864b",
@@ -3288,7 +3300,11 @@
   "tags": "доставка еды, цены, готовка, бюджет",
   "cover": "kak-ne-pereplachivat-za-dostavku-edy.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-20T19:16:22+03:00",
+  "url": "",
+  "slot": "2026-12-20 19:16"
  },
  {
   "pubid": "6b27e2dd06240030ddd740d4",
