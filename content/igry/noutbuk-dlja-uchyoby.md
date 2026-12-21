@@ -91,3 +91,12 @@ Apple в 2026 году выпустила MacBook Air 13 с чипом M5: 13,6-
 Следующий логичный вопрос — почему ноутбук начинает тормозить и что чинить первым. Об этом разбор «Компьютер тормозит: 8 причин по порядку — от бесплатных к дорогим» ([читать на сайте](https://ponjatno-pro.ru/igry/kompyuter-tormozit-8-prichin-poryadok/)). Он логично продолжает тему: сначала выбор, потом обслуживание.
 
 **А как у вас?** Какой ноутбук вы выбрали для учёбы и почему? Напишите в комментариях.
+
+## Как защитить ноутбук
+
+Ноутбук для учёбы — это ещё и личные данные, аккаунты и курсовые. Kaspersky Home Security помогает защитить устройство и данные от вирусов и интернет-угроз.
+
+[Посмотреть Kaspersky Home Security](https://dhwnh.com/g/f6b07970c6e1d7fdbaffe5a65aad3a/?ulp=https%3A%2F%2Fwww.kaspersky.ru%2Fhome-security&subid=ponjatno-pro-privacy-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKH)
+
+**Реклама.** АО «Лаборатория Касперского», ИНН 7713140469, erid: 4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKH.
+

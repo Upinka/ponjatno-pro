@@ -82,6 +82,14 @@ GigaChat 4 37B — это 37 млрд параметров и около 3,8 м�
 
 **А как у вас?** Запускали бы локальную модель на своём компьютере для документов? Что перевесит — приватность, цена или качество? Напишите в комментариях.
 
+## Где взять доступ к нейросетям
+
+Если нужны разные модели в одном окне, обратите внимание на Provod.ai: сервис даёт доступ к популярным мировым нейросетям.
+
+[Попробовать Provod.ai](https://dkfrh.com/g/u2zl8yko3te1d7fdbaff22b295196d/?ulp=https%3A%2F%2Fprovod.ai%2Fru&subid=ponjatno-pro-ai-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKG)
+
+**Реклама.** ООО «Трафик Агрегатор», ИНН 9707022118, erid: 4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKG.
+
 **Читайте также:**
 
 - [GigaChat 4: нейросеть, которая работает часами без вас](https://ponjatno-pro.ru/ii-instrumenty/gigachat-4-avtonomnye-zadachi/)

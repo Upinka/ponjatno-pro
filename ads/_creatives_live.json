@@ -1,0 +1,63 @@
+{
+ "_meta": {
+  "count": 3,
+  "limit": 20,
+  "offset": 0
+ },
+ "results": [
+  {
+   "id": 75924,
+   "website_id": 3040492,
+   "website_name": "Понятно про",
+   "campaign_id": 2381,
+   "campaign_name": "Kaspersky",
+   "type": "text-block",
+   "name": "Понятно про — Kaspersky — приватность",
+   "text": "Kaspersky Home Security — защита устройств и личных данных от вирусов и интернет-угроз. Реклама. АО «Лаборатория Касперского», ИНН 7713140469.",
+   "url": "https://www.kaspersky.ru/home-security",
+   "subid": "ponjatno-pro-privacy-2027",
+   "description": "Kaspersky. Защита устройств и личных данных",
+   "ord_token": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKH",
+   "traffic_url": "https://dhwnh.com/g/f6b07970c6e1d7fdbaffe5a65aad3a/?ulp=https%3A%2F%2Fwww.kaspersky.ru%2Fhome-security&subid=ponjatno-pro-privacy-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKH",
+   "erir_status": "active",
+   "created_date": "2026-12-21",
+   "campaign_advertiser": ""
+  },
+  {
+   "id": 75923,
+   "website_id": 3040492,
+   "website_name": "Понятно про",
+   "campaign_id": 201528,
+   "campaign_name": "Provod AI RU",
+   "type": "text-block",
+   "name": "Понятно про — Provod AI — ИИ 2027",
+   "text": "Provod.ai — доступ к популярным мировым нейросетям в одном сервисе. Реклама. ООО «Трафик Агрегатор», ИНН 9707022118.",
+   "url": "https://provod.ai/ru",
+   "subid": "ponjatno-pro-ai-2027",
+   "description": "Provod AI. Доступ к популярным нейросетям",
+   "ord_token": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKG",
+   "traffic_url": "https://dkfrh.com/g/u2zl8yko3te1d7fdbaff22b295196d/?ulp=https%3A%2F%2Fprovod.ai%2Fru&subid=ponjatno-pro-ai-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKG",
+   "erir_status": "active",
+   "created_date": "2026-12-21",
+   "campaign_advertiser": ""
+  },
+  {
+   "id": 75922,
+   "website_id": 3040492,
+   "website_name": "Понятно про",
+   "campaign_id": 31041,
+   "campaign_name": "Контур Эльба",
+   "type": "text-block",
+   "name": "Понятно про — Контур Эльба — ИП 2027",
+   "text": "Онлайн-бухгалтерия Контур Эльба для ИП и малого бизнеса: помогает считать налоги и взносы и готовить отчётность. Реклама. АО «ПФ «СКБ Контур», ИНН 6663003127.",
+   "url": "https://e-kontur.ru/",
+   "subid": "ponjatno-pro-ip-2027",
+   "description": "Контур Эльба. Онлайн-бухгалтерия для ИП и малого бизнеса",
+   "ord_token": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKF",
+   "traffic_url": "https://thevospad.com/g/hu93dhazv2e1d7fdbaff8fa0be494d/?ulp=https%3A%2F%2Fe-kontur.ru%2F&subid=ponjatno-pro-ip-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKF",
+   "erir_status": "active",
+   "created_date": "2026-12-21",
+   "campaign_advertiser": ""
+  }
+ ]
+}
