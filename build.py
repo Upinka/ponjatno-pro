@@ -897,7 +897,8 @@ def build(clean: bool = False) -> None:
             for f in root_extra.iterdir():
                 if f.is_file():
                     shutil.copy2(f, PUBLIC_DIR / f.name)
-            shutil.rmtree(root_extra)
+            # static/root/ — постоянные файлы корня сайта (например, ключ IndexNow
+            # и файлы подтверждения прав), поэтому после копирования не удаляем.
 
     print("Готово: %d статей, %d в ленте" % (len(articles), len(in_window)))
     print("Сайт:   %s" % (PUBLIC_DIR / "index.html"))
