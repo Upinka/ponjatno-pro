@@ -3839,5 +3839,23 @@
   "cover": true,
   "cover_id": "6b27e431245a6706cd10d3c7",
   "cover_image": "pub_6b27e42445e6973def48f6f4_6b27e431245a6706cd10d3c7"
+ },
+ "6b28889d06240030dd51d76d": {
+  "pubid": "6b28889d06240030dd51d76d",
+  "title": "Налоги с 2027 года: НДФЛ 13–22%, вклады и вычеты",
+  "slug": "nalogi-2027-izmeneniya",
+  "article": "content\\novosti\\nalogi-2027-izmeneniya.md",
+  "url": "",
+  "published_at": "2026-12-21T06:38:58+03:00",
+  "slot": "2026-12-21 08:00",
+  "tags": [],
+  "chars": 6853,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b28889d.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2888a7f328aa76361e7937",
+  "cover_image": "pub_6b28889d06240030dd51d76d_6b2888a7f328aa76361e7937"
  }
 }

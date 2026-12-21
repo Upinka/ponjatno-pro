@@ -94,6 +94,19 @@ LIST_PATH = ("/editor-api/v3/publications?state=published&pageSize=100"
 MSK = dt.timezone(dt.timedelta(hours=3))
 TREND_SLOTS = ("10:00", "20:00")   # в эти слоты первым берётся трендовый материал
 
+PUBLISH_MODE_FILE = MAN / "publish_mode.txt"
+
+
+def publish_mode() -> str:
+    """Режим выпуска: 'ui' — ручной через интерфейс Студии (клики), 'api' — POST API."""
+    try:
+        m = PUBLISH_MODE_FILE.read_text(encoding="utf-8").strip().lower()
+        if m in ("ui", "api"):
+            return m
+    except Exception:
+        pass
+    return "ui"
+
 
 def trend_slugs() -> set:
     """Slug тем с тегом trend из content-plan.json."""
@@ -1440,6 +1453,31 @@ def click_confirm_button(t: cdp.Tab) -> str:
       target.click(); return 'ok (' + all.length + ')';""")
 
 
+def publish_item_via_ui(t: cdp.Tab, row: dict, pubid: str, slot: str, tags: list[str]) -> dict:
+    """Ручной выпуск: клики «Опубликовать» в редакторе Студии, как это делает человек.
+
+    Никакого POST-запроса публикации: открываем черновик в Студии, нажимаем
+    «Опубликовать» (кнопка в редакторе), затем подтверждаем в панели. Если
+    появляется капча — фиксируем и ждём подтверждения владельца, как раньше.
+    """
+    log("ручной выпуск через интерфейс Студии: %s" % pubid)
+    res = surface_captcha_dialog(t, row)
+    st = res.get("status")
+    if st == "published":
+        return finalize_success(t, row, slot, tags, source="ui-manual")
+    if st == "captcha":
+        cap = res.get("cap") or {}
+        signals = ["капча в интерфейсе при ручной публикации"] + list(cap.get("signals") or [])
+        return pause_on_captcha(t, row, signals, link=res.get("link") or "",
+                                shot=res.get("shot"), slot=slot)
+    # неясный исход — перепроверяем статус
+    pub, _, kind = get_publication(t, pubid)
+    if pub_status(pub) == "published":
+        return finalize_success(t, row, slot, tags, source="ui-manual")
+    log("ручной выпуск: статус неясен (%s) — проверьте Студию" % st)
+    return {"status": "pending_verification", "pubid": pubid, "detail": str(res)[:240]}
+
+
 def surface_captcha_dialog(t: cdp.Tab, row: dict) -> dict:
     """Открывает экран публикации и кликает «Опубликовать», чтобы капча была видна.
 
@@ -1714,6 +1752,8 @@ def publish_item(t: cdp.Tab, row: dict, slot: str = "", tags: list[str] | None =
         return pause_on_captcha(t, row, cap["signals"], slot=slot)
 
     tags = tags if tags is not None else parse_tags(row.get("tags") or "")
+    if publish_mode() == "ui":
+        return publish_item_via_ui(t, row, pubid, slot, tags)
     try:
         fp = load_fp(t)
     except SystemExit as exc:
@@ -2125,6 +2165,7 @@ def cmd_publish(args: list[str]) -> dict:
 
     print("\nслот %s -> %s | %s" % (slot_label(when), row.get("pubid"),
                                     row.get("title")))
+    print("режим выпуска:", publish_mode())
     res = publish_item(t, row, slot=slot_key(when))
     if res.get("status") == "published":
         mark_slot(when, row.get("pubid"), "published", url=res.get("url"))
