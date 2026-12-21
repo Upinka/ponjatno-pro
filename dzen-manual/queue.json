@@ -3399,5 +3399,18 @@
   "cover": "edinoe-posobie-2027-prozhitochnyy-minimum.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b28afd405453b2904782438",
+  "title": "Утильсбор с 2027 года",
+  "chars": 7854,
+  "cover_id": "6b28afdef328aa76364d70c1",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\utilsbor-2027-cena-avto.md",
+  "slug": "utilsbor-2027-cena-avto",
+  "tags": "утильсбор, автомобили, 2027, цены",
+  "cover": "utilsbor-2027-cena-avto.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
