@@ -2037,7 +2037,7 @@
       "title": "Бытовая техника на кухню: что не переплата",
       "rubric": "dom-i-byt",
       "angle": "мощность, классы, сервис",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-21T07:30:24",
       "slot": "morning",
@@ -2056,8 +2056,11 @@
       "title": "Как правильно размораживать: ошибки и сроки",
       "rubric": "dom-i-byt",
       "angle": "температура, виды продуктов",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-21T07:33:11",
+      "slot": "morning",
+      "day": "2026-12-21"
     },
     {
       "slug": "kakie-produkty-zamorozit-na-zimu",
@@ -2845,5 +2848,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-21T07:30:24"
+  "updated": "2026-12-21T07:33:11"
 }
