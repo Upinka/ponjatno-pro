@@ -3388,19 +3388,6 @@
   "priority": 1
  },
  {
-  "pubid": "6b28ae34df18c8497d07c4d3",
-  "title": "Единое пособие: +6,8%",
-  "chars": 7454,
-  "cover_id": "6b28ae40c4aa5d6aba755b89",
-  "draft_tags": [],
-  "article": "content\\rabota-i-dohod\\edinoe-posobie-2027-prozhitochnyy-minimum.md",
-  "slug": "edinoe-posobie-2027-prozhitochnyy-minimum",
-  "tags": "единое пособие, прожиточный минимум, 2027, выплаты",
-  "cover": "edinoe-posobie-2027-prozhitochnyy-minimum.jpg",
-  "rubric": "rabota-i-dohod",
-  "priority": 3
- },
- {
   "pubid": "6b28afd405453b2904782438",
   "title": "Утильсбор с 2027 года",
   "chars": 7854,
@@ -3412,5 +3399,18 @@
   "cover": "utilsbor-2027-cena-avto.jpg",
   "rubric": "karta-i-put",
   "priority": 1
+ },
+ {
+  "pubid": "6b28ae34df18c8497d07c4d3",
+  "title": "Единое пособие: +6,8%",
+  "chars": 7454,
+  "cover_id": "6b28b1d418013141bdbe8ba8",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\edinoe-posobie-2027-prozhitochnyy-minimum.md",
+  "slug": "edinoe-posobie-2027-prozhitochnyy-minimum",
+  "tags": "единое пособие, прожиточный минимум, 2027, выплаты",
+  "cover": "edinoe-posobie-2027-prozhitochnyy-minimum.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
