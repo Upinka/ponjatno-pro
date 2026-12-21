@@ -1,10 +1,46 @@
 {
  "_meta": {
-  "count": 5,
+  "count": 7,
   "limit": 50,
   "offset": 0
  },
  "results": [
+  {
+   "id": 75928,
+   "website_id": 3040492,
+   "website_name": "Понятно про",
+   "campaign_id": 201528,
+   "campaign_name": "Provod AI RU",
+   "type": "text-block",
+   "name": "Понятно про — Provod AI — автономные задачи",
+   "text": "Provod.ai — доступ к популярным мировым нейросетям в одном сервисе. Реклама. ООО «Трафик Агрегатор», ИНН 9707022118.",
+   "url": "https://provod.ai/ru",
+   "subid": "ponjatno-pro-ai-avtonomiya-2027",
+   "description": "Provod AI. Доступ к популярным нейросетям",
+   "ord_token": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKM",
+   "traffic_url": "https://dkfrh.com/g/u2zl8yko3te1d7fdbaff22b295196d/?ulp=https%3A%2F%2Fprovod.ai%2Fru&subid=ponjatno-pro-ai-avtonomiya-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKM",
+   "erir_status": "active",
+   "created_date": "2026-12-22",
+   "campaign_advertiser": ""
+  },
+  {
+   "id": 75929,
+   "website_id": 3040492,
+   "website_name": "Понятно про",
+   "campaign_id": 31041,
+   "campaign_name": "Контур Эльба",
+   "type": "text-block",
+   "name": "Понятно про — Контур Эльба — ИП или самозанятость",
+   "text": "Онлайн-бухгалтерия Контур Эльба для ИП и малого бизнеса: помогает считать налоги и взносы и готовить отчётность. Реклама. АО «ПФ «СКБ Контур», ИНН 6663003127.",
+   "url": "https://e-kontur.ru/",
+   "subid": "ponjatno-pro-ip-vs-npd-2027",
+   "description": "Контур Эльба. Онлайн-бухгалтерия для ИП и малого бизнеса",
+   "ord_token": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKN",
+   "traffic_url": "https://thevospad.com/g/hu93dhazv2e1d7fdbaff8fa0be494d/?ulp=https%3A%2F%2Fe-kontur.ru%2F&subid=ponjatno-pro-ip-vs-npd-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKN",
+   "erir_status": "active",
+   "created_date": "2026-12-22",
+   "campaign_advertiser": ""
+  },
   {
    "id": 75927,
    "website_id": 3040492,

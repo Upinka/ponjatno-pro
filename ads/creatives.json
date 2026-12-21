@@ -90,6 +90,42 @@
    "article": "kak-ne-pereplachivat-za-dostavku-edy",
    "erir_status": "active",
    "created": "2026-12-22"
+  },
+  {
+   "id": 75928,
+   "campaign_id": 201528,
+   "campaign": "Provod AI RU",
+   "advertiser": "ООО «Трафик Агрегатор»",
+   "inn": "9707022118",
+   "erid": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKM",
+   "traffic_url": "https://dkfrh.com/g/u2zl8yko3te1d7fdbaff22b295196d/?ulp=https%3A%2F%2Fprovod.ai%2Fru&subid=ponjatno-pro-ai-avtonomiya-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKM",
+   "name": "Понятно про — Provod AI — автономные задачи",
+   "text": "Provod.ai — доступ к популярным мировым нейросетям в одном сервисе. Реклама. ООО «Трафик Агрегатор», ИНН 9707022118.",
+   "description": "Provod AI. Доступ к популярным нейросетям",
+   "kktu_code": "6.1.1",
+   "type": "text-block",
+   "subid": "ponjatno-pro-ai-avtonomiya-2027",
+   "article": "gigachat-4-avtonomnye-zadachi",
+   "erir_status": "active",
+   "created": "2026-12-22"
+  },
+  {
+   "id": 75929,
+   "campaign_id": 31041,
+   "campaign": "Контур Эльба",
+   "advertiser": "АО «ПФ «СКБ Контур»",
+   "inn": "6663003127",
+   "erid": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKN",
+   "traffic_url": "https://thevospad.com/g/hu93dhazv2e1d7fdbaff8fa0be494d/?ulp=https%3A%2F%2Fe-kontur.ru%2F&subid=ponjatno-pro-ip-vs-npd-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKN",
+   "name": "Понятно про — Контур Эльба — ИП или самозанятость",
+   "text": "Онлайн-бухгалтерия Контур Эльба для ИП и малого бизнеса: помогает считать налоги и взносы и готовить отчётность. Реклама. АО «ПФ «СКБ Контур», ИНН 6663003127.",
+   "description": "Контур Эльба. Онлайн-бухгалтерия для ИП и малого бизнеса",
+   "kktu_code": "6.1.1",
+   "type": "text-block",
+   "subid": "ponjatno-pro-ip-vs-npd-2027",
+   "article": "ip-ili-samozanyatyj-2027",
+   "erir_status": "active",
+   "created": "2026-12-22"
   }
  ]
 }

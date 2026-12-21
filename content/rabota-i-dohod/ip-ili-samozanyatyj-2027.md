@@ -103,4 +103,12 @@ kind: article
 
 Следующий разбор — про то, как выбрать счёт для ИП в 2027 году: почему «бесплатный» тариф может стоить 52 тыс. ₽ в год и на что смотреть кроме абонентской платы.
 
+## Если понадобится бухгалтерия
+
+Если после расчётов вы выбираете ИП, налоги и отчётность можно поручить онлайн-бухгалтерии «Контур Эльба»: сервис помогает считать налоги и взносы и готовить отчётность.
+
+[Попробовать «Контур Эльбу»](https://thevospad.com/g/hu93dhazv2e1d7fdbaff8fa0be494d/?ulp=https%3A%2F%2Fe-kontur.ru%2F&subid=ponjatno-pro-ip-vs-npd-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKN)
+
+**Реклама.** АО «ПФ «СКБ Контур», ИНН 6663003127, erid: 4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKN.
+
 Источники: [«Российская газета» о числе самозанятых (26.11.2026)](https://rg.ru/2026/11/26/v-fns-nazvali-chislo-samozaniatyh-v-rossii.html), [Минфин о сохранении НПД в 2027 году (декабрь 2026)](https://www.cfo-russia.ru/novosti/?article=104141), [ФНС о взносах ИП в 2027 году (16.11.2026)](https://www.nalog.gov.ru/rn10/news/activities_fts/16676169/), [ФНС о дополнительном взносе 1% и сроках (11.06.2026)](https://www.nalog.gov.ru/rn49/news/activities_fts/16629277/), [ФНС о лимитах УСН в 2027 году (27.11.2026)](https://www.nalog.gov.ru/rn70/news/seminar/16679341/print/), [ФНС об условиях НПД (14.09.2026)](https://www.nalog.gov.ru/rn38/news/activities_fts/16649443/), [ФНС о вычете 10 тыс. ₽ для самозанятых (16.09.2026)](https://www.nalog.gov.ru/rn24/news/activities_fts/16644655/print/), [ФНС о лимитах патента (12.01.2026)](https://www.nalog.gov.ru/rn38/taxation/taxes/16594267/), [СФР о добровольных взносах самозанятых (2026)](https://sfr.gov.ru/employers/IP_i_samozanyatym).
