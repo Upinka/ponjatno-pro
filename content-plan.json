@@ -2037,8 +2037,11 @@
       "title": "Бытовая техника на кухню: что не переплата",
       "rubric": "dom-i-byt",
       "angle": "мощность, классы, сервис",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-21T07:30:24",
+      "slot": "morning",
+      "day": "2026-12-21"
     },
     {
       "slug": "novogodnie-slasti-na-stol",
@@ -2842,5 +2845,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-21T05:12:11"
+  "updated": "2026-12-21T07:30:24"
 }
