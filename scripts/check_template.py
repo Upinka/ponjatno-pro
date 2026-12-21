@@ -9,7 +9,7 @@
   объём, число H2, обязательные блоки, цифры с единицами, источники
   (всего и официальные), картинки, вопрос читателю, CTA, фразы-вода,
   отсылка к следующей статье, порядок разделов, дубль темы, требования Дзена
-  к заголовку/обложке/лиду/картинкам (card-preview).
+  к заголовку/обложке/лиду/картинкам (card-preview), маркировка рекламы (erid).
 """
 from __future__ import annotations
 
@@ -121,6 +121,22 @@ def check(a) -> tuple[bool, list[str]]:
         for w in ("шок", "ужас", "кошмар", "сенсац", "скандал", "возмут", "разгром", "провал", "катастроф"):
             if w in _lt:
                 bad.append("оценочное слово в заголовке новости: «%s»" % w)
+
+    # --- реклама и партнёрские ссылки: маркировка (ст. 18.1 ФЗ «О рекламе») ---------
+    _lowb = body.lower()
+    _erid = bool(re.search(r"erid\s*[:=]\s*[a-z0-9]{6,}", _lowb))
+    _ad_mentions = (_erid or "партнёрский материал" in _lowb
+                    or "партнерский материал" in _lowb or "реферальн" in _lowb)
+    _ref_links = re.findall(r"https?://[^\s)]+[?&](?:ref|aff|partner|affiliate|invite|promo)=[^\s)]+", body)
+    if kind == "article" and getattr(a, "rubric", "") == "novosti" and (_ad_mentions or _ref_links):
+        bad.append("реклама/партнёрские ссылки запрещены в рубрике «Новости» (требования Дзена)")
+    if _ad_mentions or _ref_links:
+        if not _erid:
+            bad.append("реклама без erid — нужна маркировка (ст. 18.1 ФЗ «О рекламе»)")
+        if not re.search(r"реклама\s*[.:]", _lowb):
+            bad.append("нет пометки «Реклама» рядом с рекламой")
+        if not re.search(r"(ооо|ао|пао|инн)\b", _lowb):
+            bad.append("не указан рекламодатель (наименование/ИНН)")
     if len(body) > 100000:
         bad.append("текст %d знаков — максимум Дзена 100 000" % len(body))
     _imgs = re.findall(r"!\[([^\]]*)\]\((/static/[^)]+)\)", body)

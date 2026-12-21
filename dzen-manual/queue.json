@@ -27,7 +27,11 @@
   "tags": "новости, авто, штрафы, ОСАГО, техосмотр, 2027",
   "cover": "novosti-avto-2027.jpg",
   "rubric": "novosti",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-21T14:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-21 14:01"
  },
  {
   "pubid": "6b21b2f8738a5451d91b91ec",
@@ -40,7 +44,11 @@
   "tags": "Новый год, планирование, бюджет, гости, стресс",
   "cover": "prazdnik-bez-stressa.jpg",
   "rubric": "novyj-god",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-21T16:16:16+03:00",
+  "url": "",
+  "slot": "2026-12-21 16:16"
  },
  {
   "pubid": "6b21b317e177926a359b187c",
@@ -3402,7 +3410,11 @@
   "tags": "утильсбор, автомобили, 2027, цены",
   "cover": "utilsbor-2027-cena-avto.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-21T12:46:22+03:00",
+  "url": "",
+  "slot": "2026-12-21 12:46"
  },
  {
   "pubid": "6b28ae34df18c8497d07c4d3",
@@ -3415,7 +3427,11 @@
   "tags": "единое пособие, прожиточный минимум, 2027, выплаты",
   "cover": "edinoe-posobie-2027-prozhitochnyy-minimum.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-21T18:46:22+03:00",
+  "url": "",
+  "slot": "2026-12-21 18:46"
  },
  {
   "pubid": "6b28ddc052c1294c59f452cf",
@@ -3428,7 +3444,11 @@
   "tags": "ЖКХ, квитанции, Госуслуги, 2027",
   "cover": "kvitancii-zhkh-gosuslugi-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-21T11:31:17+03:00",
+  "url": "",
+  "slot": "2026-12-21 11:31"
  },
  {
   "pubid": "6b28dfce18013141bd137ffd",
@@ -3441,6 +3461,27 @@
   "tags": "больничный, пособия, СФР, 2027",
   "cover": "bolnichnyy-2027-maksimum-7860.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-21T17:31:22+03:00",
+  "url": "",
+  "slot": "2026-12-21 17:31"
+ },
+ {
+  "pubid": "6b28e149df18c8497dab48ba",
+  "title": "GigaChat 4 37B на ПК",
+  "chars": 11874,
+  "cover_id": "6b28e155a9c6317701114f93",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\gigachat-4-37b-lokalno.md",
+  "slug": "gigachat-4-37b-lokalno",
+  "tags": "GigaChat, нейросети, локальный ИИ, лицензия",
+  "cover": "gigachat-4-37b-lokalno.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-21T15:16:22+03:00",
+  "url": "",
+  "slot": "2026-12-21 15:16"
  }
 ]
