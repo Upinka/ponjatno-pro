@@ -4001,5 +4001,41 @@
   "cover": true,
   "cover_id": "6b28b1d418013141bdbe8ba8",
   "cover_image": "pub_6b28ae34df18c8497d07c4d3_6b28b1d418013141bdbe8ba8"
+ },
+ "6b21b317e177926a359b187c": {
+  "pubid": "6b21b317e177926a359b187c",
+  "title": "Инвестиции для новичка: где теряют деньги и как считать доход",
+  "slug": "kak-ne-poteryat-dengi-na-investiciyah",
+  "article": "content\\rabota-i-dohod\\kak-ne-poteryat-dengi-na-investiciyah.md",
+  "url": "",
+  "published_at": "2026-12-21T20:01:22+03:00",
+  "slot": "2026-12-21 20:01",
+  "tags": [],
+  "chars": 15440,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b317.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b21b31cd680eb42bf66adaf",
+  "cover_image": "pub_6b21b317e177926a359b187c_6b21b31cd680eb42bf66adaf"
+ },
+ "6b21b32bc07ea86c0cc7eac4": {
+  "pubid": "6b21b32bc07ea86c0cc7eac4",
+  "title": "Новогоднее меню на 6 человек: сколько продуктов и во сколько обойдётся",
+  "slug": "kak-sostavit-novogodnee-menu",
+  "article": "content\\novyj-god\\kak-sostavit-novogodnee-menu.md",
+  "url": "",
+  "published_at": "2026-12-21T21:16:22+03:00",
+  "slot": "2026-12-21 21:16",
+  "tags": [],
+  "chars": 10704,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b32b.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b229177189c827dcce58f90",
+  "cover_image": "pub_6b21b32bc07ea86c0cc7eac4_6b229177189c827dcce58f90"
  }
 }

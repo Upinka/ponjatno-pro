@@ -61,7 +61,11 @@
   "tags": "инвестиции, вклады, налоги, 2027",
   "cover": "kak-ne-poteryat-dengi-na-investiciyah.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-21T20:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-21 20:01"
  },
  {
   "pubid": "6b21b32bc07ea86c0cc7eac4",
@@ -74,7 +78,11 @@
   "tags": "Новый год, меню, продукты, расчёт, экономия",
   "cover": "kak-sostavit-novogodnee-menu.jpg",
   "rubric": "novyj-god",
-  "priority": 4
+  "priority": 4,
+  "status": "published",
+  "published_at": "2026-12-21T21:16:22+03:00",
+  "url": "",
+  "slot": "2026-12-21 21:16"
  },
  {
   "pubid": "6b21b40046dc0955d091c50d",
