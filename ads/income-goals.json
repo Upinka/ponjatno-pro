@@ -2,7 +2,12 @@
   "title": "Поэтапная цель дохода «Понятно про»",
   "currency": "RUB",
   "updated_at": "2026-12-21",
-  "sources": ["Admitad", "Т-Бизнес (напрямую)", "Озон/маркетплейсы", "прямые партнёрские программы"],
+  "sources": [
+    "Admitad",
+    "Т-Бизнес (напрямую)",
+    "Озон/маркетплейсы",
+    "прямые партнёрские программы"
+  ],
   "current_income_rub": 0,
   "stages": [
     {
@@ -10,7 +15,9 @@
       "name": "Запуск",
       "goal": "erid и рекламные блоки минимум в 3 статьях (не «Новости»)",
       "deadline": "2027-01-31",
-      "status": "in_progress"
+      "status": "done",
+      "done_at": "2026-12-21",
+      "result": "3 erid + 3 блока: Контур Эльба, Provod AI, Kaspersky"
     },
     {
       "stage": 1,
@@ -18,7 +25,7 @@
       "target_rub": 1000,
       "period": "разово, накопительно",
       "deadline": "2027-03-31",
-      "status": "pending"
+      "status": "in_progress"
     },
     {
       "stage": 2,
