@@ -1,0 +1,38 @@
+{
+  "name": "Агент по рекламе «Понятно про»",
+  "enabled": true,
+  "schedule": "по понедельникам 10:15 (DSH)",
+  "admitad": {
+    "website_id": 3040492,
+    "adspace_id": "3731aca8-18bb-4e27-be95-6e82f062f936",
+    "status_file": "ads/admitad-status.json",
+    "offers_snapshot": "ads/_admitad_all2.json"
+  },
+  "rubrics": {
+    "priority": ["rabota-i-dohod", "ii-instrumenty", "dom-i-byt", "igry", "karta-i-put", "muzyka"],
+    "forbidden": ["novosti"]
+  },
+  "categories_allowed": [
+    "банки и РКО", "бухгалтерия для ИП и самозанятых", "онлайн-образование",
+    "хостинг и домены", "ИИ-сервисы", "маркетплейсы", "игры", "доставка еды", "кино и билеты"
+  ],
+  "categories_ban": [
+    "МФО и микрозаймы", "ставки и казино", "табак и алкоголь", "криптовалюты", "БАДы и лекарства"
+  ],
+  "max_ads_per_article": 1,
+  "min_days_between_ads": 7,
+  "marking": {
+    "require": ["Реклама", "рекламодатель", "ИНН", "erid"],
+    "rule": "EDITORIAL §21; ст. 18.1, 28 ФЗ «О рекламе»"
+  },
+  "before_publish": [
+    "erid получен у рекламодателя/ОРД",
+    "согласование текста с рекламодателем",
+    "check_template PASS"
+  ],
+  "auto_publish": false,
+  "report": {
+    "telegram": true,
+    "chat": "1130324960"
+  }
+}

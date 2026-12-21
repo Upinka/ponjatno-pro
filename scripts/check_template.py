@@ -124,7 +124,7 @@ def check(a) -> tuple[bool, list[str]]:
 
     # --- реклама и партнёрские ссылки: маркировка (ст. 18.1 ФЗ «О рекламе») ---------
     _lowb = body.lower()
-    _erid = bool(re.search(r"erid\s*[:=]\s*[a-z0-9]{6,}", _lowb))
+    _erid = bool(re.search(r"(?<![a-z0-9])erid\s*[:=]\s*[a-z0-9]{6,}", _lowb))
     _ad_mentions = (_erid or "партнёрский материал" in _lowb
                     or "партнерский материал" in _lowb or "реферальн" in _lowb)
     _ref_links = re.findall(r"https?://[^\s)]+[?&](?:ref|aff|partner|affiliate|invite|promo)=[^\s)]+", body)

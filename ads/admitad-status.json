@@ -1,0 +1,104 @@
+{
+ "connected": [
+  {
+   "id": 2381,
+   "n": "Kaspersky",
+   "rates": "20.62%",
+   "status": "active"
+  },
+  {
+   "id": 179648,
+   "n": "Шефмаркет RU",
+   "rates": "75.13-1202.10₽",
+   "status": "active"
+  },
+  {
+   "id": 201528,
+   "n": "Provod AI RU",
+   "rates": "9.83-14.75%",
+   "status": "active"
+  },
+  {
+   "id": 31041,
+   "n": "Контур Эльба",
+   "rates": "25.50%",
+   "status": "active"
+  },
+  {
+   "id": 7489,
+   "n": "REG.RU",
+   "rates": "38.15-2444.24₽",
+   "status": "active"
+  }
+ ],
+ "on_moderation": [
+  {
+   "id": 163105,
+   "n": "Playerok [CPS] RU",
+   "rates": "1-15%",
+   "status": "pending"
+  },
+  {
+   "id": 39232,
+   "n": "Steamgold [CPS] RU",
+   "rates": "6.60%",
+   "status": "pending"
+  },
+  {
+   "id": 25914,
+   "n": "Яндекс Практикум",
+   "rates": "10.80%",
+   "status": "pending"
+  },
+  {
+   "id": 208441,
+   "n": "Нейрум RU",
+   "rates": "49.19-492₽",
+   "status": "pending"
+  },
+  {
+   "id": 35946,
+   "n": "Яндекс 360",
+   "rates": "206.20-515.50₽",
+   "status": "pending"
+  },
+  {
+   "id": 196335,
+   "n": "Fichi.AI RU",
+   "rates": "9.83-24.58%",
+   "status": "pending"
+  },
+  {
+   "id": 28722,
+   "n": "Афиша.ру",
+   "rates": "7.78%",
+   "status": "pending"
+  },
+  {
+   "id": 22004,
+   "n": "Иви [CPS]",
+   "rates": "9.61-19.22%",
+   "status": "pending"
+  },
+  {
+   "id": 158569,
+   "n": "Workspace vk для бизнеса RU",
+   "rates": "899.98₽",
+   "status": "pending"
+  },
+  {
+   "id": 108383,
+   "n": "Timeweb",
+   "rates": "15.11%",
+   "status": "pending"
+  },
+  {
+   "id": 141770,
+   "n": "Яндекс Плюс RU",
+   "rates": "250-833.33₽",
+   "status": "pending"
+  }
+ ],
+ "connection_refused": [],
+ "updated_at": "2026-12-21T22:15:00+03:00"
+}
