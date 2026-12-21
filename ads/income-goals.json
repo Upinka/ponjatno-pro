@@ -1,7 +1,7 @@
 {
   "title": "Поэтапная цель дохода «Понятно про»",
   "currency": "RUB",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "sources": [
     "Admitad",
     "Т-Бизнес (напрямую)",
@@ -25,7 +25,8 @@
       "target_rub": 1000,
       "period": "разово, накопительно",
       "deadline": "2027-03-31",
-      "status": "in_progress"
+      "status": "in_progress",
+      "progress": "22.12.2026: 7 erid и 7 статей с рекламными блоками (Контур Эльба ×2, Provod AI ×2, Kaspersky, REG.RU, Шефмаркет); подтверждённый доход 0 ₽, клики в Admitad пока 0"
     },
     {
       "stage": 2,
