@@ -43,6 +43,8 @@
   переобход (квота на 22.12 исчерпана). IndexNow-ключ — `static/root/7c4e9a2d5b1f4e86a3d6c9b0f2e7a518.txt`;
   POST `yandex.com/indexnow` на 252 URL → HTTP 200 (ключ подтверждён; `api.indexnow.org` тоже 200).
   Проверка страницы в Вебмастере: homepage и `kak-otkryt-samozanyatost-2027` есть в базе Яндекса (версия 14.12.2026).
+  IndexNow автоматизирован: `scripts/indexnow.py` (`--slug`, `--url`, `--all`, `--wait-live`);
+  `scripts/pipeline.py` после пуша сам пингует новую статью (ждёт деплой до 120 с).
   Вебмастер-кабинет открыт в Chrome-вкладке.
 - Трафик (Метрика, 22.12): 30 дн. 368 pv / 310 users, но из них люди — 136 pv / 78 users /
   96 визитов, роботы 232; за 7 дн. (15–22.12) люди — 18 pv / 11 users. Фильтр

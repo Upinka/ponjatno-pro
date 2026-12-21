@@ -150,6 +150,15 @@ def main() -> None:
     run(["git", "push", "origin", "main"], check=False, python=False)
     print("закоммичено и отправлено")
 
+    # 4б. IndexNow: пинг Яндекса и Bing о новой статье (после деплоя GitHub Pages).
+    # Необязательный шаг: если поисковик недоступен — публикация не останавливается.
+    ix = run(["scripts/indexnow.py", "--slug", slug, "--wait-live", "120"], check=False)
+    ix_lines = (ix.stdout or "").strip().splitlines()
+    for line in ix_lines[-3:]:
+        print(line)
+    if ix.returncode not in (0, 2):
+        print("IndexNow: пинг не принят (не критично), продолжаем")
+
     # 5. черновик в Дзен и очередь
     new = dt.datetime.now(MSK)
     old = new - dt.timedelta(days=1)
