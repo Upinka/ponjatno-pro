@@ -3416,5 +3416,18 @@
   "cover": "edinoe-posobie-2027-prozhitochnyy-minimum.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b28ddc052c1294c59f452cf",
+  "title": "Квитанции ЖКХ в 2027 году",
+  "chars": 10569,
+  "cover_id": "6b28ddcb245a6706cdb3ff09",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kvitancii-zhkh-gosuslugi-2027.md",
+  "slug": "kvitancii-zhkh-gosuslugi-2027",
+  "tags": "ЖКХ, квитанции, Госуслуги, 2027",
+  "cover": "kvitancii-zhkh-gosuslugi-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
