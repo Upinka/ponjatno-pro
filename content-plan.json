@@ -2720,7 +2720,7 @@
       "title": "Налоги с 2027 года: что изменилось для граждан и самозанятых",
       "rubric": "novosti",
       "angle": "ставки, вычеты и сроки уплаты",
-      "status": "in_progress",
+      "status": "done",
       "tag": "news",
       "taken_at": "2026-12-21T05:00:08",
       "slot": "news",
@@ -2731,8 +2731,11 @@
       "title": "Что изменилось для водителей с 1 января 2027 года",
       "rubric": "novosti",
       "angle": "штрафы, ОСАГО и техосмотр",
-      "status": "new",
-      "tag": "news"
+      "status": "in_progress",
+      "tag": "news",
+      "taken_at": "2026-12-21T05:07:08",
+      "slot": "news",
+      "day": "2026-12-21"
     },
     {
       "slug": "novosti-rabota-2027",
@@ -2839,5 +2842,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-21T05:00:08"
+  "updated": "2026-12-21T05:07:08"
 }

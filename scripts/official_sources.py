@@ -30,6 +30,8 @@ STATE = (
     "rostransnadzor.gov.ru", "roszdravnadzor.gov.ru", "minjust.gov.ru",
     # Региональные органы власти — крупнейшие регионы (домены проверены: существуют и отвечают)
     "mos.ru", "mosreg.ru", "gov.spb.ru",
+    # punycode-версии: гибдд.рф, мвд.рф
+    "xn--90adear.xn--p1ai", "xn--b1aew.xn--p1ai",
     # Татарстан, Башкортостан, Удмуртия, Чувашия, Марий Эл, Коми, Карелия
     "tatarstan.ru", "bashkortostan.ru", "udmurt.ru", "cap.ru", "mari-el.gov.ru",
     "rkomi.ru", "gov.karelia.ru",
