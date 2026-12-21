@@ -370,6 +370,7 @@ def head_html(cfg: dict, title: str, description: str, canonical: str,
         '<meta charset="utf-8">\n'
         '%s'
         '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        '<meta name="mitgo-verification" content="d277bb23-32b0-4589-8a37-c0493b4294d7" />\n'
         "<title>%s</title>\n"
         '<meta name="description" content="%s">\n'
         '<link rel="canonical" href="%s">\n'
