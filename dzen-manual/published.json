@@ -3821,5 +3821,23 @@
   "cover": true,
   "cover_id": "6b22914f4d82620abfe16929",
   "cover_image": "pub_6b21b2aec07ea86c0cc7409e_6b22914f4d82620abfe16929"
+ },
+ "6b27e42445e6973def48f6f4": {
+  "pubid": "6b27e42445e6973def48f6f4",
+  "title": "Концерты в 2026–2027: на что смотреть и как не переплатить",
+  "slug": "muzyka-koncerty-2026",
+  "article": "content\\muzyka\\muzyka-koncerty-2026.md",
+  "url": "",
+  "published_at": "2026-12-21T01:01:22+03:00",
+  "slot": "2026-12-21 01:01",
+  "tags": [],
+  "chars": 6720,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b27e424.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b27e431245a6706cd10d3c7",
+  "cover_image": "pub_6b27e42445e6973def48f6f4_6b27e431245a6706cd10d3c7"
  }
 }

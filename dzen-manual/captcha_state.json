@@ -1,6 +1,21 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-20T23:46:18+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-21T02:01:19+03:00",
+ "pubid": "6b21b2f8738a5451d91b91ec",
+ "title": "Праздник без стресса: план на 7 дней до 31 декабря и смета на 45–50 тыс. ₽",
+ "slot": "2026-12-21 02:01",
+ "screenshot": "shots\\captcha-20261221-020116-6b21b2f8.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJOTDVvWXZTVk9TcnZUQ0tvIiwia2lkIjoiZmM3ZWFkODAtYjNkOS00OGZjLWExMmEtMGNjNWU4NGFiNTRmIiwidGFnIjoibDRBQkR5X1JmN1RzMnJXbFExajBlZyIsInppcCI6IkRFRiJ9.gyPYjj6GeOrv6xJ5bcyOPbeG4XHa9mde6_4ED_gPWYQ.4sznrtiHds86qrqy.XNa8XjdjHzsEN83omw4cgYVyDnvF0D9JjtFIAbPDLaEOtTTxQ5i8xBJad95SqrNKsVEQ71wDjcP4Nd8xgFUIBXJIfDQx2hrYIlX--2Uy3RvdsMqF4d5lEL_-x0vPI4inmrAPnqTaX8BEQ8XNBu1Do8Z6wbU0WuekYfIKo9RyLjJNmGUOk0X20x2q097I76o_wWge9DtL41legSOWT6GE5O1Y8MLLofib7nVCwoevD6AeF2YEPgabCs4a_9WEto2U58QAjLMgQ48_E4hHc7NDuZfIt20xe5Gf6PVr_UpLzNvM4bLxTbqj-fwffjPg0RWavsGZMtQ4IjuryYVFMt_G8KplK7qDHSVH_xoSnVeBfvghX3IRJhyE1PDejXOansQs_zufh6_jFHBR9iym3Flz3R87MNl2AzL0uJDjIdiqONz12i_G8nh-mi7MaLogwEhAdFNoT_UbD_gWH39V1IJ4WSZX4pE3Ac7UIo8NTxujn01Kbaqz-eYOjlmrth_zq3Kw6ueJJOa2VVsfpvz8RM5m-BKm-q1T6R0zpJGXtcEFpo256sJXnX0S7Imjqdv3gfZ-Hln1WaXAjugXkBhDmS-GqmEg-yXcmiMiKeeBx14xXAhllrNAq5YUx1ipjK4owKNmm3CSTHp1ApJGnlD95mpq2C0Uww_D-ekDCRokUcWVrRN9GjO_JvYt-K0gDty8aXXEX2DGVD6zy64-OtqT8U60pjrPLTueJ9FIOro-8F4eR7r8Gxn5PQObIe7zqhKnPqke1v5v5FOgzgzYZF1zLirSECqQkJUOBn_m0X-drdVkz4vdsBWieaomky4IcIZrAzftQoNn6WZ4yQRiBy015wxOJ0Q4gOsIWXYN2ICa-1VQ-QRt6kxKl1YVGVMBEhi5rc1xbxxrnx-zHbAXaU5KMW31oxoH7qK7Y9fU-Aqhl2zgBQ_AEp3DKCbw-E0L16RoRowU56hCtlsvLi8LPxGnzTEJXmI630Va_Ikz9VEOBhVG_G_XxqO9Bkg8JW2Ye08pgorocdlib0QK6AY9wU6JCh7xa_dnUpFRDAi_z2L7BcKAM6I1pNxyLOxIff7GPycqiDm0VJHGLoZKvFUaesajGGxUtFc4ILKFiFfx5a61FvM8ZA9xWvzrQCThly-ZuFE8sMna13mWtLoU8WVseMPhIRDjA7n4lW8VXPScAzkOTCw_q5MUcwpSKo5--BxRTGexFh7OrP9206QVdt8bl_E5oQnK9xmvMnuNN1mPnelAb7SVJ3HSHnMlpY6yzfUR9lRxx6HAiYpwU3W1qgq1-VEWpmzit6WlKdnVddjr9I4ioVX7yzZjRA.1RlWSlhlmEw8ss8VoWZi2A&variant=popup&blank=1&expired_at=1797807976&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "ответ API: captcha-required-error",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "last_captcha_at": "2026-12-21T02:01:19+03:00",
+ "updated_at": "2026-12-21T02:01:19+03:00"
 }

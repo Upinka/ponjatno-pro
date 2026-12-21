@@ -3338,6 +3338,10 @@
   "tags": "концерты, билеты, Пушкинская карта, переплата",
   "cover": "muzyka-koncerty-2026.jpg",
   "rubric": "muzyka",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-21T01:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-21 01:01"
  }
 ]
