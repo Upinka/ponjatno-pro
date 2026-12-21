@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21",
+ "updated_at": "2026-12-22",
  "creatives": [
   {
    "id": 75922,
@@ -54,6 +54,42 @@
    "article": "noutbuk-dlja-uchyoby",
    "erir_status": "active",
    "created": "2026-12-21"
+  },
+  {
+   "id": 75926,
+   "campaign_id": 7489,
+   "campaign": "REG.RU",
+   "advertiser": "ООО «РЕГ.РУ»",
+   "inn": "7733568767",
+   "erid": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKK",
+   "traffic_url": "https://ewwhk.com/g/e2331e4edce1d7fdbaff0d79a64861/?ulp=https%3A%2F%2Fwww.reg.ru%2F&subid=ponjatno-pro-regru-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKK",
+   "name": "Понятно про — REG.RU — домен и хостинг",
+   "text": "Хостинг-провайдер и регистратор REG.RU: домены, хостинг и почта для сайта. Реклама. ООО «РЕГ.РУ», ИНН 7733568767.",
+   "description": "REG.RU. Домены, хостинг и почта для сайта",
+   "kktu_code": "6.1.1",
+   "type": "text-block",
+   "subid": "ponjatno-pro-regru-2027",
+   "article": "kak-otkryt-samozanyatost-2027",
+   "erir_status": "active",
+   "created": "2026-12-22"
+  },
+  {
+   "id": 75927,
+   "campaign_id": 179648,
+   "campaign": "Шефмаркет RU",
+   "advertiser": "ООО «ШЕФ МАРКЕТ»",
+   "inn": "7715905723",
+   "erid": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKL",
+   "traffic_url": "https://heqgr.com/g/e6ivxkwo3we1d7fdbaff7b31148fac/?ulp=https%3A%2F%2Fwww.chefmarket.ru%2F&subid=ponjatno-pro-shefmarket-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKL",
+   "name": "Понятно про — Шефмаркет — продукты с рецептами",
+   "text": "Шефмаркет — сервис доставки продуктов с рецептами: 60 новых рецептов в неделю, наборы продуктов на 15–40 минут готовки. Реклама. ООО «ШЕФ МАРКЕТ», ИНН 7715905723.",
+   "description": "Шефмаркет. Продукты с рецептами: готовка за 15–40 минут",
+   "kktu_code": "17.5.11",
+   "type": "text-block",
+   "subid": "ponjatno-pro-shefmarket-2027",
+   "article": "kak-ne-pereplachivat-za-dostavku-edy",
+   "erir_status": "active",
+   "created": "2026-12-22"
   }
  ]
 }

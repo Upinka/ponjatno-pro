@@ -100,4 +100,12 @@ kind: article
 
 **А как у вас?** Вы уже самозанятый или только планируете зарегистрироваться — что кажется сложнее: чеки, уплата налога или лимит? Расскажите в комментариях.
 
+## Если понадобится сайт для услуг
+
+Самозанятые часто продвигают услуги через собственный сайт-визитку или лендинг. Для сайта нужны домен — его адрес в интернете — и хостинг, где хранятся файлы. Хостинг-провайдер и регистратор REG.RU регистрирует домены и предоставляет хостинг: домен и площадку можно подобрать в одном месте.
+
+[Посмотреть домены и хостинг REG.RU](https://ewwhk.com/g/e2331e4edce1d7fdbaff0d79a64861/?ulp=https%3A%2F%2Fwww.reg.ru%2F&subid=ponjatno-pro-regru-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKK)
+
+**Реклама.** ООО «РЕГ.РУ», ИНН 7733568767, erid: 4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKK.
+
 **Источники:** [ФНС: как стать налогоплательщиком НПД](https://www.nalog.gov.ru/html/sites/www.rn31.nalog.ru/pech_mat/NPD%2026.03.25.pdf), [ФНС: гайд для самозанятых](https://www.nalog.gov.ru/html/sites/www.rn59.nalog.ru/media/gaidSam.pdf), [ФНС о ставках и вычете](https://www.nalog.gov.ru/html/sites/www.rn77.nalog.ru/2026/2kv2026/materialy%20preza/tsmd.pdf), [ФНС России о сроке уплаты налога](https://www.nalog.gov.ru/rn79/news/activities_fts/16541263/), [Федеральный закон № 422-ФЗ](https://www.consultant.ru/document/cons_doc_LAW_311977/).

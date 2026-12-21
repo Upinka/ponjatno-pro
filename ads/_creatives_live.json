@@ -1,10 +1,46 @@
 {
  "_meta": {
-  "count": 3,
-  "limit": 20,
+  "count": 5,
+  "limit": 50,
   "offset": 0
  },
  "results": [
+  {
+   "id": 75927,
+   "website_id": 3040492,
+   "website_name": "Понятно про",
+   "campaign_id": 179648,
+   "campaign_name": "Шефмаркет RU",
+   "type": "text-block",
+   "name": "Понятно про — Шефмаркет — продукты с рецептами",
+   "text": "Шефмаркет — сервис доставки продуктов с рецептами: 60 новых рецептов в неделю, наборы продуктов на 15–40 минут готовки. Реклама. ООО «ШЕФ МАРКЕТ», ИНН 7715905723.",
+   "url": "https://www.chefmarket.ru/",
+   "subid": "ponjatno-pro-shefmarket-2027",
+   "description": "Шефмаркет. Продукты с рецептами: готовка за 15–40 минут",
+   "ord_token": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKL",
+   "traffic_url": "https://heqgr.com/g/e6ivxkwo3we1d7fdbaff7b31148fac/?ulp=https%3A%2F%2Fwww.chefmarket.ru%2F&subid=ponjatno-pro-shefmarket-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKL",
+   "erir_status": "active",
+   "created_date": "2026-12-22",
+   "campaign_advertiser": ""
+  },
+  {
+   "id": 75926,
+   "website_id": 3040492,
+   "website_name": "Понятно про",
+   "campaign_id": 7489,
+   "campaign_name": "REG.RU",
+   "type": "text-block",
+   "name": "Понятно про — REG.RU — домен и хостинг",
+   "text": "Хостинг-провайдер и регистратор REG.RU: домены, хостинг и почта для сайта. Реклама. ООО «РЕГ.РУ», ИНН 7733568767.",
+   "url": "https://www.reg.ru/",
+   "subid": "ponjatno-pro-regru-2027",
+   "description": "REG.RU. Домены, хостинг и почта для сайта",
+   "ord_token": "4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKK",
+   "traffic_url": "https://ewwhk.com/g/e2331e4edce1d7fdbaff0d79a64861/?ulp=https%3A%2F%2Fwww.reg.ru%2F&subid=ponjatno-pro-regru-2027&erid=4q7hppNAnjSeq2qut3v32z4qiYSGKsBTisXixRrS6EyRQmHKK",
+   "erir_status": "active",
+   "created_date": "2026-12-22",
+   "campaign_advertiser": ""
+  },
   {
    "id": 75924,
    "website_id": 3040492,
