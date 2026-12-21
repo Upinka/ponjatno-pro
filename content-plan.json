@@ -2056,7 +2056,7 @@
       "title": "Как правильно размораживать: ошибки и сроки",
       "rubric": "dom-i-byt",
       "angle": "температура, виды продуктов",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-21T07:33:11",
       "slot": "morning",
@@ -2626,8 +2626,11 @@
       "title": "Единое пособие 2027: прожиточный минимум 20 227 ₽ и +6,8%",
       "rubric": "rabota-i-dohod",
       "angle": "индексация с 1 января, 50–100% регионального прожиточного минимума, перерасчёт без заявления",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-21T07:41:03",
+      "slot": "morning",
+      "day": "2026-12-21"
     },
     {
       "slug": "bolnichnyy-2027-maksimum-7860",
@@ -2848,5 +2851,5 @@
       "tag": "news"
     }
   ],
-  "updated": "2026-12-21T07:33:11"
+  "updated": "2026-12-21T07:41:03"
 }

@@ -3373,5 +3373,18 @@
   "published_at": "2026-12-21T01:01:22+03:00",
   "url": "",
   "slot": "2026-12-21 01:01"
+ },
+ {
+  "pubid": "6b28acb15569eb09c35a96fb",
+  "title": "Как разморозить продукты",
+  "chars": 7423,
+  "cover_id": "6b28acbb1ce90430cc7ee29f",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-razmorozit-produkty-pravilno.md",
+  "slug": "kak-razmorozit-produkty-pravilno",
+  "tags": "разморозка, продукты, безопасность, кухня",
+  "cover": "kak-razmorozit-produkty-pravilno.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
