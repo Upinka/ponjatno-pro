@@ -22,6 +22,8 @@ from collections import Counter
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CFG = ROOT / "ads" / "ads-agent.config.json"
 STATUS = ROOT / "ads" / "admitad-status.json"
+GOALS = ROOT / "ads" / "income-goals.json"
+INCOME_LOG = ROOT / "ads" / "income-log.jsonl"
 
 
 def _load(path: pathlib.Path, default):
@@ -29,6 +31,23 @@ def _load(path: pathlib.Path, default):
         return json.loads(path.read_text(encoding="utf-8"))
     except Exception:
         return default
+
+
+def _income_total() -> int:
+    """Сумма подтверждённого дохода из ads/income-log.jsonl."""
+    total = 0
+    try:
+        for line in INCOME_LOG.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                total += int(float(json.loads(line).get("amount_rub") or 0))
+            except Exception:
+                pass
+    except Exception:
+        pass
+    return total
 
 
 def _articles():
@@ -75,6 +94,15 @@ def build_report() -> tuple[str, dict]:
     lines.append("  запрещено: " + ", ".join(sorted(forbidden)))
     lines.append("  статей-кандидатов по рубрикам: " +
                  ", ".join("%s=%d" % (k, v) for k, v in sorted(by_rubric.items())))
+    goals = _load(GOALS, {})
+    income = _income_total()
+    lines.append("")
+    lines.append("Цель по доходу (ads/income-goals.json)")
+    for s in goals.get("stages", []):
+        if s.get("target_rub"):
+            mark = "x" if income >= s["target_rub"] else " "
+            lines.append("  [%s] этап %s — %s, до %s" % (mark, s.get("stage"), s.get("name"), s.get("deadline")))
+    lines.append("  получено по журналу: %d ₽" % income)
     lines.append("")
     lines.append("Что дальше")
     if pending:

@@ -4037,5 +4037,23 @@
   "cover": true,
   "cover_id": "6b229177189c827dcce58f90",
   "cover_image": "pub_6b21b32bc07ea86c0cc7eac4_6b229177189c827dcce58f90"
+ },
+ "6b21b40046dc0955d091c50d": {
+  "pubid": "6b21b40046dc0955d091c50d",
+  "title": "ИП или самозанятый в 2027: 61 154 ₽ взносов против лимита 2,4 млн",
+  "slug": "ip-ili-samozanyatyj-2027",
+  "article": "content\\rabota-i-dohod\\ip-ili-samozanyatyj-2027.md",
+  "url": "",
+  "published_at": "2026-12-21T22:31:24+03:00",
+  "slot": "2026-12-21 22:31",
+  "tags": [],
+  "chars": 11262,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b21b400.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b21b4071ed00a3318ed5c33",
+  "cover_image": "pub_6b21b40046dc0955d091c50d_6b21b4071ed00a3318ed5c33"
  }
 }

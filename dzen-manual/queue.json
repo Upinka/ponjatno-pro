@@ -95,7 +95,11 @@
   "tags": "ИП, самозанятость, налоги, взносы, 2027",
   "cover": "ip-ili-samozanyatyj-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 5
+  "priority": 5,
+  "status": "published",
+  "published_at": "2026-12-21T22:31:24+03:00",
+  "url": "",
+  "slot": "2026-12-21 22:31"
  },
  {
   "pubid": "6b21b441690e573d0dca6efc",

@@ -1,21 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-21T22:16:27+03:00",
- "pubid": "6b21b40046dc0955d091c50d",
- "title": "ИП или самозанятый в 2027: 61 154 ₽ взносов против лимита 2,4 млн",
- "slot": "2026-12-21 22:16",
- "screenshot": "shots\\captcha-20261221-221623-6b21b400.png",
- "captcha_link": "https://r.mradx.net/h5/41/9B3FBF66/6B383EF1C9.html?link1=EjzqATkA4ZzsjzghO7RXi7jV26zM8MIzBoswHNQPfduxLnyGBsCNQYnRpeebY5zLImF5z5y_PRCf4ivnPnIaFQFVjoq4UJCBSisEnH0QrhgIDc4SYg&link2=&link3=&link4=&link5=&data=CIqhpXoQtauQwAodBnspayAWKAI45dDGyYsRSIUEaugECOCevwEVBnspayCYv_iIBCjAJDjQhgNAj5b8UUirpeVWUNCGA1gBYAF1PEtoPH08S2g8hQEWKxcqlQEb5SVfoAGtK6kBtRUEqOd78m7AAZD09egC0AEB6ALvkK0V8AK0wZtL-gQ3SrIPiwzk6AK6ym8At9EnkJrGAQD9oR2xskXzho8BgtwHyZkBzLEB5PUBrZMamaT-AbeBBci-CIgFrSu4BYCCgAHaBQD4BYUEkAa_8IZBmAbQhgOoBtCGA9AGCPIGBNfAuUCwBwHSCAXH87iCArAJCbgJrtSfxo7Awr0f2AnQhgOFCgAAgD-YCgGgCgGtCv9TZt-tCv9TZt-tCvhFPMGtCpmkLFitCtm-0MWtCkJ2GD2tCucLs3CtCnVdicitCngJ3JStCsTd3EbYChDlCgAAgD-gC9CGA6gLCMAL54d1qgwth93UJdXBk4AB7_KVPd3UjHW2icW8AdyH9NwFhZGNiQHxoqDUArro0zX7_v8b4A2rAbIOAOoOJAoHZHplbi5ydRIHMzEzMzI4MCIHZHplbi5ydSoHMzEzMzI4MJoPBPDnwiawD7wDyg8DYWRx-A_-5a2yAoAQBagQyAG1EAAAgD-6EAUNd75_P8UQAB5DR-IQAPAQBPgQvAGAEQK4ER3QEQDYEdIB8BEAwBQAyBQA9RQ8S2g8mBUByBX___________8B0BX___________8B_RUAAIA_hRYAAIA_iBYCkBZjsBYAuBYAwhYGaXZpLnJ1yhYGZG9tYWlu1RYA_Dg38Ba8A_gW0gGIF7_whkGoFwC4FwDAFwGCGAhwcm9maWxlcnABggGBATE3OTMwMjksMTcyNDczNCwxNzczNDc3LDE4MDAxNjEsMTc5MzAyOSwxNzI0NzM0LDE3NzM0NzcsMTgwMDE2MSwxNzkzMDI5LDE3MjQ3MzQsMTc3MzQ3NywxODAwMTYxLHBwb3NfYXJ0aWNsZUZ1bGxzY3JlZW4scGNsaWRfMTQwMIgBCbgBrSvAAQHgAUDCAiyuOQKzCpoDB8QBuwcBAQECnQsIygQBAQYD8gGDAwIBSwMBAQHNH-VJzQSuK5ADn4qUoaggsgYQ1D8VjYfV6Tpu8nvnqAQVtYEHLurH6AAKex_qBzzQpNCj0JvQmyDQlNCV0KHQmiAvINCY0LLQuCDRhSDQlNC30LXQvSAvIDEwMjIyNjc5IC8g0LTQtdC6MjbwB61G8AekTvAH4tQD8Ae_rRLwB9iq5gTwB7zR5gTwB5Xz5gTwB7WE5wTwB82K5wTwB8n75wTwB82K6ATwB56M6ATwB6OQ6ATwB5Ga6ATwB6ia6ATwB8HubZAIAqoIiwEKEgoLZHplbl9zb2NkZW0SA3llcwoQCgtkZXZpY2VfdHlwZRIBMQobCg1zdGFibGV0cmFmZmljEgphZC5tYWlsLnJ1ChAKBGJkc3kSCHVubWFya2VkChMKCXZpZHNvdXJjZRIGaGVhZGVyCg0KBWlzcmVmEgR0cnVlChAKC2hhc192a19hdXRoEgEwyAiZAYgH54d1oAGfipShCKAG2crF5w3qBm9Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0KSBBcHBsZVdlYktpdC81MzcuMzYgKEtIVE1MLCBsaWtlIEdlY2tvKSBDaHJvbWUvMTU5LjAuMC4wIFNhZmFyaS81MzcuMzahB8KHTfCy2MjGygcHZHplbi5ydeoIA2FkcQ:2VtzqxC8bE7",
- "signals": [
-  "капча в интерфейсе при ручной публикации",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "last_captcha_at": "2026-12-21T22:16:27+03:00",
- "updated_at": "2026-12-21T22:16:27+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-21T22:31:24+03:00",
+ "reason": "published"
 }
