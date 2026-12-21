@@ -1,6 +1,21 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-21T06:38:58+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-21T07:46:19+03:00",
+ "pubid": "6b28acb15569eb09c35a96fb",
+ "title": "Как разморозить продукты",
+ "slot": "2026-12-21 07:46",
+ "screenshot": "shots\\captcha-20261221-074616-6b28acb1.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJZOW9UMU5ydGxVbWhGbUgzIiwia2lkIjoiMTc4NWMxNTktNzY5NC00Yjk3LTljNWMtZjk0YzExMzQ1M2YyIiwidGFnIjoiZlRBdGJqYjd5anZvNVBicVp3YURpUSIsInppcCI6IkRFRiJ9.MGKqCCvillmkZSWUL3HWcvs9bt4AWt1s_Gt6zD139VU.dbJpyYeAYWaq_P8k.Qlp8MZtCgaCpI0UQBIOBMMNBmGhnMpeKoMQXhGl5Jitjn3aENnLf4fPWeWxoVJaxUzZ_aPr-6rVQIxIciTUVIqusUFni9XYYgTr8_s4TW4E2HBw4JRLUchpqYo5JMLBxsbcmBo0I7f2VE6j-7593-rvHwGuRG5HdE3hquuAvx6GBZzLGrYC8LKp0T2bmOx-P820Nqijav5kfMRL2pzvrToXNNnstUMhXMSw9i9BMtbE7M8uMxfeJDr9NbDJPVvd_WXtOjkKTbHXc5f6dvj8S03FyIwz3214uA_RFmE6lWum1opMMC6L2RwBdkbz5D0kJnFw7mXy6ZQqDcJWIiSA-C34cw0v1IJXa6EJ3rWpPoo6S6amC1NBm5xU1BSU2H-BdD0CuxUglfpTgzPbMOSsMADOu_1fKQwYqCzdRTlvtlwW57H7pttjEAjfs1tp9n19-HLwkwKCUID64nA2QLITeLbrvWhO-tt6IwvyOjdcarQG3hS-_suQ30-nuz7m1_z1TFKbyyX_4BVG6qPpMNk3MmmIwDgKcZhgg7166DHWZFmlMQkB54FTk6Jvvx4rLb-UKfYnRqZ8FylIMIS0J57ukCjCbSWT47Qz5PzbJXovCjLg1BvoxuX_koTEtrN9-AdkKdtszy3GihOU82--xebAHddVzIpeesozrimkKaj9_FXFrvZtPEe5ESWOM2nyf0p-guRfqBcgQP6CSHSvOXXGWgXdWPrZJp8lDeW1CWtY2XXTB0fMfJ8atOtYwDohtzRePF2OSxs-I9zHX0Fm5gLNFq6TY7bA3oVVZxIVUKkNPp9pezlrMuvyWlML5Qnmbe0wI80ZaJtrnix262DmvDjJStaxJcFDUj-rM3FZHnEw4d0tLQ7NhLgYfXNJE8d-9433iezjM0WBylWhqecBswN454mPqQ-8UebPd5a68wOkljiD5iIJ78vwHqWBfsLCR2rwRIhWohllWhOtzq66M2ciy5VlVipKm3DuEg0V_8OQ_d3msCOq_vqTFBhbdTmndy4SS7Er_7iAOtHyoSJKM9OLhITW73QcT6aIPZ7zJAF4xeivKP3N6ZsY0pmflxX2SuwBWzjTeHrOE2NCHw0YIpShNH1r2ofphwfwvMHTPsR4ha7858pMAALB0HN0TkAJDXoKsl_5vzSM7A_-7M3_5k2OgrpZ8H1Y9BhWw4dSaSio48xfpwOcyuW882hAWhCMiBbaza-7TAQI5zLS2NxSB69VhPjqWIDlgiXUKFmBfqm3tqxBAHtoRMI83NVKySGxzqgFfwtEk3UP8i1gSx-pKin2kL5jdWTFZfLPAbOEpPOiUYdhf1w.lfaV57k65wJ0XdIefTZz9A&variant=popup&blank=1&expired_at=1797828676&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "капча в интерфейсе при ручной публикации",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "last_captcha_at": "2026-12-21T07:46:19+03:00",
+ "updated_at": "2026-12-21T07:46:19+03:00"
 }
