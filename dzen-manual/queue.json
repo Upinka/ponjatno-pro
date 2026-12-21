@@ -3385,7 +3385,11 @@
   "tags": "разморозка, продукты, безопасность, кухня",
   "cover": "kak-razmorozit-produkty-pravilno.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-21T10:16:21+03:00",
+  "url": "",
+  "slot": "2026-12-21 10:16"
  },
  {
   "pubid": "6b28afd405453b2904782438",

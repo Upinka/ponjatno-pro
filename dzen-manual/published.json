@@ -3857,5 +3857,23 @@
   "cover": true,
   "cover_id": "6b2888a7f328aa76361e7937",
   "cover_image": "pub_6b28889d06240030dd51d76d_6b2888a7f328aa76361e7937"
+ },
+ "6b28acb15569eb09c35a96fb": {
+  "pubid": "6b28acb15569eb09c35a96fb",
+  "title": "Как разморозить продукты",
+  "slug": "kak-razmorozit-produkty-pravilno",
+  "article": "content\\dom-i-byt\\kak-razmorozit-produkty-pravilno.md",
+  "url": "",
+  "published_at": "2026-12-21T10:16:21+03:00",
+  "slot": "2026-12-21 10:16",
+  "tags": [],
+  "chars": 7423,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b28acb1.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b28acbb1ce90430cc7ee29f",
+  "cover_image": "pub_6b28acb15569eb09c35a96fb_6b28acbb1ce90430cc7ee29f"
  }
 }
