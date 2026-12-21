@@ -54,6 +54,20 @@ def main() -> None:
              and r.get("pubid") not in rework
              and r.get("status") not in ("deleted", "skip", "published")]
     ready.sort(key=_ts)
+    # «Утром новости»: свежие новости сегодняшнего дня — первыми (2 штуки),
+    # остальные материалы — строго по времени создания.
+    from datetime import datetime as _dt
+    _today = _dt.now().date()
+    def _is_fresh_news(r):
+        if r.get("rubric") != "novosti":
+            return False
+        try:
+            return _dt.fromtimestamp(_ts(r)).date() == _today
+        except Exception:
+            return False
+    news_today = [r for r in ready if _is_fresh_news(r)]
+    rest_ready = [r for r in ready if not _is_fresh_news(r)]
+    ready = news_today + rest_ready
     for i, r in enumerate(ready):
         r["priority"] = i
     rest = [r for r in q if r not in ready]
