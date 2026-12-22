@@ -2220,8 +2220,11 @@
       "title": "Маленькая квартира: 9 приёмов хранения",
       "rubric": "dom-i-byt",
       "angle": "зоны, мебель, порядок",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-22T17:12:53",
+      "slot": "evening",
+      "day": "2026-12-22"
     },
     {
       "slug": "kak-izbavitsya-ot-zapaha-v-kvartire",
@@ -2948,7 +2951,7 @@
       "title": "Зимняя распродажа Steam до 4 января: 5 проверок перед покупкой",
       "rubric": "igry",
       "angle": "18 дней скидок до 21:00 МСК 4 января, история цен, правило возврата, во что играть и как не купить лишнее",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-22T17:03:23",
       "slot": "evening",
@@ -2987,5 +2990,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-22T17:03:23"
+  "updated": "2026-12-22T17:12:53"
 }

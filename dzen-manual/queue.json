@@ -3657,5 +3657,18 @@
   "published_at": "2026-12-22T15:50:30+03:00",
   "url": "",
   "slot": "2026-12-22 15:48"
+ },
+ {
+  "pubid": "6b2a846dc554b75287472514",
+  "title": "Steam: 5 правил покупки",
+  "chars": 6727,
+  "cover_id": "6b2a847be855e3732fdde774",
+  "draft_tags": [],
+  "article": "content\\igry\\zimnyaya-rasprodazha-steam-2027.md",
+  "slug": "zimnyaya-rasprodazha-steam-2027",
+  "tags": "Steam, игры, скидки, покупки",
+  "cover": "zimnyaya-rasprodazha-steam-2027.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
