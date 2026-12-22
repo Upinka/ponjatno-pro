@@ -1847,8 +1847,11 @@
       "title": "Подарки на Новый год 2027: что дарить и сколько потратить",
       "rubric": "novyj-god",
       "angle": "бюджет, идеи, антиподарки",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-22T17:19:57",
+      "slot": "evening",
+      "day": "2026-12-22"
     },
     {
       "slug": "elka-2026-gde-kupit",
@@ -2220,7 +2223,7 @@
       "title": "Маленькая квартира: 9 приёмов хранения",
       "rubric": "dom-i-byt",
       "angle": "зоны, мебель, порядок",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-22T17:12:53",
       "slot": "evening",
@@ -2990,5 +2993,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-22T17:12:53"
+  "updated": "2026-12-22T17:22:21"
 }

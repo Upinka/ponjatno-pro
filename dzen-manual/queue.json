@@ -3670,5 +3670,18 @@
   "cover": "zimnyaya-rasprodazha-steam-2027.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b2a875275be8813e076bac9",
+  "title": "Хранение вещей: 9 идей",
+  "chars": 6660,
+  "cover_id": "6b2a875f736bc552ad79f4ac",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\lajfhaki-dlya-malenkoj-kvartiry.md",
+  "slug": "lajfhaki-dlya-malenkoj-kvartiry",
+  "tags": "хранение, квартира, порядок, мебель",
+  "cover": "lajfhaki-dlya-malenkoj-kvartiry.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
