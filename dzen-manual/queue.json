@@ -3683,5 +3683,18 @@
   "cover": "lajfhaki-dlya-malenkoj-kvartiry.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b2a8806fd56aa1e2098a033",
+  "title": "Бюджет подарков на 2027",
+  "chars": 6731,
+  "cover_id": "6b2a88158d809440ea87f530",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\podarki-2027-idei.md",
+  "slug": "podarki-2027-idei",
+  "tags": "подарки, Новый год, бюджет, антиподарки",
+  "cover": "podarki-2027-idei.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]

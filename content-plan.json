@@ -864,8 +864,11 @@
       "title": "Музыкальные подписки в 2027: что изменилось",
       "rubric": "muzyka",
       "angle": "цены, каталоги, семейные планы",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-22T17:23:15",
+      "slot": "evening",
+      "day": "2026-12-22"
     },
     {
       "slug": "zapis-domashnego-koncerta",
@@ -1847,7 +1850,7 @@
       "title": "Подарки на Новый год 2027: что дарить и сколько потратить",
       "rubric": "novyj-god",
       "angle": "бюджет, идеи, антиподарки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-22T17:19:57",
       "slot": "evening",
@@ -2993,5 +2996,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-22T17:22:21"
+  "updated": "2026-12-22T17:25:37"
 }
