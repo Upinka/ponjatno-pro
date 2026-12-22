@@ -2148,8 +2148,11 @@
       "title": "Натяжные потолки: что влияет на цену за м²",
       "rubric": "dom-i-byt",
       "angle": "полотно, светильники, монтаж",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-22T11:14:45",
+      "slot": "morning",
+      "day": "2026-12-22"
     },
     {
       "slug": "kak-uteplit-kvartiru-ekonomno",
@@ -2760,8 +2763,11 @@
       "title": "Трудовые новости 2027: что изменилось для работников",
       "rubric": "novosti",
       "angle": "отпуска, выплаты и удалёнка",
-      "status": "new",
-      "tag": "news"
+      "status": "in_progress",
+      "tag": "news",
+      "taken_at": "2026-12-22T11:16:00",
+      "slot": "news",
+      "day": "2026-12-22"
     },
     {
       "slug": "matkapital-2027-novye-sumy",
@@ -2954,5 +2960,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-21T11:23:59"
+  "updated": "2026-12-22T11:16:00"
 }
