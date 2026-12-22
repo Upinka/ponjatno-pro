@@ -1016,7 +1016,7 @@
       "title": "Kandinsky 6.5: видео на 10 секунд из ваших фотографий",
       "rubric": "ii-instrumenty",
       "angle": "несколько героев в одном ролике, разрешение 2K и где попробовать",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-22T12:07:50",
       "slot": "midday",
@@ -2209,8 +2209,11 @@
       "title": "Сколько времени уходит на дела: учёт и экономия",
       "rubric": "dom-i-byt",
       "angle": "расчёт, тайм-блоки, результат",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-22T12:21:25",
+      "slot": "midday",
+      "day": "2026-12-22"
     },
     {
       "slug": "lajfhaki-dlya-malenkoj-kvartiry",
@@ -2981,5 +2984,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-22T12:07:50"
+  "updated": "2026-12-22T12:21:25"
 }
