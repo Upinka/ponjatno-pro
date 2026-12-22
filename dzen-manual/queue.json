@@ -3533,5 +3533,18 @@
   "cover": "inn-dlya-bankovskih-schetov-2027.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b2a375d37dd18573f443a0f",
+  "title": "Трудовые новости 2027: что изменилось для работников",
+  "chars": 10841,
+  "cover_id": "6b2a37674f7b4e2b180f924b",
+  "draft_tags": [],
+  "article": "content\\novosti\\novosti-rabota-2027.md",
+  "slug": "novosti-rabota-2027",
+  "tags": "новости, работа, МРОТ, отпуск, стажировка, 2027",
+  "cover": "novosti-rabota-2027.jpg",
+  "rubric": "novosti",
+  "priority": 9
  }
 ]
