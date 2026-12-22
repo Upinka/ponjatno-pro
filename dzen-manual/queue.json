@@ -3520,5 +3520,18 @@
   "cover": "mebel-na-zakaz-ili-gotovaya.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b2a3508fd56aa1e20bdb6b6",
+  "title": "ИНН для банковского счёта",
+  "chars": 11293,
+  "cover_id": "6b2a3515d649f949ce132e13",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\inn-dlya-bankovskih-schetov-2027.md",
+  "slug": "inn-dlya-bankovskih-schetov-2027",
+  "tags": "ИНН, банки, вклады, 2027",
+  "cover": "inn-dlya-bankovskih-schetov-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
