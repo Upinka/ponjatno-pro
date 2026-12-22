@@ -3696,5 +3696,18 @@
   "cover": "podarki-2027-idei.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b2a899e56ef664ede67e446",
+  "title": "Подписки на музыку — 2027",
+  "chars": 7012,
+  "cover_id": "6b2a89ad56ef664ede681346",
+  "draft_tags": [],
+  "article": "content\\muzyka\\muzykalnye-podpiski-2027.md",
+  "slug": "muzykalnye-podpiski-2027",
+  "tags": "музыка, подписки, стриминг, экономия",
+  "cover": "muzykalnye-podpiski-2027.jpg",
+  "rubric": "muzyka",
+  "priority": 3
  }
 ]
