@@ -3558,7 +3558,11 @@
   "tags": "новости, Новый год, выходные, отпуск, 2027",
   "cover": "novogodnie-kanikuly-2027-vyhodnye.jpg",
   "rubric": "novosti",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-22T12:25:08+03:00",
+  "url": "",
+  "slot": "2026-12-22 12:16"
  },
  {
   "pubid": "6b2a37cadf70010ccadf142c",
@@ -3611,5 +3615,18 @@
   "cover": "posobie-po-uhodu-2027-95581.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2a3ffde222ce0f21b492f2",
+  "title": "Kandinsky 6.5 — видео",
+  "chars": 13767,
+  "cover_id": "6b2a40060989a30c5a5d1894",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\kandinsky-6-5-video-iz-foto.md",
+  "slug": "kandinsky-6-5-video-iz-foto",
+  "tags": "Kandinsky, нейросети, видео, GigaChat, 2027",
+  "cover": "kandinsky-6-5-video-iz-foto.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]

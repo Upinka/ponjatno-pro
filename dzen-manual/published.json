@@ -4109,5 +4109,23 @@
   "cover": true,
   "cover_id": "6b236639137fff71f3d21b2e",
   "cover_image": "pub_6b23659a87ace359a40e310d_6b236639137fff71f3d21b2e"
+ },
+ "6b2a3878e8d880407359aa1d": {
+  "pubid": "6b2a3878e8d880407359aa1d",
+  "title": "Новогодние каникулы 2027: как отдыхаем в январе",
+  "slug": "novogodnie-kanikuly-2027-vyhodnye",
+  "article": "content\\novosti\\novogodnie-kanikuly-2027-vyhodnye.md",
+  "url": "",
+  "published_at": "2026-12-22T12:25:08+03:00",
+  "slot": "2026-12-22 12:16",
+  "tags": [],
+  "chars": 7478,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2a3878.png",
+  "source": "resume",
+  "cover": true,
+  "cover_id": "6b2a388f61eb63203fb9c3f0",
+  "cover_image": "pub_6b2a3878e8d880407359aa1d_6b2a388f61eb63203fb9c3f0"
  }
 }
