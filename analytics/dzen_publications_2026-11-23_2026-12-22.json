@@ -1,0 +1,250 @@
+{
+  "generated": "2026-12-22T14:04:52",
+  "source": "H:\\Загрузки\\dzen_stat_2026-11-23_2026-12-22.xlsx",
+  "period": {
+    "from": "2026-11-23",
+    "to": "2026-12-22"
+  },
+  "rows": 253,
+  "unique_titles": 242,
+  "totals": {
+    "n": 253,
+    "views": 262804.0,
+    "opens": 9956.0,
+    "reads": 4201.0,
+    "minutes": 4375.0,
+    "comments": 29.0,
+    "subs": 83.0,
+    "likes": 54.0,
+    "ctr": 3.788374606170378,
+    "ro": 42.195660907995176
+  },
+  "row_sums": {
+    "minutes": 4377.0,
+    "subs": 26.0,
+    "note": "сумма по строкам; официальный итог файла — minutes 4375, subs 83 (57 подписок без привязки)"
+  },
+  "clean": {
+    "n": 232,
+    "views": 261655.0,
+    "opens": 8843.0,
+    "reads": 3773.0,
+    "minutes": 4043.0,
+    "comments": 28.0,
+    "subs": 24.0,
+    "likes": 53.0,
+    "ctr": 3.3796411304962644,
+    "ro": 42.66651588827321
+  },
+  "median_views_all": 64.0,
+  "distribution_views": [
+    {
+      "bucket": "<100",
+      "n": 155
+    },
+    {
+      "bucket": "100–499",
+      "n": 46
+    },
+    {
+      "bucket": "500–999",
+      "n": 18
+    },
+    {
+      "bucket": "1 000–4 999",
+      "n": 20
+    },
+    {
+      "bucket": "≥5 000",
+      "n": 14
+    }
+  ],
+  "top10_share_views": 0.6138,
+  "top20_share_views": 0.793,
+  "rubrics": [
+    {
+      "rubric": "dom-i-byt",
+      "title": "Дом и быт",
+      "n": 79,
+      "views": 158169.0,
+      "opens": 6629.0,
+      "reads": 3018.0,
+      "ctr": 4.19,
+      "ro": 45.5,
+      "avg_views": 2002.1,
+      "median_views": 67.0,
+      "hits_1000": 16,
+      "zero_reads": 46
+    },
+    {
+      "rubric": "igry",
+      "title": "Игры",
+      "n": 60,
+      "views": 51007.0,
+      "opens": 1376.0,
+      "reads": 564.0,
+      "ctr": 2.7,
+      "ro": 41.0,
+      "avg_views": 850.1,
+      "median_views": 115.0,
+      "hits_1000": 14,
+      "zero_reads": 34
+    },
+    {
+      "rubric": "novyj-god",
+      "title": "Новый год",
+      "n": 16,
+      "views": 41843.0,
+      "opens": 652.0,
+      "reads": 133.0,
+      "ctr": 1.56,
+      "ro": 20.4,
+      "avg_views": 2615.2,
+      "median_views": 171.0,
+      "hits_1000": 4,
+      "zero_reads": 6
+    },
+    {
+      "rubric": "rabota-i-dohod",
+      "title": "Работа и доход",
+      "n": 31,
+      "views": 6305.0,
+      "opens": 89.0,
+      "reads": 30.0,
+      "ctr": 1.41,
+      "ro": 33.7,
+      "avg_views": 203.4,
+      "median_views": 90.0,
+      "hits_1000": 0,
+      "zero_reads": 19
+    },
+    {
+      "rubric": "novosti",
+      "title": "Новости",
+      "n": 6,
+      "views": 1823.0,
+      "opens": 38.0,
+      "reads": 18.0,
+      "ctr": 2.08,
+      "ro": 47.4,
+      "avg_views": 303.8,
+      "median_views": 129.5,
+      "hits_1000": 0,
+      "zero_reads": 0
+    },
+    {
+      "rubric": "karta-i-put",
+      "title": "Карта и путь",
+      "n": 18,
+      "views": 1075.0,
+      "opens": 36.0,
+      "reads": 8.0,
+      "ctr": 3.35,
+      "ro": 22.2,
+      "avg_views": 59.7,
+      "median_views": 13.5,
+      "hits_1000": 0,
+      "zero_reads": 14
+    },
+    {
+      "rubric": "ii-instrumenty",
+      "title": "ИИ-инструменты",
+      "n": 17,
+      "views": 911.0,
+      "opens": 15.0,
+      "reads": 1.0,
+      "ctr": 1.65,
+      "ro": 6.7,
+      "avg_views": 53.6,
+      "median_views": 38.0,
+      "hits_1000": 0,
+      "zero_reads": 16
+    },
+    {
+      "rubric": "muzyka",
+      "title": "Музыка",
+      "n": 5,
+      "views": 522.0,
+      "opens": 8.0,
+      "reads": 1.0,
+      "ctr": 1.53,
+      "ro": 12.5,
+      "avg_views": 104.4,
+      "median_views": 82.0,
+      "hits_1000": 0,
+      "zero_reads": 4
+    }
+  ],
+  "weeks": {
+    "23–29.11": {
+      "n": 23,
+      "views": 1761.0,
+      "opens": 62.0,
+      "reads": 11.0,
+      "ctr": 3.52,
+      "ro": 17.7
+    },
+    "30.11–06.12": {
+      "n": 16,
+      "views": 4974.0,
+      "opens": 117.0,
+      "reads": 39.0,
+      "ctr": 2.35,
+      "ro": 33.3
+    },
+    "07–13.12": {
+      "n": 68,
+      "views": 58077.0,
+      "opens": 3876.0,
+      "reads": 2370.0,
+      "ctr": 6.67,
+      "ro": 61.1
+    },
+    "14–20.12": {
+      "n": 109,
+      "views": 190757.0,
+      "opens": 4561.0,
+      "reads": 1297.0,
+      "ctr": 2.39,
+      "ro": 28.4
+    },
+    "21–22.12": {
+      "n": 16,
+      "views": 6086.0,
+      "opens": 227.0,
+      "reads": 56.0,
+      "ctr": 3.73,
+      "ro": 24.7
+    }
+  },
+  "platforms": {
+    "Дзен": {
+      "n": 253,
+      "views": 245157.0,
+      "opens": 9377.0,
+      "reads": 4045.0,
+      "minutes": 4240.0
+    },
+    "Mail.ru": {
+      "n": 149,
+      "views": 10169.0,
+      "opens": 0.0,
+      "reads": 0.0,
+      "minutes": 0.0
+    },
+    "Одноклассники": {
+      "n": 56,
+      "views": 7478.0,
+      "opens": 579.0,
+      "reads": 156.0,
+      "minutes": 137.0
+    }
+  },
+  "flags": {
+    "part": 8,
+    "frag": 12,
+    "anomaly": 1,
+    "dup_titles": 10,
+    "dup_rows": 21
+  }
+}
