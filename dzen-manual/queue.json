@@ -3549,9 +3549,22 @@
  },
  {
   "pubid": "6b2a3878e8d880407359aa1d",
-  "title": "Переводы: новый контроль",
-  "chars": 9956,
+  "title": "Новогодние каникулы 2027: как отдыхаем в январе",
+  "chars": 7478,
   "cover_id": "6b2a388f61eb63203fb9c3f0",
+  "draft_tags": [],
+  "article": "content\\novosti\\novogodnie-kanikuly-2027-vyhodnye.md",
+  "slug": "novogodnie-kanikuly-2027-vyhodnye",
+  "tags": "новости, Новый год, выходные, отпуск, 2027",
+  "cover": "novogodnie-kanikuly-2027-vyhodnye.jpg",
+  "rubric": "novosti",
+  "priority": 0
+ },
+ {
+  "pubid": "6b2a37cadf70010ccadf142c",
+  "title": "Переводы: новый контроль",
+  "chars": 9713,
+  "cover_id": "6b2a37ca87851a5c7de702c9",
   "draft_tags": [],
   "article": "content\\rabota-i-dohod\\perevody-fizlic-kontrol-fns-2027.md",
   "slug": "perevody-fizlic-kontrol-fns-2027",
@@ -3585,5 +3598,18 @@
   "cover": "lgotnyj-avtokredit-2027.jpg",
   "rubric": "karta-i-put",
   "priority": 1
+ },
+ {
+  "pubid": "6b2a3cc99f3f281fa38f45b0",
+  "title": "Пособие по уходу 2027",
+  "chars": 12903,
+  "cover_id": "6b2a3cd543fcac7f121d46e5",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\posobie-po-uhodu-2027-95581.md",
+  "slug": "posobie-po-uhodu-2027-95581",
+  "tags": "пособие, дети, СФР, 2027",
+  "cover": "posobie-po-uhodu-2027-95581.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
