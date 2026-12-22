@@ -3572,5 +3572,18 @@
   "cover": "kak-snyat-pledku-s-oboev.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b2a3c1ea271d74844c5d411",
+  "title": "Автокредит: скидка до 40%",
+  "chars": 11235,
+  "cover_id": "6b2a3c2bccc07512a761e07e",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\lgotnyj-avtokredit-2027.md",
+  "slug": "lgotnyj-avtokredit-2027",
+  "tags": "автокредит, скидки, автомобили, господдержка",
+  "cover": "lgotnyj-avtokredit-2027.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
