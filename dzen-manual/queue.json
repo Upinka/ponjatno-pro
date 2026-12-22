@@ -3628,5 +3628,18 @@
   "cover": "kandinsky-6-5-video-iz-foto.jpg",
   "rubric": "ii-instrumenty",
   "priority": 2
+ },
+ {
+  "pubid": "6b2a44ce97c28202bdf809da",
+  "title": "Куда уходит время — учёт",
+  "chars": 12106,
+  "cover_id": "6b2a44d92da7b4022313f4aa",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-schitat-vremya-na-dorogu.md",
+  "slug": "kak-schitat-vremya-na-dorogu",
+  "tags": "учёт времени, тайм-блоки, дорога, домашние дела, продуктивность",
+  "cover": "kak-schitat-vremya-na-dorogu.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

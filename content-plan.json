@@ -2209,7 +2209,7 @@
       "title": "Сколько времени уходит на дела: учёт и экономия",
       "rubric": "dom-i-byt",
       "angle": "расчёт, тайм-блоки, результат",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-22T12:21:25",
       "slot": "midday",
@@ -2984,5 +2984,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-22T12:21:25"
+  "updated": "2026-12-22T12:38:50"
 }
