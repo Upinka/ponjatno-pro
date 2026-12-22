@@ -2148,7 +2148,7 @@
       "title": "Натяжные потолки: что влияет на цену за м²",
       "rubric": "dom-i-byt",
       "angle": "полотно, светильники, монтаж",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-22T11:14:45",
       "slot": "morning",
@@ -2170,8 +2170,11 @@
       "title": "Мебель на заказ или готовая: сравнение",
       "rubric": "dom-i-byt",
       "angle": "цена, сроки, ошибки с размерами",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-22T11:20:37",
+      "slot": "morning",
+      "day": "2026-12-22"
     },
     {
       "slug": "kak-snyat-pledku-s-oboev",
@@ -2798,8 +2801,11 @@
       "title": "Новогодние каникулы 2027: как отдыхаем в январе",
       "rubric": "novosti",
       "angle": "выходные, переносы и короткие недели",
-      "status": "new",
-      "tag": "news"
+      "status": "in_progress",
+      "tag": "news",
+      "taken_at": "2026-12-22T11:25:25",
+      "slot": "news",
+      "day": "2026-12-22"
     },
     {
       "slug": "benzin-2027-ceny",
@@ -2960,5 +2966,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-22T11:16:00"
+  "updated": "2026-12-22T11:25:25"
 }
