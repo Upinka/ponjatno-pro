@@ -3532,7 +3532,11 @@
   "tags": "ИНН, банки, вклады, 2027",
   "cover": "inn-dlya-bankovskih-schetov-2027.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-22T14:31:17+03:00",
+  "url": "",
+  "slot": "2026-12-22 14:31"
  },
  {
   "pubid": "6b2a375d37dd18573f443a0f",
@@ -3588,7 +3592,11 @@
   "tags": "ремонт, экономия, инструмент, смета",
   "cover": "kak-snyat-pledku-s-oboev.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-22T17:01:18+03:00",
+  "url": "",
+  "slot": "2026-12-22 17:01"
  },
  {
   "pubid": "6b2a3c1ea271d74844c5d411",
@@ -3601,7 +3609,11 @@
   "tags": "автокредит, скидки, автомобили, господдержка",
   "cover": "lgotnyj-avtokredit-2027.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-22T13:31:47+03:00",
+  "url": "",
+  "slot": "2026-12-22 13:31"
  },
  {
   "pubid": "6b2a3cc99f3f281fa38f45b0",
@@ -3640,6 +3652,10 @@
   "tags": "учёт времени, тайм-блоки, дорога, домашние дела, продуктивность",
   "cover": "kak-schitat-vremya-na-dorogu.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-22T15:50:30+03:00",
+  "url": "",
+  "slot": "2026-12-22 15:48"
  }
 ]
