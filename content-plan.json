@@ -1191,8 +1191,11 @@
       "title": "Льготный автокредит: скидка 20% и 25% на Дальнем Востоке",
       "rubric": "karta-i-put",
       "angle": "какие категории и условия дают скидку и где подвох",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-22T11:48:44",
+      "slot": "morning",
+      "day": "2026-12-22"
     },
     {
       "slug": "shtraf-za-letnyuyu-rezinu",
@@ -2181,7 +2184,7 @@
       "title": "Ремонт своими руками: где реально сэкономить",
       "rubric": "dom-i-byt",
       "angle": "материалы, инструмент, время",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-22T11:33:56",
       "slot": "midday",
@@ -2912,8 +2915,11 @@
       "title": "Пособие по уходу за ребёнком в 2027: максимум 95 580,88 ₽ в месяц",
       "rubric": "rabota-i-dohod",
       "angle": "40% среднего заработка за 2025–2026 годы, прибавка 12 559,70 ₽ к максимуму 2026-го, кому платят и как оформить",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-22T11:50:45",
+      "slot": "midday",
+      "day": "2026-12-22"
     },
     {
       "slug": "edinoe-posobie-10-mrot-proverki-2027",
@@ -2972,5 +2978,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-22T11:46:40"
+  "updated": "2026-12-22T11:50:45"
 }

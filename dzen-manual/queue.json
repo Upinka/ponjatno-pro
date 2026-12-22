@@ -3559,5 +3559,18 @@
   "cover": "perevody-fizlic-kontrol-fns-2027.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2a390ae222ce0f21a42b78",
+  "title": "Ремонт своими руками",
+  "chars": 12824,
+  "cover_id": "6b2a391737dd18573f4baaca",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-snyat-pledku-s-oboev.md",
+  "slug": "kak-snyat-pledku-s-oboev",
+  "tags": "ремонт, экономия, инструмент, смета",
+  "cover": "kak-snyat-pledku-s-oboev.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
