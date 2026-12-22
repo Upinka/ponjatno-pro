@@ -3546,5 +3546,18 @@
   "cover": "novosti-rabota-2027.jpg",
   "rubric": "novosti",
   "priority": 9
+ },
+ {
+  "pubid": "6b2a3878e8d880407359aa1d",
+  "title": "Переводы: новый контроль",
+  "chars": 9956,
+  "cover_id": "6b2a388f61eb63203fb9c3f0",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\perevody-fizlic-kontrol-fns-2027.md",
+  "slug": "perevody-fizlic-kontrol-fns-2027",
+  "tags": "переводы, ФНС, налоги, самозанятость",
+  "cover": "perevody-fizlic-kontrol-fns-2027.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
