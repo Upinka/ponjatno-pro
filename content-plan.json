@@ -2170,7 +2170,7 @@
       "title": "Мебель на заказ или готовая: сравнение",
       "rubric": "dom-i-byt",
       "angle": "цена, сроки, ошибки с размерами",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-22T11:20:37",
       "slot": "morning",
@@ -2966,5 +2966,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-22T11:25:25"
+  "updated": "2026-12-22T11:29:28"
 }

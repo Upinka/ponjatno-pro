@@ -87,7 +87,7 @@ status: published
 
 - [НДФЛ с вкладов и дивидендов в 2027: как считается новая ставка](https://ponjatno-pro.ru/rabota-i-dohod/ndfl-s-vkladov-2027-zametka/)
 - [Налоги с 2027 года: НДФЛ 13–22%, вклады и вычеты](https://ponjatno-pro.ru/novosti/nalogi-2027-izmeneniya/)
-- [Налог на вклады в 2027 году: как считать и когда платить](https://ponjatno-pro.ru/novosti/nalog-na-vklady-2027/)
+- [Что меняется с 1 января 2027 года: МРОТ, пенсии, пособия и налоги](https://ponjatno-pro.ru/novosti/novosti-yanvarya-2027-zakony/)
 
 ## Источники
 
