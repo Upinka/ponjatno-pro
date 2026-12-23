@@ -3804,7 +3804,11 @@
   "tags": "единое пособие, Минтруд, 2027, выплаты, проверка счетов",
   "cover": "edinoe-posobie-10-mrot-proverki-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-23T16:46:18+03:00",
+  "url": "",
+  "slot": "2026-12-23 16:46"
  },
  {
   "pubid": "6b2b5b6628b8ab33a088989b",

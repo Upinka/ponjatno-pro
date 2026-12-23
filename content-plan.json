@@ -2998,8 +2998,11 @@
       "title": "«Ведьмак 4»: 2 млн вишлистов и чего ждать от релиза в 2028 году",
       "rubric": "igry",
       "angle": "открытый мир, охота по звукам и запахам, влияние Red Dead Redemption 2 и GTA 6; точная дата не объявлена",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-23T17:00:22",
+      "slot": "evening",
+      "day": "2026-12-23"
     },
     {
       "slug": "gemini-helium-2026",
@@ -3026,5 +3029,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-23T12:14:52"
+  "updated": "2026-12-23T17:00:22"
 }

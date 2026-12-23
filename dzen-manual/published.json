@@ -4474,5 +4474,23 @@
   "cover": true,
   "cover_id": "6b2b88f75be4594bc5c33685",
   "cover_image": "pub_6b2b88e923c0637b58bdafe6_6b2b88f75be4594bc5c33685"
+ },
+ "6b2b570590358b1da005fca1": {
+  "pubid": "6b2b570590358b1da005fca1",
+  "title": "Пособие: 10 МРОТ и счета",
+  "slug": "edinoe-posobie-10-mrot-proverki-2027",
+  "article": "content\\rabota-i-dohod\\edinoe-posobie-10-mrot-proverki-2027.md",
+  "url": "",
+  "published_at": "2026-12-23T16:46:18+03:00",
+  "slot": "2026-12-23 16:46",
+  "tags": [],
+  "chars": 12087,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2b5705.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2b570e6f30d1502377ba71",
+  "cover_image": "pub_6b2b570590358b1da005fca1_6b2b570e6f30d1502377ba71"
  }
 }
