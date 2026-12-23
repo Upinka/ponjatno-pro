@@ -3890,5 +3890,18 @@
   "published_at": "2026-12-23T13:01:23+03:00",
   "url": "",
   "slot": "2026-12-23 13:01"
+ },
+ {
+  "pubid": "6b2bd5ab79497e41470b381b",
+  "title": "«Ведьмак 4»: ждём 2028",
+  "chars": 6662,
+  "cover_id": "6b2bd5b9905b10213761c202",
+  "draft_tags": [],
+  "article": "content\\igry\\vedmak-4-2028-chto-izvestno.md",
+  "slug": "vedmak-4-2028-chto-izvestno",
+  "tags": "Ведьмак 4, игры, вишлисты, CD Projekt RED",
+  "cover": "vedmak-4-2028-chto-izvestno.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]

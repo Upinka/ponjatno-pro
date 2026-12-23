@@ -2301,8 +2301,11 @@
       "title": "Онлайн-покупки: как не переплатить",
       "rubric": "dom-i-byt",
       "angle": "сравнение цен, возврат, доставка",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-23T17:06:47",
+      "slot": "evening",
+      "day": "2026-12-23"
     },
     {
       "slug": "uborka-za-30-minut",
@@ -2998,7 +3001,7 @@
       "title": "«Ведьмак 4»: 2 млн вишлистов и чего ждать от релиза в 2028 году",
       "rubric": "igry",
       "angle": "открытый мир, охота по звукам и запахам, влияние Red Dead Redemption 2 и GTA 6; точная дата не объявлена",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-23T17:00:22",
       "slot": "evening",
@@ -3029,5 +3032,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-23T17:00:22"
+  "updated": "2026-12-23T17:09:10"
 }
