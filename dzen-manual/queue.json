@@ -3929,5 +3929,18 @@
   "cover": "elka-2026-gde-kupit.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b2bd8e9d0dc8a1da52a4a25",
+  "title": "ИИ-музыка: метка с 2027",
+  "chars": 8165,
+  "cover_id": "6b2bd8f7fe0d337096a1c92b",
+  "draft_tags": [],
+  "article": "content\\muzyka\\muzyka-ii-markirovka-2027.md",
+  "slug": "muzyka-ii-markirovka-2027",
+  "tags": "ИИ-музыка, маркировка, стриминги, Tidal",
+  "cover": "muzyka-ii-markirovka-2027.jpg",
+  "rubric": "muzyka",
+  "priority": 3
  }
 ]
