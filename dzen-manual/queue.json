@@ -3818,5 +3818,18 @@
   "published_at": "2026-12-23T10:31:22+03:00",
   "url": "",
   "slot": "2026-12-23 10:31"
+ },
+ {
+  "pubid": "6b2b82eff3c02938ec0bac48",
+  "title": "Семейный бюджет — 3 схемы",
+  "chars": 9847,
+  "cover_id": "",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-vesti-semeynyj-byudzhet.md",
+  "slug": "kak-vesti-semeynyj-byudzhet",
+  "tags": "семейный бюджет, учёт доходов и расходов, метод конвертов, правило 50/30/20, финансы семьи",
+  "cover": "kak-vesti-semeynyj-byudzhet.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

@@ -310,5 +310,18 @@
   "checked_at": "2026-12-22T16:46:07+03:00",
   "source": "publish-cover-gate",
   "status": "rework"
+ },
+ {
+  "pubid": "6b2b82eff3c02938ec0bac48",
+  "title": "Семейный бюджет — 3 схемы",
+  "slug": "kak-vesti-semeynyj-byudzhet",
+  "article": "content\\dom-i-byt\\kak-vesti-semeynyj-byudzhet.md",
+  "cover_file": "kak-vesti-semeynyj-byudzhet.jpg",
+  "problems": [
+   "сохранение: 400 {\"errors\":[{\"type\":\"illegal-argument-exception\",\"message\":\"java.lang.IllegalArgumentException\"}]}"
+  ],
+  "checked_at": "2026-12-23T11:14:45+03:00",
+  "source": "create-from-site-fill",
+  "status": "rework"
  }
 ]
