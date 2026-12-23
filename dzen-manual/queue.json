@@ -3779,6 +3779,23 @@
   "tags": "кредитная карта, рассрочка, кредиты, финансы",
   "cover": "kreditka-ili-rassrochka.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-23T08:16:17+03:00",
+  "url": "",
+  "slot": "2026-12-23 08:16"
+ },
+ {
+  "pubid": "6b2b570590358b1da005fca1",
+  "title": "Пособие: 10 МРОТ и счета",
+  "chars": 12087,
+  "cover_id": "6b2b570e6f30d1502377ba71",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\edinoe-posobie-10-mrot-proverki-2027.md",
+  "slug": "edinoe-posobie-10-mrot-proverki-2027",
+  "tags": "единое пособие, Минтруд, 2027, выплаты, проверка счетов",
+  "cover": "edinoe-posobie-10-mrot-proverki-2027.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]

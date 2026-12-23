@@ -4348,5 +4348,23 @@
   "cover": true,
   "cover_id": "6b2b3100e9ed5128132b0669",
   "cover_image": "pub_6b2b2f1ca50d8844bd7d8656_6b2b3100e9ed5128132b0669"
+ },
+ "6b2b52ca28b8ab33a07a6271": {
+  "pubid": "6b2b52ca28b8ab33a07a6271",
+  "title": "Карта или рассрочка: цена",
+  "slug": "kreditka-ili-rassrochka",
+  "article": "content\\dom-i-byt\\kreditka-ili-rassrochka.md",
+  "url": "",
+  "published_at": "2026-12-23T08:16:17+03:00",
+  "slot": "2026-12-23 08:16",
+  "tags": [],
+  "chars": 11663,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2b52ca.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2b52d85be4594bc55834c6",
+  "cover_image": "pub_6b2b52ca28b8ab33a07a6271_6b2b52d85be4594bc55834c6"
  }
 }
