@@ -3848,5 +3848,18 @@
   "cover": "kak-prodat-veshhi-na-avito.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2b8d8fe9ed512813cdbd44",
+  "title": "GigaChat 4: что нового",
+  "chars": 10477,
+  "cover_id": "6b2b8d98f3c02938ec24fad5",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\gigachat-max-novye-modeli.md",
+  "slug": "gigachat-max-novye-modeli",
+  "tags": "GigaChat, GigaChat MAX, нейросети, ИИ для дома, API",
+  "cover": "gigachat-max-novye-modeli.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]

@@ -1132,7 +1132,7 @@
       "title": "GigaChat MAX: что умеет новая модель и кому хватит бесплатной",
       "rubric": "ii-instrumenty",
       "angle": "экспертные ответы, многошаговый диалог, цена подписки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-23T11:46:43",
       "slot": "midday",
@@ -2286,12 +2286,15 @@
       "day": "2026-12-17"
     },
     {
-      "slug": "kak-vybrat-stiralnuyu-mashinu",
-      "title": "Стиральная машина в 2027: на что смотреть",
+      "slug": "sushka-v-stiralnoj-mashine",
+      "title": "Сушка в стиральной машине",
       "rubric": "dom-i-byt",
-      "angle": "загрузка, класс, ремонт",
-      "status": "new",
-      "tag": "evergreen"
+      "angle": "конденсационная сушка, тепловой насос, загрузка, время цикла",
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-23T12:16:00",
+      "slot": "midday",
+      "day": "2026-12-23"
     },
     {
       "slug": "kak-ne-potratit-lishnee-v-internete",
@@ -3023,5 +3026,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-23T11:46:43"
+  "updated": "2026-12-23T12:04:18"
 }
