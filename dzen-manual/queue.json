@@ -44,7 +44,11 @@
   "tags": "материнский капитал, семьи, выплаты, 2027",
   "cover": "matkapital-2027-million.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-23T11:46:17+03:00",
+  "url": "",
+  "slot": "2026-12-23 11:46"
  },
  {
   "pubid": "6b2367a93420f74fdd4b45a2",
@@ -3831,5 +3835,18 @@
   "cover": "kak-vesti-semeynyj-byudzhet.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b2b88e923c0637b58bdafe6",
+  "title": "Как продать вещи на Авито",
+  "chars": 10930,
+  "cover_id": "6b2b88f75be4594bc5c33685",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-prodat-veshhi-na-avito.md",
+  "slug": "kak-prodat-veshhi-na-avito",
+  "tags": "Авито, продажа ненужных вещей, объявления, безопасность сделки, налоги",
+  "cover": "kak-prodat-veshhi-na-avito.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
