@@ -1,21 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-23T05:31:18+03:00",
- "pubid": "6b2366b3b522cf7884e82b47",
- "title": "Маткапитал с февраля 2027: больше миллиона — на что хватит",
- "slot": "2026-12-23 05:31",
- "screenshot": "shots\\captcha-20261223-053115-6b2366b3.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJDSHhLTFo4bkQwYmJxOHd3Iiwia2lkIjoiNDUzODEyYzQtNmIyNC00MzJmLThmZWItOWUxOTczNTVkMWNiIiwidGFnIjoiT1hTNGJaZXZhd0Uxd0k1aFcwTGhMZyIsInppcCI6IkRFRiJ9.Mab9Hbf6wp0A4j-LgDhHYVWDXVcfcs5AiBCNweb2wog.6CtWdqt7zKWmcmcQ.BIwK7WxSR2U02fpxkDnww3imi1d6UAYA3bUn9RIIBN8wbZ_D_F8HWy4x1ojtSenL7mYNybUBPSBCbvwXa3g4LDIihL_-yTj_JvRWJMQIMRKRDIpvofrR2qVVF452edJKq-NNLV9iy2A2n1ZHsAyr873rUOwI3cXpS8sJE-tqdzXVwffLx7GUfNlad81UhJ054awb4GIWJN8ae9wlGTEuywSdgFl155GaqAkFhtvyGuDsGDks1yvL3u4L7LPCVFUntvAukp242AEM8iB17ABGgVNs0HvZ4Pq69O7yFjnBG0S4kkNuCwycEMbQFFQZYAFWvhngRPo7xe2GjuGsZ2uVeJlbK1_Vf7Bs8zhUzYEZi8SHGjdaHx8ai7wyFh5perI4N1jKn01hoTwHO1_o2p2U-tmrubBkfPJxK9QZJfL3HGnTskQ2LLSXajr2eh2B5IYhdfDnBmX_WtxOQ82RPmUav6UFkG0Fs4W4w-AQmAVAO57MUbPa24M8L8BNDSHHN4HpHtGd9FrwnYwD7XhO1EYh4Lx7Chf82xkb-5egOUNglqlzUh4gE7-R3xdexn8i1yh454_1P1h9HYwzAxpTGXdb5Q15hsGBFlf_D6JIBamT8NqEuTlh_KgYd9xNUGxPn1VQaCWBXupNvjooxrBfyaobRraQlcHbhnuWZahC9-pSxjZhHth74_5Bk5Owc2dywShFHoC5_cbyErTwhCld9uUGPMmH835t5zA9xFSa_YwPoY7tUEulCgyHM39G0rzwN6tTVXQF2diVF6TvzDXPpREFOINw28k8Hm6umXHuWW_T1dyxVUcieSiDXILVq6h4k_M4syW6NUA1QA2u3hd3aqQ8eZM6pGwDh-MYinyDAtfT0xzj4TbN7iqEOGoHsT_d5j5aImYblly-v111wxhOJYsrQP0H6k6OI-CvrD2JYWR0UzPHbNc25k82WV7BYxVL0honPJHX_palkx5tGgx8WIf8SfphSAHlQwi_ZXoXgoqYlxZXziXIpf9ktrY8VsKaH5AtVFDwmjaiKGEQFy-AJSSUiO1P6ol5GHh7hREIa2N6rJ3EgIdQD77i3-X4cxEcR6ZI3quq6j_jd7YZ8XfvCLsiBIXAAReOH66O1ojN90O3aYLm-fIS_GQS27b_wGB81_A2ZZFVTH7qkJU3QjEyvtutXqtENDzHCn3JvQRtBmysVoJwa1DC_1hAttjmmvlQeCHkV7m_1RCPV8LsngZB6BkAZeZyA0V5r054k_laGhXuh2uQWcAQiAgekRWTe01dPf67zEHFB_Qdgn8QQ4PPI7lDZAuvZYf56G7XRQlrfbK7a-LSuHSU.REt3lxMcK0WPLgHnkEjrLA&variant=popup&blank=1&expired_at=1797993375&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "капча в интерфейсе при ручной публикации",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "last_captcha_at": "2026-12-23T05:31:18+03:00",
- "updated_at": "2026-12-23T05:31:18+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-23T06:46:17+03:00",
+ "reason": "published"
 }

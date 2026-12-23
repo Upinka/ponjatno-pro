@@ -4330,5 +4330,23 @@
   "cover": true,
   "cover_id": "6b2a88158d809440ea87f530",
   "cover_image": "pub_6b2a8806fd56aa1e2098a033_6b2a88158d809440ea87f530"
+ },
+ "6b2b2f1ca50d8844bd7d8656": {
+  "pubid": "6b2b2f1ca50d8844bd7d8656",
+  "title": "Минфин: маткапитал на накопительную пенсию — заявления до 31 декабря",
+  "slug": "matkapital-2027-novye-sumy",
+  "article": "content\\novosti\\matkapital-2027-novye-sumy.md",
+  "url": "",
+  "published_at": "2026-12-23T06:46:16+03:00",
+  "slot": "2026-12-23 06:46",
+  "tags": [],
+  "chars": 12755,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2b2f1c.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2b3100e9ed5128132b0669",
+  "cover_image": "pub_6b2b2f1ca50d8844bd7d8656_6b2b3100e9ed5128132b0669"
  }
 }
