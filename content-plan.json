@@ -2290,7 +2290,7 @@
       "title": "Сушка в стиральной машине",
       "rubric": "dom-i-byt",
       "angle": "конденсационная сушка, тепловой насос, загрузка, время цикла",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-23T12:16:00",
       "slot": "midday",
@@ -3026,5 +3026,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-23T12:04:18"
+  "updated": "2026-12-23T12:14:52"
 }
