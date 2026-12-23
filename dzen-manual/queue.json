@@ -3579,7 +3579,11 @@
   "tags": "переводы, ФНС, налоги, самозанятость",
   "cover": "perevody-fizlic-kontrol-fns-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-23T00:31:33+03:00",
+  "url": "",
+  "slot": "2026-12-23 00:31"
  },
  {
   "pubid": "6b2a390ae222ce0f21a42b78",
@@ -3626,7 +3630,11 @@
   "tags": "пособие, дети, СФР, 2027",
   "cover": "posobie-po-uhodu-2027-95581.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-23T03:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-23 03:01"
  },
  {
   "pubid": "6b2a3ffde222ce0f21b492f2",
@@ -3639,7 +3647,11 @@
   "tags": "Kandinsky, нейросети, видео, GigaChat, 2027",
   "cover": "kandinsky-6-5-video-iz-foto.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-22T23:16:21+03:00",
+  "url": "",
+  "slot": "2026-12-22 23:16"
  },
  {
   "pubid": "6b2a44ce97c28202bdf809da",
@@ -3669,7 +3681,11 @@
   "tags": "Steam, игры, скидки, покупки",
   "cover": "zimnyaya-rasprodazha-steam-2027.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-22T21:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-22 21:01"
  },
  {
   "pubid": "6b2a875275be8813e076bac9",
@@ -3682,7 +3698,11 @@
   "tags": "хранение, квартира, порядок, мебель",
   "cover": "lajfhaki-dlya-malenkoj-kvartiry.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-22T22:16:26+03:00",
+  "url": "",
+  "slot": "2026-12-22 22:16"
  },
  {
   "pubid": "6b2a8806fd56aa1e2098a033",
@@ -3695,7 +3715,11 @@
   "tags": "подарки, Новый год, бюджет, антиподарки",
   "cover": "podarki-2027-idei.jpg",
   "rubric": "novyj-god",
-  "priority": 9
+  "priority": 9,
+  "status": "published",
+  "published_at": "2026-12-23T04:16:23+03:00",
+  "url": "",
+  "slot": "2026-12-23 04:16"
  },
  {
   "pubid": "6b2a899e56ef664ede67e446",
@@ -3708,6 +3732,10 @@
   "tags": "музыка, подписки, стриминг, экономия",
   "cover": "muzykalnye-podpiski-2027.jpg",
   "rubric": "muzyka",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-23T01:46:18+03:00",
+  "url": "",
+  "slot": "2026-12-23 01:46"
  }
 ]
