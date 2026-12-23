@@ -75,5 +75,10 @@
   "kak-schitat-vremya-na-dorogu": {
     "at": "2026-12-22T16:46:12",
     "images": 3
+  },
+  "matkapital-2027-novye-sumy": {
+    "at": "2026-12-23T05:31:13",
+    "images": 1,
+    "source": "pipeline"
   }
 }
