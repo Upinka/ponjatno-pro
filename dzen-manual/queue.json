@@ -61,7 +61,11 @@
   "tags": "самозанятые, НПД, доход, МРОТ",
   "cover": "samozanyatye-menshe-mrot.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-23T21:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-23 21:46"
  },
  {
   "pubid": "6b25209f972e6d3d2805e9d2",
@@ -126,7 +130,11 @@
   "tags": "Новый год, продукты, бюджет, экономия",
   "cover": "novogodnij-stol-2026-ceny.jpg",
   "rubric": "novyj-god",
-  "priority": 8
+  "priority": 8,
+  "status": "published",
+  "published_at": "2026-12-23T22:35:30+03:00",
+  "url": "",
+  "slot": ""
  },
  {
   "pubid": "6b2a375d37dd18573f443a0f",
@@ -3902,7 +3910,11 @@
   "tags": "Ведьмак 4, игры, вишлисты, CD Projekt RED",
   "cover": "vedmak-4-2028-chto-izvestno.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-23T18:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-23 18:01"
  },
  {
   "pubid": "6b2bd72089ceba14dc7d7f12",
@@ -3915,7 +3927,11 @@
   "tags": "онлайн-покупки, маркетплейсы, возврат, доставка",
   "cover": "kak-ne-potratit-lishnee-v-internete.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-23T19:16:23+03:00",
+  "url": "",
+  "slot": "2026-12-23 19:16"
  },
  {
   "pubid": "6b2bd83a10487b6a093702bf",
@@ -3928,7 +3944,11 @@
   "tags": "ёлка, Новый год, цены, утилизация",
   "cover": "elka-2026-gde-kupit.jpg",
   "rubric": "novyj-god",
-  "priority": 9
+  "priority": 9,
+  "status": "published",
+  "published_at": "2026-12-23T22:38:26+03:00",
+  "url": "",
+  "slot": ""
  },
  {
   "pubid": "6b2bd8e9d0dc8a1da52a4a25",
@@ -3941,6 +3961,10 @@
   "tags": "ИИ-музыка, маркировка, стриминги, Tidal",
   "cover": "muzyka-ii-markirovka-2027.jpg",
   "rubric": "muzyka",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-23T20:31:23+03:00",
+  "url": "",
+  "slot": "2026-12-23 20:31"
  }
 ]
