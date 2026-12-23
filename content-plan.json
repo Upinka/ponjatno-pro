@@ -2237,7 +2237,7 @@
       "title": "Запахи в квартире: причины и как убрать",
       "rubric": "dom-i-byt",
       "angle": "вентиляция, текстиль, кухня",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-23T07:30:24",
       "slot": "morning",
@@ -2248,8 +2248,11 @@
       "title": "Кредитка или рассрочка: что дороже на самом деле",
       "rubric": "dom-i-byt",
       "angle": "проценты, штрафы, пример",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-23T07:38:49",
+      "slot": "morning",
+      "day": "2026-12-23"
     },
     {
       "slug": "kak-vesti-semeynyj-byudzhet",
@@ -3005,5 +3008,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-23T07:30:24"
+  "updated": "2026-12-23T07:38:49"
 }
