@@ -3767,5 +3767,18 @@
   "published_at": "2026-12-23T01:46:18+03:00",
   "url": "",
   "slot": "2026-12-23 01:46"
+ },
+ {
+  "pubid": "6b2b52ca28b8ab33a07a6271",
+  "title": "Карта или рассрочка: цена",
+  "chars": 11663,
+  "cover_id": "6b2b52d85be4594bc55834c6",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kreditka-ili-rassrochka.md",
+  "slug": "kreditka-ili-rassrochka",
+  "tags": "кредитная карта, рассрочка, кредиты, финансы",
+  "cover": "kreditka-ili-rassrochka.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
