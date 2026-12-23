@@ -4402,5 +4402,23 @@
   "cover": true,
   "cover_id": "6b2b5b71077aa5672de1f1bf",
   "cover_image": "pub_6b2b5b6628b8ab33a088989b_6b2b5b71077aa5672de1f1bf"
+ },
+ "6b2366b3b522cf7884e82b47": {
+  "pubid": "6b2366b3b522cf7884e82b47",
+  "title": "Маткапитал с февраля 2027: больше миллиона — на что хватит",
+  "slug": "matkapital-2027-million",
+  "article": "content\\rabota-i-dohod\\matkapital-2027-million.md",
+  "url": "",
+  "published_at": "2026-12-23T11:46:17+03:00",
+  "slot": "2026-12-23 11:46",
+  "tags": [],
+  "chars": 8552,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2366b3.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b23673dad5d644835f7aae6",
+  "cover_image": "pub_6b2366b3b522cf7884e82b47_6b23673dad5d644835f7aae6"
  }
 }

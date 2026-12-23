@@ -1132,8 +1132,11 @@
       "title": "GigaChat MAX: что умеет новая модель и кому хватит бесплатной",
       "rubric": "ii-instrumenty",
       "angle": "экспертные ответы, многошаговый диалог, цена подписки",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-23T11:46:43",
+      "slot": "midday",
+      "day": "2026-12-23"
     },
     {
       "slug": "nejroset-dlya-shkol-2027",
@@ -3020,5 +3023,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-23T11:41:45"
+  "updated": "2026-12-23T11:46:43"
 }
