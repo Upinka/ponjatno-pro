@@ -3847,7 +3847,11 @@
   "tags": "Авито, продажа ненужных вещей, объявления, безопасность сделки, налоги",
   "cover": "kak-prodat-veshhi-na-avito.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-23T15:21:35+03:00",
+  "url": "",
+  "slot": "2026-12-23 15:16"
  },
  {
   "pubid": "6b2b8d8fe9ed512813cdbd44",
@@ -3860,7 +3864,11 @@
   "tags": "GigaChat, GigaChat MAX, нейросети, ИИ для дома, API",
   "cover": "gigachat-max-novye-modeli.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-23T14:16:23+03:00",
+  "url": "",
+  "slot": "2026-12-23 14:16"
  },
  {
   "pubid": "6b2b90d28d809440ea5ad539",
@@ -3873,6 +3881,10 @@
   "tags": "стиральная машина, сушка, бытовая техника, выбор, покупка",
   "cover": "sushka-v-stiralnoj-mashine.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-23T13:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-23 13:01"
  }
 ]
