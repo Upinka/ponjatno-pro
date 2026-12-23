@@ -4366,5 +4366,41 @@
   "cover": true,
   "cover_id": "6b2b52d85be4594bc55834c6",
   "cover_image": "pub_6b2b52ca28b8ab33a07a6271_6b2b52d85be4594bc55834c6"
+ },
+ "6b2b3697ef9f3a56eaf98bcb": {
+  "pubid": "6b2b3697ef9f3a56eaf98bcb",
+  "title": "Налог на вклады с 2027 года: банки удержат 13%, лимит — 160 000 ₽",
+  "slug": "nalog-na-vklady-2027",
+  "article": "content\\novosti\\nalog-na-vklady-2027.md",
+  "url": "",
+  "published_at": "2026-12-23T09:16:17+03:00",
+  "slot": "2026-12-23 09:16",
+  "tags": [],
+  "chars": 11243,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2b3697.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2b36a1f531ac311e15e69f",
+  "cover_image": "pub_6b2b3697ef9f3a56eaf98bcb_6b2b36a1f531ac311e15e69f"
+ },
+ "6b2b5b6628b8ab33a088989b": {
+  "pubid": "6b2b5b6628b8ab33a088989b",
+  "title": "Шины зимой: штраф 500 ₽",
+  "slug": "shtraf-za-letnyuyu-rezinu",
+  "article": "content\\karta-i-put\\shtraf-za-letnyuyu-rezinu.md",
+  "url": "",
+  "published_at": "2026-12-23T10:31:22+03:00",
+  "slot": "2026-12-23 10:31",
+  "tags": [],
+  "chars": 10966,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2b5b66.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2b5b71077aa5672de1f1bf",
+  "cover_image": "pub_6b2b5b6628b8ab33a088989b_6b2b5b71077aa5672de1f1bf"
  }
 }
