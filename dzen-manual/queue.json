@@ -3903,5 +3903,18 @@
   "cover": "vedmak-4-2028-chto-izvestno.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b2bd72089ceba14dc7d7f12",
+  "title": "Онлайн-покупки: чек-лист",
+  "chars": 7315,
+  "cover_id": "6b2bd72c905b10213765b9ef",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-ne-potratit-lishnee-v-internete.md",
+  "slug": "kak-ne-potratit-lishnee-v-internete",
+  "tags": "онлайн-покупки, маркетплейсы, возврат, доставка",
+  "cover": "kak-ne-potratit-lishnee-v-internete.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

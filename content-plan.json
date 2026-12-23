@@ -1870,8 +1870,11 @@
       "title": "Ёлка к Новому году 2027: живую или искусственную",
       "rubric": "novyj-god",
       "angle": "цены, уход, утилизация",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-23T17:12:58",
+      "slot": "evening",
+      "day": "2026-12-23"
     },
     {
       "slug": "novogodnie-kanikuly-2027",
@@ -2301,7 +2304,7 @@
       "title": "Онлайн-покупки: как не переплатить",
       "rubric": "dom-i-byt",
       "angle": "сравнение цен, возврат, доставка",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-23T17:06:47",
       "slot": "evening",
@@ -3032,5 +3035,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-23T17:09:10"
+  "updated": "2026-12-23T17:15:23"
 }
