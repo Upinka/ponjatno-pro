@@ -1870,7 +1870,7 @@
       "title": "Ёлка к Новому году 2027: живую или искусственную",
       "rubric": "novyj-god",
       "angle": "цены, уход, утилизация",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-23T17:12:58",
       "slot": "evening",
@@ -3023,8 +3023,11 @@
       "title": "ИИ-музыка с 1 марта 2027: маркировка на стримингах и чистка Tidal",
       "rubric": "muzyka",
       "angle": "платформы от 500 тыс. пользователей в сутки, добровольная маркировка авторов, Tidal запретил полностью сгенерированные треки — что изменится для слушателя",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-23T17:17:43",
+      "slot": "evening",
+      "day": "2026-12-23"
     },
     {
       "slug": "detskie-posobiya-dosrochno-dekabr-2026",
@@ -3035,5 +3038,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-23T17:15:23"
+  "updated": "2026-12-23T17:19:58"
 }
