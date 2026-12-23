@@ -3797,5 +3797,18 @@
   "cover": "edinoe-posobie-10-mrot-proverki-2027.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2b5b6628b8ab33a088989b",
+  "title": "Шины зимой: штраф 500 ₽",
+  "chars": 10966,
+  "cover_id": "6b2b5b71077aa5672de1f1bf",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\shtraf-za-letnyuyu-rezinu.md",
+  "slug": "shtraf-za-letnyuyu-rezinu",
+  "tags": "зимние шины, летняя резина, штраф 500 рублей, ПДД, зима",
+  "cover": "shtraf-za-letnyuyu-rezinu.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
