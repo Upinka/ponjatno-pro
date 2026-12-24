@@ -4144,5 +4144,18 @@
   "cover": "pk-dlya-gta-6-tri-byudzheta.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b2d27e12e055d32d1e45ac8",
+  "title": "Эмоции в споре: 4 приёма",
+  "chars": 7303,
+  "cover_id": "6b2d27f0092f3f309302fc0e",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-rabotat-s-emociyami.md",
+  "slug": "kak-rabotat-s-emociyami",
+  "tags": "общение, конфликты, эмоции, психология",
+  "cover": "kak-rabotat-s-emociyami.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]

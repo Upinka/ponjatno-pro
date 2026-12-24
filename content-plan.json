@@ -1890,8 +1890,11 @@
       "title": "Новогодние каникулы 2027: выходные, дорога, планы",
       "rubric": "novyj-god",
       "angle": "даты, билеты, отдых",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-24T17:09:44",
+      "slot": "evening",
+      "day": "2026-12-24"
     },
     {
       "slug": "kak-ne-pereplatifit-na-podarkah",
@@ -2430,7 +2433,7 @@
       "title": "Эмоции в споре: 4 приёма из практики",
       "rubric": "dom-i-byt",
       "angle": "пауза, факты, я-сообщения",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-24T17:04:35",
       "slot": "evening",
@@ -3146,5 +3149,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-24T17:07:13"
+  "updated": "2026-12-24T17:11:58"
 }
