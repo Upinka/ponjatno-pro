@@ -4131,5 +4131,18 @@
   "published_at": "2026-12-24T12:46:22+03:00",
   "url": "",
   "slot": "2026-12-24 12:46"
+ },
+ {
+  "pubid": "6b2d26bfeccb8b51b74f1adf",
+  "title": "GTA 6 на ПК: три сборки",
+  "chars": 6785,
+  "cover_id": "6b2d26ca7c30320a35540646",
+  "draft_tags": [],
+  "article": "content\\igry\\pk-dlya-gta-6-tri-byudzheta.md",
+  "slug": "pk-dlya-gta-6-tri-byudzheta",
+  "tags": "GTA 6, ПК, сборка, видеокарты",
+  "cover": "pk-dlya-gta-6-tri-byudzheta.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
