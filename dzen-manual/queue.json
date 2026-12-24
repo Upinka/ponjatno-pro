@@ -4038,5 +4038,18 @@
   "cover": "kak-podnjat-cenu-bez-poteri-klientov.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2cac757a60ee4defb53f46",
+  "title": "Штрафы: 75% за 30 дней",
+  "chars": 11024,
+  "cover_id": "6b2cac81e482826bf43d15e5",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\skidka-na-shtraf-25-procentov.md",
+  "slug": "skidka-na-shtraf-25-procentov",
+  "tags": "штрафы, ГИБДД, ПДД, оплата штрафов, скидка, водителям",
+  "cover": "skidka-na-shtraf-25-procentov.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
