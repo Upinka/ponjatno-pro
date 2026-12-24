@@ -4050,6 +4050,10 @@
   "tags": "штрафы, ГИБДД, ПДД, оплата штрафов, скидка, водителям",
   "cover": "skidka-na-shtraf-25-procentov.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-24T09:31:22+03:00",
+  "url": "",
+  "slot": "2026-12-24 09:31"
  }
 ]

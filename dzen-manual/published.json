@@ -4690,5 +4690,23 @@
   "cover": true,
   "cover_id": "6b2ca55f092f3f3093c04297",
   "cover_image": "pub_6b2ca5553e99425530180121_6b2ca55f092f3f3093c04297"
+ },
+ "6b2cac757a60ee4defb53f46": {
+  "pubid": "6b2cac757a60ee4defb53f46",
+  "title": "Штрафы: 75% за 30 дней",
+  "slug": "skidka-na-shtraf-25-procentov",
+  "article": "content\\karta-i-put\\skidka-na-shtraf-25-procentov.md",
+  "url": "",
+  "published_at": "2026-12-24T09:31:22+03:00",
+  "slot": "2026-12-24 09:31",
+  "tags": [],
+  "chars": 11024,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2cac75.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2cac81e482826bf43d15e5",
+  "cover_image": "pub_6b2cac757a60ee4defb53f46_6b2cac81e482826bf43d15e5"
  }
 }
