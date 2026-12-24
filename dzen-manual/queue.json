@@ -4059,5 +4059,18 @@
   "published_at": "2026-12-24T09:31:22+03:00",
   "url": "",
   "slot": "2026-12-24 09:31"
+ },
+ {
+  "pubid": "6b2cd3af29576c6c8eedb1ed",
+  "title": "Развод: 6 шагов для семьи",
+  "chars": 12096,
+  "cover_id": "6b2cd3bb8e055148f8694b96",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-perezhit-razvod.md",
+  "slug": "kak-perezhit-razvod",
+  "tags": "развод, семья, раздел имущества, алименты, госпошлина, документы",
+  "cover": "kak-perezhit-razvod.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
