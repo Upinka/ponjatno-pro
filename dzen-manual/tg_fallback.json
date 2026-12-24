@@ -85,5 +85,10 @@
     "at": "2026-12-23T05:50:03",
     "images": 1,
     "source": "pipeline"
+  },
+  "klyuchevaya-stavka-2027-prognoz": {
+    "at": "2026-12-24T05:18:08",
+    "images": 1,
+    "source": "pipeline"
   }
 }

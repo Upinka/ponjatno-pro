@@ -2847,7 +2847,7 @@
       "title": "Ключевая ставка ЦБ: что ждать в 2027 году",
       "rubric": "novosti",
       "angle": "решение ЦБ, вклады, кредиты и ипотека",
-      "status": "in_progress",
+      "status": "done",
       "tag": "news",
       "taken_at": "2026-12-24T05:00:22",
       "slot": "news",
@@ -2869,8 +2869,11 @@
       "title": "Цены на бензин в 2027 году: что будет с топливом",
       "rubric": "novosti",
       "angle": "акцизы, сезон, прогнозы",
-      "status": "new",
-      "tag": "news"
+      "status": "in_progress",
+      "tag": "news",
+      "taken_at": "2026-12-24T05:21:14",
+      "slot": "news",
+      "day": "2026-12-24"
     },
     {
       "slug": "ege-2027-izmeneniya",
@@ -3041,5 +3044,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-24T05:00:22"
+  "updated": "2026-12-24T05:21:14"
 }
