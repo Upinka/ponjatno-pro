@@ -4102,5 +4102,18 @@
   "cover": "nejroset-dlya-shkol-2027.jpg",
   "rubric": "ii-instrumenty",
   "priority": 2
+ },
+ {
+  "pubid": "6b2ce13063940043b54ab1dc",
+  "title": "Вечерний отдых: 3 рычага",
+  "chars": 17171,
+  "cover_id": "6b2ce13b63940043b54ac5fb",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\kak-otdyhat-posle-raboty.md",
+  "slug": "kak-otdyhat-posle-raboty",
+  "tags": "отдых, восстановление, сон, прогулка, экранное время, работа",
+  "cover": "kak-otdyhat-posle-raboty.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
