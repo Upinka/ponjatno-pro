@@ -2430,8 +2430,11 @@
       "title": "Эмоции в споре: 4 приёма из практики",
       "rubric": "dom-i-byt",
       "angle": "пауза, факты, я-сообщения",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-24T17:04:35",
+      "slot": "evening",
+      "day": "2026-12-24"
     },
     {
       "slug": "kak-kopit-na-kvartiru",
@@ -3120,8 +3123,11 @@
       "title": "ПК для GTA 6 в 2027: 3 сборки от 169 до 418 тысяч ₽",
       "rubric": "igry",
       "angle": "1080p за 169 400, 1440p за 299 050, 4K за 418 240 — что реально нужно, а за что переплата",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-24T17:00:14",
+      "slot": "evening",
+      "day": "2026-12-24"
     },
     {
       "slug": "koncerty-2027-bilety-ceny",
@@ -3140,5 +3146,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-24T12:10:13"
+  "updated": "2026-12-24T17:04:35"
 }
