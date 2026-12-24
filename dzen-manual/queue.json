@@ -44,7 +44,11 @@
   "tags": "офис, коворкинг, аренда, бизнес",
   "cover": "ceny-na-arendu-ofisa-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-24T10:31:17+03:00",
+  "url": "",
+  "slot": "2026-12-24 10:31"
  },
  {
   "pubid": "6b275cf0d6a9da4401701165",

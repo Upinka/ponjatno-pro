@@ -4708,5 +4708,23 @@
   "cover": true,
   "cover_id": "6b2cac81e482826bf43d15e5",
   "cover_image": "pub_6b2cac757a60ee4defb53f46_6b2cac81e482826bf43d15e5"
+ },
+ "6b275bd79fb49e6c27d39e43": {
+  "pubid": "6b275bd79fb49e6c27d39e43",
+  "title": "Аренда офиса или коворкинг: что выбрать",
+  "slug": "ceny-na-arendu-ofisa-2027",
+  "article": "content\\rabota-i-dohod\\ceny-na-arendu-ofisa-2027.md",
+  "url": "",
+  "published_at": "2026-12-24T10:31:17+03:00",
+  "slot": "2026-12-24 10:31",
+  "tags": [],
+  "chars": 8423,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b275bd7.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b275be1ace7204c980ecb87",
+  "cover_image": "pub_6b275bd79fb49e6c27d39e43_6b275be1ace7204c980ecb87"
  }
 }

@@ -2386,8 +2386,11 @@
       "title": "Развод: финансовые и бытовые шаги",
       "rubric": "dom-i-byt",
       "angle": "документы, жильё, дети",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-24T11:00:30",
+      "slot": "midday",
+      "day": "2026-12-24"
     },
     {
       "slug": "prazdnik-bez-stressa",
@@ -3128,5 +3131,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-24T08:25:18"
+  "updated": "2026-12-24T11:00:30"
 }
