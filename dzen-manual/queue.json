@@ -4170,5 +4170,18 @@
   "cover": "novogodnie-kanikuly-2027.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b2d2d3644c5a848885d5878",
+  "title": "Концерты: цены и мифы",
+  "chars": 11019,
+  "cover_id": "6b2d2d41c9cc1c167ab9ecf0",
+  "draft_tags": [],
+  "article": "content\\muzyka\\koncerty-2027-bilety-ceny.md",
+  "slug": "koncerty-2027-bilety-ceny",
+  "tags": "концерты, билеты, цены 2027, МТС Live, возврат билетов",
+  "cover": "koncerty-2027-bilety-ceny.jpg",
+  "rubric": "muzyka",
+  "priority": 3
  }
 ]
