@@ -1146,7 +1146,7 @@
       "title": "Нейросеть для школ: что она будет уметь и кто её делает",
       "rubric": "ii-instrumenty",
       "angle": "какие задачи отдадут машине и что останется учителю",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-24T11:34:54",
       "slot": "midday",
@@ -2408,8 +2408,11 @@
       "title": "Отдых после работы: что реально восстанавливает",
       "rubric": "dom-i-byt",
       "angle": "сон, экран, прогулка",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-24T11:54:22",
+      "slot": "midday",
+      "day": "2026-12-24"
     },
     {
       "slug": "kak-planirat-otpusk-2027",
@@ -3137,5 +3140,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-24T11:34:54"
+  "updated": "2026-12-24T11:54:22"
 }

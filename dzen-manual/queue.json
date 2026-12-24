@@ -4089,5 +4089,18 @@
   "cover": "strahovka-vkladov-2027-limity.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2cdc9cc9cc1c167adb1d6d",
+  "title": "Школьный ИИ: три границы",
+  "chars": 16658,
+  "cover_id": "6b2cdca7a17ea92513401301",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\nejroset-dlya-shkol-2027.md",
+  "slug": "nejroset-dlya-shkol-2027",
+  "tags": "образование, нейросети, искусственный интеллект, школа, учитель, 2027",
+  "cover": "nejroset-dlya-shkol-2027.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]
