@@ -27,7 +27,11 @@
   "tags": "новости, бензин, топливо, АЗС, акциз, цены, 2027",
   "cover": "benzin-2027-ceny.jpg",
   "rubric": "novosti",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-24T07:01:22+03:00",
+  "url": "",
+  "slot": "2026-12-24 07:01"
  },
  {
   "pubid": "6b275bd79fb49e6c27d39e43",

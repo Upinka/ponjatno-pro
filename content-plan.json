@@ -2315,8 +2315,11 @@
       "title": "Уборка за 30 минут: порядок действий и средства",
       "rubric": "dom-i-byt",
       "angle": "зоны, инвентарь, частота",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-24T07:30:51",
+      "slot": "morning",
+      "day": "2026-12-24"
     },
     {
       "slug": "kak-vybrat-kvartiru-v-arendu",
@@ -3044,5 +3047,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-24T05:33:58"
+  "updated": "2026-12-24T07:30:51"
 }

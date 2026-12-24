@@ -4654,5 +4654,23 @@
   "cover": true,
   "cover_id": "6b2c80938e055148f8e186a4",
   "cover_image": "pub_6b2c808929576c6c8e639445_6b2c80938e055148f8e186a4"
+ },
+ "6b2c844728e5e74ab1167c70": {
+  "pubid": "6b2c844728e5e74ab1167c70",
+  "title": "Росстат: бензин подорожал на 18,5% за год. Что будет в 2027 году",
+  "slug": "benzin-2027-ceny",
+  "article": "content\\novosti\\benzin-2027-ceny.md",
+  "url": "",
+  "published_at": "2026-12-24T07:01:22+03:00",
+  "slot": "2026-12-24 07:01",
+  "tags": [],
+  "chars": 12938,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2c8447.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2c8458ec88d2427fad5b08",
+  "cover_image": "pub_6b2c844728e5e74ab1167c70_6b2c8458ec88d2427fad5b08"
  }
 }
