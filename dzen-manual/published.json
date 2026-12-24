@@ -4672,5 +4672,23 @@
   "cover": true,
   "cover_id": "6b2c8458ec88d2427fad5b08",
   "cover_image": "pub_6b2c844728e5e74ab1167c70_6b2c8458ec88d2427fad5b08"
+ },
+ "6b2ca5553e99425530180121": {
+  "pubid": "6b2ca5553e99425530180121",
+  "title": "Выгорание: 3 признака",
+  "slug": "kak-perezhit-vygoranie",
+  "article": "content\\dom-i-byt\\kak-perezhit-vygoranie.md",
+  "url": "",
+  "published_at": "2026-12-24T08:16:17+03:00",
+  "slot": "2026-12-24 08:16",
+  "tags": [],
+  "chars": 11539,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2ca555.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2ca55f092f3f3093c04297",
+  "cover_image": "pub_6b2ca5553e99425530180121_6b2ca55f092f3f3093c04297"
  }
 }

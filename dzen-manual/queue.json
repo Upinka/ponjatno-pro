@@ -4020,6 +4020,23 @@
   "tags": "выгорание, профессиональное выгорание, стресс на работе, психическое здоровье, восстановление",
   "cover": "kak-perezhit-vygoranie.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-24T08:16:17+03:00",
+  "url": "",
+  "slot": "2026-12-24 08:16"
+ },
+ {
+  "pubid": "6b2ca96f2e055d32d1c051a9",
+  "title": "Цена в 2 раза: 5 шагов",
+  "chars": 11520,
+  "cover_id": "6b2ca97c8e055148f8132fbf",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-podnjat-cenu-bez-poteri-klientov.md",
+  "slug": "kak-podnjat-cenu-bez-poteri-klientov",
+  "tags": "цены, малый бизнес, предпринимательство, клиенты, маржинальность, продажи",
+  "cover": "kak-podnjat-cenu-bez-poteri-klientov.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
