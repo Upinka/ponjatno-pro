@@ -90,5 +90,10 @@
     "at": "2026-12-24T05:18:08",
     "images": 1,
     "source": "pipeline"
+  },
+  "benzin-2027-ceny": {
+    "at": "2026-12-24T05:33:58",
+    "images": 1,
+    "source": "pipeline"
   }
 }
