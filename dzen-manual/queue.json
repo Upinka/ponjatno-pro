@@ -4157,5 +4157,18 @@
   "cover": "kak-rabotat-s-emociyami.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b2d291d4e14e35d8ba99be8",
+  "title": "Каникулы 2027: 3 маршрута",
+  "chars": 8331,
+  "cover_id": "6b2d292c79940f3327d7c5e6",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodnie-kanikuly-2027.md",
+  "slug": "novogodnie-kanikuly-2027",
+  "tags": "Новый год, каникулы 2027, путешествия, билеты",
+  "cover": "novogodnie-kanikuly-2027.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
