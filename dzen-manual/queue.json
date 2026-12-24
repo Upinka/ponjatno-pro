@@ -78,7 +78,11 @@
   "tags": "самозанятые, микрозайм, МФО, деньги",
   "cover": "mikrozajm-samozanyatom-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 4
+  "priority": 4,
+  "status": "published",
+  "published_at": "2026-12-24T00:01:30+03:00",
+  "url": "",
+  "slot": "2026-12-24 00:01"
  },
  {
   "pubid": "6b275ac6e43e9a39fefeef3c",
@@ -91,7 +95,11 @@
   "tags": "самозанятость, НПД, налог, регистрация",
   "cover": "kak-otkryt-samozanyatost-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 5
+  "priority": 5,
+  "status": "published",
+  "published_at": "2026-12-24T01:16:18+03:00",
+  "url": "",
+  "slot": "2026-12-24 01:16"
  },
  {
   "pubid": "6b275bd79fb49e6c27d39e43",

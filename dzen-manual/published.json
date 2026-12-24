@@ -4600,5 +4600,41 @@
   "cover": true,
   "cover_id": "6b2bd8497f18214f657a33df",
   "cover_image": "pub_6b2bd83a10487b6a093702bf_6b2bd8497f18214f657a33df"
+ },
+ "6b25209f972e6d3d2805e9d2": {
+  "pubid": "6b25209f972e6d3d2805e9d2",
+  "title": "Микрозайм самозанятому: что изменится в 2027 году и как не переплатить",
+  "slug": "mikrozajm-samozanyatom-2027",
+  "article": "content\\rabota-i-dohod\\mikrozajm-samozanyatom-2027.md",
+  "url": "",
+  "published_at": "2026-12-24T00:01:30+03:00",
+  "slot": "2026-12-24 00:01",
+  "tags": [],
+  "chars": 5392,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b25209f.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2520a48c9ed62824e660f7",
+  "cover_image": "pub_6b25209f972e6d3d2805e9d2_6b2520a48c9ed62824e660f7"
+ },
+ "6b275ac6e43e9a39fefeef3c": {
+  "pubid": "6b275ac6e43e9a39fefeef3c",
+  "title": "Самозанятость в 2027: регистрация и первый доход",
+  "slug": "kak-otkryt-samozanyatost-2027",
+  "article": "content\\rabota-i-dohod\\kak-otkryt-samozanyatost-2027.md",
+  "url": "",
+  "published_at": "2026-12-24T01:16:18+03:00",
+  "slot": "2026-12-24 01:16",
+  "tags": [],
+  "chars": 7476,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b275ac6.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b275ad6c4aa5d6aba1ec9ad",
+  "cover_image": "pub_6b275ac6e43e9a39fefeef3c_6b275ad6c4aa5d6aba1ec9ad"
  }
 }

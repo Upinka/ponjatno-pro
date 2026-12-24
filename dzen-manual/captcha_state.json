@@ -1,6 +1,21 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-23T22:38:26+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-24T02:16:19+03:00",
+ "pubid": "6b275bd79fb49e6c27d39e43",
+ "title": "Аренда офиса или коворкинг: что выбрать",
+ "slot": "2026-12-24 02:16",
+ "screenshot": "shots\\captcha-20261224-021616-6b275bd7.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJNd1Z3SVZmRzktQXhSVlE3Iiwia2lkIjoiMGFkYWYxNTgtMTZlYS00MDdkLThlYTItMTY2MzRhMWNkNGE5IiwidGFnIjoielhmbk50d0M5R1A4cHFyN1BlQzZPUSIsInppcCI6IkRFRiJ9.DY3rCtoP_quWTYA2aYsxNdvvPcxzId3lHyu538Gaa5Y.eYxMRpLlb9Tk_eCi.RtPvJLePAFnvm2rnxGUNXoFnOFj7wsYJozar5zeNiGhEErKkVazVHHNtsyueJOBchNmAM_BiY4rcahXEwRx_iHLwVJqS1pKxOtF-27PfK4qqfCYru8r0v6Ovf0SHyKMlqlsQZq_5-uKHa1hol4ZJQhutlg433aHdg7zKHJsfPPJMV31GCl4MCmWMfBwe3u9kBwkTEt1_QjTXhszpRiDSH4ftsUBPXX7rsrbkMJX-tpCQDLCfvULDKXZPJgqhh8K2afROG6zsdUdhNxP8m4i5UmLbFVePzq0aTKQQGhdqFO3yOW-hnXrAzRo5EZUYamc1ybarRKJMB2SCZL4ssFC3D4TnI_tIWIFHpwU7tV6KlhDJ1xemcpY-e1Kd5Fn7tC3I_YZHKGiR1Pyj8Kk2eNx19ZB-h3RuAmUR_ftuE62Yd7gvA_0xMj9tlcZBj33IKblkVuF0NfCEBDFjC4aO5nRV9ncJBQiZ6rYj4Y5-2VH5VlUyBEbXvHMedpIAZHAqcvet9uxm25lzp80LAzDRb0QD9_45okF59Hf4bruMOIwDUZTmnmL8dwaTdXrrmQEWNm6fF1QWM1qZuKJ9iR_UWG_6uczRTbN-dGG4HMvGa1ZY1bPPtS_9x-ObCYOnKAOTL5n3uRPu3HkFir8vpwcFeXT4TkOp-_be_IW5yuY9DfjC3CGcEB-lDfp6TARkXioNr70xqzJIds57DGSKaVUEYVz6LqWgAnyfxQThHDqQ_E1pA_Qfx8tSmkv2xvz6FNsDPMIIdEyjV2rs6aWsi2trPu-EsEdkdDpEXh9pkVSwYkJSi3w2xEP16VhlUN2YjIk1N17u3ylX_N4hHqBjZb9l5pWK8XSy7-ntJI5kB1YmWFqCF4VaRVWblQxnTSkoaZyQpmxSGIKf8avKbwzjjDgA7VPQdwwP-7kZgOvR5KdtCNrfoju8N5L4tI7Bv9uJI5UTl6s-5QRcXaaAEwhHfwZGC7qzNWv2iEdjIw6kkaaawMUxwnNoIL-ZBUuJvZ_juaybdcxzqe_bpxfTfdeybu9DvQVbVZ-WEkFZ-k1LszaoSDfGqfXcBTA3RCJiQTFx7a3YjSAAHcQQmWm9uKgjTv03PZ14kZtY3-Y0H4W9233YYcwyfyGMCnXneoULGBV3k_pzwySh0pj-CR2HwuvpMaGiol69C1Z566PYzSskpzZylo9KagQncw6sWtGP2zoOl16damZkA0YdQbmqLrov3t1ko62e08CXq1MVXMq0dRmI1BKhVxEqqT-0OAVROE7UzMORezYzdka-w57hIY8MR5jQk53C3l0WCmeDxfnUL_TtYnANyA8owpY.k-UDyywTWfadjEGyKCauJQ&variant=popup&blank=1&expired_at=1798068076&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "капча в интерфейсе при ручной публикации",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "last_captcha_at": "2026-12-24T02:16:19+03:00",
+ "updated_at": "2026-12-24T02:16:19+03:00"
 }

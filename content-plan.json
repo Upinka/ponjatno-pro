@@ -2847,8 +2847,11 @@
       "title": "Ключевая ставка ЦБ: что ждать в 2027 году",
       "rubric": "novosti",
       "angle": "решение ЦБ, вклады, кредиты и ипотека",
-      "status": "new",
-      "tag": "news"
+      "status": "in_progress",
+      "tag": "news",
+      "taken_at": "2026-12-24T05:00:22",
+      "slot": "news",
+      "day": "2026-12-24"
     },
     {
       "slug": "novogodnie-kanikuly-2027-vyhodnye",
@@ -3038,5 +3041,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-23T17:22:42"
+  "updated": "2026-12-24T05:00:22"
 }
