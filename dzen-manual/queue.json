@@ -4071,6 +4071,23 @@
   "tags": "развод, семья, раздел имущества, алименты, госпошлина, документы",
   "cover": "kak-perezhit-razvod.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-24T11:31:54+03:00",
+  "url": "",
+  "slot": "2026-12-24 11:31"
+ },
+ {
+  "pubid": "6b2cd8747a60ee4def11ae79",
+  "title": "Вклады: три лимита защиты",
+  "chars": 14069,
+  "cover_id": "6b2cd880eccb8b51b783614c",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\strahovka-vkladov-2027-limity.md",
+  "slug": "strahovka-vkladov-2027-limity",
+  "tags": "вклады, страхование вкладов, АСВ, сбережения, эскроу, 2027",
+  "cover": "strahovka-vkladov-2027-limity.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
