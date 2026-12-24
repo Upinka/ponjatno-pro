@@ -4636,5 +4636,23 @@
   "cover": true,
   "cover_id": "6b275ad6c4aa5d6aba1ec9ad",
   "cover_image": "pub_6b275ac6e43e9a39fefeef3c_6b275ad6c4aa5d6aba1ec9ad"
+ },
+ "6b2c808929576c6c8e639445": {
+  "pubid": "6b2c808929576c6c8e639445",
+  "title": "ЦБ: ключевая ставка 14% может вырасти в 2027 году",
+  "slug": "klyuchevaya-stavka-2027-prognoz",
+  "article": "content\\novosti\\klyuchevaya-stavka-2027-prognoz.md",
+  "url": "",
+  "published_at": "2026-12-24T05:49:57+03:00",
+  "slot": "2026-12-24 05:49",
+  "tags": [],
+  "chars": 12294,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2c8089.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2c80938e055148f8e186a4",
+  "cover_image": "pub_6b2c808929576c6c8e639445_6b2c80938e055148f8e186a4"
  }
 }
