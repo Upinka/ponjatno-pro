@@ -131,14 +131,14 @@
  },
  {
   "pubid": "",
-  "title": "Последние выходные перед Новым годом: 12 дел за два дня",
-  "slug": "poslednie-vyhodnye-pered-novym-godom",
-  "article": "content\\novyj-god\\poslednie-vyhodnye-pered-novym-godom.md",
-  "cover_file": "poslednie-vyhodnye-pered-novym-godom.jpg",
+  "title": "Как слушать альбомы целиком: ритуал на 40 минут",
+  "slug": "muzyka-kak-slushat-albomy",
+  "article": "content\\muzyka\\muzyka-kak-slushat-albomy.md",
+  "cover_file": "muzyka-kak-slushat-albomy.jpg",
   "problems": [
    "не удалось создать черновик: не удалось создать черновик: нет кнопки «Создать» (страница не догрузилась)"
   ],
-  "checked_at": "2026-12-25T17:50:00+03:00",
+  "checked_at": "2026-12-25T17:58:12+03:00",
   "source": "create-from-site",
   "status": "rework"
  },
