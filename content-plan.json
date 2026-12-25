@@ -922,7 +922,7 @@
       "title": "Компьютер гудит: как найти источник шума",
       "rubric": "igry",
       "angle": "вентиляторы, пыль, корпус",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-25T17:00:10",
       "slot": "evening",
@@ -3314,5 +3314,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-25T17:06:10"
+  "updated": "2026-12-25T17:07:10"
 }

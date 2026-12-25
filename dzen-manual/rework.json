@@ -131,14 +131,14 @@
  },
  {
   "pubid": "",
-  "title": "Подросток и разговор: 15 минут без оценки и 3 границы",
-  "slug": "kak-govorit-s-podrostkom",
-  "article": "content\\dom-i-byt\\kak-govorit-s-podrostkom.md",
-  "cover_file": "kak-govorit-s-podrostkom.jpg",
+  "title": "Компьютер гудит: 5 шагов",
+  "slug": "pk-shumit",
+  "article": "content\\igry\\pk-shumit.md",
+  "cover_file": "pk-shumit.jpg",
   "problems": [
-   "не удалось создать черновик: не удалось создать черновик: меню «Создать» без пункта «Написать статью»"
+   "не удалось создать черновик: не удалось создать черновик: нет кнопки «Создать» (страница не догрузилась)"
   ],
-  "checked_at": "2026-12-16T00:43:47+03:00",
+  "checked_at": "2026-12-25T17:16:30+03:00",
   "source": "create-from-site",
   "status": "rework"
  },
