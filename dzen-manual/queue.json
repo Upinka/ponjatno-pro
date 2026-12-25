@@ -4271,5 +4271,18 @@
   "cover": "limit-bankovskih-kart-2027.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2e0106527223059444e039",
+  "title": "ОСАГО и камеры: что ждёт",
+  "chars": 11815,
+  "cover_id": "6b2e0113eccb8b51b7b81763",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\kamery-bez-osago-2026.md",
+  "slug": "kamery-bez-osago-2026",
+  "tags": "ОСАГО, штрафы, ГИБДД, камеры, авто, водителям",
+  "cover": "kamery-bez-osago-2026.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
