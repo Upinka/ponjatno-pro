@@ -4984,5 +4984,23 @@
   "cover": true,
   "cover_id": "6b2df49244c5a84888b44df9",
   "cover_image": "pub_6b2df48a79940f3327296795_6b2df49244c5a84888b44df9"
+ },
+ "6b2e0106527223059444e039": {
+  "pubid": "6b2e0106527223059444e039",
+  "title": "ОСАГО и камеры: что ждёт",
+  "slug": "kamery-bez-osago-2026",
+  "article": "content\\karta-i-put\\kamery-bez-osago-2026.md",
+  "url": "",
+  "published_at": "2026-12-25T09:46:23+03:00",
+  "slot": "2026-12-25 09:46",
+  "tags": [],
+  "chars": 11815,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2e0106.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2e0113eccb8b51b7b81763",
+  "cover_image": "pub_6b2e0106527223059444e039_6b2e0113eccb8b51b7b81763"
  }
 }
