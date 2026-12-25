@@ -4207,5 +4207,18 @@
   "published_at": "2026-12-24T19:46:18+03:00",
   "url": "",
   "slot": "2026-12-24 19:46"
+ },
+ {
+  "pubid": "6b2dd1d679940f33270072ea",
+  "title": "Минэкономразвития: что подорожает в 2027 году",
+  "chars": 10923,
+  "cover_id": "6b2dd1e279940f3327007f3e",
+  "draft_tags": [],
+  "article": "content\\novosti\\chto-podorozhaet-2027.md",
+  "slug": "chto-podorozhaet-2027",
+  "tags": "новости, цены, инфляция, ЖКХ, продукты, топливо, 2027",
+  "cover": "chto-podorozhaet-2027.jpg",
+  "rubric": "novosti",
+  "priority": 9
  }
 ]
