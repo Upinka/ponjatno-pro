@@ -4966,5 +4966,23 @@
   "cover": true,
   "cover_id": "6b2dd1e279940f3327007f3e",
   "cover_image": "pub_6b2dd1d679940f33270072ea_6b2dd1e279940f3327007f3e"
+ },
+ "6b2df48a79940f3327296795": {
+  "pubid": "6b2df48a79940f3327296795",
+  "title": "Остатки еды: 7 идей",
+  "slug": "chto-prigotovit-iz-ostavshegosya",
+  "article": "content\\dom-i-byt\\chto-prigotovit-iz-ostavshegosya.md",
+  "url": "",
+  "published_at": "2026-12-25T08:31:23+03:00",
+  "slot": "2026-12-25 08:31",
+  "tags": [],
+  "chars": 10561,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2df48a.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2df49244c5a84888b44df9",
+  "cover_image": "pub_6b2df48a79940f3327296795_6b2df49244c5a84888b44df9"
  }
 }

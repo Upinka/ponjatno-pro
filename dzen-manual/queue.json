@@ -4253,6 +4253,23 @@
   "tags": "остатки еды, рецепты, экономия, хранение продуктов, дом и быт",
   "cover": "chto-prigotovit-iz-ostavshegosya.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-25T08:31:23+03:00",
+  "url": "",
+  "slot": "2026-12-25 08:31"
+ },
+ {
+  "pubid": "6b2df7abc9cc1c167a1c0934",
+  "title": "Лимит 20 карт: что важно",
+  "chars": 9347,
+  "cover_id": "6b2df7b7c9cc1c167a1c1d11",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\limit-bankovskih-kart-2027.md",
+  "slug": "limit-bankovskih-kart-2027",
+  "tags": "банковские карты, лимит карт, ЕСУПК, банки, финансы",
+  "cover": "limit-bankovskih-kart-2027.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
