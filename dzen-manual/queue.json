@@ -78,7 +78,11 @@
   "tags": "новости, работа, МРОТ, отпуск, стажировка, 2027",
   "cover": "novosti-rabota-2027.jpg",
   "rubric": "novosti",
-  "priority": 4
+  "priority": 4,
+  "status": "published",
+  "published_at": "2026-12-24T22:01:21+03:00",
+  "url": "",
+  "slot": "2026-12-24 22:01"
  },
  {
   "pubid": "6b2b2f1ca50d8844bd7d8656",
@@ -4045,7 +4049,11 @@
   "tags": "цены, малый бизнес, предпринимательство, клиенты, маржинальность, продажи",
   "cover": "kak-podnjat-cenu-bez-poteri-klientov.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-24T21:01:25+03:00",
+  "url": "",
+  "slot": "2026-12-24 21:01"
  },
  {
   "pubid": "6b2cac757a60ee4defb53f46",
@@ -4143,7 +4151,11 @@
   "tags": "GTA 6, ПК, сборка, видеокарты",
   "cover": "pk-dlya-gta-6-tri-byudzheta.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-24T17:46:25+03:00",
+  "url": "",
+  "slot": "2026-12-24 17:46"
  },
  {
   "pubid": "6b2d27e12e055d32d1e45ac8",
@@ -4156,7 +4168,11 @@
   "tags": "общение, конфликты, эмоции, психология",
   "cover": "kak-rabotat-s-emociyami.jpg",
   "rubric": "dom-i-byt",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-24T18:46:19+03:00",
+  "url": "",
+  "slot": "2026-12-24 18:46"
  },
  {
   "pubid": "6b2d291d4e14e35d8ba99be8",
@@ -4169,7 +4185,11 @@
   "tags": "Новый год, каникулы 2027, путешествия, билеты",
   "cover": "novogodnie-kanikuly-2027.jpg",
   "rubric": "novyj-god",
-  "priority": 9
+  "priority": 9,
+  "status": "published",
+  "published_at": "2026-12-24T23:16:20+03:00",
+  "url": "",
+  "slot": "2026-12-24 23:16"
  },
  {
   "pubid": "6b2d2d3644c5a848885d5878",
@@ -4182,6 +4202,10 @@
   "tags": "концерты, билеты, цены 2027, МТС Live, возврат билетов",
   "cover": "koncerty-2027-bilety-ceny.jpg",
   "rubric": "muzyka",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-24T19:46:18+03:00",
+  "url": "",
+  "slot": "2026-12-24 19:46"
  }
 ]

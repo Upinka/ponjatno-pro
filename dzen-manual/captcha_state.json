@@ -1,21 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-24T17:31:23+03:00",
- "pubid": "6b2d26bfeccb8b51b74f1adf",
- "title": "GTA 6 на ПК: три сборки",
- "slot": "2026-12-24 17:31",
- "screenshot": "shots\\captcha-20261224-173119-6b2d26bf.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJmbW1Fd0FkSHFVZUxDMUVnIiwia2lkIjoiYTc1ZGViNWYtOTk1OS00MDkxLThjOTYtZWE5NWEyZTVmMWE5IiwidGFnIjoiOWRGUEx2MHI0bHh6QjYtblY1Zkx3USIsInppcCI6IkRFRiJ9.AQ7RHLCC9wdmRhj8_mDMIHCBoTbf2FGJGaBePi_uAdU.OzBFRI7zyOTEFKPg.li7qKMU4skVjTmCswGWUSzhZqd27q-shGJ9336eeS2TmjywM9SLzJvgoFac4yxurQ110x_GcoE0u2Ir8GGnhIkwdlSSi-nhOCwXBjQZNcl1iI2NEOFdXBkiCUGrFdVDujCxXeBY7xG_F3V1E-GqVMRLcvd3CYjbypshjUbdMw9n5c4I84nT_sZFEgIV_Jizxk-AMKKiJnaJrv3a46myBpU91okRF40aPdAx-ki-jSpZnMsZ2QWeG8-_MhH9WTKKQJYlyEWxDMgHIpNOIt7NNkKkNqqUVNQX0EPQ0s-xYabGGi-KZi0iuoPM_kWqU3e-M3IgUQR9i9IS65ZEbjz31-WVcAx09KHWBbfLTY_KhttHH2kTDSbvvrvBOFdziuSHE0YhyQmo7HSjpceVVuxIX3Q0UlxXUAeuqRtPJE3TmTWNkv1t7m99bvfDLI1ej7762VpzfQSRLyJzKDMWBm-3ce0CaAqChxM0BD3PnowyOOTSBweZpbK3A-X3iM7ySMA2g5-xiE3Ae5Gc0D24nRNMXjc00FSVLwO2acgpM5Mv4szu_sUXgvUV2kqwIoafzDU6lISCF6JsZGKvXrtRYaggqTEZASmcEH1j5CjDivxixPRZKQIc-YT4Bdbozt39g8TRM2WIpOXFC2T-SfTLjmViWSB9wCuLt_UUCeSKqn3GxOBmgYGh4vPXGb-Dr9VMP9GO7ckYyLdDovR-5Epv_JQ7r9wyqsS5jsVVYWNOSUQGyJTh35LzK2M3fcmI1PAwyMEKb21hYFrBNcU8ABmsBHQT6WmvQaogg7JWy4EOlASzcm3j-xNmYrl8q22pr6J9-FScdaR4_gvbmcsRV3iSh9ED6HnUM6Oeg0Uvk7cGsn4qPVBPBzxgRMaijzQJk--JHfIHT4eH8OJ9XFzqhEnn31l2ZeJuOLmjnw5y8kHqDzwHoYPApVsBwY4_UCTrZFj__cUc89KBkomjJSxpXaGkFMZLkzc0S0AwxAaehndy49wK941gbvnsyXTS1xQW9ZqQhH8Ul9SfWcIdleBU6RW0eqahE4ShPkfGPLBtfuN7EVY4005syS25yGAcN3xJnPkXbYqFnP8ACnKrG1Hm_FW6WwQov5fBNDPk4gnWm2mCAl5FkRVaI6NJiDxtsl0okdFie546jvOqHJwnzvuTtRarYnsygby5heamCWdW987A1Gmbcy0ptwnZ3fBqSlQQuz3BuDRBMRGgLt1tGVoijM3eCnwBoe1PWwkjv5T2lG7t9Dv3cCZQBB2vKN8UsZusZWCU2yU-FF3C8ek07islKKtpYebRMLShePLVI6ZhXnXJft0mNBcjRupjqaLp62w.H8Gg2L85_emmR7hCXKwteg&variant=popup&blank=1&expired_at=1798122979&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "капча в интерфейсе при ручной публикации",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "last_captcha_at": "2026-12-24T17:31:23+03:00",
- "updated_at": "2026-12-24T17:31:23+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-24T23:16:22+03:00",
+ "reason": "published"
 }

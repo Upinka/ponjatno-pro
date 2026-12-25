@@ -2907,32 +2907,48 @@
       "title": "ЕГЭ-2027: даты, изменения и что готовить",
       "rubric": "novosti",
       "angle": "расписание, новые правила, апелляции",
-      "status": "new",
-      "tag": "news"
+      "status": "rejected",
+      "tag": "news",
+      "taken_at": "2026-12-25T05:00:14",
+      "slot": "news",
+      "day": "2026-12-25",
+      "rejected_at": "2026-12-25T05:01:30",
+      "reject_reason": "Расписание утверждено и опубликовано 17–18.12.2026, поводу 7–8 дней — старше 72 часов"
     },
     {
       "slug": "samozanyatye-2027-pravila",
       "title": "Самозанятые в 2027 году: что меняется в правилах",
       "rubric": "novosti",
       "angle": "лимиты, налог, взносы и вычеты",
-      "status": "new",
-      "tag": "news"
+      "status": "rejected",
+      "tag": "news",
+      "taken_at": "2026-12-25T05:01:30",
+      "slot": "news",
+      "day": "2026-12-25",
+      "rejected_at": "2026-12-25T05:02:05",
+      "reject_reason": "Свежих подтверждённых поводов за 23–25.12 нет: последние публикации 13–21.12, условия НПД в 2027 не менялись"
     },
     {
       "slug": "chto-podorozhaet-2027",
       "title": "Что подорожает в 2027 году: продукты, ЖКХ, топливо",
       "rubric": "novosti",
       "angle": "прогнозы и как защитить бюджет",
-      "status": "new",
-      "tag": "news"
+      "status": "in_progress",
+      "tag": "news",
+      "taken_at": "2026-12-25T05:02:05",
+      "slot": "news",
+      "day": "2026-12-25"
     },
     {
       "slug": "nalogovye-vychety-2027",
       "title": "Налоговые вычеты в 2027 году: что изменилось",
       "rubric": "novosti",
       "angle": "лимиты, сроки, какие документы нужны",
-      "status": "new",
-      "tag": "news"
+      "status": "in_progress",
+      "tag": "news",
+      "taken_at": "2026-12-25T05:03:05",
+      "slot": "news",
+      "day": "2026-12-25"
     },
     {
       "slug": "tarify-zhkh-s-iyulya-2027",
@@ -3152,5 +3168,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-24T17:34:41"
+  "updated": "2026-12-25T05:03:05"
 }
