@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import json
 import pathlib
 import re
 import subprocess
@@ -52,6 +53,35 @@ def parse_kind(path: pathlib.Path) -> str:
     t = path.read_text(encoding="utf-8", errors="replace")
     m = re.search(r"^kind:\s*(\w+)", t, re.M)
     return m.group(1) if m else "article"
+
+
+def can_mark_done(kind: str, skip_publish: bool, pubid: str,
+                  queued: bool, in_rework: bool) -> bool:
+    """Тему можно закрыть, только если черновик реально попал в очередь.
+
+    Заметки в Дзен не отправляются, а --skip-publish — осознанный пропуск:
+    для них закрытие темы не зависит от очереди.
+    """
+    if kind == "note" or skip_publish:
+        return True
+    return bool(pubid) and queued and not in_rework
+
+
+def draft_queue_state(pubid: str) -> tuple[bool, bool]:
+    """Вернуть (есть ли pubid в queue.json, есть ли pubid в rework.json)."""
+    def load(name: str, default: object) -> object:
+        try:
+            return json.loads((ROOT / "dzen-manual" / name).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return default
+
+    rows = load("queue.json", [])
+    rework = load("rework.json", [])
+    queued = any(isinstance(r, dict) and r.get("pubid") == pubid for r in rows) \
+        if isinstance(rows, list) else False
+    in_rework = any(isinstance(r, dict) and r.get("pubid") == pubid for r in rework) \
+        if isinstance(rework, list) else False
+    return queued, in_rework
 
 
 def main() -> None:
@@ -162,6 +192,7 @@ def main() -> None:
     # 5. черновик в Дзен и очередь
     new = dt.datetime.now(MSK)
     old = new - dt.timedelta(days=1)
+    can_mark_done_now = kind == "note" or a.skip_publish
     if kind == "note":
         print("заметка: в Дзен не отправляю (короткий формат уходит в rework)")
     elif a.skip_publish:
@@ -175,6 +206,12 @@ def main() -> None:
             print("черновик создан:", pubid)
             q = run(["scripts/queue_from_drafts.py", pubid], check=False)
             print((q.stdout or "").strip().splitlines()[-1] if q.stdout else "очередь: нет вывода")
+            queued, in_rework = draft_queue_state(pubid)
+            if queued and not in_rework:
+                can_mark_done_now = can_mark_done(kind, a.skip_publish, pubid, queued, in_rework)
+            else:
+                print("тема НЕ будет отмечена done: черновик %s не попал в очередь "
+                      "(queued=%s, rework=%s)" % (pubid, queued, in_rework))
             # подборка (папка) по рубрике статьи
             rub_slug = path.parent.name
             cl = run(["scripts/dzen_collections.py", "assign", pubid, "--rubric", rub_slug], check=False)
@@ -190,16 +227,23 @@ def main() -> None:
         else:
             print("черновик не создан:", txt.strip().splitlines()[-1] if txt.strip() else "нет вывода")
             print("проверьте вручную: python scripts/dzen_create_from_site.py %s" % slug)
+            print("тема НЕ будет отмечена done: черновика нет")
 
     # 6. отметить done (у заметок файл <slug>-zametka.md, тема в плане — <slug>)
-    d = run(["scripts/next_topic.py", "--done", slug], check=False)
-    out_d = (d.stdout or "").strip()
-    if not out_d or "не найдена" in out_d or "нет темы" in out_d:
-        base_slug = re.sub(r"-(zametka|instrukciya)$", "", slug)
-        if base_slug != slug:
-            d = run(["scripts/next_topic.py", "--done", base_slug], check=False)
-            out_d = (d.stdout or "").strip()
-    print(out_d.splitlines()[-1] if out_d else "next_topic: нет вывода")
+    if can_mark_done_now:
+        d = run(["scripts/next_topic.py", "--done", slug], check=False)
+        out_d = (d.stdout or "").strip()
+        if not out_d or "не найдена" in out_d or "нет темы" in out_d:
+            base_slug = re.sub(r"-(zametka|instrukciya)$", "", slug)
+            if base_slug != slug:
+                d = run(["scripts/next_topic.py", "--done", base_slug], check=False)
+                out_d = (d.stdout or "").strip()
+        print(out_d.splitlines()[-1] if out_d else "next_topic: нет вывода")
+    else:
+        print("тема остаётся в работе: повторите pipeline.py %s после устранения сбоя" % slug)
+    if not can_mark_done_now:
+        print("НЕ готово:", slug)
+        raise SystemExit(1)
     # небольшая пауза перед следующей статьёй — темп как при ручной работе
     time.sleep(random.uniform(90.0, 240.0))
     print("готово:", slug)
