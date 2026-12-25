@@ -214,25 +214,41 @@ def recent_rubric_counts(days: int = 3) -> dict:
 
 
 
-def _load_weights() -> dict:
-    """Веса рубрик читаются из rubric-weights.json (единый источник правды)."""
+def _load_config() -> tuple[dict, dict]:
+    """Веса рубрик и даты усиленного режима из rubric-weights.json."""
     cfg_path = ROOT / "rubric-weights.json"
     try:
         data = json.loads(cfg_path.read_text(encoding="utf-8"))
         slots = data.get("slots") or {}
         if not slots:
             raise ValueError("пустой slots")
-        return slots
+        boost = data.get("weekend_boost") or {}
+        if boost and not (boost.get("dates") and boost.get("slots")):
+            raise ValueError("weekend_boost без dates/slots")
+        return slots, boost
     except Exception as exc:
         print("не прочитан rubric-weights.json (%s) — резервные веса" % exc, file=sys.stderr)
-        return {
+        return ({
             "morning": ["dom-i-byt", "dom-i-byt", "rabota-i-dohod"],
             "midday": ["dom-i-byt", "rabota-i-dohod", "dom-i-byt"],
             "evening": ["igry", "igry", "dom-i-byt"],
-        }
+        }, {})
 
 
-SLOT_RUBRIC_WEIGHTS = _load_weights()
+SLOT_RUBRIC_WEIGHTS, WEEKEND_BOOST = _load_config()
+
+
+def is_weekend_boost(today: date) -> bool:
+    """Усиленный новогодний режим действует только в даты из конфига."""
+    return today.isoformat() in (WEEKEND_BOOST.get("dates") or [])
+
+
+def weights_for_slot(slot: str, today: date) -> list[str]:
+    """Список рубрик слота: на выходные 26–27.12 — новогодний override."""
+    weights = list(SLOT_RUBRIC_WEIGHTS.get(slot, ["igry"]))
+    if is_weekend_boost(today):
+        weights = list((WEEKEND_BOOST.get("slots") or {}).get(slot, weights))
+    return weights
 
 def rubric_for_slot(slot: str, today: date, offset: int = 0) -> str:
     """Рубрика слота с приоритетом игр и учётом того, что давно не выходило.
@@ -241,7 +257,7 @@ def rubric_for_slot(slot: str, today: date, offset: int = 0) -> str:
     свой слот, чтобы канал не превратился в один раздел.
     """
     counts = recent_rubric_counts(3)
-    weights = SLOT_RUBRIC_WEIGHTS.get(slot, ["igry"])
+    weights = weights_for_slot(slot, today)
 
     # не больше двух игровых материалов в день
     if slot == "evening":
@@ -282,14 +298,22 @@ def main() -> None:
 
     if "--schedule" in args:
         from datetime import timedelta as _td
-        bad = sorted({r for v in SLOT_RUBRIC_WEIGHTS.values() for r in v} - set(RUBRICS))
+        bad = set()
+        for cfg in [SLOT_RUBRIC_WEIGHTS] + [WEEKEND_BOOST.get("slots") or {}]:
+            for v in cfg.values():
+                bad.update(set(v) - set(RUBRICS))
         if bad:
-            print("ВЕСА ССЫЛАЮТСЯ НА НЕИЗВЕСТНЫЕ РУБРИКИ:", ", ".join(bad))
-        print("Расписание рубрик (веса из rubric-weights.json):")
+            print("ВЕСА ССЫЛАЮТСЯ НА НЕИЗВЕСТНЫЕ РУБРИКИ:", ", ".join(sorted(bad)))
+        print("Расписание рубрик (веса из rubric-weights.json; смещения — как в --slot):")
         for i in range(7):
             d = date.today() + _td(days=i)
-            picks = [rubric_for_slot(s, d) for s in ("morning", "midday", "evening")]
-            print("  %s  %s" % (d.strftime("%d.%m"), " · ".join(picks)))
+            wd = "пн вт ср чт пт сб вс".split()[d.weekday()]
+            mark = "  ← усиленный новогодний выпуск" if is_weekend_boost(d) else ""
+            print("  %s %s%s" % (d.strftime("%d.%m"), wd, mark))
+            for slot, label in (("morning", "утро"), ("midday", "день"), ("evening", "вечер")):
+                weights = weights_for_slot(slot, d)
+                picks = [rubric_for_slot(slot, d, offset=o) for o in range(len(weights))]
+                print("      %-5s %s" % (label, " → ".join(picks)))
         return
 
     if "--stats" in args:
