@@ -2586,7 +2586,7 @@
       "title": "Закупки на месяц: список и где экономия",
       "rubric": "dom-i-byt",
       "angle": "список, хранение, бюджет",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-25T07:30:23",
       "slot": "morning",
@@ -2597,8 +2597,11 @@
       "title": "Что приготовить из остатков: 7 идей",
       "rubric": "dom-i-byt",
       "angle": "остатки, замены, экономия",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T07:36:47",
+      "slot": "morning",
+      "day": "2026-12-25"
     },
     {
       "slug": "kak-vybrat-kuhonnyj-garnitur",
@@ -3171,5 +3174,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-25T07:30:23"
+  "updated": "2026-12-25T07:36:47"
 }
