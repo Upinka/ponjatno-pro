@@ -4241,5 +4241,18 @@
   "published_at": "2026-12-24T19:46:18+03:00",
   "url": "",
   "slot": "2026-12-24 19:46"
+ },
+ {
+  "pubid": "6b2df48a79940f3327296795",
+  "title": "Остатки еды: 7 идей",
+  "chars": 10561,
+  "cover_id": "6b2df49244c5a84888b44df9",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\chto-prigotovit-iz-ostavshegosya.md",
+  "slug": "chto-prigotovit-iz-ostavshegosya",
+  "tags": "остатки еды, рецепты, экономия, хранение продуктов, дом и быт",
+  "cover": "chto-prigotovit-iz-ostavshegosya.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
