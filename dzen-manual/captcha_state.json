@@ -1,7 +1,21 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-25T09:46:24+03:00",
- "reason": "published",
- "last_captcha_at": "2026-12-25T05:31:20+03:00"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-25T10:46:18+03:00",
+ "pubid": "6b2df7abc9cc1c167a1c0934",
+ "title": "Лимит 20 карт: что важно",
+ "slot": "2026-12-25 10:46",
+ "screenshot": "shots\\captcha-20261225-104615-6b2df7ab.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiIwRHVoTEFJZVVLMzVVRF9xIiwia2lkIjoiMGFkYWYxNTgtMTZlYS00MDdkLThlYTItMTY2MzRhMWNkNGE5IiwidGFnIjoibXJudTBjOFd4ck5zakJSUDRqTDM5ZyIsInppcCI6IkRFRiJ9.Ys5Wh9k5KUHEAyOfGDr4gkNNmCk7lO--v2IAUkEI0M8.gcGkVjUnncw1vPFN.9pXTV_hc1KRUrGHDig9Cjo7ssuIM34BIJpVARXTLDkzszyPsTASB7aZ68MwtfL93YjvQjLXQBxLdtrCIiZUiCQLmkyn4Yw0wz60lC2ImRpx5qEpZVTkzX8cNEcFkI6wI-Pnbcjbpuk2OZHrZyob7ZqgrMeLuc8ullIbj2AHGUGDhflr2L7xa6opQRmcgpfvr7XeZKWyYPZFp3h2E1P3kEFv29sHummLTy5XO8Djvc_nMB86-Jb673f9B8ks5LJAIcPuVupa08r844CTezzWl23kTyNsMFfu2Pyv5xlPptivkGcQv89WIeZn5I_lLRoZ4uDo3CZdcr3YlMBgqLlzgiPlPkCKTJwI3Qxj7KS2yEJOEaQLqc3Dpi9oVmh735vv2faSYUQVQWjztsPLqRCjT0Wuiq4LFAJoeyMGAOd7ii80r9en_W0EkDvzQRxTbk5DqLw6QacquhJ1dUu7Ot0tMWdPuhF9xL27PD7iY0F_gehNLQtLssfrNVFqDuWJifzmtMhZoaWR_p_148Fw2FqhRtcRN-hyJXMjdFYkPFMnsXGAdRHB3xOo4CZpT9uXqDWoqNftToX0k-jY6yIHBOCpMki7a0L11Ul8tbRZM6qH_HxoDtShocoO_5NDD1qpVT89bCeba-A8Sy_NmkqxHtqsV4YE7w-33xdfpMw46TXzCU-FJFghs6NnHEttpiqLPLb_21-aAaVC8ZjYRH4Rcl9bX5EJ9SL1RA9UZ7SYq0OJ3epemPJUBgibyZfp-dyuyPo7N9AwqPInng5c8itaL0G5Zf7iXuYi_ll7rLUbgYEfneDEvK787wIiibPzvYUFEjA03hHpwlqO2pkxLTuZIfXWhCPSEXvmkbZjHKzpcIo8oTN70Ly5-ys6L6EMgNkHQoJBd5Djre_vvLPNlGKQPEjHa6h7zXSSt0xmKIJklcAavg0auVeRATtffPT4p3IVydTm0Pr86cfIU_laF4vYfJsmkU3xd_1bUKqMfBsz1kuwOdx7GxioZmOmf-d2MW-rw4l8lY2wx_U1Zp0ujymmG_ej4quz4auhoDMrcO_Q86Dch4rIyO5_Ua5IocmvzQ7W3OJQYyDAatnwURE5lvGsolxYbQJRCuv6R3Eu4arKi_nNRoq0v4TfR0A9asCsewPRHN9sVNjB-4keujeCVNDIwhXn8TNVnbQd-wWL0nNbAykSuVFK8gaDYYVeiT7NSRSoKtNp1kPnn35DjcDBILBHxTdJGifG1cJAL2dfYN0fJ-5kll_Op3HIQmE6haHK9v7r4XTtfLhbb3B2oJdXVGtiAThjInJ--qKE_zJDj3bdEKKHT4YPwZJCsmxOB_lWG.EtrGJFy38il-dHXXT2oJ-Q&variant=popup&blank=1&expired_at=1798185074&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "капча в интерфейсе при ручной публикации",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "last_captcha_at": "2026-12-25T10:46:18+03:00",
+ "updated_at": "2026-12-25T10:46:18+03:00"
 }
