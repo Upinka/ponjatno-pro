@@ -131,14 +131,14 @@
  },
  {
   "pubid": "",
-  "title": "Тихий вечер: 5 практик",
-  "slug": "psihologicheskaya-razgruzka-doma",
-  "article": "content\\dom-i-byt\\psihologicheskaya-razgruzka-doma.md",
-  "cover_file": "psihologicheskaya-razgruzka-doma.jpg",
+  "title": "Последние выходные перед Новым годом: 12 дел за два дня",
+  "slug": "poslednie-vyhodnye-pered-novym-godom",
+  "article": "content\\novyj-god\\poslednie-vyhodnye-pered-novym-godom.md",
+  "cover_file": "poslednie-vyhodnye-pered-novym-godom.jpg",
   "problems": [
    "не удалось создать черновик: не удалось создать черновик: нет кнопки «Создать» (страница не догрузилась)"
   ],
-  "checked_at": "2026-12-25T17:37:13+03:00",
+  "checked_at": "2026-12-25T17:50:00+03:00",
   "source": "create-from-site",
   "status": "rework"
  },

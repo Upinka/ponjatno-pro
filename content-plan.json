@@ -405,8 +405,11 @@
       "title": "Как слушать альбомы целиком в эпоху плейлистов",
       "rubric": "muzyka",
       "angle": "ритуал, внимание, выбор альбома",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T17:47:20",
+      "slot": "evening",
+      "day": "2026-12-25"
     },
     {
       "slug": "muzyka-domashnij-zvuk",
@@ -3150,7 +3153,7 @@
       "title": "Последние выходные перед Новым годом: 12 дел за два дня",
       "rubric": "novyj-god",
       "angle": "чек-лист 26–27 декабря: подарки, продукты, ёлка, деньги и документы; что успеть и что можно отложить",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-25T17:34:33",
       "slot": "evening",
@@ -3317,5 +3320,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-25T17:37:13"
+  "updated": "2026-12-25T17:50:00"
 }
