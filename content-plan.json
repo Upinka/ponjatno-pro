@@ -922,8 +922,11 @@
       "title": "Компьютер гудит: как найти источник шума",
       "rubric": "igry",
       "angle": "вентиляторы, пыль, корпус",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T17:00:10",
+      "slot": "evening",
+      "day": "2026-12-25"
     },
     {
       "slug": "ssd-ili-hdd",
@@ -2600,8 +2603,11 @@
       "title": "Как разгрузить голову дома: 5 практик",
       "rubric": "dom-i-byt",
       "angle": "порядок, ритуалы, сон",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T17:06:10",
+      "slot": "evening",
+      "day": "2026-12-25"
     },
     {
       "slug": "kak-razgovarivat-s-rodstvennikami-o-dengah",
@@ -3308,5 +3314,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-25T12:49:33"
+  "updated": "2026-12-25T17:06:10"
 }
