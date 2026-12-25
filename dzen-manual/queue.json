@@ -1,5 +1,35 @@
 [
  {
+  "pubid": "6b2dd1d679940f33270072ea",
+  "title": "Минэкономразвития: что подорожает в 2027 году",
+  "chars": 10923,
+  "cover_id": "6b2dd1e279940f3327007f3e",
+  "draft_tags": [],
+  "article": "content\\novosti\\chto-podorozhaet-2027.md",
+  "slug": "chto-podorozhaet-2027",
+  "tags": "новости, цены, инфляция, ЖКХ, продукты, топливо, 2027",
+  "cover": "chto-podorozhaet-2027.jpg",
+  "rubric": "novosti",
+  "priority": 0
+ },
+ {
+  "pubid": "6b2dd3f6d8a04a763fdda8b6",
+  "title": "Российская газета: налоговые вычеты в 2027 году — что изменилось",
+  "chars": 12582,
+  "cover_id": "6b2dd4023d6df00f134162e1",
+  "draft_tags": [],
+  "article": "content\\novosti\\nalogovye-vychety-2027.md",
+  "slug": "nalogovye-vychety-2027",
+  "tags": "новости, налоги, вычеты, НДФЛ, вклады, 2027",
+  "cover": "nalogovye-vychety-2027.jpg",
+  "rubric": "novosti",
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-25T05:53:21+03:00",
+  "url": "",
+  "slot": "2026-12-25 05:31"
+ },
+ {
   "pubid": "6b2c808929576c6c8e639445",
   "title": "ЦБ: ключевая ставка 14% может вырасти в 2027 году",
   "chars": 12294,
@@ -4207,18 +4237,5 @@
   "published_at": "2026-12-24T19:46:18+03:00",
   "url": "",
   "slot": "2026-12-24 19:46"
- },
- {
-  "pubid": "6b2dd1d679940f33270072ea",
-  "title": "Минэкономразвития: что подорожает в 2027 году",
-  "chars": 10923,
-  "cover_id": "6b2dd1e279940f3327007f3e",
-  "draft_tags": [],
-  "article": "content\\novosti\\chto-podorozhaet-2027.md",
-  "slug": "chto-podorozhaet-2027",
-  "tags": "новости, цены, инфляция, ЖКХ, продукты, топливо, 2027",
-  "cover": "chto-podorozhaet-2027.jpg",
-  "rubric": "novosti",
-  "priority": 9
  }
 ]

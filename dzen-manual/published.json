@@ -4930,5 +4930,23 @@
   "cover": true,
   "cover_id": "6b2d292c79940f3327d7c5e6",
   "cover_image": "pub_6b2d291d4e14e35d8ba99be8_6b2d292c79940f3327d7c5e6"
+ },
+ "6b2dd3f6d8a04a763fdda8b6": {
+  "pubid": "6b2dd3f6d8a04a763fdda8b6",
+  "title": "Российская газета: налоговые вычеты в 2027 году — что изменилось",
+  "slug": "nalogovye-vychety-2027",
+  "article": "content\\novosti\\nalogovye-vychety-2027.md",
+  "url": "",
+  "published_at": "2026-12-25T05:53:21+03:00",
+  "slot": "2026-12-25 05:31",
+  "tags": [],
+  "chars": 12582,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2dd3f6.png",
+  "source": "resume",
+  "cover": true,
+  "cover_id": "6b2dd4023d6df00f134162e1",
+  "cover_image": "pub_6b2dd3f6d8a04a763fdda8b6_6b2dd4023d6df00f134162e1"
  }
 }

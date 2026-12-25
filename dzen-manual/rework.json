@@ -323,18 +323,5 @@
   "checked_at": "2026-12-23T11:14:45+03:00",
   "source": "create-from-site-fill",
   "status": "rework"
- },
- {
-  "pubid": "6b2dd1d679940f33270072ea",
-  "title": "Минэкономразвития: что подорожает в 2027 году",
-  "slug": "chto-podorozhaet-2027",
-  "article": "content\\novosti\\chto-podorozhaet-2027.md",
-  "cover_file": "chto-podorozhaet-2027.jpg",
-  "problems": [
-   "обложка не прикрепилась: None"
-  ],
-  "checked_at": "2026-12-25T05:16:05+03:00",
-  "source": "publish",
-  "status": "rework"
  }
 ]
