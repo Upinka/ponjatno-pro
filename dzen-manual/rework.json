@@ -131,14 +131,14 @@
  },
  {
   "pubid": "",
-  "title": "Компьютер гудит: 5 шагов",
-  "slug": "pk-shumit",
-  "article": "content\\igry\\pk-shumit.md",
-  "cover_file": "pk-shumit.jpg",
+  "title": "Тихий вечер: 5 практик",
+  "slug": "psihologicheskaya-razgruzka-doma",
+  "article": "content\\dom-i-byt\\psihologicheskaya-razgruzka-doma.md",
+  "cover_file": "psihologicheskaya-razgruzka-doma.jpg",
   "problems": [
    "не удалось создать черновик: не удалось создать черновик: нет кнопки «Создать» (страница не догрузилась)"
   ],
-  "checked_at": "2026-12-25T17:16:30+03:00",
+  "checked_at": "2026-12-25T17:37:13+03:00",
   "source": "create-from-site",
   "status": "rework"
  },

@@ -2603,7 +2603,7 @@
       "title": "Как разгрузить голову дома: 5 практик",
       "rubric": "dom-i-byt",
       "angle": "порядок, ритуалы, сон",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-25T17:06:10",
       "slot": "evening",
@@ -3150,8 +3150,11 @@
       "title": "Последние выходные перед Новым годом: 12 дел за два дня",
       "rubric": "novyj-god",
       "angle": "чек-лист 26–27 декабря: подарки, продукты, ёлка, деньги и документы; что успеть и что можно отложить",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-25T17:34:33",
+      "slot": "evening",
+      "day": "2026-12-25"
     },
     {
       "slug": "31-dekabrya-na-rabote",
@@ -3314,5 +3317,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-25T17:07:10"
+  "updated": "2026-12-25T17:37:13"
 }
