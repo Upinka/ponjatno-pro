@@ -5002,5 +5002,23 @@
   "cover": true,
   "cover_id": "6b2e0113eccb8b51b7b81763",
   "cover_image": "pub_6b2e0106527223059444e039_6b2e0113eccb8b51b7b81763"
+ },
+ "6b2e2677718f57709ddd8673": {
+  "pubid": "6b2e2677718f57709ddd8673",
+  "title": "Цена кухни: 6 проверок",
+  "slug": "kak-vybrat-kuhonnyj-garnitur",
+  "article": "content\\dom-i-byt\\kak-vybrat-kuhonnyj-garnitur.md",
+  "url": "",
+  "published_at": "2026-12-25T11:46:24+03:00",
+  "slot": "2026-12-25 11:46",
+  "tags": [],
+  "chars": 10445,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2e2677.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2e2680718f57709ddd9bbf",
+  "cover_image": "pub_6b2e2677718f57709ddd8673_6b2e2680718f57709ddd9bbf"
  }
 }

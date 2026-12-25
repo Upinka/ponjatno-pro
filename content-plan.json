@@ -2611,7 +2611,7 @@
       "title": "Кухонный гарнитур: что важно в цене",
       "rubric": "dom-i-byt",
       "angle": "материалы, фурнитура, замер",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-25T11:00:36",
       "slot": "midday",
@@ -3125,8 +3125,11 @@
       "title": "Пенсионные накопления в 2027: что станет с деньгами при переводе в ПДС",
       "rubric": "rabota-i-dohod",
       "angle": "с 1 апреля 71 млн человек, отказаться нельзя, выплата с 55/60 лет, как проверить выписку и не попасть на мошенников",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-25T11:21:43",
+      "slot": "midday",
+      "day": "2026-12-25"
     },
     {
       "slug": "zhilishhnye-sberezheniya-2027",
@@ -3183,5 +3186,5 @@
       "tag": "season"
     }
   ],
-  "updated": "2026-12-25T11:00:36"
+  "updated": "2026-12-25T11:21:43"
 }
