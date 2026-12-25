@@ -4948,5 +4948,23 @@
   "cover": true,
   "cover_id": "6b2dd4023d6df00f134162e1",
   "cover_image": "pub_6b2dd3f6d8a04a763fdda8b6_6b2dd4023d6df00f134162e1"
+ },
+ "6b2dd1d679940f33270072ea": {
+  "pubid": "6b2dd1d679940f33270072ea",
+  "title": "Минэкономразвития: что подорожает в 2027 году",
+  "slug": "chto-podorozhaet-2027",
+  "article": "content\\novosti\\chto-podorozhaet-2027.md",
+  "url": "",
+  "published_at": "2026-12-25T07:07:12+03:00",
+  "slot": "2026-12-25 07:06",
+  "tags": [],
+  "chars": 10923,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2dd1d6.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2dd1e279940f3327007f3e",
+  "cover_image": "pub_6b2dd1d679940f33270072ea_6b2dd1e279940f3327007f3e"
  }
 }

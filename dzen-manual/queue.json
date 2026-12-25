@@ -10,7 +10,11 @@
   "tags": "новости, цены, инфляция, ЖКХ, продукты, топливо, 2027",
   "cover": "chto-podorozhaet-2027.jpg",
   "rubric": "novosti",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-25T07:07:12+03:00",
+  "url": "",
+  "slot": "2026-12-25 07:06"
  },
  {
   "pubid": "6b2dd3f6d8a04a763fdda8b6",
