@@ -27,7 +27,11 @@
   "tags": "новости, экономика, экспорт, зерно, пошлины, цены, 2027",
   "cover": "eksportnye-poshliny-zerno-2027.jpg",
   "rubric": "novosti",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-26T09:46:18+03:00",
+  "url": "",
+  "slot": "2026-12-26 09:46"
  },
  {
   "pubid": "6b2eb07e4704d7284305ef7e",
@@ -40,7 +44,11 @@
   "tags": "Новый год, чек-лист, подготовка к празднику, подарки, продукты, ёлка, бюджет",
   "cover": "poslednie-vyhodnye-pered-novym-godom.jpg",
   "rubric": "novyj-god",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-26T11:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-26 11:01"
  },
  {
   "pubid": "6b2eb14079940f3327e3e41c",
@@ -4466,6 +4474,19 @@
   "slug": "novyj-god-s-pitomcem",
   "tags": "Новый год, питомцы, собаки, кошки, безопасность",
   "cover": "novyj-god-s-pitomcem.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
+ },
+ {
+  "pubid": "6b2f5fdcc9cc1c167af41785",
+  "title": "Подарки детям на Новый год 2027: 10 идей по возрасту и бюджету",
+  "chars": 15431,
+  "cover_id": "6b2f5fece0f85414a1ed9c05",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\podarki-detyam-2027.md",
+  "slug": "podarki-detyam-2027",
+  "tags": "Новый год, дети, подарки, бюджет, игрушки",
+  "cover": "podarki-detyam-2027.jpg",
   "rubric": "novyj-god",
   "priority": 9
  }

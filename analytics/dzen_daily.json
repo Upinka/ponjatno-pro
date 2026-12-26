@@ -1,168 +1,122 @@
 {
-  "day": "2026-12-24",
-  "computed": "2026-12-25T10:05:11",
+  "day": "2026-12-25",
+  "computed": "2026-12-26T10:05:37",
   "totals": {
-    "views": 32785,
-    "opens": 1432,
-    "reads": 392,
+    "views": 26601,
+    "opens": 750,
+    "reads": 154,
     "comments": 0,
-    "likes": 4,
+    "likes": 1,
     "subs": 2,
     "minutes": 0
   },
   "rubrics": [
     {
-      "rubric": "novyj-god",
-      "score": 1.928,
-      "n": 12,
-      "views": 18533,
-      "reads": 240,
-      "comments": 0,
-      "likes": 3,
-      "subs": 2,
-      "opens": 920
-    },
-    {
-      "rubric": "novosti",
-      "score": 0.502,
-      "n": 10,
-      "views": 3241,
-      "reads": 60,
+      "rubric": "dom-i-byt",
+      "score": 1.713,
+      "n": 55,
+      "views": 8766,
+      "reads": 59,
       "comments": 0,
       "likes": 1,
       "subs": 0,
-      "opens": 200
+      "opens": 355
+    },
+    {
+      "rubric": "novyj-god",
+      "score": 0.575,
+      "n": 11,
+      "views": 8894,
+      "reads": 37,
+      "comments": 0,
+      "likes": 0,
+      "subs": 0,
+      "opens": 164
+    },
+    {
+      "rubric": "novosti",
+      "score": 0.402,
+      "n": 13,
+      "views": 5501,
+      "reads": 30,
+      "comments": 0,
+      "likes": 0,
+      "subs": 1,
+      "opens": 127
     },
     {
       "rubric": "rabota-i-dohod",
-      "score": 0.27,
+      "score": 0.174,
       "n": 25,
-      "views": 4170,
-      "reads": 56,
+      "views": 1874,
+      "reads": 16,
       "comments": 0,
       "likes": 0,
-      "subs": 0,
-      "opens": 189
-    },
-    {
-      "rubric": "dom-i-byt",
-      "score": 0.228,
-      "n": 48,
-      "views": 5216,
-      "reads": 27,
-      "comments": 0,
-      "likes": 0,
-      "subs": 0,
-      "opens": 93
+      "subs": 1,
+      "opens": 67
     },
     {
       "rubric": "igry",
-      "score": 0.045,
-      "n": 25,
-      "views": 710,
-      "reads": 9,
+      "score": 0.081,
+      "n": 26,
+      "views": 949,
+      "reads": 7,
       "comments": 0,
       "likes": 0,
       "subs": 0,
-      "opens": 19
+      "opens": 22
     },
     {
-      "rubric": "ii-instrumenty",
-      "score": 0.01,
-      "n": 6,
-      "views": 333,
-      "reads": 0,
+      "rubric": "karta-i-put",
+      "score": 0.028,
+      "n": 5,
+      "views": 387,
+      "reads": 2,
       "comments": 0,
       "likes": 0,
       "subs": 0,
       "opens": 5
     },
     {
-      "rubric": "karta-i-put",
-      "score": 0.01,
-      "n": 5,
-      "views": 325,
-      "reads": 0,
+      "rubric": "ii-instrumenty",
+      "score": 0.018,
+      "n": 6,
+      "views": 143,
+      "reads": 2,
       "comments": 0,
       "likes": 0,
       "subs": 0,
-      "opens": 3
+      "opens": 7
     },
     {
       "rubric": "muzyka",
-      "score": 0.008,
-      "n": 4,
-      "views": 257,
-      "reads": 0,
+      "score": 0.01,
+      "n": 5,
+      "views": 87,
+      "reads": 1,
       "comments": 0,
       "likes": 0,
       "subs": 0,
       "opens": 3
     }
   ],
-  "rubric_of_day": "novyj-god",
+  "rubric_of_day": "dom-i-byt",
   "top_publications": [
     {
-      "title": "Новогодний стол 2027: что приготовить 31 декабря, а что оставить на 1 января",
-      "views": 15457,
-      "opens": 873,
-      "reads": 224,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 2,
-      "likes": 3,
-      "rubric": "novyj-god"
-    },
-    {
-      "title": "Пенсии в 2027: двойная индексация 6,8% и 3,3% — сколько добавится",
-      "views": 3026,
-      "opens": 171,
-      "reads": 54,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "title": "Ёлка 2027: что выбрать",
-      "views": 2312,
-      "opens": 10,
-      "reads": 1,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "novyj-god"
-    },
-    {
-      "title": "Что меняется с 1 января 2027 года: МРОТ, пенсии, пособия и налоги",
-      "views": 1623,
-      "opens": 122,
-      "reads": 41,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 1,
-      "rubric": "novosti"
-    },
-    {
-      "title": "Хранение вещей: 9 идей",
-      "views": 1457,
-      "opens": 30,
-      "reads": 14,
+      "title": "Ужин за 30 минут: 7 блюд из простых продуктов",
+      "views": 3675,
+      "opens": 285,
+      "reads": 44,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
       "likes": 0,
       "rubric": "dom-i-byt"
-    }
-  ],
-  "items": [
+    },
     {
-      "title": "Каникулы 2027: 3 маршрута",
-      "views": 3,
-      "opens": 1,
+      "title": "Ёлка 2027: что выбрать",
+      "views": 3312,
+      "opens": 10,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -171,19 +125,43 @@
       "rubric": "novyj-god"
     },
     {
-      "title": "Цена в 2 раза: 5 шагов",
-      "views": 22,
-      "opens": 1,
-      "reads": 0,
+      "title": "Новогодний стол — 2027: сколько стоит и как сэкономить",
+      "views": 3172,
+      "opens": 21,
+      "reads": 9,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
       "likes": 0,
-      "rubric": "rabota-i-dohod"
+      "rubric": "novyj-god"
     },
     {
-      "title": "Концерты: цены и мифы",
-      "views": 60,
+      "title": "Минэкономразвития: что подорожает в 2027 году",
+      "views": 2784,
+      "opens": 17,
+      "reads": 2,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 1,
+      "likes": 0,
+      "rubric": "novosti"
+    },
+    {
+      "title": "Новогодний стол 2027: что приготовить 31 декабря, а что оставить на 1 января",
+      "views": 2164,
+      "opens": 129,
+      "reads": 28,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "novyj-god"
+    }
+  ],
+  "items": [
+    {
+      "title": "Как слушать альбомы целиком: ритуал на 40 минут",
+      "views": 1,
       "opens": 1,
       "reads": 0,
       "minutes": 0,
@@ -193,20 +171,9 @@
       "rubric": "muzyka"
     },
     {
-      "title": "GTA 6 на ПК: три сборки",
-      "views": 83,
-      "opens": 4,
-      "reads": 1,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "igry"
-    },
-    {
-      "title": "Эмоции в споре: 4 приёма",
-      "views": 289,
-      "opens": 5,
+      "title": "Тихий вечер: 5 практик",
+      "views": 1,
+      "opens": 1,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -215,8 +182,96 @@
       "rubric": "dom-i-byt"
     },
     {
-      "title": "Рынок труда 2027: как понять свою ставку",
-      "views": 90,
+      "title": "Компьютер гудит: 5 шагов",
+      "views": 12,
+      "opens": 1,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "igry"
+    },
+    {
+      "title": "Лимит 20 карт: что важно",
+      "views": 31,
+      "opens": 2,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "rabota-i-dohod"
+    },
+    {
+      "title": "Цена кухни: 6 проверок",
+      "views": 140,
+      "opens": 4,
+      "reads": 1,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "ОСАГО и камеры: что ждёт",
+      "views": 231,
+      "opens": 3,
+      "reads": 2,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "karta-i-put"
+    },
+    {
+      "title": "Остатки еды: 7 идей",
+      "views": 879,
+      "opens": 7,
+      "reads": 1,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Минэкономразвития: что подорожает в 2027 году",
+      "views": 2784,
+      "opens": 17,
+      "reads": 2,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 1,
+      "likes": 0,
+      "rubric": "novosti"
+    },
+    {
+      "title": "Российская газета: налоговые вычеты в 2027 году — что изменилось",
+      "views": 1525,
+      "opens": 26,
+      "reads": 7,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "novosti"
+    },
+    {
+      "title": "Каникулы 2027: 3 маршрута",
+      "views": 195,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "novyj-god"
+    },
+    {
+      "title": "Цена в 2 раза: 5 шагов",
+      "views": 213,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -226,8 +281,52 @@
       "rubric": "rabota-i-dohod"
     },
     {
+      "title": "Концерты: цены и мифы",
+      "views": 18,
+      "opens": 1,
+      "reads": 1,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "muzyka"
+    },
+    {
+      "title": "GTA 6 на ПК: три сборки",
+      "views": 613,
+      "opens": 9,
+      "reads": 2,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "igry"
+    },
+    {
+      "title": "Эмоции в споре: 4 приёма",
+      "views": 1998,
+      "opens": 13,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Рынок труда 2027: как понять свою ставку",
+      "views": 170,
+      "opens": 2,
+      "reads": 1,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "rabota-i-dohod"
+    },
+    {
       "title": "Вклады: три лимита защиты",
-      "views": 101,
+      "views": 154,
       "opens": 1,
       "reads": 0,
       "minutes": 0,
@@ -238,8 +337,8 @@
     },
     {
       "title": "Школьный ИИ: три границы",
-      "views": 178,
-      "opens": 1,
+      "views": 9,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -249,8 +348,8 @@
     },
     {
       "title": "Вечерний отдых: 3 рычага",
-      "views": 44,
-      "opens": 1,
+      "views": 8,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -260,7 +359,7 @@
     },
     {
       "title": "Развод: 6 шагов для семьи",
-      "views": 63,
+      "views": 36,
       "opens": 1,
       "reads": 0,
       "minutes": 0,
@@ -271,8 +370,8 @@
     },
     {
       "title": "Штрафы: 75% за 30 дней",
-      "views": 35,
-      "opens": 2,
+      "views": 16,
+      "opens": 1,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -282,8 +381,8 @@
     },
     {
       "title": "Выгорание: 3 признака",
-      "views": 41,
-      "opens": 1,
+      "views": 6,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -293,17 +392,6 @@
     },
     {
       "title": "Росстат: бензин подорожал на 18,5% за год. Что будет в 2027 году",
-      "views": 2,
-      "opens": 2,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "novosti"
-    },
-    {
-      "title": "ЦБ: ключевая ставка 14% может вырасти в 2027 году",
       "views": 0,
       "opens": 1,
       "reads": 0,
@@ -315,7 +403,7 @@
     },
     {
       "title": "Аренда офиса или коворкинг: что выбрать",
-      "views": 99,
+      "views": 7,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -326,9 +414,9 @@
     },
     {
       "title": "Самозанятость в 2027: регистрация и первый доход",
-      "views": 224,
-      "opens": 7,
-      "reads": 2,
+      "views": 108,
+      "opens": 0,
+      "reads": 0,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -337,7 +425,7 @@
     },
     {
       "title": "Микрозайм самозанятому: что изменится в 2027 году и как не переплатить",
-      "views": 84,
+      "views": 20,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -348,9 +436,9 @@
     },
     {
       "title": "Ёлка 2027: что выбрать",
-      "views": 2312,
+      "views": 3312,
       "opens": 10,
-      "reads": 1,
+      "reads": 0,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -359,9 +447,9 @@
     },
     {
       "title": "Новогодний стол — 2027: сколько стоит и как сэкономить",
-      "views": 698,
-      "opens": 26,
-      "reads": 14,
+      "views": 3172,
+      "opens": 21,
+      "reads": 9,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -370,8 +458,8 @@
     },
     {
       "title": "Самозанятые в среднем 32 000 ₽: почему больше половины ниже МРОТ",
-      "views": 88,
-      "opens": 1,
+      "views": 21,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -381,7 +469,7 @@
     },
     {
       "title": "ИИ-музыка: метка с 2027",
-      "views": 145,
+      "views": 57,
       "opens": 1,
       "reads": 0,
       "minutes": 0,
@@ -392,7 +480,7 @@
     },
     {
       "title": "Онлайн-покупки: чек-лист",
-      "views": 23,
+      "views": 16,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -403,8 +491,8 @@
     },
     {
       "title": "«Ведьмак 4»: ждём 2028",
-      "views": 20,
-      "opens": 0,
+      "views": 11,
+      "opens": 1,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -414,51 +502,7 @@
     },
     {
       "title": "Пособие: 10 МРОТ и счета",
-      "views": 11,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "title": "Как продать вещи на Авито",
-      "views": 27,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "rabota-i-dohod"
-    },
-    {
-      "title": "GigaChat 4: что нового",
-      "views": 2,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "ii-instrumenty"
-    },
-    {
-      "title": "Сушка в стиральной машине",
-      "views": 16,
-      "opens": 1,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "dom-i-byt"
-    },
-    {
-      "title": "Маткапитал с февраля 2027: больше миллиона — на что хватит",
-      "views": 21,
+      "views": 5,
       "opens": 2,
       "reads": 0,
       "minutes": 0,
@@ -468,9 +512,42 @@
       "rubric": "rabota-i-dohod"
     },
     {
-      "title": "Шины зимой: штраф 500 ₽",
-      "views": 264,
+      "title": "GigaChat 4: что нового",
+      "views": 12,
       "opens": 1,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "ii-instrumenty"
+    },
+    {
+      "title": "Сушка в стиральной машине",
+      "views": 1,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Маткапитал с февраля 2027: больше миллиона — на что хватит",
+      "views": 9,
+      "opens": 1,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "rabota-i-dohod"
+    },
+    {
+      "title": "Шины зимой: штраф 500 ₽",
+      "views": 44,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -480,7 +557,7 @@
     },
     {
       "title": "Карта или рассрочка: цена",
-      "views": 5,
+      "views": 2,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -491,9 +568,9 @@
     },
     {
       "title": "Налог на вклады с 2027 года: банки удержат 13%, лимит — 160 000 ₽",
-      "views": 520,
-      "opens": 5,
-      "reads": 0,
+      "views": 43,
+      "opens": 4,
+      "reads": 2,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -513,8 +590,8 @@
     },
     {
       "title": "Пособие по уходу 2027",
-      "views": 11,
-      "opens": 2,
+      "views": 12,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -524,8 +601,8 @@
     },
     {
       "title": "Подписки на музыку — 2027",
-      "views": 48,
-      "opens": 1,
+      "views": 9,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -535,9 +612,9 @@
     },
     {
       "title": "Хранение вещей: 9 идей",
-      "views": 1457,
-      "opens": 30,
-      "reads": 14,
+      "views": 526,
+      "opens": 8,
+      "reads": 3,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -546,7 +623,7 @@
     },
     {
       "title": "Steam: 5 правил покупки",
-      "views": 113,
+      "views": 4,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -557,7 +634,7 @@
     },
     {
       "title": "Куда уходит время — учёт",
-      "views": 187,
+      "views": 132,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -568,8 +645,8 @@
     },
     {
       "title": "Автокредит: скидка до 40%",
-      "views": 24,
-      "opens": 0,
+      "views": 93,
+      "opens": 1,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -579,7 +656,7 @@
     },
     {
       "title": "Новогодние каникулы 2027: как отдыхаем в январе",
-      "views": 15,
+      "views": 9,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -590,8 +667,8 @@
     },
     {
       "title": "Kandinsky 6.5 — видео",
-      "views": 141,
-      "opens": 1,
+      "views": 113,
+      "opens": 2,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -601,7 +678,7 @@
     },
     {
       "title": "Ремонт своими руками",
-      "views": 121,
+      "views": 64,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -612,9 +689,9 @@
     },
     {
       "title": "Трудовые новости 2027: что изменилось для работников",
-      "views": 15,
-      "opens": 2,
-      "reads": 1,
+      "views": 12,
+      "opens": 0,
+      "reads": 0,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -623,9 +700,9 @@
     },
     {
       "title": "ИНН для банковского счёта",
-      "views": 23,
-      "opens": 1,
-      "reads": 1,
+      "views": 18,
+      "opens": 0,
+      "reads": 0,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -634,9 +711,9 @@
     },
     {
       "title": "Пенсии в 2027: двойная индексация 6,8% и 3,3% — сколько добавится",
-      "views": 3026,
-      "opens": 171,
-      "reads": 54,
+      "views": 514,
+      "opens": 35,
+      "reads": 10,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -644,8 +721,19 @@
       "rubric": "rabota-i-dohod"
     },
     {
+      "title": "Ремонт ванной в 2027: из чего складывается смета",
+      "views": 1,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
       "title": "Вычет за лечение: как вернуть 13% за 2026 год и какие нужны документы",
-      "views": 140,
+      "views": 46,
       "opens": 2,
       "reads": 0,
       "minutes": 0,
@@ -656,8 +744,8 @@
     },
     {
       "title": "ИП или самозанятый в 2027: 61 154 ₽ взносов против лимита 2,4 млн",
-      "views": 70,
-      "opens": 2,
+      "views": 37,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -667,9 +755,9 @@
     },
     {
       "title": "Новогоднее меню на 6 человек: сколько продуктов и во сколько обойдётся",
-      "views": 5,
-      "opens": 6,
-      "reads": 1,
+      "views": 16,
+      "opens": 2,
+      "reads": 0,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -678,7 +766,7 @@
     },
     {
       "title": "Инвестиции для новичка: где теряют деньги и как считать доход",
-      "views": 3,
+      "views": 5,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -689,19 +777,19 @@
     },
     {
       "title": "Единое пособие: +6,8%",
-      "views": 11,
-      "opens": 0,
-      "reads": 0,
+      "views": 386,
+      "opens": 21,
+      "reads": 5,
       "minutes": 0,
       "comments": 0,
-      "subs": 0,
+      "subs": 1,
       "likes": 0,
       "rubric": "rabota-i-dohod"
     },
     {
       "title": "Больничный: максимум 2027",
-      "views": 4,
-      "opens": 0,
+      "views": 3,
+      "opens": 1,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -711,9 +799,9 @@
     },
     {
       "title": "GigaChat 4 37B на ПК",
-      "views": 7,
-      "opens": 2,
-      "reads": 0,
+      "views": 4,
+      "opens": 4,
+      "reads": 2,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -722,9 +810,9 @@
     },
     {
       "title": "Что изменится для водителей с 1 января 2027 года",
-      "views": 1008,
-      "opens": 56,
-      "reads": 16,
+      "views": 962,
+      "opens": 48,
+      "reads": 13,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -732,9 +820,20 @@
       "rubric": "novosti"
     },
     {
-      "title": "Квитанции ЖКХ в 2027 году",
+      "title": "Утильсбор с 2027 года",
       "views": 3,
-      "opens": 1,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "karta-i-put"
+    },
+    {
+      "title": "Квитанции ЖКХ в 2027 году",
+      "views": 4,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -744,8 +843,8 @@
     },
     {
       "title": "Как разморозить продукты",
-      "views": 429,
-      "opens": 4,
+      "views": 330,
+      "opens": 3,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -755,7 +854,7 @@
     },
     {
       "title": "Налоги с 2027 года: НДФЛ 13–22%, вклады и вычеты",
-      "views": 4,
+      "views": 2,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -777,7 +876,7 @@
     },
     {
       "title": "Концерты в 2026–2027: на что смотреть и как не переплатить",
-      "views": 4,
+      "views": 2,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -788,7 +887,7 @@
     },
     {
       "title": "ИП: открытие и первые отчёты без ошибок",
-      "views": 1,
+      "views": 2,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -799,8 +898,8 @@
     },
     {
       "title": "Пирог к Новому году: 3 рецепта и расчёт стоимости по ценам Росстата",
-      "views": 19,
-      "opens": 4,
+      "views": 9,
+      "opens": 2,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -810,7 +909,7 @@
     },
     {
       "title": "Доставка еды: где наценка и когда выгоднее готовить",
-      "views": 36,
+      "views": 39,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -821,7 +920,7 @@
     },
     {
       "title": "Ноутбук для учёбы: на что смотреть",
-      "views": 36,
+      "views": 46,
       "opens": 1,
       "reads": 0,
       "minutes": 0,
@@ -832,9 +931,9 @@
     },
     {
       "title": "Ужин за 30 минут: 7 блюд из простых продуктов",
-      "views": 259,
-      "opens": 16,
-      "reads": 2,
+      "views": 3675,
+      "opens": 285,
+      "reads": 44,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -843,7 +942,7 @@
     },
     {
       "title": "Самозанятым предлагают подработку на 150% чаще: где искать смены",
-      "views": 6,
+      "views": 5,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -854,7 +953,7 @@
     },
     {
       "title": "Фриланс или найм в 2027: арифметика выбора после курсов",
-      "views": 73,
+      "views": 108,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -866,7 +965,7 @@
     {
       "title": "GigaChat 4: нейросеть, которая работает часами без вас",
       "views": 4,
-      "opens": 1,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -876,9 +975,9 @@
     },
     {
       "title": "Апгрейд компьютера: что менять первым",
-      "views": 26,
-      "opens": 0,
-      "reads": 0,
+      "views": 19,
+      "opens": 1,
+      "reads": 1,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -887,7 +986,7 @@
     },
     {
       "title": "Игры для двоих: как выбрать и не поссориться",
-      "views": 2,
+      "views": 1,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -898,8 +997,8 @@
     },
     {
       "title": "Тарифы ЖКХ с 2027 года: что изменится в квитанции",
-      "views": 54,
-      "opens": 2,
+      "views": 72,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -920,7 +1019,7 @@
     },
     {
       "title": "Самозанятость в 2027: регистрация и первый доход",
-      "views": 7,
+      "views": 5,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -930,10 +1029,32 @@
       "rubric": "rabota-i-dohod"
     },
     {
+      "title": "Пособия и выплаты с 1 января 2027 года: что нового",
+      "views": 1,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "novosti"
+    },
+    {
+      "title": "Тарифы ЖКХ с 2027 года: что изменится в квитанции",
+      "views": 2,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "novosti"
+    },
+    {
       "title": "Моргенштерн* выступил в Ереване: последний концерт, гости и хиты",
       "views": 0,
-      "opens": 10,
-      "reads": 2,
+      "opens": 21,
+      "reads": 5,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -942,20 +1063,20 @@
     },
     {
       "title": "Что меняется с 1 января 2027 года: МРОТ, пенсии, пособия и налоги",
-      "views": 1623,
-      "opens": 122,
-      "reads": 41,
+      "views": 89,
+      "opens": 10,
+      "reads": 1,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
-      "likes": 1,
+      "likes": 0,
       "rubric": "novosti"
     },
     {
       "title": "Хлеб в магазине или свой: считаем себестоимость",
-      "views": 113,
-      "opens": 0,
-      "reads": 0,
+      "views": 156,
+      "opens": 3,
+      "reads": 1,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -974,8 +1095,8 @@
       "rubric": "dom-i-byt"
     },
     {
-      "title": "Игры для детей: на что смотреть родителям",
-      "views": 109,
+      "title": "Микротранзакции: как не потратить лишнего",
+      "views": 1,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -985,7 +1106,18 @@
       "rubric": "igry"
     },
     {
-      "title": "Накипь в чайнике: чем убрать и почему она возвращается",
+      "title": "Игры для детей: на что смотреть родителям",
+      "views": 101,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "igry"
+    },
+    {
+      "title": "Сколько стоит играть легально: подписки, распродажи, регионы",
       "views": 3,
       "opens": 0,
       "reads": 0,
@@ -993,11 +1125,11 @@
       "comments": 0,
       "subs": 0,
       "likes": 0,
-      "rubric": "dom-i-byt"
+      "rubric": "igry"
     },
     {
       "title": "Кухонные лайфхаки, которые реально экономят время",
-      "views": 2,
+      "views": 1,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1008,18 +1140,18 @@
     },
     {
       "title": "Новогодний стол 2027: что приготовить 31 декабря, а что оставить на 1 января",
-      "views": 15457,
-      "opens": 873,
-      "reads": 224,
+      "views": 2164,
+      "opens": 129,
+      "reads": 28,
       "minutes": 0,
       "comments": 0,
-      "subs": 2,
-      "likes": 3,
+      "subs": 0,
+      "likes": 0,
       "rubric": "novyj-god"
     },
     {
       "title": "Как уменьшить расход воды без потери комфорта",
-      "views": 9,
+      "views": 5,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1030,9 +1162,9 @@
     },
     {
       "title": "Покраска стен своими руками: что купить и как не испортить",
-      "views": 2,
-      "opens": 0,
-      "reads": 0,
+      "views": 5,
+      "opens": 1,
+      "reads": 1,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -1041,9 +1173,31 @@
     },
     {
       "title": "Как выбрать стиральную машину: 6 важных параметров",
-      "views": 176,
-      "opens": 5,
-      "reads": 3,
+      "views": 332,
+      "opens": 8,
+      "reads": 4,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Как выбрать плитку для кухни: 6 параметров",
+      "views": 3,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Как выбрать плитку для кухни: 6 параметров",
+      "views": 3,
+      "opens": 1,
+      "reads": 0,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -1052,30 +1206,8 @@
     },
     {
       "title": "Шумоизоляция в квартире: 3 системы, цены за м² и норматив 52 дБ",
-      "views": 4,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "dom-i-byt"
-    },
-    {
-      "title": "Штрафы зимой: что ловит камера, а за что остановит инспектор",
-      "views": 1,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "karta-i-put"
-    },
-    {
-      "title": "Что сделать на даче зимой: снег, обрезка и проверка печи",
-      "views": 1,
-      "opens": 0,
+      "views": 2,
+      "opens": 1,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -1085,7 +1217,7 @@
     },
     {
       "title": "Сосульки с крыши: кто заплатит за разбитую машину и травму",
-      "views": 4,
+      "views": 1,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1096,8 +1228,8 @@
     },
     {
       "title": "Семейная ипотека 2027: от 2% до 12% — как ставка зависит от детей",
-      "views": 34,
-      "opens": 1,
+      "views": 6,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -1107,6 +1239,28 @@
     },
     {
       "title": "Сосульки с крыши: кто заплатит за разбитую машину и травму · часть 1 из 13",
+      "views": 2,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Отпуск в 2027: когда брать и сколько копить",
+      "views": 1,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Налог на имущество 2027: перерасчёт за 2025 год и новые льготы",
       "views": 1,
       "opens": 0,
       "reads": 0,
@@ -1118,7 +1272,7 @@
     },
     {
       "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
-      "views": 6,
+      "views": 2,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1140,7 +1294,7 @@
     },
     {
       "title": "Микрозайм самозанятому: что изменится в 2027 году и как не переплатить · часть 1 из 9",
-      "views": 46,
+      "views": 9,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1151,7 +1305,18 @@
     },
     {
       "title": "Уход за пожилыми родителями: 5 шагов, 1 413,86 ₽ и 1,8 балла за год",
-      "views": 4,
+      "views": 5,
+      "opens": 1,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Тревога: 5 техник, которые работают за 5 минут, и когда нужен врач",
+      "views": 1,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1162,7 +1327,7 @@
     },
     {
       "title": "Теплица своими руками: каркас, плёнка и цены в 2027 году",
-      "views": 5,
+      "views": 1,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1173,18 +1338,7 @@
     },
     {
       "title": "Сухие завтраки: 30–40% сахара — вред или польза и кому не подходит",
-      "views": 1235,
-      "opens": 5,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "dom-i-byt"
-    },
-    {
-      "title": "Ремонт ванной в 2027: из чего складывается смета",
-      "views": 19,
+      "views": 88,
       "opens": 1,
       "reads": 0,
       "minutes": 0,
@@ -1194,8 +1348,8 @@
       "rubric": "dom-i-byt"
     },
     {
-      "title": "Продукты на неделю: как уложиться в 5 000 ₽ и где бюджет утекает",
-      "views": 90,
+      "title": "Ремонт ванной в 2027: из чего складывается смета",
+      "views": 25,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1205,8 +1359,8 @@
       "rubric": "dom-i-byt"
     },
     {
-      "title": "Почему зимой овощи дорожают: что покупать выгодно",
-      "views": 2,
+      "title": "Продукты на неделю: как уложиться в 5 000 ₽ и где бюджет утекает",
+      "views": 19,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1217,9 +1371,9 @@
     },
     {
       "title": "RTX 50 Super отменили: что будет с ценами на видеокарты в 2027",
-      "views": 72,
-      "opens": 4,
-      "reads": 4,
+      "views": 0,
+      "opens": 2,
+      "reads": 1,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -1228,8 +1382,8 @@
     },
     {
       "title": "GTA 6: 10 мест на карте, которые все пропускают",
-      "views": 0,
-      "opens": 1,
+      "views": 1,
+      "opens": 0,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -1238,19 +1392,8 @@
       "rubric": "igry"
     },
     {
-      "title": "Подрядчик на ремонт: 8 проверок, которые занимают 15 минут",
-      "views": 83,
-      "opens": 1,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "dom-i-byt"
-    },
-    {
       "title": "Подросток и разговор: 15 минут без оценки и 3 границы",
-      "views": 51,
+      "views": 2,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1271,42 +1414,9 @@
       "rubric": "dom-i-byt"
     },
     {
-      "title": "Платные медуслуги по новым правилам: что проверить в договоре",
+      "title": "GTA 6: как поднять деньги быстро после финала",
       "views": 1,
       "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "dom-i-byt"
-    },
-    {
-      "title": "Ламинат в 2027: класс, толщина, подложка и цена за м²",
-      "views": 76,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "dom-i-byt"
-    },
-    {
-      "title": "Главные игровые новости декабря: 8 наград GTA 6, релиз Path of Exile 2 и утечка EVE Online",
-      "views": 5,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "igry"
-    },
-    {
-      "title": "GTA 6: как поднять деньги быстро после финала",
-      "views": 10,
-      "opens": 1,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -1316,7 +1426,7 @@
     },
     {
       "title": "Конфеты и сладости к Новому году: цена за килограмм и 5 проверок на коробке",
-      "views": 17,
+      "views": 10,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1328,6 +1438,17 @@
     {
       "title": "Капремонт лифтовых шахт с 1 сентября 2027: что оплатит фонд",
       "views": 3,
+      "opens": 2,
+      "reads": 1,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Аренда квартиры в 2027: 6 000 ₽ за регистрацию и налог собственника",
+      "views": 10,
       "opens": 1,
       "reads": 0,
       "minutes": 0,
@@ -1337,7 +1458,18 @@
       "rubric": "dom-i-byt"
     },
     {
-      "title": "Как хранить продукты без холодильника: сроки и ошибки",
+      "title": "НДС 22% и селлеры: как пересчитать цены на маркетплейсе",
+      "views": 1,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "rabota-i-dohod"
+    },
+    {
+      "title": "Капремонт: как проверить долг и не платить дважды",
       "views": 1,
       "opens": 0,
       "reads": 0,
@@ -1348,41 +1480,8 @@
       "rubric": "dom-i-byt"
     },
     {
-      "title": "Возврат новогодних подарков и билетов: что можно сдать",
-      "views": 2,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "novyj-god"
-    },
-    {
-      "title": "Аренда квартиры в 2027: 6 000 ₽ за регистрацию и налог собственника",
-      "views": 14,
-      "opens": 2,
-      "reads": 1,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "dom-i-byt"
-    },
-    {
-      "title": "Игры на двоих в 2027: цены, Friend's Pass и сколько это часов",
-      "views": 2,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "igry"
-    },
-    {
-      "title": "Тарифы ЖКХ 2027: на сколько вырастут и что делать",
-      "views": 3,
+      "title": "Ремонт в доме примут только с подписью жильцов: что изменится",
+      "views": 1,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1393,7 +1492,7 @@
     },
     {
       "title": "Компенсация за капремонт с 70 лет: кому вернут взнос и сколько",
-      "views": 27,
+      "views": 15,
       "opens": 2,
       "reads": 1,
       "minutes": 0,
@@ -1404,7 +1503,7 @@
     },
     {
       "title": "Больничные для самозанятых: сколько платить, чтобы получить выплату",
-      "views": 3,
+      "views": 2,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1415,9 +1514,20 @@
     },
     {
       "title": "Сантехник в квитанции ЖКХ: за что придётся платить",
-      "views": 228,
-      "opens": 12,
-      "reads": 5,
+      "views": 172,
+      "opens": 11,
+      "reads": 1,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 1,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Маркировка товаров для дома с апреля 2027: что проверять",
+      "views": 1,
+      "opens": 0,
+      "reads": 0,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -1426,7 +1536,7 @@
     },
     {
       "title": "НДС 22% на зарубежные посылки: что подорожает с 2027 года",
-      "views": 1,
+      "views": 0,
       "opens": 1,
       "reads": 0,
       "minutes": 0,
@@ -1437,7 +1547,7 @@
     },
     {
       "title": "Новогодние игры для компании: что запустить на 20–30 минут",
-      "views": 12,
+      "views": 9,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1448,9 +1558,9 @@
     },
     {
       "title": "GTA 6: 5 ошибок новичков в первые дни — миссии, деньги, карта",
-      "views": 39,
-      "opens": 1,
-      "reads": 0,
+      "views": 55,
+      "opens": 4,
+      "reads": 2,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -1459,7 +1569,7 @@
     },
     {
       "title": "Новогодние плейлисты: как собрать музыку, которая не надоест к полуночи",
-      "views": 3,
+      "views": 2,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1469,31 +1579,9 @@
       "rubric": "novyj-god"
     },
     {
-      "title": "Какую консоль выбрать в 2027 году: расчёт по цене владения",
-      "views": 0,
-      "opens": 1,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "igry"
-    },
-    {
-      "title": "Что делать при ДТП: пошаговый порядок, европротокол и лимиты выплат",
+      "title": "Хранение овощей зимой: температуры, ящики и ошибки на балконе",
       "views": 1,
       "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "karta-i-put"
-    },
-    {
-      "title": "ЖКХ по метражу: почему за большую квартиру платить придётся больше",
-      "views": 23,
-      "opens": 1,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -1502,7 +1590,40 @@
       "rubric": "dom-i-byt"
     },
     {
-      "title": "Картинки из нейросети для бизнеса: кому принадлежат права и 6 проверок",
+      "title": "Домашняя аптечка: что должно быть, что просрочено и как хранить",
+      "views": 1,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Какую консоль выбрать в 2027 году: расчёт по цене владения",
+      "views": 2,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "igry"
+    },
+    {
+      "title": "ЖКХ по метражу: почему за большую квартиру платить придётся больше",
+      "views": 19,
+      "opens": 0,
+      "reads": 1,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
+      "title": "Нейросеть и здоровье: где ответ модели опасен, а где он реально помогает",
       "views": 1,
       "opens": 0,
       "reads": 0,
@@ -1513,7 +1634,7 @@
       "rubric": "ii-instrumenty"
     },
     {
-      "title": "Почему выросла квитанция за отопление и что проверить",
+      "title": "Хранение овощей зимой: температуры, ящики и ошибки на балконе",
       "views": 1,
       "opens": 0,
       "reads": 0,
@@ -1524,8 +1645,19 @@
       "rubric": "dom-i-byt"
     },
     {
+      "title": "Почему выросла квитанция за отопление и что проверить",
+      "views": 2,
+      "opens": 0,
+      "reads": 0,
+      "minutes": 0,
+      "comments": 0,
+      "subs": 0,
+      "likes": 0,
+      "rubric": "dom-i-byt"
+    },
+    {
       "title": "Экономика GTA 6: куда реально уходят деньги и как их не потерять",
-      "views": 32,
+      "views": 13,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1536,9 +1668,9 @@
     },
     {
       "title": "Физика, погода и время суток в GTA 6: как это работает",
-      "views": 4,
-      "opens": 1,
-      "reads": 1,
+      "views": 5,
+      "opens": 0,
+      "reads": 0,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -1547,7 +1679,7 @@
     },
     {
       "title": "Редкие тачки в GTA 6: где искать и как угнать без потери прогресса",
-      "views": 8,
+      "views": 6,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1569,7 +1701,7 @@
     },
     {
       "title": "Пасхалки GTA 6: 9 находок игроков и как проверить каждую",
-      "views": 36,
+      "views": 1,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1580,9 +1712,9 @@
     },
     {
       "title": "Оружие в GTA 6: 34 ствола, а носить можно четыре — что брать",
-      "views": 28,
-      "opens": 4,
-      "reads": 3,
+      "views": 8,
+      "opens": 1,
+      "reads": 1,
       "minutes": 0,
       "comments": 0,
       "subs": 0,
@@ -1591,7 +1723,7 @@
     },
     {
       "title": "Деньги в GTA 6: 6 способов заработка и сколько они дают",
-      "views": 13,
+      "views": 5,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1602,8 +1734,8 @@
     },
     {
       "title": "Ограбление картеля в GTA 6: подготовка и пять типичных ошибок",
-      "views": 17,
-      "opens": 0,
+      "views": 5,
+      "opens": 1,
       "reads": 0,
       "minutes": 0,
       "comments": 0,
@@ -1613,7 +1745,7 @@
     },
     {
       "title": "GTA 6 после финала: 7 занятий, которые остаются в Леониде",
-      "views": 32,
+      "views": 22,
       "opens": 1,
       "reads": 0,
       "minutes": 0,
@@ -1624,7 +1756,7 @@
     },
     {
       "title": "GTA 6 против GTA 5: 7 механик, которые изменились сильнее всего",
-      "views": 16,
+      "views": 11,
       "opens": 0,
       "reads": 0,
       "minutes": 0,
@@ -1632,17 +1764,6 @@
       "subs": 0,
       "likes": 0,
       "rubric": "igry"
-    },
-    {
-      "title": "Сколько стоит час вашей работы и почему его считают неправильно",
-      "views": 1,
-      "opens": 0,
-      "reads": 0,
-      "minutes": 0,
-      "comments": 0,
-      "subs": 0,
-      "likes": 0,
-      "rubric": "rabota-i-dohod"
     }
   ]
 }
