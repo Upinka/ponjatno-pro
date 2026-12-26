@@ -4570,6 +4570,23 @@
   "tags": "монитор, работа, офис, выбор техники",
   "cover": "monitor-dlja-raboty.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-26T19:01:25+03:00",
+  "url": "",
+  "slot": "2026-12-26 19:01"
+ },
+ {
+  "pubid": "6b2fdfe763940043b5b110ea",
+  "title": "Алкоголь на новогоднем столе: цены, акцизы и что не смешивать",
+  "chars": 9832,
+  "cover_id": "6b2fdff35272230594f64fae",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\alkogol-na-novogodnem-stole.md",
+  "slug": "alkogol-na-novogodnem-stole",
+  "tags": "алкоголь, Новый год, акцизы, цены, здоровье",
+  "cover": "alkogol-na-novogodnem-stole.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]

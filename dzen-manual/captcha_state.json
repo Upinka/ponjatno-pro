@@ -1,21 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-26T18:01:19+03:00",
- "pubid": "6b2fd452eccb8b51b760fa2a",
- "title": "Монитор для работы: 6 параметров",
- "slot": "2026-12-26 18:01",
- "screenshot": "shots\\captcha-20261226-180116-6b2fd452.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiItZHpVaXVqeDVCVmhsLTNHIiwia2lkIjoiNDFjOGFjZmItZGIwYS00OGVjLWJiOWItMjE4YzhhNWUxOGVjIiwidGFnIjoiUXI2d3ZLT2VPRTg2ZUVOOGJ2OXZZQSIsInppcCI6IkRFRiJ9.ZetkTPPvep22EeBCdsnBv7wsZunaoaDobh19W3nFG6k.52a55Mj4vY68HY7e.Z5MLkDIeHum4dP7cM8Q8p_nX-lDpcvVC_JuJGtGlYtYShhGp_n55i8dVQdLW_rloLi14wLEloiAOC4njgGIW0QW-7cYOhU_kyJ1J2DkR6fjiOsaedHZm4xh0tK8t7TIq7STJaSLra6je8g4GpWMGJRqt_cN_arTpx6k8Mh60oO6rFgNnVO0Fd_2WambZA4trP9DOfxo2r5iAPmPUWp-nuvHjFGevYtuyFODsvamJjHYOc1L-kKM5hsdPoMlBT9ZdPkXeGz96CNfPnnee2gVjVcW8zLl3R0BXolO0OIMJLJHltnQYZZPAs9LyhP4OEiITZS_e2AMvXejfLEZ_FfAsOqKUbLzeKmu6Z7_iAtLV4CkO4e9oKdyz9F155an5I1TzYFuaMaBK3uzAEBPttMfy3j5Xbv3XNMbg_sO4Vk-CwxwvY_Za_6lDSCBYITiNsu9f9tQPeP08tRGLhnFcLYxsT2CDFo_vWYbOvZEw0VjitgbWjE0H3PbqEtnCrSWFJbZbFYwq_cND1X0g7tYbCfwzy58-svbBfuFvmPsv7cyfd6inLwIPESOUib03N2quM2SbV0xmFqzqlNsxBTEUxSwYxbFWdEX6wiBlZEiHhyDiYaWB6C19y4ULgKPE-2X6-71c1oAx4dzh9Lfqt4K2nkA6lc2wuo67pmVzuyFAUMZJGmyagyRugLiLsEYls9EmtSZiR_fWyprW_CRZ_ZesmmlgCaNDegGHUpaNLpDtQncplYPO1MO22gRF7gktyapE78VIHUNHi6z88Z9Y1lrg77DTQvF7cb7boVfp1paAJDzsZaIBmWDruDcEZJp5iyHU8VR47FherVGXF0Bs_gxd56EAmHEzF7z7kxJ3KL1O8lxgK6dlAw420zMdHagz8I7yYQrPpNI6Jzj4NkDw8UXzTsJxc39MjZuD5TPw7-HVeJac8otl95tvKgS-AJ6ZQAAbVKdsydXBaFLLPAz4am8-vGz4xJC9uA6SBRPxyURUuyHosVmSV0lAFOR2b30UqBqksUOBH9F7nbEgtPG0UvvcmN21ejGFVrjPCrgOthiWECMVI9ug92_Zn0krAs7AnIiwlMpGVRBccz6tG7mOpqCJeyk4pZRZrfDMFNe3G9lF1w1U7lKSnJtFiiW3QZJ5h9ji1AKZ8ihV2yviiMJ42jKRnkHCdncdc_7doX-3y3JPR2sMpwnyf8MIVQlsoZBfGIcBTTSx3DVmTOi_nwQ3aSuYY3zsMpb7XfmTW4adLHRX9a0-hsAcPqAjA5Lpvgm355IfgedmGg99luQU0kY1ayCO09J8elK4bjr2RxR-7t6F61hyramoF8ukwmaN.dLAHegb6vt1LehLVIhi6MA&variant=popup&blank=1&expired_at=1798297575&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "капча в интерфейсе при ручной публикации",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "last_captcha_at": "2026-12-26T18:01:19+03:00",
- "updated_at": "2026-12-26T18:01:19+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-26T19:01:25+03:00",
+ "reason": "published"
 }
