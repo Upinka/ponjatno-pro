@@ -4532,5 +4532,18 @@
   "cover": "novogodnie-podarki-onlajn.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b2f9814c005513184b9c559",
+  "title": "Ребёнок без кресла — 5 000 ₽: новые штрафы 2026 года",
+  "chars": 15512,
+  "cover_id": "6b2f982152722305944f04b1",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\shtraf-za-kreslo-2026.md",
+  "slug": "shtraf-za-kreslo-2026",
+  "tags": "штрафы, ГИБДД, ПДД, дети, автокресло, безопасность",
+  "cover": "shtraf-za-kreslo-2026.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
