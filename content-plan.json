@@ -947,8 +947,11 @@
       "title": "Монитор для работы: 6 параметров",
       "rubric": "igry",
       "angle": "герцы, матрица, высота",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-26T17:22:16",
+      "slot": "evening",
+      "day": "2026-12-26"
     },
     {
       "slug": "pk-tormozit",
@@ -3259,7 +3262,7 @@
       "title": "Новый год дома: сценарий вечера на 4 часа и бюджет",
       "rubric": "novyj-god",
       "angle": "тайминг 20:00–00:00, меню и игры, расчёт на 4–6 человек, такси и уборка; готовый план вечера",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-26T17:01:05",
       "slot": "evening",
@@ -3384,5 +3387,5 @@
       "day": "2026-12-26"
     }
   ],
-  "updated": "2026-12-26T17:01:05"
+  "updated": "2026-12-26T17:22:16"
 }

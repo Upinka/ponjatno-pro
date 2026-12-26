@@ -4545,5 +4545,18 @@
   "cover": "shtraf-za-kreslo-2026.jpg",
   "rubric": "karta-i-put",
   "priority": 1
+ },
+ {
+  "pubid": "6b2fcc1a4704d72843f859a9",
+  "title": "Новый год дома: 4 часа вечера",
+  "chars": 10754,
+  "cover_id": "6b2fcc2329576c6c8e8827a0",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodnij-vecher-scenarij.md",
+  "slug": "novogodnij-vecher-scenarij",
+  "tags": "Новый год, сценарий вечера, бюджет, безопасность",
+  "cover": "novogodnij-vecher-scenarij.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
