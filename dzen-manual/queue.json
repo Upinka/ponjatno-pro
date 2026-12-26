@@ -4455,5 +4455,18 @@
   "cover": "detskij-novogodnij-stol.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b2f5bb7ecbc9a1010d4f1ea",
+  "title": "Новый год с питомцем: 8 правил от салюта до оливье",
+  "chars": 11269,
+  "cover_id": "6b2f5bc212da56271d2d7e3b",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novyj-god-s-pitomcem.md",
+  "slug": "novyj-god-s-pitomcem",
+  "tags": "Новый год, питомцы, собаки, кошки, безопасность",
+  "cover": "novyj-god-s-pitomcem.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
