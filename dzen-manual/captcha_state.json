@@ -1,6 +1,21 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-26T12:16:24+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-26T13:16:19+03:00",
+ "pubid": "6b2eb14079940f3327e3e41c",
+ "title": "ПДС с 2027: 5 проверок",
+ "slot": "2026-12-26 13:16",
+ "screenshot": "shots\\captcha-20261226-131616-6b2eb140.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJOUXFlUkIyYkZCLThzdHIxIiwia2lkIjoiOWMyZDYxMTYtOWIxNi00OWU5LWE0MGEtNmRjZjFlNzViOGE0IiwidGFnIjoiTXZ1OFMybE9CU3RraGM1c19YUEJmdyIsInppcCI6IkRFRiJ9.9XwnFMoM-m0Pj8hd4P5XJEwcL3yQ2qQPIdKTMC3FFKQ.jDPiu3PYgIpy6k4_.1X6EPL2cIqmh4oK5FQ4uHnhApZmfL8C33LNpnX_iYCP0dIX0xJzRv-bTyKsZxGqt-BNJVjQbN1poXOM_iPfYJ2pLn9VYoPAUaloZ-aBgyYDLjEmjCrDqhPjAU8eEuPETPnugDABCN7XQLLvMZzZugMOzxWPbXU8qgZPwm9_yCwg_hrrBAMdkcskrKj6KKU5j0-28jeUvu3VYg48nVGkY7MFDSNwP18SPgwmrsfoQsy4rGcV9j1n19vNyDK9kCONME6JEItF9ErI98T9uxLjGSfXhfpDAFROJGdlckxakBidEZdS_3asSkzrqL2DHCFGv0EP5XEVnJwadUIfdE7FtzGZHAFwIRSCvkoYZZK6acYhqBqNXOPWUZSr2rzf7EE8dHIEkAqSxTFj6oxboH9I8iPYHFMN2FzqLvE4Ci9DC5ngRSuABPbgOaqBjjl1HdYZIAGrLnJctUIHpq-j7nGO_VSe0lz4chFVvgdPTPbR2PREYG3P0ObWix6rH5x12kxtqvSg7AxW3LobVbk5mt3heW13r_xK_JIXExYTG_RopV93pKkbs2jgez_RbbHpmbSNTH7fgAmnAiu-q6MW2L-_9IUmEWRTSvYNmnOK5eXfeuF87VCdJ4AaIPMHqKKEU6eiViexb0Ji3SjXlLKetVaVL8pMN3LX56VmVlxsTlX2Pi9MBENH6QmSam4C--e2AaUPyr_oROIziGIXYwraWOSV5iOWmdCEYuTJ0aotn8Vt2XU1jbZ_4tS9ySWmfH05PzjMR_tf_UQwqKVSic5VbvH_5ECek-VQPSsM7RE_RI7Bb8GnxL0udfhmdlyVTEl9xr0VrzKgJ2kyaUhDnCY-AOZsYybHC4fu067SD5RQGoQUr-IEiDoBbyQQS2x9fGX21NLBdsXs_-3oTPf90pGs_iBNrh1Fv8g7em8BVL-UHNyf3eLi9kwjrVuCxXrrNHYTcGqsXSUE0IJFv7kasd-1Km0UG6lCt7MWWwSYq3_Qo0qC1TQRgdDtR9Pq02lUQGRnRF4BTgdoVyJh_rH9ez3J4n1j98xBwceAMtqPsFi0PpFNkIYXpj9R3jm5mLaF8cJ4w2jT7tB2BVF3_0vZEGHJ-O2zNwEOtFYjEd6X27D_imM6X_lD32mbBH_Vm8eqjV0XCzDgGZhfWlwDwR8m5dywyGI4I0Vcu_thNegrPu2oph3lrfDS0czre1RY3fizHN6fKAR-onTLP3LExk8trejZFS-KEyCqBMLaOhwYuZNBNpnyAVLidhIEaXdGp6FAEu3T-iTnBGWJYrnO4cn-4jgjDZ8-d1VUNd_EEVJnaFS-fyU2mat6LKnNiYEE.ivtzRAFcEFaBdMr1jkFFTg&variant=popup&blank=1&expired_at=1798280475&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "капча в интерфейсе при ручной публикации",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "last_captcha_at": "2026-12-26T13:16:19+03:00",
+ "updated_at": "2026-12-26T13:16:19+03:00"
 }
