@@ -1,21 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-26T05:46:18+03:00",
- "pubid": "6b2f284c7a60ee4def68ec3e",
- "title": "Правительство направило 50,2 млн ₽ на лекарства от редких болезней: кому они помогут",
- "slot": "2026-12-26 05:46",
- "screenshot": "shots\\captcha-20261226-054615-6b2f284c.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiIzNjdQTlh0d1RWRTJvR2poIiwia2lkIjoiYWI2MWU2NWItMDI5Ny00YmU0LWE5ZGYtYWJlNjYwZDI2NGNmIiwidGFnIjoiNVk1RDVtQUhZaDEzV0xQRHpFZmp3USIsInppcCI6IkRFRiJ9._WJf6hzISX3BpCDmjXDwuM6AyYRpoly2uhv8ArezogQ._N8AGXgadbOk_uxp.n3Sgydu_c465aLDAO7IQC5SyxEc3jN-C1YR9pUGWfTjKVKrBK0V7syVyzoHEBYDWLmkwEmG8B6ICJnyoiXxu4MDD7WeNWSgBO5ddq1wTFAq4XZobp4EXQXw-PZi1NhukNPHthXHGeEmUT_lms3661lwwJElT-C9REsfQ9sZuzguQ-9nCMvvgQ-4oCiF_FE60zy3wNxUkNJqhIiC5ydmb9X9njBaRHH3h_WxKEb182Ed851mZorWuVqcEVhM5EQK7zrNI5zpaHo0PLOzvAZ99ANaHsK2WQAsWRC2DL4rJ6PS_vpnZfhnMuN12fqpngyqUWHHK0IF_z9fcn8IB2zpZbQrU1bVqSevik8FTStvDEMo-bk3V8tVNlet9r3O7yS6aoaE3jRHqCbDiIGK8zYS2juybAYclGgAlUj_jKSC_DP-Htpp_vX_jFCxTW_kracSACYxTzdZ9e7Jq9KlAmsI2OBGt-zoNsqaoy1yGMz3YktOs_Iy-vWqFdgkLM1kgRLJIb0U6TgnV4wRpmQK4XXad4A1wgqzgrvKkICNSF6Vw7GF5Wm7VihxPLUl0_3hH2GOD_YbJ2PzpKVX8fIWTlbEmyyzBvgcTxXpmP1zsJrP0IR1Z24sBifP2DY8UhtjRheaG4QOlH93KJyvRLQBj7YmVAT7JA5tlv0JzzQWLQavMTRZliFAot1uxDFefrFzRN9ALTP7EWGq-iE6m-QMmSVp_0weGzesBVBsPNmibRErQQljmGq65-I2OZcMug33gzkeXeOBEiaZdgCJrl8Tq8VXoDm0fuogf_o5pKYlU0oq197bvEs9E_NayjyL_6-sMNtEny3BR5qGdyJBnw_WjvVE5ANoJubExzUEhUpzZwdtG_cip9DZSNiuHEKhGTG9rC35TZl_i3jH_6dageczo7SJy4XEVeMEiFkZeCHvrGAVm7K_Yx6DZ5KVAdlV0mnkyPeb3EEOGTzUTgJoA4KdvxcqvLKGPWT-xupiPPaODjRPerrXQIdsbId9cMEUkGGfEQ1779-KHiVmiT9af3SjgxB2ICKkB2PUVbT4ztJXkyPBJBSufw7Soi0URBNEDTLsdR1JTYOSR2IzI-nfWCRhxKPNaVt_gDV6MtdaqBkN6djgn-REDi051Z4nTTO6W4yemdpwIfZBr4htGXlVcKHcshIr4m4wdsHGca1Ev0PhgAhOpKmgn777mhKD6jWLlbIW5LUd4eGogI0iMneOJXpi-Hr0JYaG9gx9WG-xYcSsge8ZAvaG6Pmo3N9FlMVwNBzsXuvoO1wmL35KJlGxis1eR0aEB2wQZvgy8fAnuiYVF_kscTTB1bd4Ckrzc.Grnme5LDWg0QlTLUCfqAJA&variant=popup&blank=1&expired_at=1798253475&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "капча в интерфейсе при ручной публикации",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "last_captcha_at": "2026-12-26T05:46:18+03:00",
- "updated_at": "2026-12-26T05:46:18+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-26T08:16:22+03:00",
+ "reason": "published"
 }

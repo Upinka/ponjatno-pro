@@ -5092,5 +5092,23 @@
   "cover": true,
   "cover_id": "6b2eb0edd8a04a763f4ad555",
   "cover_image": "pub_6b2eb0e22e055d32d1cb70c5_6b2eb0edd8a04a763f4ad555"
+ },
+ "6b2f284c7a60ee4def68ec3e": {
+  "pubid": "6b2f284c7a60ee4def68ec3e",
+  "title": "Правительство направило 50,2 млн ₽ на лекарства от редких болезней: кому они помогут",
+  "slug": "orfannye-lekarstva-50-mln",
+  "article": "content\\novosti\\orfannye-lekarstva-50-mln.md",
+  "url": "",
+  "published_at": "2026-12-26T08:16:21+03:00",
+  "slot": "2026-12-26 08:16",
+  "tags": [],
+  "chars": 10099,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2f284c.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2f2856e482826bf4461be8",
+  "cover_image": "pub_6b2f284c7a60ee4def68ec3e_6b2f2856e482826bf4461be8"
  }
 }

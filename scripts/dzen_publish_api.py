@@ -710,6 +710,18 @@ def rework_ids() -> set[str]:
     return {str(e.get("pubid")) for e in load_rework() if isinstance(e, dict) and e.get("pubid")}
 
 
+def clear_rework(pubid: str) -> int:
+    """Убрать записи о сбое после успешного восстановления того же черновика."""
+    if not pubid:
+        return 0
+    data = load_rework()
+    kept = [e for e in data if not (isinstance(e, dict) and str(e.get("pubid")) == pubid)]
+    removed = len(data) - len(kept)
+    if removed:
+        atomic_write_json(REWORK, kept)
+    return removed
+
+
 def row_status(row: dict) -> str:
     """Статус строки очереди в нижнем регистре (deleted/skip/published/...)."""
     return str((row or {}).get("status") or "").strip().lower()

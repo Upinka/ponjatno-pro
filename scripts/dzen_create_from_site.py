@@ -62,6 +62,9 @@ def parse_inline(line: str, entities: dict) -> tuple[str, list, list]:
         out += line[pos:nxt.start()]
         if nxt is mlink:
             label, href = nxt.group(1), nxt.group(2).strip()
+            # Дзен валидирует entityMap целиком и отклоняет относительные href.
+            if href.startswith("/") and not href.startswith("//"):
+                href = "https://ponjatno-pro.ru" + href
             key = str(len(entities))
             entities[key] = {
                 "type": "LINK", "mutability": "MUTABLE",
@@ -566,6 +569,7 @@ def main() -> None:
         row["chars"] = res["chars"]
         row["cover_id"] = res["cover_id"]
         add_to_queue(row)
+        m.clear_rework(pubid)
         upsert_card(pubid, row, fm, state, text)
         created += 1
         print("создан %s | %s | %d зн. | обложка=%s" % (
