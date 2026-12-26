@@ -947,7 +947,7 @@
       "title": "Монитор для работы: 6 параметров",
       "rubric": "igry",
       "angle": "герцы, матрица, высота",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-26T17:22:16",
       "slot": "evening",
@@ -3273,8 +3273,11 @@
       "title": "Алкоголь на новогоднем столе: цены, акцизы и безопасная доза",
       "rubric": "novyj-god",
       "angle": "ставки акцизов 2027, средние цены, Минздрав о безопасной дозе, безалкогольные альтернативы, что не смешивать",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-26T17:55:27",
+      "slot": "evening",
+      "day": "2026-12-26"
     },
     {
       "slug": "novyj-god-v-restorane-ili-doma",
@@ -3387,5 +3390,5 @@
       "day": "2026-12-26"
     }
   ],
-  "updated": "2026-12-26T17:22:16"
+  "updated": "2026-12-26T17:55:27"
 }

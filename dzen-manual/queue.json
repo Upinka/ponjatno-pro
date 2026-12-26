@@ -4558,5 +4558,18 @@
   "cover": "novogodnij-vecher-scenarij.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b2fd452eccb8b51b760fa2a",
+  "title": "Монитор для работы: 6 параметров",
+  "chars": 15695,
+  "cover_id": "6b2fd45e44c5a84888802d93",
+  "draft_tags": [],
+  "article": "content\\igry\\monitor-dlja-raboty.md",
+  "slug": "monitor-dlja-raboty",
+  "tags": "монитор, работа, офис, выбор техники",
+  "cover": "monitor-dlja-raboty.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]
