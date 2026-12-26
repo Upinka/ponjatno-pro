@@ -4386,5 +4386,18 @@
   "cover": "pensionnye-nakopleniya-pds-2027.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b2f284c7a60ee4def68ec3e",
+  "title": "Правительство направило 50,2 млн ₽ на лекарства от редких болезней: кому они помогут",
+  "chars": 10099,
+  "cover_id": "6b2f2856e482826bf4461be8",
+  "draft_tags": [],
+  "article": "content\\novosti\\orfannye-lekarstva-50-mln.md",
+  "slug": "orfannye-lekarstva-50-mln",
+  "tags": "новости, здоровье, лекарства, орфанные заболевания, регионы, 2026",
+  "cover": "orfannye-lekarstva-50-mln.jpg",
+  "rubric": "novosti",
+  "priority": 9
  }
 ]

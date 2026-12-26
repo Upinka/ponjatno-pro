@@ -110,5 +110,10 @@
     "at": "2026-12-25T11:18:19",
     "images": 1,
     "source": "pipeline"
+  },
+  "orfannye-lekarstva-50-mln": {
+    "at": "2026-12-26T05:38:10",
+    "images": 1,
+    "source": "pipeline"
   }
 }
