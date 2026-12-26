@@ -4501,6 +4501,23 @@
   "tags": "электронные кошельки, страхование вкладов, АСВ, ЮMoney, банки, 2027",
   "cover": "elektronnye-koshelki-strahovanie-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-26T12:16:24+03:00",
+  "url": "",
+  "slot": "2026-12-26 12:16"
+ },
+ {
+  "pubid": "6b2f7eb7ec88d2427f25b414",
+  "title": "Скидки после 25 декабря: где дешевеет, а где цена выросла",
+  "chars": 15221,
+  "cover_id": "6b2f7ec112da56271d6c17f4",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\skidki-posle-25-dekabrya.md",
+  "slug": "skidki-posle-25-dekabrya",
+  "tags": "Новый год, распродажи, скидки, права потребителя, возврат товаров",
+  "cover": "skidki-posle-25-dekabrya.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
