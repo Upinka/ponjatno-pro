@@ -4442,5 +4442,18 @@
   "cover": "rabota-v-novogodnie-prazdniki-oplata.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b2f557bb0407d66f952298b",
+  "title": "Детский новогодний стол: 7 блюд и норма сахара",
+  "chars": 12656,
+  "cover_id": "6b2f55858e055148f81f486e",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\detskij-novogodnij-stol.md",
+  "slug": "detskij-novogodnij-stol",
+  "tags": "Новый год, дети, питание, сахар, Роспотребнадзор",
+  "cover": "detskij-novogodnij-stol.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
