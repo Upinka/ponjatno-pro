@@ -163,8 +163,10 @@ def render(slug, title, data, unit, source, rubric=""):
     row_h = min(92, (H - top_y - 96) // max(1, len(data)))
     bar_h = int(row_h * 0.48)
     label_w = max(d.textlength(lbl, font=f_label) for lbl, _ in data)
-    bar_x = int(left + min(label_w + 26, 360))
-    bar_max = int(right - bar_x - 130)
+    value_w = max(d.textlength(("%g" % v).replace(".", ",") + ((" " + unit) if unit else ""),
+                          font=f_value) for _, v in data)
+    bar_x = int(left + label_w + 26)
+    bar_max = int(right - bar_x - value_w - 22)
 
     for idx, (label, value) in enumerate(data):
         cy = top_y + idx * row_h

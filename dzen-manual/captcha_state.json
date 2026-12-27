@@ -1,6 +1,21 @@
 {
- "state": "clear",
- "state_ru": "нет ожидания",
- "cleared_at": "2026-12-26T19:01:25+03:00",
- "reason": "published"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-27T03:01:18+03:00",
+ "pubid": "6b2f4acee482826bf470095e",
+ "title": "31 декабря на работе: сокращённый день, оплата и отгул",
+ "slot": "2026-12-27 03:01",
+ "screenshot": "shots\\captcha-20261227-030115-6b2f4ace.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJYcHZLa3Y1VDNHMnl1dTBkIiwia2lkIjoiZjAxNWIwZjAtOTgyNC00YThmLThiMDMtNjhjZGY4NWY1ZDczIiwidGFnIjoiaWpSZ0VRVXZRTlN4UDlQSk83bWlpUSIsInppcCI6IkRFRiJ9.xyz9rrczfRLB4FpJbhnhr5u25t5eN7fSJamDPU8_bcg.s6QovLVRrjTaijXR.sWEk7xGHzIL3cI_XbPqk3xNFDpjRFpXh2bwkUsXeBKmIZ7litxgduab1FBw8pCsLaEIS2zSY47HsULQ8eTvL5A9ha9YjVg4Cjv4mK6WAEJXB8CWGI7SXUAerl30eYoEXf5cleHrpbFXp9uz8CK7H9QYxdCiFqd86_mcfjonbmLns7vL8GKMz5ZBQ9dlcDjdiFLijFgk55xN336NC1PuFj2UdlAYtFZ0p6--EDs6niEDkmWUBjt361P5xoVWUrGS8oqy28BK9I3JphuRuXlksAPd8Sl9lp7ypvACOpCCpuHRhgfAoQ_OM8b3sMaedZpW3aSfvUDdV_AdpUDmKuMo3ROjArmu2qDKECkCFTBHe0yNxSOYWGWBzKgqekBSLbwOYbkLX4iTfobJ70iIScKXTDYp8QZlZFIsXjZepY09a1Q6t4hAf_aJJjXzT-voWuFWqdEaXtLImz-isHo3rsCGUI0adL8rUZZFZhbbcEFwxgRBoeBnoeLqzsUBXKwzEjiHgWPzzLHquyt1G70jdEHRF2lGzFJKjIczEtT3VygeQ8GX3m0P5sgtNs-_-5fL7AP92ezMoBK4ExsqCRYjUsOgmYMTqdtC9V9NgWnEWgTZKj0TGef7vqdRnCeF38F2eTVTrHKEaDmqIXUfd_Vj8xoXFHeoQ5dYg0I4diAz7KTjmHVFQgVErX4LH-n67ctKVauQzZXTTxYxJkk1BYV4uKOn6pcJVJiMBfZx23NScGwdEt80noEW9puegJogMD_24gBt0pE0jQsDdL9wf-XBG8ZPBYEqSHfSYRHrlHuaWWAjbsCP_iqoVFtsdwkiUYvN05fCtgKCxiYD4fH7-Bt7Kku5wnV3YZ0lJtZ7dx9RkOUNr_bnKUbyoVkB0vD35C6hKV29CI-iOSHPxDUa47S7fZuieyglwyC_4nyFJ9CCOrAbIFfIpJse6CEXarQLIgQnRNoFRYiOHTwQ5DpknQPIUqvj25qJWuVF8CZ093Iod326KwohBFHO7qGPOtKh4NhqNbkhojy8IWumC19q4WyuihcDor4QRJ4fcSbPdre_EG8W97QqCmr7NXKzGaZZbRn-8w9ODWUrbbggvmYapnbcdjKkphanhElR3HEmgB7pqRTbL8pkcppWSDmL26-bwHzK-ZslSHsFQseYonDrShtf2Tg7ZnS5jkOeaJBrOHFC9kgXmZdsywuU74i6WahkNhv7o3knufddk_B92uYl388KnW_MP2DYk4NpWYH_Yu6dS2aUFD33b7nnm1rneCJxWMKvotfZL54_8R-rjIldCEMXAmX6a6rD6DrM_SGqEcoJgo68gyZgss1CtBT0pcrsC.tl4GfSQ-N2Ad0SYbgzisIw&variant=popup&blank=1&expired_at=1798329974&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "капча в интерфейсе при ручной публикации",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "last_captcha_at": "2026-12-27T03:01:18+03:00",
+ "updated_at": "2026-12-27T03:01:18+03:00"
 }

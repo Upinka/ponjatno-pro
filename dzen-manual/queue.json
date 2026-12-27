@@ -61,7 +61,11 @@
   "tags": "пенсионные накопления, ПДС, Соцфонд, НПФ, пенсия, 2027",
   "cover": "pensionnye-nakopleniya-pds-2027.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-27T02:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-27 02:01"
  },
  {
   "pubid": "6b2dd1d679940f33270072ea",
@@ -4544,7 +4548,11 @@
   "tags": "штрафы, ГИБДД, ПДД, дети, автокресло, безопасность",
   "cover": "shtraf-za-kreslo-2026.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-26T23:31:18+03:00",
+  "url": "",
+  "slot": "2026-12-26 23:31"
  },
  {
   "pubid": "6b2fcc1a4704d72843f859a9",
@@ -4588,5 +4596,22 @@
   "cover": "alkogol-na-novogodnem-stole.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b2fe5a1eccb8b51b7896075",
+  "title": "Домашний звук: что сначала — колонки или наушники",
+  "chars": 12720,
+  "cover_id": "6b2fe5aed8a04a763fd75cac",
+  "draft_tags": [],
+  "article": "content\\muzyka\\muzyka-domashnij-zvuk.md",
+  "slug": "muzyka-domashnij-zvuk",
+  "tags": "музыка, колонки, наушники, акустика, домашний звук",
+  "cover": "muzyka-domashnij-zvuk.jpg",
+  "rubric": "muzyka",
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-27T00:46:18+03:00",
+  "url": "",
+  "slot": "2026-12-27 00:46"
  }
 ]
