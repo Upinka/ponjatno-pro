@@ -5290,5 +5290,23 @@
   "cover": true,
   "cover_id": "6b2f4ecf718f57709ddb4216",
   "cover_image": "pub_6b2f4acee482826bf470095e_6b2f4ecf718f57709ddb4216"
+ },
+ "6b30c99712da56271d9ed729": {
+  "pubid": "6b30c99712da56271d9ed729",
+  "title": "Как просить повышение",
+  "slug": "kak-prosit-povyshenie",
+  "article": "content\\rabota-i-dohod\\kak-prosit-povyshenie.md",
+  "url": "",
+  "published_at": "2026-12-27T12:16:17+03:00",
+  "slot": "2026-12-27 12:16",
+  "tags": [],
+  "chars": 13010,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b30c997.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b30c9a3eccb8b51b7084520",
+  "cover_image": "pub_6b30c99712da56271d9ed729_6b30c9a3eccb8b51b7084520"
  }
 }

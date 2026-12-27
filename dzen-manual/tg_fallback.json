@@ -225,5 +225,10 @@
     "at": "2026-12-27T11:18:52",
     "images": 1,
     "source": "pipeline"
+  },
+  "saluty-2027-zaprety-shtrafy": {
+    "at": "2026-12-27T12:05:55",
+    "images": 1,
+    "source": "pipeline"
   }
 }

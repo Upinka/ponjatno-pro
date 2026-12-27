@@ -4728,6 +4728,23 @@
   "tags": "работа, зарплата, повышение, переговоры, индексация, права работника",
   "cover": "kak-prosit-povyshenie.jpg",
   "rubric": "rabota-i-dohod",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-27T12:16:17+03:00",
+  "url": "",
+  "slot": "2026-12-27 12:16"
+ },
+ {
+  "pubid": "6b30d49961ec6937aa5a7685",
+  "title": "Салюты на Новый год 2027: где запретили и штраф до 30 000 ₽",
+  "chars": 15075,
+  "cover_id": "6b30d4a77c30320a352ff050",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\saluty-2027-zaprety-shtrafy.md",
+  "slug": "saluty-2027-zaprety-shtrafy",
+  "tags": "салюты, пиротехника, Новый год 2027, запреты, штрафы, пожарная безопасность",
+  "cover": "saluty-2027-zaprety-shtrafy.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
