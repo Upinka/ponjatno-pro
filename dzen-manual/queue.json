@@ -4669,5 +4669,18 @@
   "cover": "novogodnie-kanikuly-besplatno.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b30a86f44c5a84888e02550",
+  "title": "Новогодний корпоратив за свой счёт: можно ли отказаться и вернуть деньги",
+  "chars": 11025,
+  "cover_id": "6b30a87852722305942e3936",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\korporativ-za-svoj-schet.md",
+  "slug": "korporativ-za-svoj-schet",
+  "tags": "корпоратив, ТК РФ, зарплата, Роструд, права работника, Новый год",
+  "cover": "korporativ-za-svoj-schet.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
