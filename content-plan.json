@@ -542,7 +542,7 @@
       "title": "Как просить повышение: разговор, к которому готовятся заранее",
       "rubric": "rabota-i-dohod",
       "angle": "аргументы, цифры, момент",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-27T11:01:11",
       "slot": "midday",
@@ -3348,8 +3348,11 @@
       "title": "Салюты на Новый год 2027: где запретили и штраф до 30 000 ₽",
       "rubric": "novyj-god",
       "angle": "запреты по регионам, штрафы до 30 000 ₽, безопасная площадка и что можно запускать",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-27T11:23:20",
+      "slot": "midday",
+      "day": "2026-12-27"
     },
     {
       "slug": "detskie-posobiya-dosrochno-dekabr-2026",
@@ -3436,5 +3439,5 @@
       "day": "2026-12-27"
     }
   ],
-  "updated": "2026-12-27T11:01:11"
+  "updated": "2026-12-27T11:23:20"
 }

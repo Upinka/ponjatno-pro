@@ -4716,5 +4716,18 @@
   "cover": "elka-bez-shtrafa.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b30c99712da56271d9ed729",
+  "title": "Как просить повышение",
+  "chars": 13010,
+  "cover_id": "6b30c9a3eccb8b51b7084520",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-prosit-povyshenie.md",
+  "slug": "kak-prosit-povyshenie",
+  "tags": "работа, зарплата, повышение, переговоры, индексация, права работника",
+  "cover": "kak-prosit-povyshenie.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
