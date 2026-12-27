@@ -4613,5 +4613,18 @@
   "published_at": "2026-12-27T00:46:18+03:00",
   "url": "",
   "slot": "2026-12-27 00:46"
+ },
+ {
+  "pubid": "6b307cd661ec6937aad74773",
+  "title": "Правительство дополнительно направит 1 млрд рублей на льготные авиабилеты: кому они положены",
+  "chars": 12334,
+  "cover_id": "6b307ce0092f3f30933227b0",
+  "draft_tags": [],
+  "article": "content\\novosti\\lgotnye-aviabilety-1-mlrd.md",
+  "slug": "lgotnye-aviabilety-1-mlrd",
+  "tags": "новости, экономика, транспорт, авиабилеты, льготы, Дальний Восток, 2026",
+  "cover": "lgotnye-aviabilety-1-mlrd.jpg",
+  "rubric": "novosti",
+  "priority": 9
  }
 ]
