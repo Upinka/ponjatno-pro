@@ -4656,5 +4656,18 @@
   "cover": "novyj-god-v-restorane-ili-doma.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b30a60c4e14e35d8b6d7c36",
+  "title": "Новогодние каникулы без переплаты: 10 бесплатных и дешёвых идей",
+  "chars": 11774,
+  "cover_id": "6b30a618092f3f30936626ee",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodnie-kanikuly-besplatno.md",
+  "slug": "novogodnie-kanikuly-besplatno",
+  "tags": "Новый год, каникулы, Пушкинская карта, катки, музеи, бюджет",
+  "cover": "novogodnie-kanikuly-besplatno.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
