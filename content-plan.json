@@ -210,7 +210,10 @@
       "title": "Журнал доходов и расходов: простая система на 15 минут в неделю",
       "rubric": "rabota-i-dohod",
       "angle": "таблица, категории, раз в неделю",
-      "status": "new"
+      "status": "in_progress",
+      "taken_at": "2026-12-27T07:30:58",
+      "slot": "morning",
+      "day": "2026-12-27"
     },
     {
       "slug": "ii-dlja-foto-i-video",
@@ -3287,40 +3290,55 @@
       "title": "Новый год в ресторане или дома: что дешевле для 4 человек",
       "rubric": "novyj-god",
       "angle": "средний чек, депозиты и банкетное меню, программа, расчёт домашнего стола и такси; сравнение бюджетов",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:58",
+      "slot": "morning",
+      "day": "2026-12-27"
     },
     {
       "slug": "novogodnie-kanikuly-besplatno",
       "title": "Новогодние каникулы без переплаты: 10 бесплатных и дешёвых идей",
       "rubric": "novyj-god",
       "angle": "катки, музеи, парки, ёлки и льготы; когда бронировать, сколько стоит и что бесплатно; Минкультуры, регионы",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:58",
+      "slot": "morning",
+      "day": "2026-12-27"
     },
     {
       "slug": "korporativ-za-svoj-schet",
       "title": "Новогодний корпоратив за свой счёт: можно ли отказаться и вернуть деньги",
       "rubric": "novyj-god",
       "angle": "ТК РФ, удержания из зарплаты, согласие, коллективный договор, обязывают ли приходить; позиция Роструда",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:59",
+      "slot": "morning",
+      "day": "2026-12-27"
     },
     {
       "slug": "novogodnie-podarki-svoimi-rukami",
       "title": "Подарки своими руками: 7 идей и реальная себестоимость",
       "rubric": "novyj-god",
       "angle": "материалы, время, расчёт цены, красивая упаковка, что дарить; когда подарок выгоднее купить",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:59",
+      "slot": "morning",
+      "day": "2026-12-27"
     },
     {
       "slug": "elka-bez-shtrafa",
       "title": "Ёлка к Новому году: где купить законно и какой штраф за сруб",
       "rubric": "novyj-god",
       "angle": "легальные ёлочные базары, цена живой ели, незаконная рубка, штрафы; Рослесхоз, региональные лесничества",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:59",
+      "slot": "morning",
+      "day": "2026-12-27"
     },
     {
       "slug": "saluty-2027-zaprety-shtrafy",
@@ -3415,5 +3433,5 @@
       "day": "2026-12-27"
     }
   ],
-  "updated": "2026-12-27T05:54:51"
+  "updated": "2026-12-27T07:30:59"
 }
