@@ -27,7 +27,11 @@
   "tags": "новости, экономика, здравоохранение, Магадан, роддом, госрасходы, 2026",
   "cover": "roddom-magadan-1-4-mlrd.jpg",
   "rubric": "novosti",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-27T09:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-27 09:46"
  },
  {
   "pubid": "6b2f4acee482826bf470095e",
@@ -40,7 +44,11 @@
   "tags": "Новый год, работа, оплата труда, отгул, ТК РФ",
   "cover": "31-dekabrya-na-rabote.jpg",
   "rubric": "novyj-god",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-27T11:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-27 11:01"
  },
  {
   "pubid": "6b2f52a31d09c17fdedc2d6b",

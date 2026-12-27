@@ -542,8 +542,11 @@
       "title": "Как просить повышение: разговор, к которому готовятся заранее",
       "rubric": "rabota-i-dohod",
       "angle": "аргументы, цифры, момент",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-27T11:01:11",
+      "slot": "midday",
+      "day": "2026-12-27"
     },
     {
       "slug": "novogodnjaja-podrabotka",
@@ -3433,5 +3436,5 @@
       "day": "2026-12-27"
     }
   ],
-  "updated": "2026-12-27T09:21:50"
+  "updated": "2026-12-27T11:01:11"
 }

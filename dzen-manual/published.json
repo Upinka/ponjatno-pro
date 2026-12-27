@@ -5254,5 +5254,41 @@
   "cover": true,
   "cover_id": "6b307ce0092f3f30933227b0",
   "cover_image": "pub_6b307cd661ec6937aad74773_6b307ce0092f3f30933227b0"
+ },
+ "6b307daf4704d728432a21af": {
+  "pubid": "6b307daf4704d728432a21af",
+  "title": "Правительство выделило 1,4 млрд рублей на завершение строительства роддома в Магадане",
+  "slug": "roddom-magadan-1-4-mlrd",
+  "article": "content\\novosti\\roddom-magadan-1-4-mlrd.md",
+  "url": "",
+  "published_at": "2026-12-27T09:46:23+03:00",
+  "slot": "2026-12-27 09:46",
+  "tags": [],
+  "chars": 14301,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b307daf.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b307db929576c6c8eabfe49",
+  "cover_image": "pub_6b307daf4704d728432a21af_6b307db929576c6c8eabfe49"
+ },
+ "6b2f4acee482826bf470095e": {
+  "pubid": "6b2f4acee482826bf470095e",
+  "title": "31 декабря на работе: сокращённый день, оплата и отгул",
+  "slug": "31-dekabrya-na-rabote",
+  "article": "content\\novyj-god\\31-dekabrya-na-rabote.md",
+  "url": "",
+  "published_at": "2026-12-27T11:01:23+03:00",
+  "slot": "2026-12-27 11:01",
+  "tags": [],
+  "chars": 11193,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b2f4ace.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b2f4ecf718f57709ddb4216",
+  "cover_image": "pub_6b2f4acee482826bf470095e_6b2f4ecf718f57709ddb4216"
  }
 }
