@@ -4814,5 +4814,18 @@
   "cover": "striming-igr-2026.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b31285de482826bf43718e3",
+  "title": "Новогодний корпоратив: что можно списать",
+  "chars": 12162,
+  "cover_id": "6b312869718f57709d094d50",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodniy-korporativ-buhgalteriya.md",
+  "slug": "novogodniy-korporativ-buhgalteriya",
+  "tags": "корпоратив, налоги, бухгалтерия, подарки, НДФЛ",
+  "cover": "novogodniy-korporativ-buhgalteriya.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]

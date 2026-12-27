@@ -430,8 +430,11 @@
       "title": "Где искать новую музыку: 7 способов кроме рекомендаций",
       "rubric": "muzyka",
       "angle": "рубрики, лейблы, радио, живые записи",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-27T18:07:39",
+      "slot": "evening",
+      "day": "2026-12-27"
     },
     {
       "slug": "muzyka-koncerty-2026",
@@ -3387,7 +3390,7 @@
       "title": "Новогодний корпоратив: что можно списать",
       "rubric": "novyj-god",
       "angle": "налоги, лимиты, документы",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-27T17:35:48",
       "slot": "evening",
@@ -3454,5 +3457,5 @@
       "day": "2026-12-27"
     }
   ],
-  "updated": "2026-12-27T17:35:48"
+  "updated": "2026-12-27T18:07:39"
 }
