@@ -61,7 +61,11 @@
   "tags": "Новый год, работа, оплата труда, ТК РФ, праздники",
   "cover": "rabota-v-novogodnie-prazdniki-oplata.jpg",
   "rubric": "novyj-god",
-  "priority": 3
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-27T14:46:18+03:00",
+  "url": "",
+  "slot": "2026-12-27 14:46"
  },
  {
   "pubid": "6b2f557bb0407d66f952298b",
@@ -74,7 +78,11 @@
   "tags": "Новый год, дети, питание, сахар, Роспотребнадзор",
   "cover": "detskij-novogodnij-stol.jpg",
   "rubric": "novyj-god",
-  "priority": 4
+  "priority": 4,
+  "status": "published",
+  "published_at": "2026-12-27T16:01:24+03:00",
+  "url": "",
+  "slot": "2026-12-27 16:01"
  },
  {
   "pubid": "6b2f5bb7ecbc9a1010d4f1ea",
@@ -4759,5 +4767,22 @@
   "cover": "detskie-posobiya-dosrochno-dekabr-2026.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b30e62c718f57709d7d468d",
+  "title": "Техосмотр с 1 марта 2027: новые правила для такси и старых авто",
+  "chars": 13967,
+  "cover_id": "6b30e63a29576c6c8e5e523a",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\tehosmotr-2027-novye-pravila.md",
+  "slug": "tehosmotr-2027-novye-pravila",
+  "tags": "техосмотр, такси, автомобили, диагностическая карта, ЕАИСТО, 2027",
+  "cover": "tehosmotr-2027-novye-pravila.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-27T13:46:23+03:00",
+  "url": "",
+  "slot": "2026-12-27 13:46"
  }
 ]

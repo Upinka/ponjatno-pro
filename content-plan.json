@@ -1473,7 +1473,7 @@
       "title": "Техосмотр с 1 марта 2027: новые правила для такси и старых авто",
       "rubric": "karta-i-put",
       "angle": "сроки, периодичность и цифровая проверка диагностической карты",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-27T12:38:33",
       "slot": "midday",
@@ -3373,8 +3373,11 @@
       "title": "Как не переплатить за подарки: 7 приёмов",
       "rubric": "novyj-god",
       "angle": "скидки, кэшбэк, возврат",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-27T17:00:40",
+      "slot": "evening",
+      "day": "2026-12-27"
     },
     {
       "slug": "novogodniy-korporativ-buhgalteriya",
@@ -3445,5 +3448,5 @@
       "day": "2026-12-27"
     }
   ],
-  "updated": "2026-12-27T12:38:33"
+  "updated": "2026-12-27T17:00:40"
 }
