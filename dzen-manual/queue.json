@@ -4801,5 +4801,18 @@
   "cover": "kak-ne-pereplatifit-na-podarkah.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b31212f3e99425530d21c89",
+  "title": "Стриминг игр: что выгоднее консоли",
+  "chars": 13460,
+  "cover_id": "6b31213c44c5a84888f86e7c",
+  "draft_tags": [],
+  "article": "content\\igry\\striming-igr-2026.md",
+  "slug": "striming-igr-2026",
+  "tags": "облачный гейминг, консоли, видеоигры, подписки, экономия",
+  "cover": "striming-igr-2026.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]

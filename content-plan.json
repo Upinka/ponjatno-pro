@@ -1547,7 +1547,7 @@
       "title": "Стриминг игр: что выгоднее консоли",
       "rubric": "igry",
       "angle": "подписки, лаги, цена",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-27T17:17:24",
       "slot": "evening",
@@ -3387,8 +3387,11 @@
       "title": "Новогодний корпоратив: что можно списать",
       "rubric": "novyj-god",
       "angle": "налоги, лимиты, документы",
-      "status": "new",
-      "tag": "season"
+      "status": "in_progress",
+      "tag": "season",
+      "taken_at": "2026-12-27T17:35:48",
+      "slot": "evening",
+      "day": "2026-12-27"
     },
     {
       "slug": "novyj-god-s-detmi",
@@ -3451,5 +3454,5 @@
       "day": "2026-12-27"
     }
   ],
-  "updated": "2026-12-27T17:17:24"
+  "updated": "2026-12-27T17:35:48"
 }
