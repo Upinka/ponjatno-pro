@@ -95,7 +95,11 @@
   "tags": "Новый год, питомцы, собаки, кошки, безопасность",
   "cover": "novyj-god-s-pitomcem.jpg",
   "rubric": "novyj-god",
-  "priority": 5
+  "priority": 5,
+  "status": "published",
+  "published_at": "2026-12-27T17:16:18+03:00",
+  "url": "",
+  "slot": "2026-12-27 17:16"
  },
  {
   "pubid": "6b2f5fdcc9cc1c167af41785",
@@ -4784,5 +4788,18 @@
   "published_at": "2026-12-27T13:46:23+03:00",
   "url": "",
   "slot": "2026-12-27 13:46"
+ },
+ {
+  "pubid": "6b311d0563940043b5b5dee8",
+  "title": "Как не переплатить за подарки: 7 приёмов",
+  "chars": 7834,
+  "cover_id": "6b311d0f2d6bf56d00a73436",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\kak-ne-pereplatifit-na-podarkah.md",
+  "slug": "kak-ne-pereplatifit-na-podarkah",
+  "tags": "новогодние подарки, экономия, скидки, кэшбэк, возврат товаров",
+  "cover": "kak-ne-pereplatifit-na-podarkah.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]

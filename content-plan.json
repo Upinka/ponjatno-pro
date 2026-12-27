@@ -1547,8 +1547,11 @@
       "title": "Стриминг игр: что выгоднее консоли",
       "rubric": "igry",
       "angle": "подписки, лаги, цена",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-27T17:17:24",
+      "slot": "evening",
+      "day": "2026-12-27"
     },
     {
       "slug": "igry-dlja-2-igrokov",
@@ -3373,7 +3376,7 @@
       "title": "Как не переплатить за подарки: 7 приёмов",
       "rubric": "novyj-god",
       "angle": "скидки, кэшбэк, возврат",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-27T17:00:40",
       "slot": "evening",
@@ -3448,5 +3451,5 @@
       "day": "2026-12-27"
     }
   ],
-  "updated": "2026-12-27T17:00:40"
+  "updated": "2026-12-27T17:17:24"
 }
