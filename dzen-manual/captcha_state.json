@@ -1,21 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-27T06:01:18+03:00",
- "pubid": "6b307cd661ec6937aad74773",
- "title": "Правительство дополнительно направит 1 млрд рублей на льготные авиабилеты: кому они положены",
- "slot": "2026-12-27 06:01",
- "screenshot": "shots\\captcha-20261227-060115-6b307cd6.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJ1T2pBbTJlc0JxN2tkdVYxIiwia2lkIjoiYTc1ZGViNWYtOTk1OS00MDkxLThjOTYtZWE5NWEyZTVmMWE5IiwidGFnIjoiaXhHNllqbDJQcDIybzRFR1dXQVoyZyIsInppcCI6IkRFRiJ9.pCuQY_DtewUuDLLYI37eIVbCyz2TGBK0bu5sd1-LaLQ.QkkcmArHSRvaV0Ag.HtlBDQ0pKQ2lz2T8QXLn2SYP6DUkpJS7gYgxuuekHkX227zfYBY64XuqWrt5-rG4ToxtX61i1TuyJTpMECnP_p8Pr2F-ALLr7X23cDvTJ9ew-X_5QkPxhR_B8z2qnhpEh7NXOOUX4i7nJSdrgt3nRMqayy1SLQ5997lzkPINgav_a0Ev-25kT2dsHc3ftaZ2i7yjS-Tz0LAKP1rgq_mjFBJCZce9eE3Hc2efK0L-hDoi9rsQmLfduipyuEaxykIg3GqZkTagdEKsCEa_vlGlXMr3RVGoShLNmVb2C3F4h9zgZe-B90UrTTZnI-22d3YioZ5Bm1WFnzRVTAKB05HOA67E4uZocbe6bWd0gMfpo4F_0k81jk57i4Sv5e2hmbfVN6GE14Mu5-Dbp1eReWitJareqMItdh4AFDc7X-2SmIvMl4xOHtCVpNnW5TdUnlrZvYwnb8AW0KnT4sz9BMKLN7kQHW4l47Q_1zGRyi4o8sGy8UBmJ25uYdNqkrZNtw6NJ2MXpHEio4SOPrP5O0wa4q4ponhJkEBjgsQhKJfdwIDBQ3VQ3XgKfyWLrso4QzcAlIdwQ4K7PTc9G3cZkUdOOSNYClO2Or0LbvzvZonrTe97IRjQL0VAk78gEudd6igmLEX4I5Ro54qld0I4NCryrHZmg-YgOjlAOJFsBNOgUelX6i9tKRFl0-F9JeGWOxgIWnWPyhuSubdMx-x72zg4G12LJLVynkc-8RUZile8UJRel6Q7AVat-UOoXTB8g4hAa69xBIRGNUkf98fX4t6-rnPLxoOABJFVeV_O8tSk9-j1rwJbVReNXsYQLEe4m-nkN1ZiovPYlwEKBBB4GFElpGRYDtnzdm8setWTKR0JSod1Ngp3yUs-iegNWuJkzDKO_6dr9q6zHPdgnoOtWAEiibpJ9KDdfugX8BJgc1E6TRMKncig1N21qwVqNkGfvE8u8oXwiP50vefezjRP7cTWtCMAsUbj75QWEdwiyrjXDwJmTa3AdootOaV6sraJBaTh0wlsxuOH8WTq6JI68UaSA7bn6YqdN8uomoLmD-PWQySfwrFxzMXLVefZUYoSHyImN1-g2tXbhneq5JEJ_e0b_tVgbr_m6jtGpI-j4Mo8RkmNyxAg-ZlRZBBINhJwyxiR0_MYG76xABF2cec0eP4Icko58b9y8vqAtIswJVDoBZI5OymjOY2DK5kkJd2u_4LOxcb8zt-qWXsq1lFZ2vrfoJBuTaJ-vNRM_NxOy3hz7hSPNhPRh_ZMnZqAe6OF-WSF5U6qxfjRQdpIQrII6CAce2snDy65G0DG2ogGjP4y89swJNFLwhkghd4.rvBc070jP_WCxlTxCaqxVw&variant=popup&blank=1&expired_at=1798340775&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "капча в интерфейсе при ручной публикации",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "last_captcha_at": "2026-12-27T06:01:18+03:00",
- "updated_at": "2026-12-27T06:01:18+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-27T08:31:24+03:00",
+ "reason": "published"
 }

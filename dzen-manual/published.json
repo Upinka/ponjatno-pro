@@ -5236,5 +5236,23 @@
   "cover": true,
   "cover_id": "6b2eb14b4e14e35d8b836ff8",
   "cover_image": "pub_6b2eb14079940f3327e3e41c_6b2eb14b4e14e35d8b836ff8"
+ },
+ "6b307cd661ec6937aad74773": {
+  "pubid": "6b307cd661ec6937aad74773",
+  "title": "Правительство дополнительно направит 1 млрд рублей на льготные авиабилеты: кому они положены",
+  "slug": "lgotnye-aviabilety-1-mlrd",
+  "article": "content\\novosti\\lgotnye-aviabilety-1-mlrd.md",
+  "url": "",
+  "published_at": "2026-12-27T08:31:23+03:00",
+  "slot": "2026-12-27 08:31",
+  "tags": [],
+  "chars": 12334,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b307cd6.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b307ce0092f3f30933227b0",
+  "cover_image": "pub_6b307cd661ec6937aad74773_6b307ce0092f3f30933227b0"
  }
 }
