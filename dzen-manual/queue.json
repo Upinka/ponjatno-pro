@@ -4695,5 +4695,18 @@
   "cover": "novogodnie-podarki-svoimi-rukami.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b30ae4329576c6c8eec380a",
+  "title": "Ёлка к Новому году: где купить законно и какой штраф за сруб",
+  "chars": 13268,
+  "cover_id": "6b30ae4d28e5e74ab1604d76",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\elka-bez-shtrafa.md",
+  "slug": "elka-bez-shtrafa",
+  "tags": "Новый год, ёлка, штрафы, закон, лес, ёлочные базары",
+  "cover": "elka-bez-shtrafa.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
  }
 ]
