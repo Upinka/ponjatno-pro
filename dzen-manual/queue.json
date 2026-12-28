@@ -1,5 +1,148 @@
 [
  {
+  "pubid": "6b31d1a328e5e74ab170e9f5",
+  "title": "СФР: центры общения старшего поколения приняли почти 1,5 млн посетителей",
+  "chars": 9314,
+  "cover_id": "6b31d1ae4e14e35d8b7a6c68",
+  "draft_tags": [],
+  "article": "content\\novosti\\centry-obshcheniya-starshego-pokoleniya-1-45-mln.md",
+  "slug": "centry-obshcheniya-starshego-pokoleniya-1-45-mln",
+  "tags": "новости, общество, пенсионеры, СФР, старшее поколение, 2026",
+  "cover": "centry-obshcheniya-starshego-pokoleniya-1-45-mln.jpg",
+  "rubric": "novosti",
+  "priority": 0
+ },
+ {
+  "pubid": "6b31d397b0407d66f999970b",
+  "title": "Призыв в 2027 году: указ подписан, 286 тысяч срочников — сроки и правила",
+  "chars": 9053,
+  "cover_id": "6b31d3a33d6df00f138e7be7",
+  "draft_tags": [],
+  "article": "content\\novosti\\prizyv-2027-286-tysyach.md",
+  "slug": "prizyv-2027-286-tysyach",
+  "tags": "новости, общество, армия, призыв, 2027",
+  "cover": "prizyv-2027-286-tysyach.jpg",
+  "rubric": "novosti",
+  "priority": 1
+ },
+ {
+  "pubid": "6b2fcc1a4704d72843f859a9",
+  "title": "Новый год дома: 4 часа вечера",
+  "chars": 10754,
+  "cover_id": "6b2fcc2329576c6c8e8827a0",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodnij-vecher-scenarij.md",
+  "slug": "novogodnij-vecher-scenarij",
+  "tags": "Новый год, сценарий вечера, бюджет, безопасность",
+  "cover": "novogodnij-vecher-scenarij.jpg",
+  "rubric": "novyj-god",
+  "priority": 2
+ },
+ {
+  "pubid": "6b2fdfe763940043b5b110ea",
+  "title": "Алкоголь на новогоднем столе: цены, акцизы и что не смешивать",
+  "chars": 9832,
+  "cover_id": "6b2fdff35272230594f64fae",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\alkogol-na-novogodnem-stole.md",
+  "slug": "alkogol-na-novogodnem-stole",
+  "tags": "алкоголь, Новый год, акцизы, цены, здоровье",
+  "cover": "alkogol-na-novogodnem-stole.jpg",
+  "rubric": "novyj-god",
+  "priority": 3
+ },
+ {
+  "pubid": "6b309f027c30320a356403a1",
+  "title": "Новый год в ресторане или дома: что дешевле для 4 человек",
+  "chars": 10304,
+  "cover_id": "6b30a315527223059425fd1a",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novyj-god-v-restorane-ili-doma.md",
+  "slug": "novyj-god-v-restorane-ili-doma",
+  "tags": "Новый год, ресторан, бюджет, праздничный стол, расходы",
+  "cover": "novyj-god-v-restorane-ili-doma.jpg",
+  "rubric": "novyj-god",
+  "priority": 4
+ },
+ {
+  "pubid": "6b30a60c4e14e35d8b6d7c36",
+  "title": "Новогодние каникулы без переплаты: 10 бесплатных и дешёвых идей",
+  "chars": 11774,
+  "cover_id": "6b30a618092f3f30936626ee",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodnie-kanikuly-besplatno.md",
+  "slug": "novogodnie-kanikuly-besplatno",
+  "tags": "Новый год, каникулы, Пушкинская карта, катки, музеи, бюджет",
+  "cover": "novogodnie-kanikuly-besplatno.jpg",
+  "rubric": "novyj-god",
+  "priority": 5
+ },
+ {
+  "pubid": "6b30a86f44c5a84888e02550",
+  "title": "Новогодний корпоратив за свой счёт: можно ли отказаться и вернуть деньги",
+  "chars": 11025,
+  "cover_id": "6b30a87852722305942e3936",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\korporativ-za-svoj-schet.md",
+  "slug": "korporativ-za-svoj-schet",
+  "tags": "корпоратив, ТК РФ, зарплата, Роструд, права работника, Новый год",
+  "cover": "korporativ-za-svoj-schet.jpg",
+  "rubric": "novyj-god",
+  "priority": 6
+ },
+ {
+  "pubid": "6b30ab6ee482826bf4167850",
+  "title": "Подарки своими руками: 7 идей и реальная себестоимость",
+  "chars": 11614,
+  "cover_id": "6b30ab7a61ec6937aa0f94b8",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodnie-podarki-svoimi-rukami.md",
+  "slug": "novogodnie-podarki-svoimi-rukami",
+  "tags": "Новый год, подарки, хендмейд, бюджет, себестоимость",
+  "cover": "novogodnie-podarki-svoimi-rukami.jpg",
+  "rubric": "novyj-god",
+  "priority": 7
+ },
+ {
+  "pubid": "6b30d49961ec6937aa5a7685",
+  "title": "Салюты на Новый год 2027: где запретили и штраф до 30 000 ₽",
+  "chars": 15075,
+  "cover_id": "6b30d4a77c30320a352ff050",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\saluty-2027-zaprety-shtrafy.md",
+  "slug": "saluty-2027-zaprety-shtrafy",
+  "tags": "салюты, пиротехника, Новый год 2027, запреты, штрафы, пожарная безопасность",
+  "cover": "saluty-2027-zaprety-shtrafy.jpg",
+  "rubric": "novyj-god",
+  "priority": 8
+ },
+ {
+  "pubid": "6b311d0563940043b5b5dee8",
+  "title": "Как не переплатить за подарки: 7 приёмов",
+  "chars": 7834,
+  "cover_id": "6b311d0f2d6bf56d00a73436",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\kak-ne-pereplatifit-na-podarkah.md",
+  "slug": "kak-ne-pereplatifit-na-podarkah",
+  "tags": "новогодние подарки, экономия, скидки, кэшбэк, возврат товаров",
+  "cover": "kak-ne-pereplatifit-na-podarkah.jpg",
+  "rubric": "novyj-god",
+  "priority": 9
+ },
+ {
+  "pubid": "6b31285de482826bf43718e3",
+  "title": "Новогодний корпоратив: что можно списать",
+  "chars": 12162,
+  "cover_id": "6b312869718f57709d094d50",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novogodniy-korporativ-buhgalteriya.md",
+  "slug": "novogodniy-korporativ-buhgalteriya",
+  "tags": "корпоратив, налоги, бухгалтерия, подарки, НДФЛ",
+  "cover": "novogodniy-korporativ-buhgalteriya.jpg",
+  "rubric": "novyj-god",
+  "priority": 10
+ },
+ {
   "pubid": "6b307cd661ec6937aad74773",
   "title": "Правительство дополнительно направит 1 млрд рублей на льготные авиабилеты: кому они положены",
   "chars": 12334,
@@ -151,32 +294,6 @@
   "published_at": "2026-12-28T01:31:19+03:00",
   "url": "",
   "slot": "2026-12-28 01:31"
- },
- {
-  "pubid": "6b2fcc1a4704d72843f859a9",
-  "title": "Новый год дома: 4 часа вечера",
-  "chars": 10754,
-  "cover_id": "6b2fcc2329576c6c8e8827a0",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\novogodnij-vecher-scenarij.md",
-  "slug": "novogodnij-vecher-scenarij",
-  "tags": "Новый год, сценарий вечера, бюджет, безопасность",
-  "cover": "novogodnij-vecher-scenarij.jpg",
-  "rubric": "novyj-god",
-  "priority": 9
- },
- {
-  "pubid": "6b2fdfe763940043b5b110ea",
-  "title": "Алкоголь на новогоднем столе: цены, акцизы и что не смешивать",
-  "chars": 9832,
-  "cover_id": "6b2fdff35272230594f64fae",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\alkogol-na-novogodnem-stole.md",
-  "slug": "alkogol-na-novogodnem-stole",
-  "tags": "алкоголь, Новый год, акцизы, цены, здоровье",
-  "cover": "alkogol-na-novogodnem-stole.jpg",
-  "rubric": "novyj-god",
-  "priority": 10
  },
  {
   "pubid": "6b2f284c7a60ee4def68ec3e",
@@ -4677,58 +4794,6 @@
   "slot": "2026-12-27 00:46"
  },
  {
-  "pubid": "6b309f027c30320a356403a1",
-  "title": "Новый год в ресторане или дома: что дешевле для 4 человек",
-  "chars": 10304,
-  "cover_id": "6b30a315527223059425fd1a",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\novyj-god-v-restorane-ili-doma.md",
-  "slug": "novyj-god-v-restorane-ili-doma",
-  "tags": "Новый год, ресторан, бюджет, праздничный стол, расходы",
-  "cover": "novyj-god-v-restorane-ili-doma.jpg",
-  "rubric": "novyj-god",
-  "priority": 9
- },
- {
-  "pubid": "6b30a60c4e14e35d8b6d7c36",
-  "title": "Новогодние каникулы без переплаты: 10 бесплатных и дешёвых идей",
-  "chars": 11774,
-  "cover_id": "6b30a618092f3f30936626ee",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\novogodnie-kanikuly-besplatno.md",
-  "slug": "novogodnie-kanikuly-besplatno",
-  "tags": "Новый год, каникулы, Пушкинская карта, катки, музеи, бюджет",
-  "cover": "novogodnie-kanikuly-besplatno.jpg",
-  "rubric": "novyj-god",
-  "priority": 9
- },
- {
-  "pubid": "6b30a86f44c5a84888e02550",
-  "title": "Новогодний корпоратив за свой счёт: можно ли отказаться и вернуть деньги",
-  "chars": 11025,
-  "cover_id": "6b30a87852722305942e3936",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\korporativ-za-svoj-schet.md",
-  "slug": "korporativ-za-svoj-schet",
-  "tags": "корпоратив, ТК РФ, зарплата, Роструд, права работника, Новый год",
-  "cover": "korporativ-za-svoj-schet.jpg",
-  "rubric": "novyj-god",
-  "priority": 9
- },
- {
-  "pubid": "6b30ab6ee482826bf4167850",
-  "title": "Подарки своими руками: 7 идей и реальная себестоимость",
-  "chars": 11614,
-  "cover_id": "6b30ab7a61ec6937aa0f94b8",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\novogodnie-podarki-svoimi-rukami.md",
-  "slug": "novogodnie-podarki-svoimi-rukami",
-  "tags": "Новый год, подарки, хендмейд, бюджет, себестоимость",
-  "cover": "novogodnie-podarki-svoimi-rukami.jpg",
-  "rubric": "novyj-god",
-  "priority": 9
- },
- {
   "pubid": "6b30ae4329576c6c8eec380a",
   "title": "Ёлка к Новому году: где купить законно и какой штраф за сруб",
   "chars": 13268,
@@ -4761,19 +4826,6 @@
   "published_at": "2026-12-27T12:16:17+03:00",
   "url": "",
   "slot": "2026-12-27 12:16"
- },
- {
-  "pubid": "6b30d49961ec6937aa5a7685",
-  "title": "Салюты на Новый год 2027: где запретили и штраф до 30 000 ₽",
-  "chars": 15075,
-  "cover_id": "6b30d4a77c30320a352ff050",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\saluty-2027-zaprety-shtrafy.md",
-  "slug": "saluty-2027-zaprety-shtrafy",
-  "tags": "салюты, пиротехника, Новый год 2027, запреты, штрафы, пожарная безопасность",
-  "cover": "saluty-2027-zaprety-shtrafy.jpg",
-  "rubric": "novyj-god",
-  "priority": 9
  },
  {
   "pubid": "6b30db894e14e35d8bcd7aa1",
@@ -4810,19 +4862,6 @@
   "slot": "2026-12-27 13:46"
  },
  {
-  "pubid": "6b311d0563940043b5b5dee8",
-  "title": "Как не переплатить за подарки: 7 приёмов",
-  "chars": 7834,
-  "cover_id": "6b311d0f2d6bf56d00a73436",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\kak-ne-pereplatifit-na-podarkah.md",
-  "slug": "kak-ne-pereplatifit-na-podarkah",
-  "tags": "новогодние подарки, экономия, скидки, кэшбэк, возврат товаров",
-  "cover": "kak-ne-pereplatifit-na-podarkah.jpg",
-  "rubric": "novyj-god",
-  "priority": 9
- },
- {
   "pubid": "6b31212f3e99425530d21c89",
   "title": "Стриминг игр: что выгоднее консоли",
   "chars": 13460,
@@ -4840,19 +4879,6 @@
   "slot": "2026-12-27 20:46"
  },
  {
-  "pubid": "6b31285de482826bf43718e3",
-  "title": "Новогодний корпоратив: что можно списать",
-  "chars": 12162,
-  "cover_id": "6b312869718f57709d094d50",
-  "draft_tags": [],
-  "article": "content\\novyj-god\\novogodniy-korporativ-buhgalteriya.md",
-  "slug": "novogodniy-korporativ-buhgalteriya",
-  "tags": "корпоратив, налоги, бухгалтерия, подарки, НДФЛ",
-  "cover": "novogodniy-korporativ-buhgalteriya.jpg",
-  "rubric": "novyj-god",
-  "priority": 9
- },
- {
   "pubid": "6b312ea512da56271d7a979b",
   "title": "Где искать новую музыку: 7 способов кроме рекомендаций",
   "chars": 15021,
@@ -4868,18 +4894,5 @@
   "published_at": "2026-12-27T22:01:27+03:00",
   "url": "",
   "slot": "2026-12-27 22:01"
- },
- {
-  "pubid": "6b31d1a328e5e74ab170e9f5",
-  "title": "СФР: центры общения старшего поколения приняли почти 1,5 млн посетителей",
-  "chars": 9314,
-  "cover_id": "6b31d1ae4e14e35d8b7a6c68",
-  "draft_tags": [],
-  "article": "content\\novosti\\centry-obshcheniya-starshego-pokoleniya-1-45-mln.md",
-  "slug": "centry-obshcheniya-starshego-pokoleniya-1-45-mln",
-  "tags": "новости, общество, пенсионеры, СФР, старшее поколение, 2026",
-  "cover": "centry-obshcheniya-starshego-pokoleniya-1-45-mln.jpg",
-  "rubric": "novosti",
-  "priority": 9
  }
 ]
