@@ -3555,8 +3555,11 @@
       "title": "Игры февраля 2027: 5 крупных релизов и на что обратить внимание",
       "rubric": "igry",
       "angle": "Metro 2039, Tomb Raider: Legacy of Atlantis, God of War: Laufey, Persona 4 Revival и Fable выходят в течение одного февраля. Собрали даты и платформы, отметили, какие релизы войдут в Game Pass, и объясняем, почему дату лучше перепроверить перед предзаказом.",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-28T17:01:21",
+      "slot": "evening",
+      "day": "2026-12-28"
     },
     {
       "slug": "psihiatricheskoe-osvidetelstvovanie-2027",
@@ -3583,5 +3586,5 @@
       "tag": "trend"
     }
   ],
-  "updated": "2026-12-28T13:07:20"
+  "updated": "2026-12-28T17:01:21"
 }

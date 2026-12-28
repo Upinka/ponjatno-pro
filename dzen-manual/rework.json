@@ -323,5 +323,109 @@
   "checked_at": "2026-12-23T11:14:45+03:00",
   "source": "create-from-site-fill",
   "status": "rework"
+ },
+ {
+  "pubid": "6b32348f092f3f30937f62dd",
+  "title": "Газовое обслуживание с 2027 года: единые тарифы и как проверить квитанцию",
+  "slug": "gazovoe-obsluzhivanie-tarify-2027",
+  "article": "content\\dom-i-byt\\gazovoe-obsluzhivanie-tarify-2027.md",
+  "cover_file": "gazovoe-obsluzhivanie-tarify-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Газовое обслуживание с 2027 года: единые тарифы и как проверить квитанцию»"
+  ],
+  "checked_at": "2026-12-28T14:01:11+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b30a86f44c5a84888e02550",
+  "title": "Новогодний корпоратив за свой счёт: можно ли отказаться и вернуть деньги",
+  "slug": "korporativ-za-svoj-schet",
+  "article": "content\\novyj-god\\korporativ-za-svoj-schet.md",
+  "cover_file": "korporativ-za-svoj-schet.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Новогодний корпоратив за свой счёт: можно ли отказаться и вернуть деньги»"
+  ],
+  "checked_at": "2026-12-28T14:01:11+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b30ab6ee482826bf4167850",
+  "title": "Подарки своими руками: 7 идей и реальная себестоимость",
+  "slug": "novogodnie-podarki-svoimi-rukami",
+  "article": "content\\novyj-god\\novogodnie-podarki-svoimi-rukami.md",
+  "cover_file": "novogodnie-podarki-svoimi-rukami.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Подарки своими руками: 7 идей и реальная себестоимость»"
+  ],
+  "checked_at": "2026-12-28T14:01:11+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b311d0563940043b5b5dee8",
+  "title": "Как не переплатить за подарки: 7 приёмов",
+  "slug": "kak-ne-pereplatifit-na-podarkah",
+  "article": "content\\novyj-god\\kak-ne-pereplatifit-na-podarkah.md",
+  "cover_file": "kak-ne-pereplatifit-na-podarkah.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Как не переплатить за подарки: 7 приёмов»"
+  ],
+  "checked_at": "2026-12-28T14:01:11+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b2fcc1a4704d72843f859a9",
+  "title": "Новый год дома: 4 часа вечера",
+  "slug": "novogodnij-vecher-scenarij",
+  "article": "content\\novyj-god\\novogodnij-vecher-scenarij.md",
+  "cover_file": "novogodnij-vecher-scenarij.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Новый год дома: 4 часа вечера»"
+  ],
+  "checked_at": "2026-12-28T14:16:09+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b2fdfe763940043b5b110ea",
+  "title": "Алкоголь на новогоднем столе: цены, акцизы и что не смешивать",
+  "slug": "alkogol-na-novogodnem-stole",
+  "article": "content\\novyj-god\\alkogol-na-novogodnem-stole.md",
+  "cover_file": "alkogol-na-novogodnem-stole.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Алкоголь на новогоднем столе: цены, акцизы и что не смешивать»"
+  ],
+  "checked_at": "2026-12-28T14:31:09+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b31f0a212da56271da5173c",
+  "title": "Как найти первых клиентов, если есть только портфолио",
+  "slug": "kak-najti-klientov-portfolio",
+  "article": "content\\rabota-i-dohod\\kak-najti-klientov-portfolio.md",
+  "cover_file": "kak-najti-klientov-portfolio.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Как найти первых клиентов, если есть только портфолио»"
+  ],
+  "checked_at": "2026-12-28T14:46:08+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b32227ac0055131847ec97e",
+  "title": "Лимит 60 часов на платформах: кого ограничат с апреля 2027 года",
+  "slug": "limit-60-chasov-platformennaya-zanyatost",
+  "article": "content\\rabota-i-dohod\\limit-60-chasov-platformennaya-zanyatost.md",
+  "cover_file": "limit-60-chasov-platformennaya-zanyatost.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Лимит 60 часов на платформах: кого ограничат с апреля 2027 года»"
+  ],
+  "checked_at": "2026-12-28T15:01:09+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
