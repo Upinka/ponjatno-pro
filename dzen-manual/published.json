@@ -5506,5 +5506,23 @@
   "cover": true,
   "cover_id": "6b30db934704d72843f21b82",
   "cover_image": "pub_6b30db894e14e35d8bcd7aa1_6b30db934704d72843f21b82"
+ },
+ "6b31d1a328e5e74ab170e9f5": {
+  "pubid": "6b31d1a328e5e74ab170e9f5",
+  "title": "СФР: центры общения старшего поколения приняли почти 1,5 млн посетителей",
+  "slug": "centry-obshcheniya-starshego-pokoleniya-1-45-mln",
+  "article": "content\\novosti\\centry-obshcheniya-starshego-pokoleniya-1-45-mln.md",
+  "url": "",
+  "published_at": "2026-12-28T06:46:24+03:00",
+  "slot": "2026-12-28 06:46",
+  "tags": [],
+  "chars": 9314,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b31d1a3.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b31d1ae4e14e35d8b7a6c68",
+  "cover_image": "pub_6b31d1a328e5e74ab170e9f5_6b31d1ae4e14e35d8b7a6c68"
  }
 }

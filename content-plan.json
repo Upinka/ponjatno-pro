@@ -2641,8 +2641,11 @@
       "title": "Разговор с родственниками о деньгах: где границы",
       "rubric": "dom-i-byt",
       "angle": "границы, помощь, долги",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-28T07:31:36",
+      "slot": "morning",
+      "day": "2026-12-28"
     },
     {
       "slug": "kak-uznat-svoyu-rynoc-2027",
@@ -3479,5 +3482,5 @@
       "day": "2026-12-28"
     }
   ],
-  "updated": "2026-12-28T06:13:40"
+  "updated": "2026-12-28T07:31:36"
 }

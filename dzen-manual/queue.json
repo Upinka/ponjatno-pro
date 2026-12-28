@@ -10,7 +10,11 @@
   "tags": "новости, общество, пенсионеры, СФР, старшее поколение, 2026",
   "cover": "centry-obshcheniya-starshego-pokoleniya-1-45-mln.jpg",
   "rubric": "novosti",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-28T06:46:24+03:00",
+  "url": "",
+  "slot": "2026-12-28 06:46"
  },
  {
   "pubid": "6b31d397b0407d66f999970b",
