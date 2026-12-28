@@ -285,5 +285,10 @@
     "at": "2026-12-28T11:27:26",
     "images": 1,
     "source": "pipeline"
+  },
+  "limit-60-chasov-platformennaya-zanyatost": {
+    "at": "2026-12-28T11:50:02",
+    "images": 1,
+    "source": "pipeline"
   }
 }

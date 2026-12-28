@@ -68,6 +68,8 @@ PLATFORMS = (
     "store.epicgames.com", "news.xbox.com",
     # Российские ИИ-платформы и их разработчики — первоисточники по моделям
     "giga.chat", "sber.ru", "cloud.ru",
+    # Международные разработчики ИИ — первоисточники по моделям, ценам и API
+    "alibabacloud.com", "qwencloud.com",
     # Производители техники — первоисточники по характеристикам
     "nvidia.com", "amd.com", "intel.com", "microsoft.com", "apple.com", "samsung.com",
 )
