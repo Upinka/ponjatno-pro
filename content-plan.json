@@ -1178,8 +1178,11 @@
       "title": "ИИ-гиганты притормозили обучение моделей: что это значит для нас",
       "rubric": "ii-instrumenty",
       "angle": "пауза на 14 дней, риски самообучения, доступность сервисов",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-28T07:40:46",
+      "slot": "morning",
+      "day": "2026-12-28"
     },
     {
       "slug": "nds-na-posylki-2027",
@@ -2641,7 +2644,7 @@
       "title": "Разговор с родственниками о деньгах: где границы",
       "rubric": "dom-i-byt",
       "angle": "границы, помощь, долги",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-28T07:31:36",
       "slot": "morning",
@@ -3482,5 +3485,5 @@
       "day": "2026-12-28"
     }
   ],
-  "updated": "2026-12-28T07:31:36"
+  "updated": "2026-12-28T07:40:46"
 }
