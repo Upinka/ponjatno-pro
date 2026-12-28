@@ -1,6 +1,6 @@
 {
  "ok": true,
- "checked_at": "2026-12-28T15:01:11+03:00",
+ "checked_at": "2026-12-28T17:46:09+03:00",
  "info": {
   "ok": true,
   "service": "Running",
@@ -9,6 +9,6 @@
   "exe": true,
   "service_running": true,
   "process_running": true,
-  "checked_at": "2026-12-28T15:01:11+03:00"
+  "checked_at": "2026-12-28T17:46:09+03:00"
  }
 }

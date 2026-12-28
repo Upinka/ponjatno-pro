@@ -5009,5 +5009,18 @@
   "cover": "gazovoe-obsluzhivanie-tarify-2027.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b326f24ecbc9a10106f5da1",
+  "title": "Игры февраля 2027: 4 релиза и один перенос",
+  "chars": 12538,
+  "cover_id": "6b326f31092f3f30932138a6",
+  "draft_tags": [],
+  "article": "content\\igry\\igry-fevralya-2027.md",
+  "slug": "igry-fevralya-2027",
+  "tags": "игры, релизы, февраль 2027, Game Pass",
+  "cover": "igry-fevralya-2027.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]

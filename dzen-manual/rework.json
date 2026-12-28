@@ -427,5 +427,31 @@
   "checked_at": "2026-12-28T15:01:09+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b309f027c30320a356403a1",
+  "title": "Новый год в ресторане или дома: что дешевле для 4 человек",
+  "slug": "novyj-god-v-restorane-ili-doma",
+  "article": "content\\novyj-god\\novyj-god-v-restorane-ili-doma.md",
+  "cover_file": "novyj-god-v-restorane-ili-doma.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Новый год в ресторане или дома: что дешевле для 4 человек»"
+  ],
+  "checked_at": "2026-12-28T17:16:04+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b326f24ecbc9a10106f5da1",
+  "title": "Игры февраля 2027: 4 релиза и один перенос",
+  "slug": "igry-fevralya-2027",
+  "article": "content\\igry\\igry-fevralya-2027.md",
+  "cover_file": "igry-fevralya-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Игры февраля 2027: 4 релиза и один перенос»"
+  ],
+  "checked_at": "2026-12-28T17:46:09+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
