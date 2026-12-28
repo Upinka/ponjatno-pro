@@ -4964,7 +4964,7 @@
   "priority": 1,
   "status": "published",
   "published_at": "2026-12-28T11:46:23+03:00",
-  "url": "",
+  "url": "https://dzen.ru/a/azIdBkcE1yhDToe3",
   "slot": "2026-12-28 11:46"
  },
  {
@@ -4994,7 +4994,20 @@
   "priority": 2,
   "status": "published",
   "published_at": "2026-12-28T13:01:23+03:00",
-  "url": "",
+  "url": "https://dzen.ru/a/azIreD1t8A8Ttr_r",
   "slot": "2026-12-28 13:01"
+ },
+ {
+  "pubid": "6b32348f092f3f30937f62dd",
+  "title": "Газовое обслуживание с 2027 года: единые тарифы и как проверить квитанцию",
+  "chars": 18526,
+  "cover_id": "6b32349e2e055d32d19c1664",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\gazovoe-obsluzhivanie-tarify-2027.md",
+  "slug": "gazovoe-obsluzhivanie-tarify-2027",
+  "tags": "Газовое оборудование, техобслуживание, тарифы, ЖКХ, квитанции",
+  "cover": "gazovoe-obsluzhivanie-tarify-2027.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
