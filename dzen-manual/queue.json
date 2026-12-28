@@ -4979,5 +4979,22 @@
   "cover": "limit-60-chasov-platformennaya-zanyatost.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b322b783d6df00f13b6bfeb",
+  "title": "Qwen4-Max: на 35% меньше токенов и на 60% дешевле одна задача",
+  "chars": 16828,
+  "cover_id": "6b322b867a60ee4defa202e7",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\qwen4-max-cena-zadachi.md",
+  "slug": "qwen4-max-cena-zadachi",
+  "tags": "Qwen4-Max, ИИ-модели, стоимость ИИ, API",
+  "cover": "qwen4-max-cena-zadachi.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-28T13:01:23+03:00",
+  "url": "",
+  "slot": "2026-12-28 13:01"
  }
 ]

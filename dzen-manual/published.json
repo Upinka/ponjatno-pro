@@ -5596,5 +5596,23 @@
   "cover": true,
   "cover_id": "6b321d12d8a04a763fbe638c",
   "cover_image": "pub_6b321d064704d728434e87b7_6b321d12d8a04a763fbe638c"
+ },
+ "6b322b783d6df00f13b6bfeb": {
+  "pubid": "6b322b783d6df00f13b6bfeb",
+  "title": "Qwen4-Max: на 35% меньше токенов и на 60% дешевле одна задача",
+  "slug": "qwen4-max-cena-zadachi",
+  "article": "content\\ii-instrumenty\\qwen4-max-cena-zadachi.md",
+  "url": "",
+  "published_at": "2026-12-28T13:01:23+03:00",
+  "slot": "2026-12-28 13:01",
+  "tags": [],
+  "chars": 16828,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b322b78.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b322b867a60ee4defa202e7",
+  "cover_image": "pub_6b322b783d6df00f13b6bfeb_6b322b867a60ee4defa202e7"
  }
 }
