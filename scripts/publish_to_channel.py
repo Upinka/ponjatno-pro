@@ -652,8 +652,12 @@ def main() -> None:
         import datetime as _dt
         fp = pathlib.Path(__file__).resolve().parent.parent / "dzen-manual" / "tg_fallback.json"
         data = json.loads(fp.read_text(encoding="utf-8")) if fp.exists() else {}
-        data[slug] = {"at": _dt.datetime.now().isoformat(timespec="seconds"),
-                      "images": used, "source": "pipeline"}
+        record = {"at": _dt.datetime.now().isoformat(timespec="seconds"),
+                  "images": used, "source": "pipeline"}
+        message_id = (result.get("result") or {}).get("message_id")
+        if isinstance(message_id, int):
+            record["message_id"] = message_id
+        data[slug] = record
         fp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     except Exception:
         pass
