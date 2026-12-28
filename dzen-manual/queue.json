@@ -4915,5 +4915,18 @@
   "cover": "ii-pauza-bezopasnost.jpg",
   "rubric": "ii-instrumenty",
   "priority": 2
+ },
+ {
+  "pubid": "6b31f0a212da56271da5173c",
+  "title": "Как найти первых клиентов, если есть только портфолио",
+  "chars": 18076,
+  "cover_id": "6b31f0ad29576c6c8e33c73a",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\kak-najti-klientov-portfolio.md",
+  "slug": "kak-najti-klientov-portfolio",
+  "tags": "фриланс, поиск клиентов, портфолио, самозанятые, малый бизнес",
+  "cover": "kak-najti-klientov-portfolio.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
