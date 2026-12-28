@@ -453,5 +453,31 @@
   "checked_at": "2026-12-28T17:46:09+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b30a60c4e14e35d8b6d7c36",
+  "title": "Новогодние каникулы без переплаты: 10 бесплатных и дешёвых идей",
+  "slug": "novogodnie-kanikuly-besplatno",
+  "article": "content\\novyj-god\\novogodnie-kanikuly-besplatno.md",
+  "cover_file": "novogodnie-kanikuly-besplatno.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Новогодние каникулы без переплаты: 10 бесплатных и дешёвых идей»"
+  ],
+  "checked_at": "2026-12-28T18:01:04+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b3276b44704d728435054fc",
+  "title": "База IMEI с 1 апреля 2027 года: кого затронет регистрация и что проверить",
+  "slug": "imei-baza-2027-registraciya-smartfona",
+  "article": "content\\dom-i-byt\\imei-baza-2027-registraciya-smartfona.md",
+  "cover_file": "imei-baza-2027-registraciya-smartfona.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «База IMEI с 1 апреля 2027 года: кого затронет регистрация и что проверить»"
+  ],
+  "checked_at": "2026-12-28T18:16:10+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

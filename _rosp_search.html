@@ -1,0 +1,554 @@
+<title>Поиск</title>
+<script type="text/javascript" src="/bitrix/templates/rospotrebnadzor/js/jquery-3.6.0.min.js"></script> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta name="robots" content="index, follow" />
+<meta name="keywords" content="государство Россия Российская Федерация" />
+<meta name="description" content="Роспотребнадзор" />
+<link href="/bitrix/cache/css/s1/rospotrebnadzor/kernel_main/kernel_main_v1.css?179831799410074" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/js/ui/design-tokens/dist/ui.design-tokens.min.css?179831326623463" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/js/ui/design-tokens/air/dist/air-design-tokens.min.css?1798316330163306" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/js/ui/fonts/opensans/ui.font.opensans.min.css?17008966972320" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/js/ui/icon-set/dist/icon-set.bundle.min.css?17983162041877" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/js/ui/icon-set/outline/dist/outline.bundle.min.css?1798316384149731" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/js/main/popup/dist/main.popup.bundle.min.css?179831598125447" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/cache/css/s1/rospotrebnadzor/page_34801c164b21853e97cff8ceed41893d/page_34801c164b21853e97cff8ceed41893d_v1.css?1798323734542" type="text/css" rel="stylesheet"/>
+<link href="/bitrix/cache/css/s1/rospotrebnadzor/template_1d29f7a3f50d66254331d5d8ac724fd8/template_1d29f7a3f50d66254331d5d8ac724fd8_v1.css?179831799460306" type="text/css" rel="stylesheet" data-template-style="true"/>
+<script>if(!window.BX)window.BX={};if(!window.BX.message)window.BX.message=function(mess){if(typeof mess==='object'){for(let i in mess) {BX.message[i]=mess[i];} return true;}};</script>
+<script type="extension/messages">{"MAIN_BASELINE_BROWSER_OUTDATED":"Вы используете устаревшую версию браузера. Обновите его для безопасной и стабильной работы","MAIN_BASELINE_DETAILS":"Подробнее","MAIN_BASELINE_CLOSE":"Закрыть"}</script>
+
+<script type="extension/settings" data-extension="main.baseline">{"collectData":false,"helpUrl":"https:\/\/helpdesk.bitrix24.ru\/open\/code_27229654\/","helpCode":"redirect=detail\u0026code=27229654"}</script>
+<script src="/bitrix/js/main/baseline/dist/baseline.bundle.min.js?17983159725306"></script>
+
+<script type="extension/messages">{"JS_CORE_LOADING":"Загрузка...","JS_CORE_NO_DATA":"- Нет данных -","JS_CORE_WINDOW_CLOSE":"Закрыть","JS_CORE_WINDOW_EXPAND":"Развернуть","JS_CORE_WINDOW_NARROW":"Свернуть в окно","JS_CORE_WINDOW_SAVE":"Сохранить","JS_CORE_WINDOW_CANCEL":"Отменить","JS_CORE_WINDOW_CONTINUE":"Продолжить","JS_CORE_H":"ч","JS_CORE_M":"м","JS_CORE_S":"с","JSADM_AI_HIDE_EXTRA":"Скрыть лишние","JSADM_AI_ALL_NOTIF":"Показать все","JSADM_AUTH_REQ":"Требуется авторизация!","JS_CORE_WINDOW_AUTH":"Войти","JS_CORE_IMAGE_FULL":"Полный размер"}</script>
+
+<script src="/bitrix/js/main/core/core.js?1798315982398932"></script>
+
+<script type="extension/registered">{"main.core":"BX"}</script>
+<script type="assets/loaded">{"js":["\/bitrix\/js\/main\/core\/core_ajax.js","\/bitrix\/js\/main\/core\/core_promise.js","\/bitrix\/js\/main\/polyfill\/core\/dist\/polyfill.bundle.js","\/bitrix\/js\/main\/core\/core.js","\/bitrix\/js\/main\/lazyload\/dist\/lazyload.bundle.js","\/bitrix\/js\/main\/parambag\/dist\/parambag.bundle.js","\/bitrix\/js\/main\/fixfontsize\/dist\/fixfontsize.bundle.js"],"css":["\/bitrix\/js\/main\/fixfontsize\/dist\/fixfontsize.bundle.css"]}</script>
+<script type="extension/registered">{"ui.dexie":"BX.DexieExport","fc":"window"}</script>
+<script type="extension/settings" data-extension="ui.a11y">{"restoreLostFocus":false,"useFocusTrapInDialogs":false}</script>
+<script type="extension/messages">{"MAIN_POPUP_CLOSE":"Закрыть"}</script>
+<script type="extension/messages">{"AMPM_MODE":false,"MONTH_1":"Январь","MONTH_2":"Февраль","MONTH_3":"Март","MONTH_4":"Апрель","MONTH_5":"Май","MONTH_6":"Июнь","MONTH_7":"Июль","MONTH_8":"Август","MONTH_9":"Сентябрь","MONTH_10":"Октябрь","MONTH_11":"Ноябрь","MONTH_12":"Декабрь","MONTH_1_S":"января","MONTH_2_S":"февраля","MONTH_3_S":"марта","MONTH_4_S":"апреля","MONTH_5_S":"мая","MONTH_6_S":"июня","MONTH_7_S":"июля","MONTH_8_S":"августа","MONTH_9_S":"сентября","MONTH_10_S":"октября","MONTH_11_S":"ноября","MONTH_12_S":"декабря","MON_1":"янв","MON_2":"фев","MON_3":"мар","MON_4":"апр","MON_5":"мая","MON_6":"июн","MON_7":"июл","MON_8":"авг","MON_9":"сен","MON_10":"окт","MON_11":"ноя","MON_12":"дек","DAY_OF_WEEK_0":"Воскресенье","DAY_OF_WEEK_1":"Понедельник","DAY_OF_WEEK_2":"Вторник","DAY_OF_WEEK_3":"Среда","DAY_OF_WEEK_4":"Четверг","DAY_OF_WEEK_5":"Пятница","DAY_OF_WEEK_6":"Суббота","DOW_0":"Вс","DOW_1":"Пн","DOW_2":"Вт","DOW_3":"Ср","DOW_4":"Чт","DOW_5":"Пт","DOW_6":"Сб","FD_SECOND_AGO_0":"#VALUE# секунд назад","FD_SECOND_AGO_1":"#VALUE# секунду назад","FD_SECOND_AGO_10_20":"#VALUE# секунд назад","FD_SECOND_AGO_MOD_1":"#VALUE# секунду назад","FD_SECOND_AGO_MOD_2_4":"#VALUE# секунды назад","FD_SECOND_AGO_MOD_OTHER":"#VALUE# секунд назад","FD_SECOND_DIFF_0":"#VALUE# секунд","FD_SECOND_DIFF_1":"#VALUE# секунда","FD_SECOND_DIFF_10_20":"#VALUE# секунд","FD_SECOND_DIFF_MOD_1":"#VALUE# секунда","FD_SECOND_DIFF_MOD_2_4":"#VALUE# секунды","FD_SECOND_DIFF_MOD_OTHER":"#VALUE# секунд","FD_SECOND_SHORT":"#VALUE#с","FD_MINUTE_AGO_0":"#VALUE# минут назад","FD_MINUTE_AGO_1":"#VALUE# минуту назад","FD_MINUTE_AGO_10_20":"#VALUE# минут назад","FD_MINUTE_AGO_MOD_1":"#VALUE# минуту назад","FD_MINUTE_AGO_MOD_2_4":"#VALUE# минуты назад","FD_MINUTE_AGO_MOD_OTHER":"#VALUE# минут назад","FD_MINUTE_DIFF_0":"#VALUE# минут","FD_MINUTE_DIFF_1":"#VALUE# минута","FD_MINUTE_DIFF_10_20":"#VALUE# минут","FD_MINUTE_DIFF_MOD_1":"#VALUE# минута","FD_MINUTE_DIFF_MOD_2_4":"#VALUE# минуты","FD_MINUTE_DIFF_MOD_OTHER":"#VALUE# минут","FD_MINUTE_0":"#VALUE# минут","FD_MINUTE_1":"#VALUE# минуту","FD_MINUTE_10_20":"#VALUE# минут","FD_MINUTE_MOD_1":"#VALUE# минуту","FD_MINUTE_MOD_2_4":"#VALUE# минуты","FD_MINUTE_MOD_OTHER":"#VALUE# минут","FD_MINUTE_SHORT":"#VALUE#мин","FD_HOUR_AGO_0":"#VALUE# часов назад","FD_HOUR_AGO_1":"#VALUE# час назад","FD_HOUR_AGO_10_20":"#VALUE# часов назад","FD_HOUR_AGO_MOD_1":"#VALUE# час назад","FD_HOUR_AGO_MOD_2_4":"#VALUE# часа назад","FD_HOUR_AGO_MOD_OTHER":"#VALUE# часов назад","FD_HOUR_DIFF_0":"#VALUE# часов","FD_HOUR_DIFF_1":"#VALUE# час","FD_HOUR_DIFF_10_20":"#VALUE# часов","FD_HOUR_DIFF_MOD_1":"#VALUE# час","FD_HOUR_DIFF_MOD_2_4":"#VALUE# часа","FD_HOUR_DIFF_MOD_OTHER":"#VALUE# часов","FD_HOUR_SHORT":"#VALUE#ч","FD_YESTERDAY":"вчера","FD_TODAY":"сегодня","FD_TOMORROW":"завтра","FD_DAY_AGO_0":"#VALUE# дней назад","FD_DAY_AGO_1":"#VALUE# день назад","FD_DAY_AGO_10_20":"#VALUE# дней назад","FD_DAY_AGO_MOD_1":"#VALUE# день назад","FD_DAY_AGO_MOD_2_4":"#VALUE# дня назад","FD_DAY_AGO_MOD_OTHER":"#VALUE# дней назад","FD_DAY_DIFF_0":"#VALUE# дней","FD_DAY_DIFF_1":"#VALUE# день","FD_DAY_DIFF_10_20":"#VALUE# дней","FD_DAY_DIFF_MOD_1":"#VALUE# день","FD_DAY_DIFF_MOD_2_4":"#VALUE# дня","FD_DAY_DIFF_MOD_OTHER":"#VALUE# дней","FD_DAY_AT_TIME":"#DAY# в #TIME#","FD_DAY_SHORT":"#VALUE#д","FD_MONTH_AGO_0":"#VALUE# месяцев назад","FD_MONTH_AGO_1":"#VALUE# месяц назад","FD_MONTH_AGO_10_20":"#VALUE# месяцев назад","FD_MONTH_AGO_MOD_1":"#VALUE# месяц назад","FD_MONTH_AGO_MOD_2_4":"#VALUE# месяца назад","FD_MONTH_AGO_MOD_OTHER":"#VALUE# месяцев назад","FD_MONTH_DIFF_0":"#VALUE# месяцев","FD_MONTH_DIFF_1":"#VALUE# месяц","FD_MONTH_DIFF_10_20":"#VALUE# месяцев","FD_MONTH_DIFF_MOD_1":"#VALUE# месяц","FD_MONTH_DIFF_MOD_2_4":"#VALUE# месяца","FD_MONTH_DIFF_MOD_OTHER":"#VALUE# месяцев","FD_MONTH_SHORT":"#VALUE#мес","FD_YEARS_AGO_0":"#VALUE# лет назад","FD_YEARS_AGO_1":"#VALUE# год назад","FD_YEARS_AGO_10_20":"#VALUE# лет назад","FD_YEARS_AGO_MOD_1":"#VALUE# год назад","FD_YEARS_AGO_MOD_2_4":"#VALUE# года назад","FD_YEARS_AGO_MOD_OTHER":"#VALUE# лет назад","FD_YEARS_DIFF_0":"#VALUE# лет","FD_YEARS_DIFF_1":"#VALUE# год","FD_YEARS_DIFF_10_20":"#VALUE# лет","FD_YEARS_DIFF_MOD_1":"#VALUE# год","FD_YEARS_DIFF_MOD_2_4":"#VALUE# года","FD_YEARS_DIFF_MOD_OTHER":"#VALUE# лет","FD_YEARS_SHORT_0":"#VALUE#л","FD_YEARS_SHORT_1":"#VALUE#г","FD_YEARS_SHORT_10_20":"#VALUE#л","FD_YEARS_SHORT_MOD_1":"#VALUE#г","FD_YEARS_SHORT_MOD_2_4":"#VALUE#г","FD_YEARS_SHORT_MOD_OTHER":"#VALUE#л","CAL_BUTTON":"Выбрать","CAL_TIME_SET":"Установить время","CAL_TIME":"Время","FD_LAST_SEEN_TOMORROW":"завтра в #TIME#","FD_LAST_SEEN_NOW":"только что","FD_LAST_SEEN_TODAY":"сегодня в #TIME#","FD_LAST_SEEN_YESTERDAY":"вчера в #TIME#","FD_LAST_SEEN_MORE_YEAR":"более года назад","FD_UNIT_ORDER":"Y m d H i s","FD_SEPARATOR":"\u0026#32;","FD_SEPARATOR_SHORT":"\u0026#32;"}</script>
+<script type="extension/settings" data-extension="main.date">{"formats":{"FORMAT_DATE":"DD.MM.YYYY","FORMAT_DATETIME":"DD.MM.YYYY HH:MI:SS","SHORT_DATE_FORMAT":"d.m.Y","MEDIUM_DATE_FORMAT":"j M Y","LONG_DATE_FORMAT":"j F Y","DAY_MONTH_FORMAT":"j F","DAY_SHORT_MONTH_FORMAT":"j M","SHORT_DAY_OF_WEEK_MONTH_FORMAT":"D, j F","SHORT_DAY_OF_WEEK_SHORT_MONTH_FORMAT":"D, j M","DAY_OF_WEEK_MONTH_FORMAT":"l, j F","FULL_DATE_FORMAT":"l, j F  Y","SHORT_TIME_FORMAT":"H:i","LONG_TIME_FORMAT":"H:i:s"}}</script>
+<script type="extension/messages">{"WEEK_START":1}</script>
+<script type="extension/registered">{"ui.a11y":"BX.UI.Accessibility","ui.design-tokens":"","ui.design-tokens.air":"","ui.fonts.opensans":"window","ui.icon-set":"","ui.icon-set.outline":"","main.popup":"BX.Main","popup":"window","main.date":"BX.Main","date":"window"}</script>
+<script type="extension/messages">{"LANGUAGE_ID":"ru","FORMAT_DATE":"DD.MM.YYYY","FORMAT_DATETIME":"DD.MM.YYYY HH:MI:SS","COOKIE_PREFIX":"BITRIX_SM","SERVER_TZ_OFFSET":"10800","UTF_MODE":"Y","SITE_ID":"s1","SITE_DIR":"\/","USER_ID":"","SERVER_TIME":1798469885,"USER_TZ_OFFSET":0,"USER_TZ_AUTO":"Y","bitrix_sessid":"39d06c51a507132ee0170b13fd522419"}</script>
+
+
+<script  src="/bitrix/cache/js/s1/rospotrebnadzor/kernel_main/kernel_main_v1.js?1798317995150330"></script>
+<script src="/bitrix/js/ui/dexie/dist/dexie.bundle.min.js?1798314004102530"></script>
+<script src="/bitrix/js/main/core/core_frame_cache.min.js?179831597310653"></script>
+<script src="/bitrix/js/main/ajax.min.js?163921913622194"></script>
+<script src="/bitrix/js/ui/a11y/dist/a11y.bundle.min.js?179831642333922"></script>
+<script src="/bitrix/js/main/popup/dist/main.popup.bundle.min.js?179831598191594"></script>
+<script type="assets/loaded">{"js":["\/bitrix\/js\/main\/session.js","\/bitrix\/js\/main\/core\/core_window.js","\/bitrix\/js\/main\/date\/dist\/main.date.bundle.js","\/bitrix\/js\/main\/core\/core_date.js","\/bitrix\/js\/main\/utils.js","\/bitrix\/components\/bitrix\/search.title\/script.js"],"css":["\/bitrix\/js\/main\/core\/css\/core_date.css","\/bitrix\/components\/bitrix\/search.page\/templates\/tags\/style.css","\/bitrix\/templates\/.default\/ajax\/ajax.css","\/bitrix\/templates\/rospotrebnadzor\/components\/bitrix\/search.title\/left_col\/style.css","\/bitrix\/templates\/rospotrebnadzor\/styles.css","\/bitrix\/templates\/rospotrebnadzor\/template_styles.css"]}</script>
+
+
+<script  src="/bitrix/cache/js/s1/rospotrebnadzor/template_d8a4c36780bd3573df98591d4cdae275/template_d8a4c36780bd3573df98591d4cdae275_v1.js?17983179957013"></script>
+
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css"> --> <!--В примере используется библиотека js-cookie для работы с cookie. Вы можете использовать свое решение--> <script type="text/javascript" src="/bitrix/templates/rospotrebnadzor/js/js.cookie.js"></script> <style>
+        .cookie-notification {
+            position: fixed;
+            background-color: rgba(0, 0, 0, .8);
+            bottom: 0;
+            width: 100%;
+            color: white;
+            padding: 15px;
+        }
+        .cookie-notification_hidden_yes {
+            display: none;
+        }
+        .cookie-notification__header {
+            margin-bottom: 10px;
+            font-size: 23px;
+        }
+        .cookie-notification__body {
+            margin-bottom: 10px;
+        }
+    </style> <script type="text/javascript" src="/bitrix/templates/rospotrebnadzor/js/jquery2.js" ></script>  <script type="text/javascript" src="/bitrix/templates/rospotrebnadzor/js/raphael600.js" ></script> <script type="text/javascript" src="/bitrix/templates/rospotrebnadzor/js/pathsrussia2.js" ></script> <script  type="text/javascript" src="/bitrix/templates/rospotrebnadzor/js/init600.js" ></script>  <!--<script src="#BXPHP_12#/js/newyearsnow.js" type="text/javascript"></script>--> <div id="panel">
+	 </div>
+ <a name="top"></a>
+<div id="winHeight" class="main_page">
+	<div class="top">
+		<ul class="globalnav">
+			<li><a href="/feedback/hotline.php">Телефонная справочная линия</a></li>
+			<li><a href="/feedback/hotline2.php">Отправить обращение</a></li>
+			<li><a title="Карта сайта" href="/search/map.php">Карта сайта</a></li>
+			<li><a title="RSS лента" href="/region/rss/rss.php">RSS лента</a></li>
+		</ul>
+		 <!--
+  <div class="SocSeti">
+           <a title="16+" ><img style="height:25px;width:33px;"src="/bitrix/templates/rospotrebnadzor/images/16-7.png"> </a>
+      <a title="клавиатура" href="/region/instruction/keyboard-2.php"><img src="/bitrix/templates/rospotrebnadzor/images/klava-1.png"> </a>
+           <a title="Версия для слабовидящих" href="?type=special"><img style="height:13px;width:33px;"  src="/bitrix/templates/rospotrebnadzor/images/ochki6.png"> Версия для слабовидящих</a>
+           <a title="Eng" href="https://rospotrebnadzor.ru/en"><i><b>Eng</b></i></span></a></li>
+
+        </div> -->
+		<div class="SocSeti">
+			 <a title="16+" ><img src="/bitrix/templates/rospotrebnadzor/images/16-7.png" style="height:25px;width: 25px;" data-bx-orig-src="/bitrix/templates/rospotrebnadzor/images/16-7.png"> </a> <a title="клавиатура" href="/region/instruction/keyboard-2.php"><img src="/bitrix/templates/rospotrebnadzor/images/keyboard.png" style="width:24px; height:24px"> </a> <a title="Версия для слабовидящих" href="?type=special"><img src="/bitrix/templates/rospotrebnadzor/images/optical2.png" style="height: 24px;width: 24px;"></a> <a title="Eng" href="http://www.rospotrebnadzor.ru/en"><img src="/bitrix/templates/rospotrebnadzor/images/eng_v.png" style="height: 24px;width: 24px;"></a>
+			<div style="padding-left: 93px;display: inline;">
+ <a title="vk" href="https://vk.com/rospotrebnadzor.official" target="_blank"><img src="/bitrix/templates/rospotrebnadzor/images/vk.png" style="height: 24px;width: 24px;"></a> <a title="odnoklassniki" href="https://ok.ru/dk?st.cmd=altGroupMain&st.groupId=62819751428150&st.visitType=GROUP" target="_blank"><img src="/bitrix/templates/rospotrebnadzor/images/odnoklassniki.png" style="height:24px;width:24px;"></a> <a title="telegram" href="https://t.me/rospotrebnadzor_ru" target="_blank"><img src="/bitrix/templates/rospotrebnadzor/images/tlg2.png" style="height:24px;width:24px;"></a>
+			</div>
+		</div>
+	</div>
+	 <!--##########################ШАПКА _HEAD_START_########################-->
+	<div id="bg-c">
+		 <!--фон центр шапки-->
+		<div class="header">
+			 <!--герб+название-->
+			<div class="main">
+ <a href="/" class="logo"><img src="/bitrix/templates/rospotrebnadzor/images/logo2.png" border="0" alt=""></a> <a class="info" href="/">ФЕДЕРАЛЬНАЯ СЛУЖБА ПО НАДЗОРУ В СФЕРЕ ЗАЩИТЫ ПРАВ ПОТРЕБИТЕЛЕЙ И БЛАГОПОЛУЧИЯ ЧЕЛОВЕКА <br>
+				 <!--<br />
+
+<span> Официальный сайт Роспотребнадзора </span>--> </a>
+				<div class="authTest">
+					 <!--поиск--> 	
+	<form action="/search/index.php">
+		<div class="search">
+			<input id="title-search-input" class="input" type="text" name="q" value="Поиск" size="40" maxlength="50" autocomplete="off" onblur="if(this.value.length == 0) this.value='Поиск';" onclick="if(this.value == 'Поиск') this.value='';"/>
+			<input name="s" class="button" type="submit" value="&nbsp;"/>
+		</div>
+	</form>
+	<div id="searchTitle">
+	</div>
+<script type="text/javascript">
+var jsControl = new JCTitleSearch({
+	//'WAIT_IMAGE': '/bitrix/themes/.default/images/wait.gif',
+	'AJAX_PAGE' : '/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC',
+	'CONTAINER_ID': 'searchTitle',
+	'INPUT_ID': 'title-search-input',
+	'MIN_QUERY_LEN': 2
+});
+</script>
+				</div>
+			</div>
+		</div>
+	</div>
+	 <!--##########################ШАПКА_HEAD_END_##########################-->
+</div>
+<div class="navigation">
+	 <!--верхнее меню-->
+	<ul id="menu">
+		<li><a href="/region/" class="dropno">РОСПОТРЕБНАДЗОР</a><!-- Начало пункта Главная -->
+		<div class="dropdown_1column ">
+			<div class="col_1">
+				<ul class="simple">
+					<li><a href="/region/officials/">Руководство</a></li>
+					<li><a href="/region/structure/">Структура</a></li>
+					<li><a href="/region/functions.php">Функции и полномочия</a></li>
+					<li><a href="/region/history.php">История</a></li>
+					<li><a href="/feedback/hotline2.php">Обращения граждан</a></li>
+					<li><a href="/feedback/ob_sovet/ob_sovet.php">Общественный совет</a></li>
+					<li><a href="/region/structure/upr-press.php">Пресс-служба</a></li>
+					<li><a href="/region/contact.php">Контакты</a></li>
+					<li><a href="/privat/">Для сотрудников</a></li>
+				</ul>
+			</div>
+		</div>
+ </li>
+		<li><a href="/deyatelnost/" class="dropno">ДЕЯТЕЛЬНОСТЬ</a>
+		<div class="dropdown_4columns">
+			<div class="col_2">
+				<ul>
+					<li><a href="/deyatelnost/epidemiological-surveillance/">Эпидемиологический надзор</a></li>
+					<li><a href="/deyatelnost/sanitary-supervision/">Санитарный надзор</a></li>
+					<li><a href="/deyatelnost/zpp/">Защита прав потребителей</a></li>
+					<li><a href="/deyatelnost/org/">Организация деятельности</a></li>
+					<li><a href="/deyatelnost/kadry.php">Государственная служба и кадры</a></li>
+					 <!--<li><a href="/deyatelnost/reg/">Государственная регистрация</a></li
+                    <li><a href="/deyatelnost/licenz/">Лицензирование</a></li>-->
+				</ul>
+			</div>
+			<div class="col_2">
+				<ul>
+					<li><a href="/deyatelnost/international/">Международное сотрудничество</a></li>
+					<li><a href="/deyatelnost/nauka/">Научное обеспечение</a></li>
+					<li><a href="/punktpropusk/propusk.php">Перечень санитарно-карантинных пунктов </a></li>
+				</ul>
+			</div>
+		</div>
+ </li>
+		<li> <a href="/documents/documents.php" class="dropno">ДОКУМЕНТЫ</a>
+		<div class="dropdown_4columns ">
+			<div class="col_2">
+				<ul>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=100&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Постановления</a></li>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=102&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Приказы</a></li>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=98&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Письма</a></li>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=116&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Методические документы</a></li>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=109&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Протоколы</a></li>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=111&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Решения</a></li>
+					<li><a href="https://rospotrebnadzor.ru/documents/proekts/">Проекты документов</a></li>
+				</ul>
+			</div>
+			<div class="col_2">
+				<ul>
+					<li><a href="/documents/documents.php?arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=115&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Федеральные законы</a></li>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=101&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Постановления Правительства РФ</a></li>
+					<li><a href="/documents/documents.php?arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=96&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Административные регламенты</a></li>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=97&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Государственные доклады</a></li>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=112&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Санитарные правила</a></li>
+					<li><a href="/documents/documents.php?back_url_admin=%2Fbitrix%2Fadmin%2Fiblock_admin.php%3Ftype%3Ddocuments%26lang%3Dru%26admin%3DY&clear_cache=Y&arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=110&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Прочие документы</a></li>
+				</ul>
+			</div>
+		</div>
+ </li>
+		<li><a href="/control_nadzor/" class="dropno">КОНТРОЛЬ И НАДЗОР</a>
+		<div class="dropdown_3columns align_right ">
+			<div class="col_3">
+				<ul>
+					<li class="wid"><a href="/deyatelnost/epidemiological-surveillance/">Надзор в области санитарно-эпидемиологического благополучия</a></li>
+					<li class="wid"><a href="/deyatelnost/zpp/">Надзор в области защиты прав потребителей</a></li>
+					<li class="wid"><a href="/documents/documents.php?arrFilter_ff%5BNAME%5D=&arrFilter_pf%5BVID_DOC%5D=96&arrFilter_pf%5BNUM_DOC%5D=&arrFilter_pf%5BGOD%5D%5BLEFT%5D=&arrFilter_pf%5BGOD%5D%5BRIGHT%5D=&set_filter=%CD%E0%E9%F2%E8&set_filter=Y">Положения и регламенты</a></li>
+					<li class="wid"><a href="/region/razrabotka.php">Техническое регулирование</a></li>
+					 <!--<li class="wid"><a href="/deyatelnost/control/?SECTION_ID=171">Основные результаты</a></li>--> <!--<li style="width:400px;line-height:13px; padding-top:8px;"><a href="/anticorruption/">Реализация антикоррупционного законодательства</a></li>-->
+				</ul>
+			</div>
+		</div>
+ </li>
+		<li><a href="/gosserv/uslugi.php" class="dropno">ГОСУДАРСТВЕННЫЕ УСЛУГИ</a>
+		<div class="dropdown_3columns align_right ">
+			<div class="col_3">
+				<ul>
+					<li class="wid"><a href="/gosserv/for/11/category/90/">Государственная регистрация продукции</a></li>
+					<li class="wid"><a href="/gosserv/for/11/category/91/">Лицензирование отдельных видов деятельности</a></li>
+					<li class="wid"><a href="/gosserv/for/11/category/89/">Выдача санитарно-эпидемиологических заключений</a></li>
+					<li class="wid"><a href="/gosserv/for/11/category/88/">Прием уведомлений о начале осуществления предпринимательской деятельности</a></li>
+ <br style="line-height: 14px">
+					<li class="wid"><a href="/gosserv/standards/">Оптимизированные стандарты услуг</a></li>
+					<li class="wid"><a href="/deyatelnost/informatics/">Реестры</a></li>
+					<li class="wid"><a href="/deyatelnost/otchet/">Отчеты</a></li>
+					 <!-- <li class="wid"><a href="/deyatelnost/otchet/otchet.php" >Отчеты</a></li> --> <!--<li style="width:400px;line-height:13px; padding-top:8px;"><a href="#">Новый порядок оказания государственных услуг</a></li>-->
+				</ul>
+			</div>
+		</div>
+ </li>
+		<li><a href="/grazhd/" class="dropno">ДЛЯ ГРАЖДАН</a>
+		<div class="dropdown_3columns align_right ">
+			<div class="col_3">
+				<ul>
+					<li><a href="/feedback/index.php">Общественная приемная</a></li>
+					<li><a href="/feedback/hotline2.php">Обращения граждан</a></li>
+					<li><a href="/feedback/new1.php">Информационные ресурсы по защите прав потребителей</a></li>
+					<li><a href="/feedback/normativ/">Нормативно-правовая база</a></li>
+					<li><a href="/feedback/hotline.php">Телефонная справочная линия</a></li>
+					<li><a href="/grazhd/polz.php">Полезная информация</a></li>
+					<li><a href="/feedback/obzor-obrashcheniy-grazhdan.php">Обзоры обращений граждан</a></li>
+				</ul>
+			</div>
+		</div>
+ </li>
+	</ul>
+</div>
+ <br>  
+<div class="content main"> 
+  <div class="page"> 
+    <div class="rightmain980"> 			 
+      <h1>Поиск</h1>
+     <br /><div class="search-page">
+<form action="" method="get">
+	<input type="hidden" name="tags" value="" />
+	<input type="text" name="q" value="новогодние подарки детям" size="40" />
+	&nbsp;<select name="where">
+	<option value="">(везде)</option>
+		<option value="iblock_news">Новости Роспотребнадзора (+English)</option>
+		<option value="iblock_documents">Документы (+English)</option>
+		<option value="iblock_gosserv">Государственные  услуги</option>
+		<option value="iblock_structure">Оргструктура</option>
+		<option value="iblock_normative">Обращение граждан - норм. база</option>
+		<option value="iblock_gosservice">Государственная служба и кадры</option>
+		<option value="iblock_deyatelnost">Деятельность, контроль и надзор</option>
+		<option value="iblock_anticorruption">Реализация антикоррупционного законодательства</option>
+		<option value="iblock_press_service">Пресс-служба </option>
+		</select>
+	&nbsp;<input type="submit" value="Искать" />
+	<input type="hidden" name="how" value="d" />
+	<script>
+	var switch_search_params = function()
+	{
+		var sp = document.getElementById('search_params');
+		var flag;
+		var i;
+
+		if(sp.style.display == 'none')
+		{
+			flag = false;
+			sp.style.display = 'block'
+		}
+		else
+		{
+			flag = true;
+			sp.style.display = 'none';
+		}
+
+		var from = document.getElementsByName('from');
+		for(i = 0; i < from.length; i++)
+			if(from[i].type.toLowerCase() == 'text')
+				from[i].disabled = flag;
+
+		var to = document.getElementsByName('to');
+		for(i = 0; i < to.length; i++)
+			if(to[i].type.toLowerCase() == 'text')
+				to[i].disabled = flag;
+
+		return false;
+	}
+	</script>
+	<br /><a class="search-page-params" href="#" onclick="return switch_search_params()">Дополнительные параметры поиска</a>
+	<div id="search_params" class="search-page-params" style="display:none">
+		<input type="text" id="from" name="from" value="" size="10"/><img src="/bitrix/js/main/core/images/calendar-icon.gif" alt="Выбрать дату в календаре" class="calendar-icon" onclick="BX.calendar({node:this, field:'from', form: '', bTime: false, currentTime: '1798480685', bHideTime: true});" onmouseover="BX.addClass(this, 'calendar-icon-hover');" onmouseout="BX.removeClass(this, 'calendar-icon-hover');" border="0"/><span class="date-interval-hellip">&hellip;</span><input type="text" id="to" name="to" value="" size="10"/><img src="/bitrix/js/main/core/images/calendar-icon.gif" alt="Выбрать дату в календаре" class="calendar-icon" onclick="BX.calendar({node:this, field:'to', form: '', bTime: false, currentTime: '1798480685', bHideTime: true});" onmouseover="BX.addClass(this, 'calendar-icon-hover');" onmouseout="BX.removeClass(this, 'calendar-icon-hover');" border="0"/>	</div>
+</form><br />
+
+
+	
+<div class="paginator"><p>Страницы: </p>
+<ul>
+
+
+	
+	
+	
+					<li class="selected">1</li>
+					
+					<li><a href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=2">2</a><li>
+					
+					<li><a href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=3">3</a><li>
+					
+					<li><a href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=4">4</a><li>
+					
+					<li><a href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=5">5</a><li>
+						
+			<a class="arrow" href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=2">&nbsp;</a>
+			
+
+
+</ul>
+</div>	<br /><hr />
+			<a href="/deyatelnost/sanitary-supervision/?ELEMENT_ID=33610&amp;sphrase_id=6322281">Роспотребнадзор: на горячую линию по вопросам качества и безопасности детских товаров, а также выбору <b>новогодних</b> <b>подарков</b> поступило около 9 тыс. обращений</a>
+		<p> ... безопасности детских товаров, а также выбору <b>новогодних</b> <b>подарков</b>. Традиционная предновогодняя акция прошла во всех регионах Российской Федерации. Всего было проведено около 9 тыс. консультаций.
+
+Граждан интересовали вопросы о качестве и безопасности сладких <b>новогодних</b> <b>подарков</b> для <b>детей</b>, детской одежды и обуви, игрушек, товаров для зимних видов спорта и гаджетов.
+
+В числе востребованных тем также оказались организация и проведение праздничных <b>новогодних</b> мероприятий для <b>детей</b>, перевозки организованных групп <b>детей</b>, работа организаций ... </p>
+				<small>Изменен: 28.12.2026</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/deyatelnost/">Деятельность</a>&nbsp;/&nbsp;<a href="/deyatelnost/sanitary-supervision/">Санитарный надзор</a></small><hr />
+			<a href="/about/info/news/news_details.php?ELEMENT_ID=33611&amp;sphrase_id=6322281">Роспотребнадзор: на горячую линию по вопросам качества и безопасности детских товаров, а также выбору <b>новогодних</b> <b>подарков</b> поступило около 9 тыс. обращений</a>
+		<p> ... безопасности детских товаров, а также выбору <b>новогодних</b> <b>подарков</b>. Традиционная предновогодняя акция прошла во всех регионах Российской Федерации. Всего было проведено около 9 тыс. консультаций.
+
+Граждан интересовали вопросы о качестве и безопасности сладких <b>новогодних</b> <b>подарков</b> для <b>детей</b>, детской одежды и обуви, игрушек, товаров для зимних видов спорта и гаджетов.
+
+В числе востребованных тем также оказались организация и проведение праздничных <b>новогодних</b> мероприятий для <b>детей</b>, перевозки организованных групп <b>детей</b>, работа организаций ... </p>
+				<small>Изменен: 28.12.2026</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news/">Новости</a></small><hr />
+			<a href="/deyatelnost/sanitary-supervision/?ELEMENT_ID=33510&amp;sphrase_id=6322281">Как выбрать сладкий <b>новогодний</b> подарок: рекомендации Роспотребнадзора</a>
+		<p>В преддверии <b>новогодних</b> праздников Роспотребнадзор рассказывает, на что следует обратить внимание,...  ... аллергены. Избегайте ядра абрикосовой косточки и арахис, которые не рекомендуется давать <b>детям</b>.
+
+·       Также следует избегать сладостей с усилителями вкуса, синтетическими...  ... ароматизаторами. Старайтесь выбирать продукты с натуральным составом.
+
+·       Если в <b>подарке</b> есть игрушка, она должна быть упакована отдельно и безопасна для контакта с... </p>
+				<small>Изменен: 09.12.2026</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/deyatelnost/">Деятельность</a>&nbsp;/&nbsp;<a href="/deyatelnost/sanitary-supervision/">Санитарный надзор</a></small><hr />
+			<a href="/about/info/news/news_details.php?ELEMENT_ID=33509&amp;sphrase_id=6322281">Как выбрать сладкий <b>новогодний</b> подарок: рекомендации Роспотребнадзора</a>
+		<p>В преддверии <b>новогодних</b> праздников Роспотребнадзор рассказывает, на что следует обратить внимание,...  ... аллергены. Избегайте ядра абрикосовой косточки и арахис, которые не рекомендуется давать <b>детям</b>.
+
+·       Также следует избегать сладостей с усилителями вкуса, синтетическими...  ... ароматизаторами. Старайтесь выбирать продукты с натуральным составом.
+
+·       Если в <b>подарке</b> есть игрушка, она должна быть упакована отдельно и безопасна для контакта с... </p>
+				<small>Изменен: 09.12.2026</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news/">Новости</a></small><hr />
+			<a href="/deyatelnost/sanitary-supervision/?ELEMENT_ID=33493&amp;sphrase_id=6322281">Роспотребнадзор запускает горячую линию по вопросам качества и безопасности детских товаров, а также выбору <b>новогодних</b> <b>подарков</b></a>
+		<p> ... предновогодняя горячая линия Роспотребнадзора, посвященная вопросам качества и безопасности детских товаров, а также выбора <b>новогодних</b> <b>подарков</b>.
+
+Специалисты Роспотребнадзора ответят на вопросы граждан о качестве и безопасности детской одежды, обуви, игрушек, <b>новогодних</b> товаров и детского питания. В ходе консультирования можно будет узнать, на что следует обратить внимание при выборе товаров и сладких <b>подарков</b>, какие сведения должны быть указаны на упаковке и какие права имеют потребители при покупке товаров для <b>детей</b>.
+
+Получить консультацию можно по телефону Единого консультационного центра Роспотребнадзора 8 800 555 49 43 (звонок бесплатный), телефонам территориальных органов ведомства, а также лично в консультационных центрах и пунктах для потребителей при ... </p>
+				<small>Изменен: 07.12.2026</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/deyatelnost/">Деятельность</a>&nbsp;/&nbsp;<a href="/deyatelnost/sanitary-supervision/">Санитарный надзор</a></small><hr />
+			<a href="/about/info/news/news_details.php?ELEMENT_ID=33494&amp;sphrase_id=6322281">Роспотребнадзор запускает горячую линию по вопросам качества и безопасности детских товаров, а также выбору <b>новогодних</b> <b>подарков</b></a>
+		<p> ... предновогодняя горячая линия Роспотребнадзора, посвященная вопросам качества и безопасности детских товаров, а также выбора <b>новогодних</b> <b>подарков</b>.
+
+Специалисты Роспотребнадзора ответят на вопросы граждан о качестве и безопасности детской одежды, обуви, игрушек, <b>новогодних</b> товаров и детского питания. В ходе консультирования можно будет узнать, на что следует обратить внимание при выборе товаров и сладких <b>подарков</b>, какие сведения должны быть указаны на упаковке и какие права имеют потребители при покупке товаров для <b>детей</b>.
+
+Получить консультацию можно по телефону Единого консультационного центра Роспотребнадзора 8 800 555 49 43 (звонок бесплатный), телефонам территориальных органов ведомства, а также лично в консультационных центрах и пунктах для потребителей при ... </p>
+				<small>Изменен: 07.12.2026</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news/">Новости</a></small><hr />
+			<a href="/about/info/news_region/news_details_region.php?ELEMENT_ID=31632&amp;sphrase_id=6322281">Управление Роспотребнадзора по Тульской области проконсультировало более 18 тыс. граждан во время работы горячих линий в 2025 году</a>
+		<p> ... туристских, образовательных, транспортных услуг.
+
+Остальная часть звонков (5115) касалась вопросов вакцинации, профилактики гриппа и ОРВИ, ВИЧ-инфекции, КВЭ и других клещевых инфекций, качества и безопасности детских товаров, школьных принадлежностей, <b>новогодних</b> <b>подарков</b>, организации отдыха и оздоровления <b>детей</b>.</p>
+				<small>Изменен: 19.02.2026</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news_region/">Новости регионов</a></small><hr />
+			<a href="/about/info/news_region/news_details_region.php?ELEMENT_ID=31406&amp;sphrase_id=6322281">Итоги контроля Управления Роспотребнадзора по Республике Татарстан за <b>новогодними</b> мероприятиями</a>
+		<p> ... проб продуктов, готовых блюд, смывов с оборудования, инвентаря и рук персонала пищеблоков. Также было согласовано меню сухих пайков для питания <b>детей</b> в пути следования, горячие обеды и ужины для приезжающих.
+
+Внимание уделялось и формированию сладких <b>новогодних</b> <b>подарков</b> для <b>детей</b>, особенно для участников Республиканской <b>новогодней</b> елки: каждая кондитерская позиция в наборах сопровождалась декларацией соответствия и хранилась с соблюдением установленных требований.
+
+На особом контроле находились организации отдыха и оздоровления ... </p>
+				<small>Изменен: 13.01.2026</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news_region/">Новости регионов</a></small><hr />
+			<a href="/deyatelnost/zpp/?ELEMENT_ID=31367&amp;sphrase_id=6322281">Роспотребнадзор: на горячую линию по вопросам качества и безопасности детских товаров и выбора <b>новогодних</b> <b>подарков</b> поступило около 10 тыс. обращений</a>
+		<p> ... товаров и выбора <b>новогодних</b> <b>подарков</b>. Традиционная предновогодняя акция прошла во всех регионах Российской Федерации. Всего было проведено около 10 тыс. консультаций.
+
+Самой востребованной темой оказались вопросы о качестве и безопасности сладких <b>новогодних</b> <b>подарков</b> для <b>детей</b> – на эту тему пришлось 18,7% всех обращений. На втором месте по популярности – вопросы об организации и проведении праздничных <b>новогодних</b> мероприятий для <b>детей</b> – 18,6%, на третьем – о качестве и безопасности детской одежды – 10,7%.
+
+Кроме того,... </p>
+				<small>Изменен: 31.12.2025</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/deyatelnost/">Деятельность</a>&nbsp;/&nbsp;<a href="/deyatelnost/zpp/">Защита прав потребителей</a></small><hr />
+			<a href="/about/info/news_region/news_details_region.php?ELEMENT_ID=31325&amp;sphrase_id=6322281">Специалисты Управления Роспотребнадзора по Курганской области приняли участие в благотворительной акции «Добрый подарок»</a>
+		<p> ... благотворительной акции «Добрый подарок» в рамках <b>новогоднего</b> «Марафона добра».
+
+23 декабря сотрудники ведомства посетили Областной туберкулёзный детский санаторий в посёлке Лесные Горки Юргамышского муниципального округа. Для ребят были подготовлены <b>новогодние</b> <b>подарки</b> и, конечно, сладости.
+
+<b>Дети</b> и педагоги тепло встретили гостей. Малыши прочитали <b>новогодние</b> стихи, создав атмосферу искренней радости и праздничного ожидания. Такие встречи становятся для воспитанников настоящим праздником, наполняя их будни заботой, вниманием и поддержкой взрослых.... </p>
+				<small>Изменен: 23.12.2025</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news_region/">Новости регионов</a></small><hr />
+			<a href="/deyatelnost/zpp/?ELEMENT_ID=31273&amp;sphrase_id=6322281">Как выбрать безопасный и качественный сладкий <b>новогодний</b> подарок — советы Роспотребнадзора</a>
+		<p>В преддверии <b>новогодних</b> праздников Роспотребнадзор поясняет, на что следует обратить внимание, чтобы ...  ... аллергены – например, ядра абрикосовой косточки и арахис, которые не рекомендуется давать <b>детям</b>.
+
+По возможности избегайте сладостей с усилителями вкуса и аромата, синтетическими...  ... и ароматизаторами. Предпочтительны натуральные красители и ароматизаторы.
+
+Если в <b>подарке</b> есть игрушка, она должна быть упакована отдельно и предназначена для контакта... </p>
+				<small>Изменен: 14.12.2025</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/deyatelnost/">Деятельность</a>&nbsp;/&nbsp;<a href="/deyatelnost/zpp/">Защита прав потребителей</a></small><hr />
+			<a href="/about/info/news_region/news_details_region.php?ELEMENT_ID=29275&amp;sphrase_id=6322281">Более 216 тысяч москвичей проконсультировано специалистами Управления Роспотребнадзора по г. Москве по телефонам горячих линий за 2024 год</a>
+		<p> ... ВИЧ-инфекции, посвященная Всемирному дню борьбы со СПИДом;
+
+- по вопросам качества и безопасности детских товаров и выбору <b>новогодних</b> <b>подарков</b>;
+
+- по выявлению фактов реализации «аромаингаляторов для носа».
+
+Наибольшее количество обращений поступило в ходе ...  ... проведении профилактических прививок. Большое внимание в рамках консультирования уделялось последствиям отказов от иммунизации <b>детей</b> и нарушением в этом случае прав ребенка на жизнь и здоровье, обязательным требованиям к условиям и порядку проведения вакцинации.... </p>
+				<small>Изменен: 31.01.2025</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news_region/">Новости регионов</a></small><hr />
+			<a href="/about/info/news_region/news_details_region.php?ELEMENT_ID=29081&amp;sphrase_id=6322281">Сотрудники органов и учреждений Роспотребнадзора в Республике Бурятия посетили Центр социальной помощи семье и <b>детям</b></a>
+		<p> ... 
+
+В Центре социальной помощи проживает 39 <b>детей</b> в двух отделениях, которые находятся в с. Нижний Бургалтай и с. Оёр. Наши коллеги навестили ребят и пообщались с ними, узнали об их успехах и планах на будущее, поздравили с наступающим Новым годом. <b>Дети</b> подготовили целое представление – пели песни, танцевали, рассказывали стихотворения. Ребята получили сладкие <b>новогодние</b> <b>подарки</b>, настольные игры, которые их очень порадовали.  
+
+Всесторонняя помощь тем, кому она необходима – по-настоящему добрая традиция сотрудников органов и учреждений Роспотребнадзора по Республике Бурятия, которая обязательно будет продолжена!</p>
+				<small>Изменен: 28.12.2024</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news_region/">Новости регионов</a></small><hr />
+			<a href="/about/info/news_region/news_details_region.php?ELEMENT_ID=29078&amp;sphrase_id=6322281">Итоги «горячей линии» по качеству и безопасности детских товаров, выбору <b>новогодних</b> <b>подарков</b> в Республике Татарстан</a>
+		<p> ... детских товаров, <b>новогодних</b> <b>подарков</b> было задано относительно сладких <b>подарков</b> с игрушками (17%) и без игрушек (13%), а также по выбору карнавальной одежды, <b>новогодних</b> костюмов (15,6%): необходимые документы и маркировка, ограничения по содержимому <b>подарков</b>, состав ткани и т.д. 
+
+Среди общего количества консультаций по вопросам организации и проведения праздничных <b>новогодних</b> мероприятий для <b>детей</b> первые места заняли вопросы по организации и проведению праздничных <b>новогодних</b> мероприятий в образовательных (42%) и иных организациях (15%) для <b>детей</b>. Кроме того, активно задавались вопросы о перевозках организованных групп <b>детей</b> в период каникул ... </p>
+				<small>Изменен: 28.12.2024</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news_region/">Новости регионов</a></small><hr />
+			<a href="/about/info/news_region/news_details_region.php?ELEMENT_ID=29035&amp;sphrase_id=6322281">Сотрудники Роспотребнадзора в Республике Бурятия организовали предновогоднюю благотворительную акцию</a>
+		<p> ... игрушки.
+
+Также наши коллеги посетили Семейный дом фонда «Радость материнства». В доме воспитывается 10 приемных <b>детей</b> - все они дружны между собой, относятся с теплотой и уважением друг к другу. Специалисты пообщались с ребятами, вручили сладкие <b>подарки</b> и поздравили их с наступающими <b>новогодними</b> праздниками.
+
+<b>Дети</b> рассказали о своих увлечениях, о том, как они учатся, пели песни, читали стихи, и даже подготовили танцевальные выступления. Они были очень рады гостям, каждый из них вместе со сладким <b>подарком</b> получил частичку тепла и заботы.
+
+Мероприятия в рамках ... </p>
+				<small>Изменен: 23.12.2024</small><br />			<small>Путь:&nbsp;<a href="/">Главная</a>&nbsp;/&nbsp;<a href="/about/">Новостная лента</a>&nbsp;/&nbsp;<a href="/about/info/">Новости Роспотребнадзора</a>&nbsp;/&nbsp;<a href="/about/info/news_region/">Новости регионов</a></small><hr />
+		
+<div class="paginator"><p>Страницы: </p>
+<ul>
+
+
+	
+	
+	
+					<li class="selected">1</li>
+					
+					<li><a href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=2">2</a><li>
+					
+					<li><a href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=3">3</a><li>
+					
+					<li><a href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=4">4</a><li>
+					
+					<li><a href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=5">5</a><li>
+						
+			<a class="arrow" href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;PAGEN_1=2">&nbsp;</a>
+			
+
+
+</ul>
+</div>	<br />
+	<p>
+			<a href="/search/?q=%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B5+%D0%BF%D0%BE%D0%B4%D0%B0%D1%80%D0%BA%D0%B8+%D0%B4%D0%B5%D1%82%D1%8F%D0%BC&amp;where=&amp;how=r">Сортировать по релевантности</a>&nbsp;|&nbsp;<b>Отсортировано по дате</b>
+		</p>
+</div>
+ </div>
+      <div class="clr"></div>
+     </div>
+<div class="footer">
+	<div class="main">
+		<h3></h3>
+ <br>
+		<table style="margin-left:20px" width="95%">
+		<tbody>
+		<tr>
+			<td style="width:300px" valign="top">
+				<p>
+					 © «Федеральная служба по надзору <br>
+					 в сфере защиты прав потребителей <br>
+					 и благополучия человека» 2026				</p>
+				 <!-- <script type"text/javascript" src="https://gosmonitor.ru/widget.js?id=197"></script> -->
+			</td>
+			<td style="width:100px">
+				 <script type="text/javascript">
+       (function(d, t, p) {
+           var j = d.createElement(t); j.async = true; j.type = "text/javascript";
+           j.src = ("https:" == p ? "https:" : "http:") + "//stat.sputnik.ru/cnt.js";
+           var s = d.getElementsByTagName(t)[0]; s.parentNode.insertBefore(j, s);
+       })(document, "script", document.location.protocol);
+    </script>
+			</td>
+			<td valign="top">
+				<p>
+ <strong>Почтовый адрес:</strong><br>
+					 Вадковский переулок дом 18, <br>
+					 строение 5 и 7, г. Москва, 127994
+				</p>
+				<p>
+ <a href="/region/contact.php">Контакты</a>
+				</p>
+			</td>
+			<td valign="top">
+				<p>
+ <strong>Телефон для справок</strong>:<br>
+					 8 (499) 973-26-90<br>
+ <strong><a href="/feedback/esia/index.php">Электронная почта</a></strong><a href="/feedback/esia/index.php"><br>
+ </a>
+				</p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="4">
+ <br>
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<p>
+ <br>
+					 <!-- <a href="/feedback/support.php" target="_blank">Техническая поддержка</a></p></td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    </tr> -->
+				</p>
+			</td>
+		</tr>
+		</tbody>
+		</table>
+	</div>
+</div>
+<div class="clear">
+</div>
+<div class="pre-cache-images">
+</div>
+ <script type="text/javascript">
+	 var mkgu_widget_param = { au : '10000001082', color: '#FF0000' };
+</script>
+<!--<script type="text/javascript" src="https://vashkontrol.ru/widget/mkgu_widget.js"></script>-->
+
+<!-- Yandex.Metrika informer -->
+<a href="https://metrika.yandex.ru/stat/?id=86160848&amp;from=informer"
+target="_blank" rel="nofollow"><img src="https://informer.yandex.ru/informer/86160848/3_0_FFFFFFFF_EFEFEFFF_0_uniques"
+style="width:88px; height:31px; border:0;" alt="Яндекс.Метрика" title="Яндекс.Метрика: данные за сегодня (просмотры, визиты и уникальные посетители)" class="ym-advanced-informer" data-cid="86160848" data-lang="ru" /></a>
+<!-- /Yandex.Metrika informer -->
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript" >
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(86160848, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/86160848" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->

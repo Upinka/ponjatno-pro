@@ -5022,5 +5022,18 @@
   "cover": "igry-fevralya-2027.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b3276b44704d728435054fc",
+  "title": "База IMEI с 1 апреля 2027 года: кого затронет регистрация и что проверить",
+  "chars": 19342,
+  "cover_id": "6b3276c22e055d32d145a23a",
+  "draft_tags": [],
+  "article": "content\\dom-i-byt\\imei-baza-2027-registraciya-smartfona.md",
+  "slug": "imei-baza-2027-registraciya-smartfona",
+  "tags": "IMEI, регистрация смартфонов, Госуслуги, мобильная связь, 2027",
+  "cover": "imei-baza-2027-registraciya-smartfona.jpg",
+  "rubric": "dom-i-byt",
+  "priority": 1
  }
 ]
