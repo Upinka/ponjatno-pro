@@ -27,7 +27,11 @@
   "tags": "новости, общество, армия, призыв, 2027",
   "cover": "prizyv-2027-286-tysyach.jpg",
   "rubric": "novosti",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-28T08:01:18+03:00",
+  "url": "",
+  "slot": "2026-12-28 08:01"
  },
  {
   "pubid": "6b2fcc1a4704d72843f859a9",
@@ -4898,5 +4902,18 @@
   "published_at": "2026-12-27T22:01:27+03:00",
   "url": "",
   "slot": "2026-12-27 22:01"
+ },
+ {
+  "pubid": "6b31ec3f4e14e35d8b9a895b",
+  "title": "ИИ-гиганты притормозили обучение моделей: что это значит для нас",
+  "chars": 13723,
+  "cover_id": "6b31ec4d28e5e74ab192e24f",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\ii-pauza-bezopasnost.md",
+  "slug": "ii-pauza-bezopasnost",
+  "tags": "Anthropic, нейросети, безопасность ИИ, регулирование ИИ, технологии",
+  "cover": "ii-pauza-bezopasnost.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]

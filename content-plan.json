@@ -589,8 +589,11 @@
       "title": "Как найти первых клиентов, если есть только портфолио",
       "rubric": "rabota-i-dohod",
       "angle": "каналы, письма, тестовые задачи",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-28T08:02:29",
+      "slot": "morning",
+      "day": "2026-12-28"
     },
     {
       "slug": "peregovory-o-zarplate",
@@ -1178,7 +1181,7 @@
       "title": "ИИ-гиганты притормозили обучение моделей: что это значит для нас",
       "rubric": "ii-instrumenty",
       "angle": "пауза на 14 дней, риски самообучения, доступность сервисов",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-28T07:40:46",
       "slot": "morning",
@@ -3485,5 +3488,5 @@
       "day": "2026-12-28"
     }
   ],
-  "updated": "2026-12-28T07:40:46"
+  "updated": "2026-12-28T08:02:29"
 }

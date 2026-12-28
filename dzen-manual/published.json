@@ -5524,5 +5524,23 @@
   "cover": true,
   "cover_id": "6b31d1ae4e14e35d8b7a6c68",
   "cover_image": "pub_6b31d1a328e5e74ab170e9f5_6b31d1ae4e14e35d8b7a6c68"
+ },
+ "6b31d397b0407d66f999970b": {
+  "pubid": "6b31d397b0407d66f999970b",
+  "title": "Призыв в 2027 году: указ подписан, 286 тысяч срочников — сроки и правила",
+  "slug": "prizyv-2027-286-tysyach",
+  "article": "content\\novosti\\prizyv-2027-286-tysyach.md",
+  "url": "",
+  "published_at": "2026-12-28T08:01:18+03:00",
+  "slot": "2026-12-28 08:01",
+  "tags": [],
+  "chars": 9053,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b31d397.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b31d3a33d6df00f138e7be7",
+  "cover_image": "pub_6b31d397b0407d66f999970b_6b31d3a33d6df00f138e7be7"
  }
 }
