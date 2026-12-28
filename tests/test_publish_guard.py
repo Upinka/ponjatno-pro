@@ -17,6 +17,15 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import dzen_publish_api as pub  # noqa: E402
+import publish_to_channel as channel  # noqa: E402
+
+
+class ChannelTextTests(unittest.TestCase):
+    def test_plain_text_drops_markdown_code_backticks(self) -> None:
+        html = "<p>В документации `qwen4-max` указан контекст 1 млн токенов.</p>"
+        self.assertEqual(channel.plain(html),
+                         "В документации qwen4-max указан контекст 1 млн токенов.")
+        self.assertNotIn("`", channel.plain(html))
 
 
 class TitleTests(unittest.TestCase):

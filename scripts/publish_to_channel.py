@@ -108,6 +108,9 @@ def plain(html: str) -> str:
                 .replace("&laquo;", "«").replace("&raquo;", "»")
                 .replace("&mdash;", "—").replace("&quot;", '"'))
     text = text.replace("**", "").replace("__", "").replace("##", "")
+    # Обратные кавычки вокруг inline-кода — тоже Markdown, а не часть текста.
+    # В Telegram отправляется обычный текст, поэтому оставляем только содержимое.
+    text = text.replace("`", "")
     text = re.sub(r"(?m)(?:^|\s)#{1,6}\s", " ", text)
     text = text.replace("", "")
     text = re.sub(r"[ \t]+", " ", text)
