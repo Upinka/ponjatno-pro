@@ -4914,7 +4914,11 @@
   "tags": "Anthropic, нейросети, безопасность ИИ, регулирование ИИ, технологии",
   "cover": "ii-pauza-bezopasnost.jpg",
   "rubric": "ii-instrumenty",
-  "priority": 2
+  "priority": 2,
+  "status": "published",
+  "published_at": "2026-12-28T10:31:17+03:00",
+  "url": "",
+  "slot": "2026-12-28 10:31"
  },
  {
   "pubid": "6b31f0a212da56271da5173c",
@@ -4940,6 +4944,10 @@
   "tags": "авто, парковки, штрафы, законы, транспорт",
   "cover": "parkovka-otsrochka-2027.jpg",
   "rubric": "karta-i-put",
-  "priority": 1
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-28T09:31:22+03:00",
+  "url": "",
+  "slot": "2026-12-28 09:31"
  }
 ]

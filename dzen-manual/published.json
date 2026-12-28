@@ -5542,5 +5542,41 @@
   "cover": true,
   "cover_id": "6b31d3a33d6df00f138e7be7",
   "cover_image": "pub_6b31d397b0407d66f999970b_6b31d3a33d6df00f138e7be7"
+ },
+ "6b31fd58092f3f3093f6c8f2": {
+  "pubid": "6b31fd58092f3f3093f6c8f2",
+  "title": "Оплата парковки с отсрочкой: кого избавят от штрафа",
+  "slug": "parkovka-otsrochka-2027",
+  "article": "content\\karta-i-put\\parkovka-otsrochka-2027.md",
+  "url": "",
+  "published_at": "2026-12-28T09:31:22+03:00",
+  "slot": "2026-12-28 09:31",
+  "tags": [],
+  "chars": 20337,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b31fd58.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b31fd6244c5a848887d3add",
+  "cover_image": "pub_6b31fd58092f3f3093f6c8f2_6b31fd6244c5a848887d3add"
+ },
+ "6b31ec3f4e14e35d8b9a895b": {
+  "pubid": "6b31ec3f4e14e35d8b9a895b",
+  "title": "ИИ-гиганты притормозили обучение моделей: что это значит для нас",
+  "slug": "ii-pauza-bezopasnost",
+  "article": "content\\ii-instrumenty\\ii-pauza-bezopasnost.md",
+  "url": "",
+  "published_at": "2026-12-28T10:31:17+03:00",
+  "slot": "2026-12-28 10:31",
+  "tags": [],
+  "chars": 13723,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-6b31ec3f.png",
+  "source": "already",
+  "cover": true,
+  "cover_id": "6b31ec4d28e5e74ab192e24f",
+  "cover_image": "pub_6b31ec3f4e14e35d8b9a895b_6b31ec4d28e5e74ab192e24f"
  }
 }
