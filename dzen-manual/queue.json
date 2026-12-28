@@ -4928,5 +4928,18 @@
   "cover": "kak-najti-klientov-portfolio.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b31fd58092f3f3093f6c8f2",
+  "title": "Оплата парковки с отсрочкой: кого избавят от штрафа",
+  "chars": 20337,
+  "cover_id": "6b31fd6244c5a848887d3add",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\parkovka-otsrochka-2027.md",
+  "slug": "parkovka-otsrochka-2027",
+  "tags": "авто, парковки, штрафы, законы, транспорт",
+  "cover": "parkovka-otsrochka-2027.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
