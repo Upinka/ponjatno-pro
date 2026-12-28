@@ -1,0 +1,3461 @@
+{
+  "version": 1,
+  "comment": "Банк тем для ежедневных публикаций. status: new | in_progress | done. Скрипт scripts/next_topic.py берёт первую new.",
+  "topics": [
+    {
+      "slug": "chek-list-pered-pokupkoj-tehniki",
+      "title": "Чек-лист перед покупкой бытовой техники: 8 вопросов",
+      "rubric": "dom-i-byt",
+      "angle": "как не переплатить за функции, которыми не пользуются",
+      "status": "done",
+      "taken_at": "2026-11-25T20:00:07",
+      "slot": "evening",
+      "day": "2026-11-25"
+    },
+    {
+      "slug": "kak-otvetit-na-vopros-o-zarplate",
+      "title": "Как отвечать на вопрос о зарплате на собеседовании",
+      "rubric": "rabota-i-dohod",
+      "angle": "называть цифру, не теряя оффер; вилка и аргументы",
+      "status": "done",
+      "taken_at": "2026-11-24T15:00:09",
+      "slot": "midday",
+      "day": "2026-11-24"
+    },
+    {
+      "slug": "gde-nejroset-vret-v-medicine",
+      "title": "Нейросеть и здоровье: где ответ модели опасен",
+      "rubric": "ii-instrumenty",
+      "angle": "какие вопросы задавать можно, а какие нельзя",
+      "status": "done",
+      "taken_at": "2026-11-24T20:00:17",
+      "slot": "evening",
+      "day": "2026-11-24"
+    },
+    {
+      "slug": "protechka-v-kvartire-chto-delat",
+      "title": "Протечка в квартире: порядок действий за 10 минут",
+      "rubric": "dom-i-byt",
+      "angle": "перекрыть, снять на видео, кто платит",
+      "status": "done",
+      "taken_at": "2026-11-26T15:00:05",
+      "slot": "midday",
+      "day": "2026-11-26"
+    },
+    {
+      "slug": "avtozimoj-progress",
+      "title": "Машина не заводится в мороз: 6 шагов по порядку",
+      "rubric": "karta-i-put",
+      "angle": "от аккумулятора до эвакуатора",
+      "status": "done",
+      "taken_at": "2026-11-23T08:24:47",
+      "slot": "morning",
+      "day": "2026-11-23"
+    },
+    {
+      "slug": "samozanyatost-pervye-shagi",
+      "title": "Самозанятость: как оформить и что это меняет",
+      "rubric": "rabota-i-dohod",
+      "angle": "налоги, чеки, лимиты, когда переходить на ИП",
+      "status": "done",
+      "taken_at": "2026-11-25T05:00:05",
+      "slot": "morning",
+      "day": "2026-11-25"
+    },
+    {
+      "slug": "nejroset-dlja-dokumentov",
+      "title": "Нейросеть для документов: договор, инструкция, квитанция",
+      "rubric": "ii-instrumenty",
+      "angle": "как разобрать PDF и не потерять смысл",
+      "status": "done",
+      "taken_at": "2026-11-25T15:00:06",
+      "slot": "midday",
+      "day": "2026-11-25"
+    },
+    {
+      "slug": "kak-chitat-dogovor-arendy",
+      "title": "Как читать договор аренды: 7 пунктов, которые важны",
+      "rubric": "dom-i-byt",
+      "angle": "залог, ремонт, расторжение, коммуналка",
+      "status": "done",
+      "taken_at": "2026-11-27T05:00:05",
+      "slot": "morning",
+      "day": "2026-11-27"
+    },
+    {
+      "slug": "rashod-topliva-prichiny",
+      "title": "Расход топлива вырос: 8 причин и что проверить",
+      "rubric": "karta-i-put",
+      "angle": "от шин до датчиков, с ценами",
+      "status": "done",
+      "taken_at": "2026-11-26T20:00:17",
+      "slot": "evening",
+      "day": "2026-11-26"
+    },
+    {
+      "slug": "kak-ne-vygoret-na-udalenke",
+      "title": "Как не выгореть, работая из дома",
+      "rubric": "rabota-i-dohod",
+      "angle": "границы дня, место работы, признаки выгорания",
+      "status": "done",
+      "taken_at": "2026-11-28T20:00:09",
+      "slot": "evening",
+      "day": "2026-11-28"
+    },
+    {
+      "slug": "besplatnye-ii-servisy-kotorye-stoit-probovat",
+      "title": "7 бесплатных ИИ-сервисов, которые реально полезны",
+      "rubric": "ii-instrumenty",
+      "angle": "что дает бесплатный тариф и где ловушка",
+      "status": "done",
+      "taken_at": "2026-11-26T05:00:05",
+      "slot": "morning",
+      "day": "2026-11-26"
+    },
+    {
+      "slug": "hranenie-veshhej-sistema",
+      "title": "Хранение вещей: система, при которой ничего не теряется",
+      "rubric": "dom-i-byt",
+      "angle": "зоны, подписи, ревизия раз в сезон",
+      "status": "done",
+      "taken_at": "2026-12-19T05:00:06",
+      "slot": "morning",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "shiny-kogda-menjat",
+      "title": "Шины: когда менять и как хранить до следующего сезона",
+      "rubric": "karta-i-put",
+      "angle": "остаток протектора, маркировка, хранение",
+      "status": "done",
+      "taken_at": "2026-11-27T15:00:06",
+      "slot": "midday",
+      "day": "2026-11-27"
+    },
+    {
+      "slug": "kak-prodat-veshhi-na-avito",
+      "title": "Как продать ненужные вещи на Авито: 6 шагов",
+      "rubric": "rabota-i-dohod",
+      "angle": "фото, цена, описание, безопасность сделки",
+      "status": "done",
+      "taken_at": "2026-12-23T11:21:45",
+      "slot": "midday",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "ii-dlja-uchenby",
+      "title": "Нейросеть в учёбе: как объяснить себе тему за 20 минут",
+      "rubric": "ii-instrumenty",
+      "angle": "три режима объяснения и проверка понимания",
+      "status": "new"
+    },
+    {
+      "slug": "kak-vybrat-stiralnuju-mashinu",
+      "title": "Как выбрать стиральную машину: 6 важных параметров",
+      "rubric": "dom-i-byt",
+      "angle": "загрузка, отжим, класс, гарантия сервиса",
+      "status": "done",
+      "taken_at": "2026-12-19T07:30:29",
+      "slot": "morning",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "osago-kasko-chto-nuzhno",
+      "title": "ОСАГО и КАСКО: как не купить лишнего",
+      "rubric": "karta-i-put",
+      "angle": "что реально покрывает и где переплата",
+      "status": "done",
+      "taken_at": "2026-11-28T05:00:06",
+      "slot": "morning",
+      "day": "2026-11-28"
+    },
+    {
+      "slug": "kak-podnjat-cenu-bez-poteri-klientov",
+      "title": "Как поднять цену в два раза без потери клиентов",
+      "rubric": "rabota-i-dohod",
+      "angle": "поэтапный рост, новые услуги, речь о цене",
+      "status": "done",
+      "taken_at": "2026-12-24T07:57:32",
+      "slot": "morning",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "privatnost-v-chat-botah",
+      "title": "Приватность в чат-ботах: какие данные нельзя отправлять",
+      "rubric": "ii-instrumenty",
+      "angle": "персональные данные, документы, рабочие тайны",
+      "status": "done",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "privatnost-v-chat-botah-kakie-dannye-nelzya"
+    },
+    {
+      "slug": "kvartira-k-zime",
+      "title": "Квартира к зиме: окна, отопление, влажность",
+      "rubric": "dom-i-byt",
+      "angle": "подготовка без ремонта и лишних трат",
+      "status": "done",
+      "taken_at": "2026-12-19T07:41:12",
+      "slot": "morning",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "pokupka-bu-avto-proverki",
+      "title": "Покупка б/у машины: 10 проверок без сервиса",
+      "rubric": "karta-i-put",
+      "angle": "документы, кузов, пробег, тест-драйв",
+      "status": "new"
+    },
+    {
+      "slug": "kak-vesti-zhurnal-dohodov",
+      "title": "Журнал доходов и расходов: простая система на 15 минут в неделю",
+      "rubric": "rabota-i-dohod",
+      "angle": "таблица, категории, раз в неделю",
+      "status": "done",
+      "taken_at": "2026-12-27T07:30:58",
+      "slot": "morning",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "ii-dlja-foto-i-video",
+      "title": "Нейросети для фото и видео: что законно, а что нет",
+      "rubric": "ii-instrumenty",
+      "angle": "права, чужие лица, коммерческое использование",
+      "status": "new"
+    },
+    {
+      "slug": "domashnjaja-aptechka",
+      "title": "Домашняя аптечка: что должно быть и что просрочено",
+      "rubric": "dom-i-byt",
+      "angle": "базовый состав, сроки, хранение",
+      "status": "done",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "domashnyaya-aptechka-chto-dolzhno-byt"
+    },
+    {
+      "slug": "dalnaja-poezdka-s-detmi",
+      "title": "Дальняя поездка с детьми: что взять и как спланировать",
+      "rubric": "karta-i-put",
+      "angle": "остановки, еда, развлечения, безопасность",
+      "status": "new"
+    },
+    {
+      "slug": "chernaja-pjatnica-falshivye-skidki",
+      "title": "Чёрная пятница: 6 признаков фальшивой скидки",
+      "rubric": "dom-i-byt",
+      "angle": "как проверить цену и не купить ненужное",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-11-30T20:00:06",
+      "slot": "evening",
+      "day": "2026-11-30"
+    },
+    {
+      "slug": "novogodnij-bjudzhet",
+      "title": "Новогодний бюджет: сколько отложить и как не уйти в кредит",
+      "rubric": "rabota-i-dohod",
+      "angle": "план расходов на праздники и подарки",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-11-29T15:00:07",
+      "slot": "midday",
+      "day": "2026-11-29"
+    },
+    {
+      "slug": "trinadcataja-zarplata-kuda-det",
+      "title": "Тринадцатая зарплата: куда деть, чтобы не растворилась",
+      "rubric": "rabota-i-dohod",
+      "angle": "порядок приоритетов: долги, резерв, покупки",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-11-30T05:00:06",
+      "slot": "morning",
+      "day": "2026-11-30"
+    },
+    {
+      "slug": "pochemu-vyrosla-kvitanciya-otoplenie",
+      "title": "Почему выросла квитанция за отопление и что проверить",
+      "rubric": "dom-i-byt",
+      "angle": "норматив, общедомовой счётчик, перерасчёт",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-05T01:49:04",
+      "slot": "evening",
+      "day": "2026-12-05"
+    },
+    {
+      "slug": "shiny-2026-markirovka",
+      "title": "Шины 2026: что изменилось в маркировке и на что смотреть",
+      "rubric": "karta-i-put",
+      "angle": "маркировка, сезонность, требования",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-06T20:00:03",
+      "slot": "evening",
+      "day": "2026-12-06"
+    },
+    {
+      "slug": "chto-novogo-v-nejrosetjah-za-mesjac",
+      "title": "Что нового в нейросетях за месяц: 5 изменений для быта",
+      "rubric": "ii-instrumenty",
+      "angle": "обзор изменений без хайпа",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-11-29T20:00:08",
+      "slot": "evening",
+      "day": "2026-11-29"
+    },
+    {
+      "slug": "ii-agenty-chto-jeto",
+      "title": "ИИ-агенты: чем отличаются от чат-ботов и зачем это вам",
+      "rubric": "ii-instrumenty",
+      "angle": "агент vs чат, примеры задач, риски",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-11-30T15:00:05",
+      "slot": "midday",
+      "day": "2026-11-30"
+    },
+    {
+      "slug": "podarki-bez-pereplaty",
+      "title": "Подарки без переплаты: 7 идей до 2000 рублей",
+      "rubric": "dom-i-byt",
+      "angle": "подарки, которые не выбрасывают",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-05T01:51:53",
+      "slot": "evening",
+      "day": "2026-12-05"
+    },
+    {
+      "slug": "udaljonka-2026-chto-izmenilos",
+      "title": "Удалёнка в 2026: что изменилось на рынке",
+      "rubric": "rabota-i-dohod",
+      "angle": "ставки, требования, конкуренция",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-05T01:52:37",
+      "slot": "morning",
+      "day": "2026-12-05"
+    },
+    {
+      "slug": "holodilnik-zimoj-na-balkone",
+      "title": "Холодильник зимой на балконе: почему это плохая идея",
+      "rubric": "dom-i-byt",
+      "angle": "температурные режимы и гарантия",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-05T20:00:03",
+      "slot": "evening",
+      "day": "2026-12-05"
+    },
+    {
+      "slug": "gta-6-pervye-dni-chto-delat",
+      "title": "GTA 6: что делать в первые дни после релиза",
+      "rubric": "igry",
+      "angle": "порядок действий, настройки, на что не тратить время",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-11-24T05:00:05",
+      "slot": "morning",
+      "day": "2026-11-24"
+    },
+    {
+      "slug": "gta-6-bez-spojlerov",
+      "title": "Как играть в GTA 6 без спойлеров: 6 правил",
+      "rubric": "igry",
+      "angle": "настройки соцсетей, стримы, случайные подсказки",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-11-27T20:00:07",
+      "slot": "evening",
+      "day": "2026-11-27"
+    },
+    {
+      "slug": "igry-zimy-2026-relizy",
+      "title": "Игры зимы 2026: главные релизы и на что смотреть",
+      "rubric": "igry",
+      "angle": "обзор без рейтингов и хайпа",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-11-28T15:00:06",
+      "slot": "midday",
+      "day": "2026-11-28"
+    },
+    {
+      "slug": "kak-vybrat-igru-na-vyhodnye",
+      "title": "Как выбрать игру на выходные и не бросить через час",
+      "rubric": "igry",
+      "angle": "длина, жанр, порог входа",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-11-29T05:00:06",
+      "slot": "morning",
+      "day": "2026-11-29"
+    },
+    {
+      "slug": "skolko-stoit-igrat-legalno",
+      "title": "Сколько стоит играть легально: подписки, распродажи, регионы",
+      "rubric": "igry",
+      "angle": "где переплата, где экономия",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T17:00:15",
+      "slot": "evening",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "muzyka-kak-slushat-albomy",
+      "title": "Как слушать альбомы целиком в эпоху плейлистов",
+      "rubric": "muzyka",
+      "angle": "ритуал, внимание, выбор альбома",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T17:47:20",
+      "slot": "evening",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "muzyka-domashnij-zvuk",
+      "title": "Домашний звук: что сначала — колонки или наушники",
+      "rubric": "muzyka",
+      "angle": "приоритеты трат и акустика комнаты",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-26T18:45:04",
+      "slot": "evening",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "muzyka-gde-iskat-novoe",
+      "title": "Где искать новую музыку: 7 способов кроме рекомендаций",
+      "rubric": "muzyka",
+      "angle": "рубрики, лейблы, радио, живые записи",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-27T18:07:39",
+      "slot": "evening",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "muzyka-koncerty-2026",
+      "title": "Концерты в 2026: на что смотреть и как не переплатить",
+      "rubric": "muzyka",
+      "angle": "перепродажа, акустика зала, время покупки",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-20T17:18:48",
+      "slot": "evening",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "muzyka-kak-podderzhat-artista",
+      "title": "Как поддержать любимого артиста деньгами напрямую",
+      "rubric": "muzyka",
+      "angle": "Bandcamp, мерч, билеты, подписки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-odeyalo",
+      "title": "Как выбрать одеяло: вес, наполнитель и температура в спальне",
+      "rubric": "dom-i-byt",
+      "angle": "без переплаты за «эко» и «антибактериальное»",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-06T15:00:04",
+      "slot": "midday",
+      "day": "2026-12-06"
+    },
+    {
+      "slug": "zimnee-uteplenie-okon",
+      "title": "Утепление окон на зиму: что реально работает",
+      "rubric": "dom-i-byt",
+      "angle": "ленты, плёнки и когда нужен мастер",
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "uteplenie-okon-zimoj-chto-rabotaet"
+    },
+    {
+      "slug": "plesen-v-vannoj",
+      "title": "Плесень в ванной: почему возвращается и как убрать навсегда",
+      "rubric": "dom-i-byt",
+      "angle": "влажность, вентиляция, обработка",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T07:50:21",
+      "slot": "morning",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "kak-vybrat-plitku",
+      "title": "Как выбрать плитку для кухни: 6 параметров",
+      "rubric": "dom-i-byt",
+      "angle": "износ, уход, цена за метр",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T07:56:37",
+      "slot": "morning",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "hranenie-ovoshhej-zimoj",
+      "title": "Хранение овощей зимой в квартире и на балконе",
+      "rubric": "dom-i-byt",
+      "angle": "температура, влажность, ошибки",
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "hranenie-ovoshhej-zimoj-kvartira-balkon"
+    },
+    {
+      "slug": "nakip-v-chajnike",
+      "title": "Накипь в чайнике: чем убрать и почему она возвращается",
+      "rubric": "dom-i-byt",
+      "angle": "лимонная кислота, фильтры, жёсткость воды",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T08:06:44",
+      "slot": "morning",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "novogodnie-girlandy-bezopasnost",
+      "title": "Новогодние гирлянды: как не устроить пожар",
+      "rubric": "dom-i-byt",
+      "angle": "мощность, блок питания, правила",
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "novogodnie-girlyandy-bez-pozhara"
+    },
+    {
+      "slug": "remont-kraski-sten",
+      "title": "Покраска стен своими руками: что купить и как не испортить",
+      "rubric": "dom-i-byt",
+      "angle": "грунт, валики, слои",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T08:14:39",
+      "slot": "morning",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "kak-prosit-povyshenie",
+      "title": "Как просить повышение: разговор, к которому готовятся заранее",
+      "rubric": "rabota-i-dohod",
+      "angle": "аргументы, цифры, момент",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-27T11:01:11",
+      "slot": "midday",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "novogodnjaja-podrabotka",
+      "title": "Подработка в декабре: где реально платят перед праздниками",
+      "rubric": "rabota-i-dohod",
+      "angle": "сферы, ставки, график",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-05T05:00:03",
+      "slot": "morning",
+      "day": "2026-12-05"
+    },
+    {
+      "slug": "rezjume-2027",
+      "title": "Резюме в 2027: что убрать, что добавить",
+      "rubric": "rabota-i-dohod",
+      "angle": "формат, ключевые слова, ИИ",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-08T20:00:13",
+      "slot": "evening",
+      "day": "2026-12-08"
+    },
+    {
+      "slug": "nalogovyj-vychet-za-obuchenie",
+      "title": "Налоговый вычет за обучение: как вернуть часть денег",
+      "rubric": "rabota-i-dohod",
+      "angle": "кто может, документы, сроки",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-09T15:00:04",
+      "slot": "midday",
+      "day": "2026-12-09"
+    },
+    {
+      "slug": "kak-najti-klientov-portfolio",
+      "title": "Как найти первых клиентов, если есть только портфолио",
+      "rubric": "rabota-i-dohod",
+      "angle": "каналы, письма, тестовые задачи",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "peregovory-o-zarplate",
+      "title": "Переговоры о зарплате: что говорить про вилку",
+      "rubric": "rabota-i-dohod",
+      "angle": "формулировки, пауза, отказ",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "podarki-kollegam-bjudzhet",
+      "title": "Подарки коллегам: как уложиться в бюджет и не попасть в неловкость",
+      "rubric": "rabota-i-dohod",
+      "angle": "суммы, формат, этикет",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-05T02:01:11",
+      "slot": "manual",
+      "day": "2026-12-05"
+    },
+    {
+      "slug": "udalennaja-vakansija-proverka",
+      "title": "Как проверить удалённую вакансию на обман",
+      "rubric": "rabota-i-dohod",
+      "angle": "красные флаги, тестовые задания",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ii-dlja-planirovanija",
+      "title": "ИИ для планирования недели: что работает, а что нет",
+      "rubric": "ii-instrumenty",
+      "angle": "сценарии, ограничения, шаблоны",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-proverit-tekst-ii",
+      "title": "Как понять, что текст написан нейросетью",
+      "rubric": "ii-instrumenty",
+      "angle": "признаки, детекторы, пределы точности",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-05T01:51:47",
+      "slot": "midday",
+      "day": "2026-12-05"
+    },
+    {
+      "slug": "ii-dlja-jazykov",
+      "title": "ИИ для изучения языка: где помогает, а где мешает",
+      "rubric": "ii-instrumenty",
+      "angle": "практика, ошибки, интервалы",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "nejroset-dlja-biznesa-kartinki",
+      "title": "Генерация картинок для бизнеса: права и ограничения",
+      "rubric": "ii-instrumenty",
+      "angle": "лицензии, товарные знаки, стиль",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-05T15:00:03",
+      "slot": "midday",
+      "day": "2026-12-05"
+    },
+    {
+      "slug": "bezopasnyj-zapros",
+      "title": "Безопасный запрос к модели: что не стоит отправлять",
+      "rubric": "ii-instrumenty",
+      "angle": "данные, документы, рабочие тайны",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ii-perevody",
+      "title": "ИИ-переводы: когда хватит модели, а когда нужен человек",
+      "rubric": "ii-instrumenty",
+      "angle": "контекст, термины, проверка",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "servisy-dlja-vstrech",
+      "title": "Сервисы расшифровки встреч: что выбрать",
+      "rubric": "ii-instrumenty",
+      "angle": "точность, приватность, цена",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-06T05:00:02",
+      "slot": "morning",
+      "day": "2026-12-06"
+    },
+    {
+      "slug": "ii-agenty-2027",
+      "title": "ИИ-агенты в 2027: что реально умеют",
+      "rubric": "ii-instrumenty",
+      "angle": "агент vs чат, примеры, риски",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-10T15:00:03",
+      "slot": "midday",
+      "day": "2026-12-10"
+    },
+    {
+      "slug": "zimnjaja-doroga",
+      "title": "Зимняя дорога: 8 правил, которые спасают",
+      "rubric": "karta-i-put",
+      "angle": "дистанция, торможение, шины",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-07T15:00:05",
+      "slot": "midday",
+      "day": "2026-12-07"
+    },
+    {
+      "slug": "vybor-zimnej-reziny",
+      "title": "Как выбрать зимнюю резину: шипы или липучка",
+      "rubric": "karta-i-put",
+      "angle": "климат, пробег, цена",
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "shipy-ili-lipuchka-kak-vybrat"
+    },
+    {
+      "slug": "dalnjaja-poezdka-zimoj",
+      "title": "Дальняя поездка зимой: что взять и как ехать",
+      "rubric": "karta-i-put",
+      "angle": "трасса, ночёвка, аварийный набор",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-08T05:00:12",
+      "slot": "morning",
+      "day": "2026-12-08"
+    },
+    {
+      "slug": "chto-delat-pri-dtp",
+      "title": "Что делать при ДТП: порядок действий по шагам",
+      "rubric": "karta-i-put",
+      "angle": "европротокол, ГИБДД, страховая",
+      "status": "done",
+      "tag": "evergreen",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "chto-delat-pri-dtp-poryadok-dejstvij"
+    },
+    {
+      "slug": "prodazha-avto-samostojatelno",
+      "title": "Продажа машины самостоятельно: как не потерять в цене",
+      "rubric": "karta-i-put",
+      "angle": "фото, объявление, торг, безопасность",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "proverka-avto-pered-pokupkoj",
+      "title": "Проверка машины перед покупкой: 10 пунктов",
+      "rubric": "karta-i-put",
+      "angle": "кузов, документы, тест-драйв",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "avtopravila-2027",
+      "title": "Что меняется для водителей в 2027 году",
+      "rubric": "karta-i-put",
+      "angle": "штрафы, техосмотр, нововведения",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-11T05:00:04",
+      "slot": "morning",
+      "day": "2026-12-11"
+    },
+    {
+      "slug": "ehkonomija-topliva",
+      "title": "Экономия топлива: что работает, а что миф",
+      "rubric": "karta-i-put",
+      "angle": "стиль езды, шины, обслуживание",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "gta-6-posle-prohozhdenija",
+      "title": "GTA 6 после финала: чем заняться в Леониде",
+      "rubric": "igry",
+      "angle": "активности, коллекции, режимы",
+      "status": "done",
+      "tag": "trend"
+    },
+    {
+      "slug": "igry-korotkie-sessii",
+      "title": "Игры на 20–30 минут: что выбрать для короткой сессии",
+      "rubric": "igry",
+      "angle": "жанры, прогресс, цена",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T17:02:35",
+      "slot": "evening",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "mikrotransakcii",
+      "title": "Микротранзакции: как не потратить лишнего",
+      "rubric": "igry",
+      "angle": "баттлпассы, лутбоксы, бюджет",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T17:05:00",
+      "slot": "evening",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "podarochnye-karty-steam",
+      "title": "Подарочные карты и распродажи: как экономить",
+      "rubric": "igry",
+      "angle": "регионы, скидки, возврат",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-07T20:00:05",
+      "slot": "evening",
+      "day": "2026-12-07"
+    },
+    {
+      "slug": "igry-dlja-detej",
+      "title": "Игры для детей: на что смотреть родителям",
+      "rubric": "igry",
+      "angle": "возраст, онлайн, покупки",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T17:07:03",
+      "slot": "evening",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "vybor-konsoli-2027",
+      "title": "Какую консоль выбрать в 2027 году",
+      "rubric": "igry",
+      "angle": "эксклюзивы, цена, подписка",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-08T15:00:12",
+      "slot": "midday",
+      "day": "2026-12-08"
+    },
+    {
+      "slug": "prohozhdenie-vdvoem",
+      "title": "Игры для двоих: как выбрать и не поссориться",
+      "rubric": "igry",
+      "angle": "кооп, сложность, время",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T11:00:13",
+      "slot": "midday",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "novogodnie-plejlisty",
+      "title": "Новогодние плейлисты: как собрать, чтобы не надоело",
+      "rubric": "muzyka",
+      "angle": "структура, длительность, повторы",
+      "status": "done",
+      "tag": "season",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "novogodnie-plejlisty-kak-sobrat"
+    },
+    {
+      "slug": "muzyka-v-doroge",
+      "title": "Музыка в дороге: что работает в дальней поездке",
+      "rubric": "muzyka",
+      "angle": "фон, усталость, безопасность",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "muzyka-dlja-sna",
+      "title": "Музыка для сна: что помогает, а что мешает",
+      "rubric": "muzyka",
+      "angle": "громкость, темп, привычка",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-kolonku",
+      "title": "Как выбрать колонку для дома: 6 параметров",
+      "rubric": "muzyka",
+      "angle": "комната, мощность, подключение",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "muzykalnye-podpiski-2027",
+      "title": "Музыкальные подписки в 2027: что изменилось",
+      "rubric": "muzyka",
+      "angle": "цены, каталоги, семейные планы",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-22T17:23:15",
+      "slot": "evening",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "zapis-domashnego-koncerta",
+      "title": "Как записать домашний концерт: минимум техники",
+      "rubric": "muzyka",
+      "angle": "микрофон, свет, монтаж",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-sobrat-pk-2027",
+      "title": "Как собрать ПК в 2027: сборка под бюджет",
+      "rubric": "igry",
+      "angle": "совместимость, узкие места, цена",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-09T14:45:48",
+      "slot": "morning",
+      "day": "2026-12-09"
+    },
+    {
+      "slug": "apgrejd-pk",
+      "title": "Апгрейд компьютера: что менять первым",
+      "rubric": "igry",
+      "angle": "процессор или диск, когда пора",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T11:15:13",
+      "slot": "midday",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "noutbuk-dlja-uchyoby",
+      "title": "Ноутбук для учёбы: на что смотреть",
+      "rubric": "igry",
+      "angle": "экран, батарея, вес",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T17:00:07",
+      "slot": "evening",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "pk-shumit",
+      "title": "Компьютер гудит: как найти источник шума",
+      "rubric": "igry",
+      "angle": "вентиляторы, пыль, корпус",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T17:00:10",
+      "slot": "evening",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "ssd-ili-hdd",
+      "title": "SSD или HDD в 2027: что брать и почему",
+      "rubric": "igry",
+      "angle": "скорость, ресурс, цена",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-11T20:00:16",
+      "slot": "evening",
+      "day": "2026-12-11"
+    },
+    {
+      "slug": "monitor-dlja-raboty",
+      "title": "Монитор для работы: 6 параметров",
+      "rubric": "igry",
+      "angle": "герцы, матрица, высота",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-26T17:22:16",
+      "slot": "evening",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "pk-tormozit",
+      "title": "Компьютер тормозит: 8 причин по порядку",
+      "rubric": "igry",
+      "angle": "диагностика без переустановки",
+      "status": "done",
+      "tag": "evergreen",
+      "done_at": "2026-12-06T04:40:43",
+      "article_slug": "kompyuter-tormozit-8-prichin-poryadok"
+    },
+    {
+      "slug": "igry-na-pk-fps",
+      "title": "Как поднять FPS на ПК без апгрейда",
+      "rubric": "igry",
+      "angle": "настройки, драйверы, фон",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-12T05:00:07",
+      "slot": "morning",
+      "day": "2026-12-12"
+    },
+    {
+      "slug": "podrabotka-remont-tehniki-2026",
+      "title": "Подработка в ремонте техники: 5 757 ₽ за смену и рост спроса",
+      "rubric": "rabota-i-dohod",
+      "angle": "почему отклики выросли на 66%, какие навыки нужны и где искать смены",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-10T05:00:05",
+      "slot": "morning",
+      "day": "2026-12-10"
+    },
+    {
+      "slug": "ndfl-s-vkladov-2027",
+      "title": "НДФЛ с вкладов и дивидендов в 2027: шкала 13–22%",
+      "rubric": "rabota-i-dohod",
+      "angle": "что объединят в общую базу, кого затронет и как посчитать свою ставку",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T05:00:07",
+      "slot": "morning",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "frilans-ili-najm-2027",
+      "title": "Фриланс или найм в 2027: арифметика выбора после курсов",
+      "rubric": "rabota-i-dohod",
+      "angle": "19 резюме на junior-вакансию против 14 млн фрилансеров: где деньги и где риски",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T07:30:09",
+      "slot": "morning",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "gigachat-4-avtonomnye-zadachi",
+      "title": "GigaChat 4: нейросеть, которая работает часами без вас",
+      "rubric": "ii-instrumenty",
+      "angle": "что значит агентный режим, кому он нужен и что не стоит ему доверять",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-20T13:30:29",
+      "slot": "news",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "gigachat-4-37b-lokalno",
+      "title": "GigaChat 4 37B на ноутбуке: локальный ИИ без утечки данных",
+      "rubric": "ii-instrumenty",
+      "angle": "какое железо нужно, что реально запустить и зачем это бизнесу",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-21T11:17:12",
+      "slot": "midday",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "kandinsky-6-5-video-iz-foto",
+      "title": "Kandinsky 6.5: видео на 10 секунд из ваших фотографий",
+      "rubric": "ii-instrumenty",
+      "angle": "несколько героев в одном ролике, разрешение 2K и где попробовать",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-22T12:07:50",
+      "slot": "midday",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "vznos-na-kapremont-2027",
+      "title": "Взнос на капремонт с 2027 года: на сколько вырастет",
+      "rubric": "dom-i-byt",
+      "angle": "регионы добавляют 11–15%, как проверить свой тариф и что делать",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-07T05:00:03",
+      "slot": "morning",
+      "day": "2026-12-07"
+    },
+    {
+      "slug": "zhkh-plata-za-ploshhad",
+      "title": "ЖКХ по метражу: за большие квартиры платить больше",
+      "rubric": "dom-i-byt",
+      "angle": "надбавки на ремонт сетей, кого коснётся и когда ждать решения",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-10T05:00:05",
+      "slot": "evening",
+      "day": "2026-12-10"
+    },
+    {
+      "slug": "teh-sbor-na-elektroniku",
+      "title": "Техсбор на электронику с декабря: подорожает ли техника",
+      "rubric": "dom-i-byt",
+      "angle": "кто платит, какие товары в списке и стоит ли спешить с покупкой",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-10T20:00:20",
+      "slot": "evening",
+      "day": "2026-12-10"
+    },
+    {
+      "slug": "pensija-posle-80-let",
+      "title": "Пенсия после 80 лет: как получить удвоенную выплату",
+      "rubric": "dom-i-byt",
+      "angle": "фиксированная часть вырастает до 19 169 ₽ — условия и порядок",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-11T15:00:13",
+      "slot": "midday",
+      "day": "2026-12-11"
+    },
+    {
+      "slug": "ehvakuaciya-po-novomu-2027",
+      "title": "Эвакуация по-новому: уведомление до погрузки машины",
+      "rubric": "karta-i-put",
+      "angle": "единая цифровая система, как получить уведомление и вернуть авто",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-12T20:00:08",
+      "slot": "evening",
+      "day": "2026-12-12"
+    },
+    {
+      "slug": "osago-limity-vyplat-2027",
+      "title": "Лимиты ОСАГО пересмотрят: что изменится в выплатах",
+      "rubric": "karta-i-put",
+      "angle": "какие суммы обсуждают, как это влияет на полис и на ремонт",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-13T05:00:09",
+      "slot": "morning",
+      "day": "2026-12-13"
+    },
+    {
+      "slug": "mrot-2027-28935",
+      "title": "МРОТ 28 935 ₽ с 2027 года: кого касается и как проверить зарплату",
+      "rubric": "rabota-i-dohod",
+      "angle": "кому обязаны поднять оклад, как считать взносы малого бизнеса",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T07:31:35",
+      "slot": "morning",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "kriptobirzha-limity-2027",
+      "title": "Криптобиржа для новичка: лимит 300 000 ₽ и налог на доход",
+      "rubric": "rabota-i-dohod",
+      "angle": "тестирование, годовой лимит, что придётся задекларировать",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T07:32:33",
+      "slot": "morning",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "nds-dlya-sellerov-2027",
+      "title": "НДС 22% и селлеры: как пересчитать цены на маркетплейсе",
+      "rubric": "rabota-i-dohod",
+      "angle": "маржа, когда налог входит в цену, что успеть до января",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T11:00:20",
+      "slot": "midday",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "gigachat-max-novye-modeli",
+      "title": "GigaChat MAX: что умеет новая модель и кому хватит бесплатной",
+      "rubric": "ii-instrumenty",
+      "angle": "экспертные ответы, многошаговый диалог, цена подписки",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-23T11:46:43",
+      "slot": "midday",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "nejroset-dlya-shkol-2027",
+      "title": "Нейросеть для школ: что она будет уметь и кто её делает",
+      "rubric": "ii-instrumenty",
+      "angle": "какие задачи отдадут машине и что останется учителю",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-24T11:34:54",
+      "slot": "midday",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "ii-pauza-bezopasnost",
+      "title": "ИИ-гиганты притормозили обучение моделей: что это значит для нас",
+      "rubric": "ii-instrumenty",
+      "angle": "пауза на 14 дней, риски самообучения, доступность сервисов",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "nds-na-posylki-2027",
+      "title": "НДС 22% на зарубежные посылки: что подорожает с 2027 года",
+      "rubric": "dom-i-byt",
+      "angle": "какие покупки попадут под налог и что успеть до Нового года",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T11:00:12",
+      "slot": "midday",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "indeksaciya-zhkh-2027",
+      "title": "ЖКХ с 1 июля 2027: индексация 8,6% и региональные надбавки",
+      "rubric": "dom-i-byt",
+      "angle": "как посчитать свою квитанцию и где смотреть местную цифру",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T11:03:18",
+      "slot": "midday",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "subsidiya-zhkh-2027",
+      "title": "Субсидия на ЖКХ: как посчитать право и оформить без ошибок",
+      "rubric": "dom-i-byt",
+      "angle": "порог по доле расходов, документы, причины отказа",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T11:04:58",
+      "slot": "midday",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "utilsbor-2027-cena-avto",
+      "title": "Утильсбор с 2027: почему машина подорожает на 234 тысячи",
+      "rubric": "karta-i-put",
+      "angle": "кого касается рост коэффициентов и когда выгоднее покупать",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-21T07:47:25",
+      "slot": "morning",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "lgotnyj-avtokredit-2027",
+      "title": "Льготный автокредит: скидка 20% и 25% на Дальнем Востоке",
+      "rubric": "karta-i-put",
+      "angle": "какие категории и условия дают скидку и где подвох",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-22T11:48:44",
+      "slot": "morning",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "shtraf-za-letnyuyu-rezinu",
+      "title": "Летняя резина зимой: штраф 500 ₽ и глубина протектора 4 мм",
+      "rubric": "karta-i-put",
+      "angle": "что проверяет инспектор и когда менять резину",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-23T08:12:24",
+      "slot": "morning",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "podrabotka-za-smenu-ceny-2026",
+      "title": "Подработка за смену в декабре: 7 542 ₽ у такси, 5 500 ₽ на кухне",
+      "rubric": "rabota-i-dohod",
+      "angle": "сколько платят за смену по сферам осенью-2026, где выплаты выросли сильнее всего и как выбрать смену под свой график",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-15T11:03:21",
+      "slot": "midday",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "samozanyatye-podrabotka-reklama-2026",
+      "title": "Самозанятым предлагают подработку на 150% чаще: где искать смены",
+      "rubric": "rabota-i-dohod",
+      "angle": "реклама, общепит и логистика лидируют, 5 399 ₽ за смену: как оформить самозанятость и не потерять в налогах",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T11:05:49",
+      "slot": "midday",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "bolnichnye-samozanyatye-2026",
+      "title": "Больничные для самозанятых: сколько платить, чтобы получить выплату",
+      "rubric": "rabota-i-dohod",
+      "angle": "добровольные взносы, минимальный стаж для выплаты и когда страховка реально выгодна",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T15:00:03",
+      "slot": "midday",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "qwen4-max-cena-zadachi",
+      "title": "Qwen4-Max: на 35% меньше токенов и на 60% дешевле одна задача",
+      "rubric": "ii-instrumenty",
+      "angle": "как считать стоимость задачи, а не подписки, и когда дешёвая модель справляется не хуже флагмана",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gpt-6-2-astra-mnogoshagovye",
+      "title": "GPT-6.2 Astra: где новая модель выигрывает в многошаговых задачах",
+      "rubric": "ii-instrumenty",
+      "angle": "сравнение с прошлым поколением по цене и качеству, для каких рабочих сценариев стоит переключаться",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "ii-kvoty-limity-2026",
+      "title": "Упёрся в лимит ИИ-подписки: как спланировать запросы на неделю",
+      "rubric": "ii-instrumenty",
+      "angle": "почему квоты урезают для тяжёлых пользователей, как разложить задачи по моделям и не платить дважды",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "pereplanirovka-soglasovanie-2026",
+      "title": "Ремонт с 1 июля 2026: согласовывать придётся даже косметику",
+      "rubric": "dom-i-byt",
+      "angle": "что считается перепланировкой, как получить решение жилищной инспекции и чем грозит самовольная работа",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T15:00:09",
+      "slot": "midday",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "uk-cherez-gosuslugi-2026",
+      "title": "УК через Госуслуги: что теперь можно решить не выходя из дома",
+      "rubric": "dom-i-byt",
+      "angle": "содержание общего имущества и текущий ремонт, перенос срока оплаты и как зафиксировать обращение",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T05:00:06",
+      "slot": "morning",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "santehnik-v-kvitancii-2026",
+      "title": "Сантехник в квитанции ЖКХ: за что придётся платить",
+      "rubric": "dom-i-byt",
+      "angle": "идея добавить бытовые услуги в платёжку: что войдёт, чем это грозит и как отказаться от навязанного",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T07:30:02",
+      "slot": "morning",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "skidka-na-shtraf-25-procentov",
+      "title": "Скидка на штрафы теперь 25%: как платить, чтобы не переплатить",
+      "rubric": "karta-i-put",
+      "angle": "30 дней вместо 20, какие постановления не попадают под скидку и как проверить штраф до оплаты",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-24T08:15:21",
+      "slot": "morning",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "kamery-bez-osago-2026",
+      "title": "Камеры ловят без ОСАГО: как работает новый порядок с октября",
+      "rubric": "karta-i-put",
+      "angle": "проверка полиса по камерам, ограничение числа штрафов и что делать, если полис на самом деле есть",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-25T08:01:52",
+      "slot": "morning",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "shtraf-za-kreslo-2026",
+      "title": "Ребёнок без кресла — 5 000 ₽: новые штрафы 2026 года",
+      "rubric": "karta-i-put",
+      "angle": "какие устройства признают удерживающими, как выбрать кресло по возрасту и не получить штраф повторно",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-26T12:48:35",
+      "slot": "midday",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "platformennyj-rezhim-2027",
+      "title": "Спецрежим для платформенных занятых: что готовят таксистам и курьерам",
+      "rubric": "rabota-i-dohod",
+      "angle": "зачем обсуждают отдельный налог вместо НПД, сроки 2027 и что проверить самозанятому",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-17T05:00:05",
+      "slot": "morning",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "pensii-dvojnaya-indeksaciya-2027",
+      "title": "Пенсии в 2027: двойная индексация 6,8% и 3,3% — сколько добавится",
+      "rubric": "rabota-i-dohod",
+      "angle": "как посчитать прибавку с февраля и апреля и кому повысят дважды",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-17T07:30:05",
+      "slot": "morning",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "matkapital-2027-million",
+      "title": "Маткапитал с февраля 2027: больше миллиона — на что хватит",
+      "rubric": "rabota-i-dohod",
+      "angle": "новый размер, кто получает и на что хватит миллиона",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-17T07:34:26",
+      "slot": "morning",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "mincifry-ii-pomoshchniki-2027",
+      "title": "ИИ-помощник на смартфоне по умолчанию: что предустановят к 2027",
+      "rubric": "ii-instrumenty",
+      "angle": "какие решения из реестра, что это значит при выборе телефона и суверенные модели с 2028",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "apple-ii-agent-2027",
+      "title": "ИИ-агент Apple: что он сможет делать вместо вас к концу 2027",
+      "rubric": "ii-instrumenty",
+      "angle": "переключение между приложениями, многошаговые задачи и чего ждать от Siri",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "otkrytye-modeli-kimi-k3",
+      "title": "Kimi K3.1 Pro и открытые модели: зачем они, если есть ChatGPT",
+      "rubric": "ii-instrumenty",
+      "angle": "открытые веса, локальный запуск и приватность против подписки",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "markirovka-tovarov-doma-2027",
+      "title": "Маркировка товаров для дома с апреля 2027: что проверять",
+      "rubric": "dom-i-byt",
+      "angle": "какие товары попадут в «Честный знак», как проверить код и что будет с ценами",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T07:31:38",
+      "slot": "morning",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "chestnyj-znak-blokirovka-2027",
+      "title": "«Честный знак» остановит продажи за три дня: как это защитит",
+      "rubric": "dom-i-byt",
+      "angle": "дистанционная блокировка опасных партий с марта 2027 и что увидит покупатель",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T07:32:51",
+      "slot": "morning",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "kompensaciya-kapremont-70-let",
+      "title": "Компенсация за капремонт с 70 лет: кому вернут взнос",
+      "rubric": "dom-i-byt",
+      "angle": "законопроект вместо порога 80 лет, условия и документы",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T17:00:48",
+      "slot": "evening",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "remont-mkd-akt-zhilcov",
+      "title": "Ремонт в доме примут только с подписью жильцов: что изменится",
+      "rubric": "dom-i-byt",
+      "angle": "деньги УК после акта, как фиксировать недостатки и не подписывать формально",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T17:10:28",
+      "slot": "evening",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "tehosmotr-2027-novye-pravila",
+      "title": "Техосмотр с 1 марта 2027: новые правила для такси и старых авто",
+      "rubric": "karta-i-put",
+      "angle": "сроки, периодичность и цифровая проверка диагностической карты",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-27T12:38:33",
+      "slot": "midday",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "parkovka-otsrochka-2027",
+      "title": "Оплата парковки с отсрочкой: кого избавят от штрафа",
+      "rubric": "karta-i-put",
+      "angle": "что предлагают, когда платить и как оспорить, если не смог",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gta-6-obnovlenie-dekabr",
+      "title": "GTA 6: что в декабрьском обновлении",
+      "rubric": "igry",
+      "angle": "патч, режимы, баланс",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-12T15:00:07",
+      "slot": "midday",
+      "day": "2026-12-12"
+    },
+    {
+      "slug": "gta-6-onlajn-sluhi",
+      "title": "GTA 6 онлайн: что подтверждено к декабрю",
+      "rubric": "igry",
+      "angle": "официально, утечки, риски",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-13T15:00:04",
+      "slot": "midday",
+      "day": "2026-12-13"
+    },
+    {
+      "slug": "igry-dekabrya-2026",
+      "title": "Игры декабря 2026: что выходит",
+      "rubric": "igry",
+      "angle": "релизы, платформы, цены",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-13T20:00:26",
+      "slot": "evening",
+      "day": "2026-12-13"
+    },
+    {
+      "slug": "novogodnie-igry-2026",
+      "title": "Во что играть в новогодние праздники",
+      "rubric": "igry",
+      "angle": "короткие сессии, компании",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-14T17:00:14",
+      "slot": "evening",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "pc-igry-2027-trebovaniya",
+      "title": "Игры 2027 на ПК: какие требования",
+      "rubric": "igry",
+      "angle": "железо, память, SSD",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T17:04:34",
+      "slot": "evening",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "striming-igr-2026",
+      "title": "Стриминг игр: что выгоднее консоли",
+      "rubric": "igry",
+      "angle": "подписки, лаги, цена",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-27T17:17:24",
+      "slot": "evening",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "igry-dlja-2-igrokov",
+      "title": "Игры на двоих: что выбрать в 2027",
+      "rubric": "igry",
+      "angle": "кооп, сложность, время",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-ponjat-chto-igra-zajdet",
+      "title": "Как понять за час, что игра зайдёт",
+      "rubric": "igry",
+      "angle": "тест, рефанды, признаки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "gta-6-oshibki-novichkov",
+      "title": "GTA 6: ошибки новичков в первые дни",
+      "rubric": "igry",
+      "angle": "миссии, деньги, карта",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T17:06:17",
+      "slot": "evening",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "igry-s-otkrytym-mirom-2027",
+      "title": "Открытый мир в 2027: какие игры стоят",
+      "rubric": "igry",
+      "angle": "масштаб, время, цена",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igrovye-podpiski-2027",
+      "title": "Игровые подписки в 2027: что выгодно",
+      "rubric": "igry",
+      "angle": "Game Pass, PS Plus, цены",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-14T20:05:30",
+      "slot": "evening",
+      "day": "2026-12-14"
+    },
+    {
+      "slug": "retro-igry-2026",
+      "title": "Ретро-игры: почему возвращаются",
+      "rubric": "igry",
+      "angle": "эмуляция, цены, коллекции",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-dlja-slabogo-pk",
+      "title": "Игры для слабого ПК в 2027",
+      "rubric": "igry",
+      "angle": "требования, настройки",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-gejmpad",
+      "title": "Геймпад для ПК: как выбрать",
+      "rubric": "igry",
+      "angle": "стики, задержка, цена",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-dlja-korotkih-sessij-2027",
+      "title": "Игры на 20 минут: подборка 2027",
+      "rubric": "igry",
+      "angle": "жанры, прогресс",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-sovmestno-onlajn",
+      "title": "Онлайн-игры для компании: что выбрать",
+      "rubric": "igry",
+      "angle": "серверы, голос, цена",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-ne-potratit-na-igrah",
+      "title": "Бюджет на игры: как не потратить лишнего",
+      "rubric": "igry",
+      "angle": "скидки, вишлист, возврат",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igrovye-novosti-dekabr",
+      "title": "Главные игровые новости декабря",
+      "rubric": "igry",
+      "angle": "релизы, патчи, скандалы",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-16T17:00:56",
+      "slot": "evening",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "konsoli-vs-pk-2027",
+      "title": "Консоль или ПК в 2027: что выгоднее",
+      "rubric": "igry",
+      "angle": "цена, эксклюзивы, апгрейд",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-16T17:09:11",
+      "slot": "evening",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "igry-dlja-detej-2027",
+      "title": "Игры для детей в 2027: на что смотреть",
+      "rubric": "igry",
+      "angle": "возраст, покупки, онлайн",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "zhkh-tarify-2027-inflyaciya",
+      "title": "Тарифы ЖКХ 2027: на сколько вырастут и что делать",
+      "rubric": "dom-i-byt",
+      "angle": "цифры, регионы, субсидии",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-15T17:14:57",
+      "slot": "evening",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "kapremont-zadolzhennost-kak-proverit",
+      "title": "Капремонт: как проверить долг и не платить дважды",
+      "rubric": "dom-i-byt",
+      "angle": "проверка, перерасчёт, жалоба",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-15T20:00:06",
+      "slot": "evening",
+      "day": "2026-12-15"
+    },
+    {
+      "slug": "otoplenie-kvartira-holodno",
+      "title": "В квартире холодно: как добиться перерасчёта за отопление",
+      "rubric": "dom-i-byt",
+      "angle": "акты, замеры, сроки",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-16T05:00:03",
+      "slot": "morning",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "remont-podezd-zheu",
+      "title": "Ремонт подъезда: кто платит и как заставить УК",
+      "rubric": "dom-i-byt",
+      "angle": "смета, собрание, сроки",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T11:00:22",
+      "slot": "midday",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "gta-6-dengi-bystro",
+      "title": "GTA 6: как поднять деньги быстро после финала",
+      "rubric": "igry",
+      "angle": "активности, окупаемость",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-16T17:14:56",
+      "slot": "evening",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "gta-6-luchshie-talchki",
+      "title": "GTA 6: какие машины стоят своих денег",
+      "rubric": "igry",
+      "angle": "классы, тюнинг, цена",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-16T20:00:31",
+      "slot": "evening",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "gta-6-sekrety-karty",
+      "title": "GTA 6: 10 мест на карте, которые все пропускают",
+      "rubric": "igry",
+      "angle": "пасхалки, локации",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-17T17:00:07",
+      "slot": "evening",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "kvartira-arenda-2027-pravila",
+      "title": "Аренда квартиры в 2027: что проверять в договоре",
+      "rubric": "dom-i-byt",
+      "angle": "договор, залог, риски",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-16T07:30:12",
+      "slot": "morning",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "samozanyatye-menshe-mrot",
+      "title": "Самозанятые в среднем 32 000 ₽: почему больше половины ниже МРОТ",
+      "rubric": "rabota-i-dohod",
+      "angle": "откуда средний доход 32 тысячи, кто в группе риска и как посчитать свою ставку против МРОТ 28 935",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-17T07:38:46",
+      "slot": "morning",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "mikrozajm-samozanyatom-2027",
+      "title": "Микрозайм самозанятому: новые правила с 2027 года",
+      "rubric": "rabota-i-dohod",
+      "angle": "какие займы теперь идут по правилам потребкредитования, что проверить в договоре и чем грозит просрочка",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-18T15:00:14",
+      "slot": "midday",
+      "day": "2026-12-18"
+    },
+    {
+      "slug": "byudzhetniki-indeksaciya-2027",
+      "title": "Бюджетникам индексация 6,8% с января 2027: кому прибавят",
+      "rubric": "rabota-i-dohod",
+      "angle": "кому индексируют с 1 января, кому +4% с октября, как проверить прибавку в расчётке",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-20T07:30:07",
+      "slot": "morning",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "gpt-6-3-astra-audio-video",
+      "title": "GPT-6.3 Astra: звук и видео напрямую, задачи на сутки",
+      "rubric": "ii-instrumenty",
+      "angle": "что даёт встроенное понимание аудио и видео, режим непрерывной работы и где это пригодится в быту",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "reestr-ii-modelej-2027",
+      "title": "Реестр российских ИИ-моделей с 1 марта 2027: что изменится",
+      "rubric": "ii-instrumenty",
+      "angle": "чем суверенная модель отличается от национальной, как выбрать сервис и что будет с привычными",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "ii-vzlomal-shifrovanie",
+      "title": "ИИ нашёл дыры в шифровании: что сделать со своими паролями",
+      "rubric": "ii-instrumenty",
+      "angle": "какие системы уязвимы, как обновить пароли и включить двухфакторную защиту без паники",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "investnadbavka-zhkh-2027",
+      "title": "Инвестнадбавка в квитанции ЖКХ: за что теперь доплатим",
+      "rubric": "dom-i-byt",
+      "angle": "что такое целевая надбавка на ремонт сетей, сколько добавится и как проверить начисление",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-16T07:51:41",
+      "slot": "morning",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "platnye-meduslugi-2026",
+      "title": "Платные медуслуги по новым правилам: что проверить в договоре",
+      "rubric": "dom-i-byt",
+      "angle": "перечень услуг в лицензии, договор через приложение, анонимные услуги без паспорта и что запрещено",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-16T08:01:30",
+      "slot": "morning",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "lifty-kapremont-shakhty",
+      "title": "Капремонт лифтовых шахт: что теперь оплатит фонд",
+      "rubric": "dom-i-byt",
+      "angle": "что можно ремонтировать за счёт фонда капремонта и как оформить решение собственникам",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-16T11:00:29",
+      "slot": "midday",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "vozvrat-novogodnih-podarkov",
+      "title": "Возврат новогодних подарков и билетов: что можно сдать",
+      "rubric": "dom-i-byt",
+      "angle": "какие товары подлежат возврату, сроки и что не примут обратно после праздников",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-16T11:08:47",
+      "slot": "midday",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "shtrafy-inostrannye-nomera-2027",
+      "title": "Штрафы для машин с иностранными номерами: сутки на оплату",
+      "rubric": "karta-i-put",
+      "angle": "что предлагает законопроект, когда может заработать и чем грозит задержание машины",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "osago-rastorzhenie-gosuslugi",
+      "title": "ОСАГО расторгли без вас: как узнать через Госуслуги",
+      "rubric": "karta-i-put",
+      "angle": "уведомления о расторжении полиса страховщиком с 2027 года и что делать, если полис аннулировали",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "novogodnij-stol-2026-ceny",
+      "title": "Новогодний стол 2026: сколько стоит и как сэкономить",
+      "rubric": "novyj-god",
+      "angle": "бюджет, меню, закупки",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-20T17:12:45",
+      "slot": "evening",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "podarki-2027-idei",
+      "title": "Подарки на Новый год 2027: что дарить и сколько потратить",
+      "rubric": "novyj-god",
+      "angle": "бюджет, идеи, антиподарки",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-22T17:19:57",
+      "slot": "evening",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "elka-2026-gde-kupit",
+      "title": "Ёлка к Новому году 2027: живую или искусственную",
+      "rubric": "novyj-god",
+      "angle": "цены, уход, утилизация",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-23T17:12:58",
+      "slot": "evening",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "novogodnie-kanikuly-2027",
+      "title": "Новогодние каникулы 2027: выходные, дорога, планы",
+      "rubric": "novyj-god",
+      "angle": "даты, билеты, отдых",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-24T17:09:44",
+      "slot": "evening",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "girlyanda-bez-pozhara",
+      "title": "Гирлянда без пожара: 6 правил",
+      "rubric": "novyj-god",
+      "angle": "электрика, сертификация",
+      "status": "rejected",
+      "tag": "season",
+      "rejected_at": "2026-12-25T12:49:33",
+      "reject_reason": "Дубль опубликованной 06.12.2026 статьи «Новогодние гирлянды: как не устроить пожар и не сжечь проводку»; тема закрыта, свободный слот отдан новым темам"
+    },
+    {
+      "slug": "kak-sostavit-novogodnee-menu",
+      "title": "Новогоднее меню на 6 человек: сколько продуктов и во сколько обойдётся",
+      "rubric": "dom-i-byt",
+      "angle": "расчёт, список, замены",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "kupit-produkty-na-nedelyu-deshevo",
+      "title": "Продукты на неделю: как уложиться в 5 000 ₽",
+      "rubric": "dom-i-byt",
+      "angle": "список, магазины, заготовки",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ceny-na-ovoshchi-zimoj-2027",
+      "title": "Почему зимой овощи дорожают: что покупать выгодно",
+      "rubric": "dom-i-byt",
+      "angle": "сезонность, хранение, цены",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-hranit-produkty-bez-holodilnika",
+      "title": "Как хранить продукты без холодильника: сроки и ошибки",
+      "rubric": "dom-i-byt",
+      "angle": "температура, сроки, зоны",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kulinarnye-lajfhaki-2027",
+      "title": "Кухонные лайфхаки, которые реально экономят время",
+      "rubric": "dom-i-byt",
+      "angle": "5–7 приёмов, проверенных на кухне",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T11:03:38",
+      "slot": "midday",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "suhie-zavtraki-vred-ili-polza",
+      "title": "Сухие завтраки: что в составе и стоит ли брать",
+      "rubric": "dom-i-byt",
+      "angle": "состав, сахар, цена за порцию",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-svarit-kofe-doma-deshevo",
+      "title": "Кофе дома против кофейни: расчёт за год",
+      "rubric": "dom-i-byt",
+      "angle": "зерно, молоко, оборудование",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "pamyatka-po-srokam-godnosti",
+      "title": "Сроки годности: что можно есть после даты",
+      "rubric": "dom-i-byt",
+      "angle": "категории, риски, маркировка",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-rybu-k-novomu-godu",
+      "title": "Как выбрать рыбу к празднику: свежесть, цена",
+      "rubric": "dom-i-byt",
+      "angle": "признаки, заморозка, сорта",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "pirog-k-novomu-godu-recept",
+      "title": "Пирог к Новому году: 3 рецепта и стоимость",
+      "rubric": "dom-i-byt",
+      "angle": "ингредиенты, время, духовка",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "zakupka-k-novomu-godu-2027",
+      "title": "Закупка к Новому году: когда и что брать",
+      "rubric": "dom-i-byt",
+      "angle": "динамика цен, сроки, заморозка",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "hleb-v-magazine-vs-domashnij",
+      "title": "Хлеб в магазине или свой: считаем себестоимость",
+      "rubric": "dom-i-byt",
+      "angle": "мука, энергия, время",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T11:06:56",
+      "slot": "midday",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "kak-umenshit-vodu-v-kvartire",
+      "title": "Как уменьшить расход воды без потери комфорта",
+      "rubric": "dom-i-byt",
+      "angle": "счётчики, насадки, привычки",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-19T11:10:32",
+      "slot": "midday",
+      "day": "2026-12-19"
+    },
+    {
+      "slug": "prostye-blyuda-za-30-minut",
+      "title": "Ужин за 30 минут: 7 блюд из простых продуктов",
+      "rubric": "dom-i-byt",
+      "angle": "список, себестоимость, замена",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T11:22:38",
+      "slot": "midday",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "kak-ne-pereplachivat-za-dostavku-edy",
+      "title": "Доставка еды: где наценка и когда выгоднее готовить",
+      "rubric": "dom-i-byt",
+      "angle": "сравнение цен, время, доставка",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-20T17:07:15",
+      "slot": "evening",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "ceny-na-kuricu-yaica-2027",
+      "title": "Почему яйца и курица дорожают: что делать",
+      "rubric": "dom-i-byt",
+      "angle": "причины, аналоги, закупка",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-16T11:17:02",
+      "slot": "midday",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "kak-vybrat-bytovuyu-tehniku-na-kuhnyu",
+      "title": "Бытовая техника на кухню: что не переплата",
+      "rubric": "dom-i-byt",
+      "angle": "мощность, классы, сервис",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-21T07:30:24",
+      "slot": "morning",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "novogodnie-slasti-na-stol",
+      "title": "Конфеты и сладости к празднику: цена за килограмм",
+      "rubric": "dom-i-byt",
+      "angle": "сравнение, подделки, бренды",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-razmorozit-produkty-pravilno",
+      "title": "Как правильно размораживать: ошибки и сроки",
+      "rubric": "dom-i-byt",
+      "angle": "температура, виды продуктов",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-21T07:33:11",
+      "slot": "morning",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "kakie-produkty-zamorozit-na-zimu",
+      "title": "Что заморозить на зиму: список и упаковка",
+      "rubric": "dom-i-byt",
+      "angle": "овощи, ягоды, сроки",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-16T15:00:04",
+      "slot": "midday",
+      "day": "2026-12-16"
+    },
+    {
+      "slug": "dachnye-zimnie-raboty",
+      "title": "Что сделать на даче зимой: список работ",
+      "rubric": "dom-i-byt",
+      "angle": "подготовка, инструменты, сроки",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "teplica-vesnoj-iz-byudzheta",
+      "title": "Теплица своими руками: материалы и цены",
+      "rubric": "dom-i-byt",
+      "angle": "каркас, плёнка, расчёт",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-obogrevatel-dlya-dachi",
+      "title": "Обогреватель на дачу: какой безопаснее и дешевле",
+      "rubric": "dom-i-byt",
+      "angle": "мощность, расход, пожарная безопасность",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "remont-vannoj-komnaty-ceny-2027",
+      "title": "Ремонт ванной в 2027: из чего складывается смета",
+      "rubric": "dom-i-byt",
+      "angle": "материалы, работа, скрытые расходы",
+      "status": "done",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-proverit-podryadchika-remont",
+      "title": "Подрядчик на ремонт: 8 вопросов до договора",
+      "rubric": "dom-i-byt",
+      "angle": "смета, сроки, гарантия",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "vodyanye-filtry-dlya-kvartiry",
+      "title": "Фильтры для воды: какие нужны и сколько стоят",
+      "rubric": "dom-i-byt",
+      "angle": "картриджи, ресурс, анализ воды",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "shumovye-peregorodki-v-kvartire",
+      "title": "Шумоизоляция в квартире: материалы и цена",
+      "rubric": "dom-i-byt",
+      "angle": "стены, пол, окна",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-laminat-i-ne-pozhalet",
+      "title": "Ламинат в 2027: класс, подложка, укладка",
+      "rubric": "dom-i-byt",
+      "angle": "толщина, замок, цена за м²",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "polotno-natyazhnye-potolki-ceny",
+      "title": "Натяжные потолки: что влияет на цену за м²",
+      "rubric": "dom-i-byt",
+      "angle": "полотно, светильники, монтаж",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-22T11:14:45",
+      "slot": "morning",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "kak-uteplit-kvartiru-ekonomno",
+      "title": "Утепление квартиры: что даёт эффект, а что нет",
+      "rubric": "dom-i-byt",
+      "angle": "стены, окна, вентиляция",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-17T11:00:07",
+      "slot": "midday",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "mebel-na-zakaz-ili-gotovaya",
+      "title": "Мебель на заказ или готовая: сравнение",
+      "rubric": "dom-i-byt",
+      "angle": "цена, сроки, ошибки с размерами",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-22T11:20:37",
+      "slot": "morning",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "kak-snyat-pledku-s-oboev",
+      "title": "Ремонт своими руками: где реально сэкономить",
+      "rubric": "dom-i-byt",
+      "angle": "материалы, инструмент, время",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-22T11:33:56",
+      "slot": "midday",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "podgotovka-kvartyry-k-prodazhe",
+      "title": "Подготовка квартиры к продаже: что окупается",
+      "rubric": "dom-i-byt",
+      "angle": "косметика, документы, цена",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-17T11:15:59",
+      "slot": "midday",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "kak-schitat-vremya-na-dorogu",
+      "title": "Сколько времени уходит на дела: учёт и экономия",
+      "rubric": "dom-i-byt",
+      "angle": "расчёт, тайм-блоки, результат",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-22T12:21:25",
+      "slot": "midday",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "lajfhaki-dlya-malenkoj-kvartiry",
+      "title": "Маленькая квартира: 9 приёмов хранения",
+      "rubric": "dom-i-byt",
+      "angle": "зоны, мебель, порядок",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-22T17:12:53",
+      "slot": "evening",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "kak-izbavitsya-ot-zapaha-v-kvartire",
+      "title": "Запахи в квартире: причины и как убрать",
+      "rubric": "dom-i-byt",
+      "angle": "вентиляция, текстиль, кухня",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-23T07:30:24",
+      "slot": "morning",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "kreditka-ili-rassrochka",
+      "title": "Кредитка или рассрочка: что дороже на самом деле",
+      "rubric": "dom-i-byt",
+      "angle": "проценты, штрафы, пример",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-23T07:38:49",
+      "slot": "morning",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "kak-vesti-semeynyj-byudzhet",
+      "title": "Семейный бюджет: 3 схемы и какая работает",
+      "rubric": "dom-i-byt",
+      "angle": "доходы, конверты, учёт",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-23T11:02:23",
+      "slot": "midday",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "podarochnye-karty-vygoda",
+      "title": "Подарочные карты: где теряются деньги",
+      "rubric": "dom-i-byt",
+      "angle": "срок, комиссии, возврат",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-17T11:20:44",
+      "slot": "midday",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "sushka-v-stiralnoj-mashine",
+      "title": "Сушка в стиральной машине",
+      "rubric": "dom-i-byt",
+      "angle": "конденсационная сушка, тепловой насос, загрузка, время цикла",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-23T12:16:00",
+      "slot": "midday",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "kak-ne-potratit-lishnee-v-internete",
+      "title": "Онлайн-покупки: как не переплатить",
+      "rubric": "dom-i-byt",
+      "angle": "сравнение цен, возврат, доставка",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-23T17:06:47",
+      "slot": "evening",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "uborka-za-30-minut",
+      "title": "Уборка за 30 минут: порядок действий и средства",
+      "rubric": "dom-i-byt",
+      "angle": "зоны, инвентарь, частота",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-24T07:30:51",
+      "slot": "morning",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "kak-vybrat-kvartiru-v-arendu",
+      "title": "Аренда квартиры: что проверить в договоре",
+      "rubric": "dom-i-byt",
+      "angle": "залог, ремонт, коммуналка",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-17T15:00:05",
+      "slot": "midday",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "kak-spravlyatsya-s-trevogoj",
+      "title": "Тревога: 5 техник, которые работают сразу",
+      "rubric": "dom-i-byt",
+      "angle": "дыхание, дневник, границы",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-perezhit-vygoranie",
+      "title": "Выгорание: признаки и что делать сначала",
+      "rubric": "dom-i-byt",
+      "angle": "стадии, отдых, режим",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-24T07:37:03",
+      "slot": "morning",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "kak-govorit-s-podrostkom",
+      "title": "Подросток и разговор: как не сорваться",
+      "rubric": "dom-i-byt",
+      "angle": "слушать, границы, пример",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "konflikt-s-sosedyami-kak-reshat",
+      "title": "Конфликт с соседями: как решать без крика",
+      "rubric": "dom-i-byt",
+      "angle": "шум, протечка, полиция",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-uhazhivat-za-pozhilemi-roditelyami",
+      "title": "Уход за пожилыми родителями: с чего начать",
+      "rubric": "dom-i-byt",
+      "angle": "документы, быт, помощь",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-perezhit-razvod",
+      "title": "Развод: финансовые и бытовые шаги",
+      "rubric": "dom-i-byt",
+      "angle": "документы, жильё, дети",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-24T11:00:30",
+      "slot": "midday",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "prazdnik-bez-stressa",
+      "title": "Праздник без стресса: план на 7 дней",
+      "rubric": "dom-i-byt",
+      "angle": "список, бюджет, гости",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-otdyhat-posle-raboty",
+      "title": "Отдых после работы: что реально восстанавливает",
+      "rubric": "dom-i-byt",
+      "angle": "сон, экран, прогулка",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-24T11:54:22",
+      "slot": "midday",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "kak-planirat-otpusk-2027",
+      "title": "Отпуск в 2027: когда брать и сколько копить",
+      "rubric": "dom-i-byt",
+      "angle": "сезон, цены, расчёт",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-18T17:02:54",
+      "slot": "evening",
+      "day": "2026-12-18"
+    },
+    {
+      "slug": "kak-rabotat-s-emociyami",
+      "title": "Эмоции в споре: 4 приёма из практики",
+      "rubric": "dom-i-byt",
+      "angle": "пауза, факты, я-сообщения",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-24T17:04:35",
+      "slot": "evening",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "kak-kopit-na-kvartiru",
+      "title": "Как копить на квартиру: реалистичный расчёт",
+      "rubric": "rabota-i-dohod",
+      "angle": "доход, взнос, ипотека",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ip-ili-samozanyatyj-2027",
+      "title": "ИП или самозанятость: что выгоднее в 2027",
+      "rubric": "rabota-i-dohod",
+      "angle": "налоги, взносы, лимиты",
+      "status": "done",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-vernut-nalog-za-lechenie",
+      "title": "Вычет за лечение: список документов и сроки",
+      "rubric": "rabota-i-dohod",
+      "angle": "чеки, справка, подача",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-schitat-sebestoimost-uslug",
+      "title": "Себестоимость услуг: как посчитать и не уйти в минус",
+      "rubric": "rabota-i-dohod",
+      "angle": "постоянные, переменные, маржа",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vybrat-bank-dlya-biznesa",
+      "title": "Счёт для ИП: на что смотреть в 2027",
+      "rubric": "rabota-i-dohod",
+      "angle": "тарифы, переводы, сервис",
+      "status": "done",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-ne-poteryat-dengi-na-investiciyah",
+      "title": "Инвестиции для новичка: где теряют деньги",
+      "rubric": "rabota-i-dohod",
+      "angle": "взносы, комиссии, риски",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "zarplata-v-konverte-riski",
+      "title": "Зарплата в конверте: риски для работника",
+      "rubric": "rabota-i-dohod",
+      "angle": "взносы, стаж, суд",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-otkryt-samozanyatost-2027",
+      "title": "Самозанятость в 2027: регистрация и первый доход",
+      "rubric": "rabota-i-dohod",
+      "angle": "приложение, чеки, налог",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-20T07:33:18",
+      "slot": "morning",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "kakie-vychety-polozheny-rabotayushchim",
+      "title": "Вычеты для работающих: полный список",
+      "rubric": "rabota-i-dohod",
+      "angle": "обучение, лечение, спорт",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-vesti-dengi-frilansera",
+      "title": "Деньги фрилансера: резерв, налоги, кассовый разрыв",
+      "rubric": "rabota-i-dohod",
+      "angle": "2 счёта, резерв, отчётность",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ceny-na-arendu-ofisa-2027",
+      "title": "Аренда офиса или коворкинг: что выбрать",
+      "rubric": "rabota-i-dohod",
+      "angle": "цена за м², договор, скрытые платежи",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-20T07:37:17",
+      "slot": "morning",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "kak-poluchit-kompensaciyu-za-otpusk",
+      "title": "Компенсации и выплаты: что положено при увольнении",
+      "rubric": "rabota-i-dohod",
+      "angle": "расчёт, сроки, спор",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "ceny-na-benzin-2027",
+      "title": "Бензин в 2027: от чего зависит цена",
+      "rubric": "karta-i-put",
+      "angle": "акцизы, нефть, регионы",
+      "status": "done",
+      "tag": "trend"
+    },
+    {
+      "slug": "kak-ne-popast-na-shtrafy-zimoj",
+      "title": "Штрафы зимой: что чаще всего ловит камера",
+      "rubric": "karta-i-put",
+      "angle": "скорость, зимняя резина, парковка",
+      "status": "done",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-vybrat-zimnie-shiny-2027",
+      "title": "Зимние шины: цена, ресурс, тесты",
+      "rubric": "karta-i-put",
+      "angle": "шипы, липучка, размер",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "osago-bez-pereplaty-2027",
+      "title": "ОСАГО в 2027: как не переплатить за полис",
+      "rubric": "karta-i-put",
+      "angle": "тариф, коэффициенты, сравнение",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "chistka-snega-vo-dvore",
+      "title": "Уборка снега во дворе: кто отвечает",
+      "rubric": "karta-i-put",
+      "angle": "УК, дворник, жалоба",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "kak-sdelat-zakupki-na-mesyac",
+      "title": "Закупки на месяц: список и где экономия",
+      "rubric": "dom-i-byt",
+      "angle": "список, хранение, бюджет",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T07:30:23",
+      "slot": "morning",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "chto-prigotovit-iz-ostavshegosya",
+      "title": "Что приготовить из остатков: 7 идей",
+      "rubric": "dom-i-byt",
+      "angle": "остатки, замены, экономия",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T07:36:47",
+      "slot": "morning",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "kak-vybrat-kuhonnyj-garnitur",
+      "title": "Кухонный гарнитур: что важно в цене",
+      "rubric": "dom-i-byt",
+      "angle": "материалы, фурнитура, замер",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T11:00:36",
+      "slot": "midday",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "psihologicheskaya-razgruzka-doma",
+      "title": "Как разгрузить голову дома: 5 практик",
+      "rubric": "dom-i-byt",
+      "angle": "порядок, ритуалы, сон",
+      "status": "done",
+      "tag": "evergreen",
+      "taken_at": "2026-12-25T17:06:10",
+      "slot": "evening",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "kak-razgovarivat-s-rodstvennikami-o-dengah",
+      "title": "Разговор с родственниками о деньгах: где границы",
+      "rubric": "dom-i-byt",
+      "angle": "границы, помощь, долги",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-uznat-svoyu-rynoc-2027",
+      "title": "Рынок труда 2027: как понять свою ставку",
+      "rubric": "rabota-i-dohod",
+      "angle": "зарплаты, навыки, регионы",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-20T07:42:33",
+      "slot": "morning",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "kak-ne-vygorat-na-udalenke",
+      "title": "Удалёнка и выгорание: режим и границы",
+      "rubric": "rabota-i-dohod",
+      "angle": "тайм-блоки, перерывы, отчётность",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-otkryt-ip-i-ne-popast-na-shtrafy",
+      "title": "ИП: открытие и первые отчёты без ошибок",
+      "rubric": "rabota-i-dohod",
+      "angle": "регистрация, взносы, отчётность",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-20T11:08:16",
+      "slot": "midday",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "kak-prodat-uslugu-dorozhe",
+      "title": "Как продавать услугу дороже: упаковка и аргументы",
+      "rubric": "rabota-i-dohod",
+      "angle": "оффер, пример, клиенты",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "igry-dlja-dvuh-2027",
+      "title": "Игры на двоих в 2027: кооператив и цены",
+      "rubric": "igry",
+      "angle": "кооп, сложность, время",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "kak-ekonomit-na-igrah-v-2027",
+      "title": "Как экономить на играх в 2027: скидки и подписки",
+      "rubric": "igry",
+      "angle": "вишлист, распродажи, возврат",
+      "status": "done",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "nalog-na-imushchestvo-2027-pereraschet",
+      "title": "Налог на имущество 2027: перерасчёт за 2025 год и новые льготы",
+      "rubric": "dom-i-byt",
+      "angle": "10%-й предел роста, беззаявительный пересчёт, льготы родителям участников СВО",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-18T17:06:12",
+      "slot": "evening",
+      "day": "2026-12-18"
+    },
+    {
+      "slug": "semeynaya-ipoteka-2027-stavka-deti",
+      "title": "Семейная ипотека 2027: от 2% до 12% — как ставка зависит от детей",
+      "rubric": "dom-i-byt",
+      "angle": "1 ребёнок — 12%, 5 и более — 2%, лимит зависит от региона, программа действует до 2030 года",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-18T17:08:40",
+      "slot": "evening",
+      "day": "2026-12-18"
+    },
+    {
+      "slug": "sosulki-s-kryshi-kto-zaplatit",
+      "title": "Сосульки с крыши: кто заплатит за разбитую машину и травму",
+      "rubric": "dom-i-byt",
+      "angle": "УК отвечает за кровлю и фасад, фиксация ущерба, жалоба в ГЖИ и иск",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-18T20:00:04",
+      "slot": "evening",
+      "day": "2026-12-18"
+    },
+    {
+      "slug": "edinoe-posobie-2027-prozhitochnyy-minimum",
+      "title": "Единое пособие 2027: прожиточный минимум 20 227 ₽ и +6,8%",
+      "rubric": "rabota-i-dohod",
+      "angle": "индексация с 1 января, 50–100% регионального прожиточного минимума, перерасчёт без заявления",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-21T07:41:03",
+      "slot": "morning",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "bolnichnyy-2027-maksimum-7860",
+      "title": "Больничный в 2027: максимум 7 860 ₽ в день и как не потерять выплату",
+      "rubric": "rabota-i-dohod",
+      "angle": "предельная база 2025–2026 годов, стаж, минимум 951 ₽ и расчёт за день",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-21T11:08:44",
+      "slot": "midday",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "rtx-50-super-otmenena-ceny",
+      "title": "RTX 50 Super отменили: что будет с ценами на видеокарты в 2027",
+      "rubric": "igry",
+      "angle": "дефицит памяти, цены выше рекомендованных на 650–1 200 $, стоит ли ждать апгрейд",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-17T17:05:33",
+      "slot": "evening",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "igry-yanvarya-2027",
+      "title": "Игры января 2027: 8 релизов, даты выхода и платформы",
+      "rubric": "igry",
+      "angle": "Pathologic 3, Ananta, Witchbrook и Broken Sword — даты, платформы и что брать на старте",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-17T17:12:54",
+      "slot": "evening",
+      "day": "2026-12-17"
+    },
+    {
+      "slug": "samokaty-16-let-2027-shtrafy",
+      "title": "Самокаты с 16 лет с 1 марта 2027: где штраф 45 000 ₽ и что с правами",
+      "rubric": "karta-i-put",
+      "angle": "СИМ до 0,25 кВт, права для мощных, штраф 45 000 ₽ за пьяную езду, ответственность родителей",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gemini-agent-google-workspace",
+      "title": "Gemini Agent в Google Workspace: ИИ выполнит задачу в Gmail и Docs",
+      "rubric": "ii-instrumenty",
+      "angle": "что умеет агент в Gmail, Docs и Sheets, кому доступен, что не стоит ему поручать",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "gta-6-prohozhdenie-na-100",
+      "title": "GTA 6: как пройти на 100% без гринда",
+      "rubric": "igry",
+      "angle": "чек-лист, порядок",
+      "status": "new",
+      "tag": "evergreen"
+    },
+    {
+      "slug": "novosti-yanvarya-2027-zakony",
+      "title": "Что меняется с 1 января 2027 года: законы и выплаты",
+      "rubric": "novosti",
+      "angle": "какие нововведения вступают в силу и кого коснутся",
+      "status": "done",
+      "tag": "news"
+    },
+    {
+      "slug": "tarify-zhkh-2027-izmeneniya",
+      "title": "Тарифы ЖКХ с 2027 года: что изменится в квитанции",
+      "rubric": "novosti",
+      "angle": "индексация, новые строки и как проверить начисление",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-20T05:00:04",
+      "slot": "news",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "posobiya-vyplaty-2027-izmeneniya",
+      "title": "Пособия и выплаты с 1 января 2027 года: что нового",
+      "rubric": "novosti",
+      "angle": "кому, сколько и как оформить",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-20T05:05:20",
+      "slot": "news",
+      "day": "2026-12-20"
+    },
+    {
+      "slug": "nalogi-2027-izmeneniya",
+      "title": "Налоги с 2027 года: что изменилось для граждан и самозанятых",
+      "rubric": "novosti",
+      "angle": "ставки, вычеты и сроки уплаты",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-21T05:00:08",
+      "slot": "news",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "novosti-avto-2027",
+      "title": "Что изменилось для водителей с 1 января 2027 года",
+      "rubric": "novosti",
+      "angle": "штрафы, ОСАГО и техосмотр",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-21T05:07:08",
+      "slot": "news",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "novosti-rabota-2027",
+      "title": "Трудовые новости 2027: что изменилось для работников",
+      "rubric": "novosti",
+      "angle": "отпуска, выплаты и удалёнка",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-22T11:16:00",
+      "slot": "news",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "matkapital-2027-novye-sumy",
+      "title": "Материнский капитал в 2027 году: новые суммы и как их потратить",
+      "rubric": "novosti",
+      "angle": "индексация с 1 февраля, направления, документы",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-23T05:00:22",
+      "slot": "news",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "nalog-na-vklady-2027",
+      "title": "Налог на вклады в 2027 году: как считать и когда платить",
+      "rubric": "novosti",
+      "angle": "необлагаемый минимум, ставка, уведомление ФНС",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-23T05:25:05",
+      "slot": "news",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "klyuchevaya-stavka-2027-prognoz",
+      "title": "Ключевая ставка ЦБ: что ждать в 2027 году",
+      "rubric": "novosti",
+      "angle": "решение ЦБ, вклады, кредиты и ипотека",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-24T05:00:22",
+      "slot": "news",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "novogodnie-kanikuly-2027-vyhodnye",
+      "title": "Новогодние каникулы 2027: как отдыхаем в январе",
+      "rubric": "novosti",
+      "angle": "выходные, переносы и короткие недели",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-22T11:25:25",
+      "slot": "news",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "benzin-2027-ceny",
+      "title": "Цены на бензин в 2027 году: что будет с топливом",
+      "rubric": "novosti",
+      "angle": "акцизы, сезон, прогнозы",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-24T05:21:14",
+      "slot": "news",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "ege-2027-izmeneniya",
+      "title": "ЕГЭ-2027: даты, изменения и что готовить",
+      "rubric": "novosti",
+      "angle": "расписание, новые правила, апелляции",
+      "status": "rejected",
+      "tag": "news",
+      "taken_at": "2026-12-25T05:00:14",
+      "slot": "news",
+      "day": "2026-12-25",
+      "rejected_at": "2026-12-25T05:01:30",
+      "reject_reason": "Расписание утверждено и опубликовано 17–18.12.2026, поводу 7–8 дней — старше 72 часов"
+    },
+    {
+      "slug": "samozanyatye-2027-pravila",
+      "title": "Самозанятые в 2027 году: что меняется в правилах",
+      "rubric": "novosti",
+      "angle": "лимиты, налог, взносы и вычеты",
+      "status": "rejected",
+      "tag": "news",
+      "taken_at": "2026-12-25T05:01:30",
+      "slot": "news",
+      "day": "2026-12-25",
+      "rejected_at": "2026-12-25T05:02:05",
+      "reject_reason": "Свежих подтверждённых поводов за 23–25.12 нет: последние публикации 13–21.12, условия НПД в 2027 не менялись"
+    },
+    {
+      "slug": "chto-podorozhaet-2027",
+      "title": "Что подорожает в 2027 году: продукты, ЖКХ, топливо",
+      "rubric": "novosti",
+      "angle": "прогнозы и как защитить бюджет",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-25T05:02:05",
+      "slot": "news",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "nalogovye-vychety-2027",
+      "title": "Налоговые вычеты в 2027 году: что изменилось",
+      "rubric": "novosti",
+      "angle": "лимиты, сроки, какие документы нужны",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-25T05:03:05",
+      "slot": "news",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "tarify-zhkh-s-iyulya-2027",
+      "title": "Тарифы ЖКХ с 1 июля 2027: что изменится в квитанции",
+      "rubric": "novosti",
+      "angle": "индексация и новые строки",
+      "status": "rejected",
+      "tag": "news",
+      "taken_at": "2026-12-26T05:00:50",
+      "slot": "news",
+      "day": "2026-12-26",
+      "rejected_at": "2026-12-26T05:15:04",
+      "reject_reason": "Распоряжение от 27.11.2026 опубликовано 28.11.2026 — поводу 28 дней, старше 72 часов"
+    },
+    {
+      "slug": "novye-pravila-voditeley-2027",
+      "title": "Новые правила для водителей с 2027 года",
+      "rubric": "novosti",
+      "angle": "штрафы, ОСАГО, техосмотр",
+      "status": "rejected",
+      "tag": "news",
+      "rejected_at": "2026-12-26T05:15:04",
+      "reject_reason": "Тема уже разобрана в «Новости для водителей с 2027 года» (21.12.2026); свежих решений 23–25.12 нет — дубль"
+    },
+    {
+      "slug": "vyplaty-semjam-2027",
+      "title": "Выплаты семьям с детьми в 2027 году: что выросло",
+      "rubric": "novosti",
+      "angle": "единое пособие, маткапитал, сроки",
+      "status": "rejected",
+      "tag": "news",
+      "rejected_at": "2026-12-26T05:15:04",
+      "reject_reason": "Тема уже разобрана в «Пособия и выплаты в 2027 году» и «Материнский капитал в 2027 году»; свежих решений 23–25.12 нет — дубль"
+    },
+    {
+      "slug": "kvitancii-zhkh-gosuslugi-2027",
+      "title": "Квитанции ЖКХ через Госуслуги с 1 сентября 2027: как получать",
+      "rubric": "dom-i-byt",
+      "angle": "подтверждённая учётная запись, доставка через ГИС ЖКХ, отказ от электронной квитанции и бумажный вариант, что проверить в настройках",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-21T11:00:24",
+      "slot": "midday",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "inn-dlya-bankovskih-schetov-2027",
+      "title": "ИНН для банковской карты и вклада с 2027 года: что изменится",
+      "rubric": "dom-i-byt",
+      "angle": "банк обязан установить ИНН при открытии счёта, действующих клиентов проверят до 1 января 2028 года, без ИНН с 1 июля 2028 года ограничат онлайн-доступ и снятие наличных",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-21T11:23:59",
+      "slot": "midday",
+      "day": "2026-12-21"
+    },
+    {
+      "slug": "perevody-fizlic-kontrol-fns-2027",
+      "title": "Переводы от физлиц под контролем с 2027: кому придётся объяснять доход",
+      "rubric": "rabota-i-dohod",
+      "angle": "ориентир 2,4 млн ₽ в год, регулярные поступления от разных людей, что запросит ФНС и когда оформить самозанятость",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-22T11:31:30",
+      "slot": "morning",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "posobie-po-uhodu-2027-95581",
+      "title": "Пособие по уходу за ребёнком в 2027: максимум 95 580,88 ₽ в месяц",
+      "rubric": "rabota-i-dohod",
+      "angle": "40% среднего заработка за 2025–2026 годы, прибавка 12 559,70 ₽ к максимуму 2026-го, кому платят и как оформить",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-22T11:50:45",
+      "slot": "midday",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "edinoe-posobie-10-mrot-proverki-2027",
+      "title": "Единое пособие в 2027: 10 МРОТ и проверка счетов — что предложил Минтруд",
+      "rubric": "rabota-i-dohod",
+      "angle": "проект правил: минимум 10 МРОТ в год с января, обороты по счетам до 200% годового дохода семьи с апреля, какие доходы не учитывают",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-23T07:53:20",
+      "slot": "morning",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "shtraf-za-neoplatu-platnoy-trassy-2027",
+      "title": "Штраф за неоплату платной трассы вырастет до 10 000 ₽: кого коснётся",
+      "rubric": "karta-i-put",
+      "angle": "для легковых 10 000 ₽ вместо 1 500 ₽, для грузовиков и автобусов 30 000 ₽, для «Платона» 20 000 ₽; вступление в силу через 10 дней после опубликования",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "zimnyaya-rasprodazha-steam-2027",
+      "title": "Зимняя распродажа Steam до 4 января: 5 проверок перед покупкой",
+      "rubric": "igry",
+      "angle": "18 дней скидок до 21:00 МСК 4 января, история цен, правило возврата, во что играть и как не купить лишнее",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-22T17:03:23",
+      "slot": "evening",
+      "day": "2026-12-22"
+    },
+    {
+      "slug": "vedmak-4-2028-chto-izvestno",
+      "title": "«Ведьмак 4»: 2 млн вишлистов и чего ждать от релиза в 2028 году",
+      "rubric": "igry",
+      "angle": "открытый мир, охота по звукам и запахам, влияние Red Dead Redemption 2 и GTA 6; точная дата не объявлена",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-23T17:00:22",
+      "slot": "evening",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "gemini-helium-2026",
+      "title": "Gemini Helium: на 40% меньше токенов и от $1,50 за миллион",
+      "rubric": "ii-instrumenty",
+      "angle": "быстрая модель Google для массовых задач: экономия выходных токенов, цены $1,50/$7,50 за миллион, контекст 1 млн и кому выгодно переключиться",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "muzyka-ii-markirovka-2027",
+      "title": "ИИ-музыка с 1 марта 2027: маркировка на стримингах и чистка Tidal",
+      "rubric": "muzyka",
+      "angle": "платформы от 500 тыс. пользователей в сутки, добровольная маркировка авторов, Tidal запретил полностью сгенерированные треки — что изменится для слушателя",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-23T17:17:43",
+      "slot": "evening",
+      "day": "2026-12-23"
+    },
+    {
+      "slug": "strahovka-vkladov-2027-limity",
+      "title": "Страховка вкладов 2027: где вернут до 6,2 млн вместо 1,4 млн",
+      "rubric": "rabota-i-dohod",
+      "angle": "новые лимиты АСВ: долгосрочные вклады 2 млн, эскроу 30 млн, жилищные 10 млн — как разместить деньги, чтобы страховка покрывала и проценты",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-24T11:15:20",
+      "slot": "midday",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "limit-bankovskih-kart-2027",
+      "title": "Лимит 20 банковских карт с 1 сентября 2027: кого затронет",
+      "rubric": "rabota-i-dohod",
+      "angle": "реестр ЕСУПК, какие карты считаются, что делать, если больше 20, и как закрыть забытые зарплатные",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-25T07:48:44",
+      "slot": "morning",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "pensionnye-nakopleniya-pds-2027",
+      "title": "Пенсионные накопления в 2027: что станет с деньгами при переводе в ПДС",
+      "rubric": "rabota-i-dohod",
+      "angle": "с 1 апреля 71 млн человек, отказаться нельзя, выплата с 55/60 лет, как проверить выписку и не попасть на мошенников",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-25T11:21:43",
+      "slot": "midday",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "zhilishhnye-sberezheniya-2027",
+      "title": "Жилищные сбережения 2027: новый способ накопить на первый взнос",
+      "rubric": "rabota-i-dohod",
+      "angle": "вклад под защитой АСВ 10 млн на покупку жилья, долевое строительство или ипотеку",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-26T07:31:31",
+      "slot": "morning",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "elektronnye-koshelki-strahovanie-2027",
+      "title": "Электронные кошельки застрахуют с 1 февраля 2027: до 1,4 млн ₽",
+      "rubric": "rabota-i-dohod",
+      "angle": "Qiwi, ЮMoney и другие: что защищено, а что нет, и как проверить свой кошелёк",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-26T11:01:53",
+      "slot": "midday",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "zamena-voditelskih-prav-2027",
+      "title": "Замена прав в 2027: у кого истекают и сколько это стоит",
+      "rubric": "karta-i-put",
+      "angle": "автопродление закончилось, справка 003-В/у ~3000 ₽, госпошлина 2000 ₽, штраф 5000–15000 ₽ за езду с просрочкой",
+      "status": "new",
+      "tag": "trend"
+    },
+    {
+      "slug": "pk-dlya-gta-6-tri-byudzheta",
+      "title": "ПК для GTA 6 в 2027: 3 сборки от 169 до 418 тысяч ₽",
+      "rubric": "igry",
+      "angle": "1080p за 169 400, 1440p за 299 050, 4K за 418 240 — что реально нужно, а за что переплата",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-24T17:00:14",
+      "slot": "evening",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "koncerty-2027-bilety-ceny",
+      "title": "Концерты 2027: билеты подорожали наполовину — как не переплатить",
+      "rubric": "muzyka",
+      "angle": "стадионные билеты +50% за год, когда покупать, где дешевле и на чём экономить",
+      "status": "done",
+      "tag": "trend",
+      "taken_at": "2026-12-24T17:14:49",
+      "slot": "evening",
+      "day": "2026-12-24"
+    },
+    {
+      "slug": "poslednie-vyhodnye-pered-novym-godom",
+      "title": "Последние выходные перед Новым годом: 12 дел за два дня",
+      "rubric": "novyj-god",
+      "angle": "чек-лист 26–27 декабря: подарки, продукты, ёлка, деньги и документы; что успеть и что можно отложить",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-25T17:34:33",
+      "slot": "evening",
+      "day": "2026-12-25"
+    },
+    {
+      "slug": "31-dekabrya-na-rabote",
+      "title": "31 декабря на работе: сокращённый день, оплата и отгул",
+      "rubric": "novyj-god",
+      "angle": "ТК РФ, сокращение смены, оплата праздничного дня, перенос выходного, отказ от выхода, что просить у работодателя",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-26T07:33:50",
+      "slot": "morning",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "rabota-v-novogodnie-prazdniki-oplata",
+      "title": "Работа в новогодние праздники 2027: двойная оплата или отгул",
+      "rubric": "novyj-god",
+      "angle": "1–8 января, ст. 153 ТК РФ, согласие работника, приказ, оплата в двойном размере, отгул и расчёт",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-26T07:33:50",
+      "slot": "morning",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "detskij-novogodnij-stol",
+      "title": "Детский новогодний стол: 7 блюд и норма сахара",
+      "rubric": "novyj-god",
+      "angle": "меню без майонеза, норма сахара и соли, порции, рецепты; Минздрав, Роспотребнадзор, расчёт на ребёнка",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-26T07:33:50",
+      "slot": "morning",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "novyj-god-s-pitomcem",
+      "title": "Новый год с питомцем: 8 правил от салюта до оливье",
+      "rubric": "novyj-god",
+      "angle": "опасные продукты, шум и салюты, гости, стресс, когда к ветеринару; план безопасного вечера",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-26T07:33:50",
+      "slot": "morning",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "podarki-detyam-2027",
+      "title": "Подарки детям на Новый год 2027: 10 идей по возрасту и бюджету",
+      "rubric": "novyj-god",
+      "angle": "0–3, 4–7, 8–12 лет; безопасность и сертификаты, цены, что не дарить; Роспотребнадзор и Росстандарт",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-26T07:33:50",
+      "slot": "morning",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "skidki-posle-25-dekabrya",
+      "title": "Скидки после 25 декабря: где дешевеет, а где цена выросла",
+      "rubric": "novyj-god",
+      "angle": "распродажи 26–31 декабря, проверка цен и истории скидок, наборы, возврат, типичные уловки; ФАС и Роспотребнадзор",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-26T11:28:59",
+      "slot": "midday",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "novogodnie-podarki-onlajn",
+      "title": "Подарки онлайн перед Новым годом: сроки доставки, возврат и обман",
+      "rubric": "novyj-god",
+      "angle": "сроки Почты России и маркетплейсов, последние даты заказа, возврат, мошенники и фишинг; Роспотребнадзор, МВД",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-26T11:50:51",
+      "slot": "midday",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "novogodnij-vecher-scenarij",
+      "title": "Новый год дома: сценарий вечера на 4 часа и бюджет",
+      "rubric": "novyj-god",
+      "angle": "тайминг 20:00–00:00, меню и игры, расчёт на 4–6 человек, такси и уборка; готовый план вечера",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-26T17:01:05",
+      "slot": "evening",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "alkogol-na-novogodnem-stole",
+      "title": "Алкоголь на новогоднем столе: цены, акцизы и безопасная доза",
+      "rubric": "novyj-god",
+      "angle": "ставки акцизов 2027, средние цены, Минздрав о безопасной дозе, безалкогольные альтернативы, что не смешивать",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-26T17:55:27",
+      "slot": "evening",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "novyj-god-v-restorane-ili-doma",
+      "title": "Новый год в ресторане или дома: что дешевле для 4 человек",
+      "rubric": "novyj-god",
+      "angle": "средний чек, депозиты и банкетное меню, программа, расчёт домашнего стола и такси; сравнение бюджетов",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:58",
+      "slot": "morning",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "novogodnie-kanikuly-besplatno",
+      "title": "Новогодние каникулы без переплаты: 10 бесплатных и дешёвых идей",
+      "rubric": "novyj-god",
+      "angle": "катки, музеи, парки, ёлки и льготы; когда бронировать, сколько стоит и что бесплатно; Минкультуры, регионы",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:58",
+      "slot": "morning",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "korporativ-za-svoj-schet",
+      "title": "Новогодний корпоратив за свой счёт: можно ли отказаться и вернуть деньги",
+      "rubric": "novyj-god",
+      "angle": "ТК РФ, удержания из зарплаты, согласие, коллективный договор, обязывают ли приходить; позиция Роструда",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:59",
+      "slot": "morning",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "novogodnie-podarki-svoimi-rukami",
+      "title": "Подарки своими руками: 7 идей и реальная себестоимость",
+      "rubric": "novyj-god",
+      "angle": "материалы, время, расчёт цены, красивая упаковка, что дарить; когда подарок выгоднее купить",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:59",
+      "slot": "morning",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "elka-bez-shtrafa",
+      "title": "Ёлка к Новому году: где купить законно и какой штраф за сруб",
+      "rubric": "novyj-god",
+      "angle": "легальные ёлочные базары, цена живой ели, незаконная рубка, штрафы; Рослесхоз, региональные лесничества",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-27T07:30:59",
+      "slot": "morning",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "saluty-2027-zaprety-shtrafy",
+      "title": "Салюты на Новый год 2027: где запретили и штраф до 30 000 ₽",
+      "rubric": "novyj-god",
+      "angle": "запреты по регионам, штрафы до 30 000 ₽, безопасная площадка и что можно запускать",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-27T11:23:20",
+      "slot": "midday",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "detskie-posobiya-dosrochno-dekabr-2026",
+      "title": "Детские пособия перед Новым годом: до 30 декабря на карту — кто получит",
+      "rubric": "novyj-god",
+      "angle": "январские выплаты досрочно более 4 млн человек, единое пособие, уход за ребёнком и маткапитал до 3 лет, сроки на карты и через Почту России до 25 января",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-27T12:09:35",
+      "slot": "midday",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "kak-ne-pereplatifit-na-podarkah",
+      "title": "Как не переплатить за подарки: 7 приёмов",
+      "rubric": "novyj-god",
+      "angle": "скидки, кэшбэк, возврат",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-27T17:00:40",
+      "slot": "evening",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "novogodniy-korporativ-buhgalteriya",
+      "title": "Новогодний корпоратив: что можно списать",
+      "rubric": "novyj-god",
+      "angle": "налоги, лимиты, документы",
+      "status": "done",
+      "tag": "season",
+      "taken_at": "2026-12-27T17:35:48",
+      "slot": "evening",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "novyj-god-s-detmi",
+      "title": "Новый год с детьми: что успеть и не переплатить",
+      "rubric": "novyj-god",
+      "angle": "бюджет, подарки, ёлки",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "podarki-novyy-god-byudzhet-2027",
+      "title": "Подарки на Новый год 2027: 4 бюджета от 500 до 5000 ₽",
+      "rubric": "novyj-god",
+      "angle": "что дарить по ступеням бюджета: до 500, до 1000, до 3000, до 5000 — без стыда и переплаты",
+      "status": "new",
+      "tag": "season"
+    },
+    {
+      "slug": "orfannye-lekarstva-50-mln",
+      "title": "Правительство направило 50,2 млн ₽ на лекарства от редких болезней: кому они помогут",
+      "rubric": "novosti",
+      "angle": "распоряжение № 4082-р от 23.12.2026, 50,2 млн ₽ шести регионам, суммы по субъектам, механизм субсидий, как пациенту узнать о препарате, кому помощь не положена",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-26T05:15:42",
+      "slot": "news",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "eksportnye-poshliny-zerno-2027",
+      "title": "Мораторий на экспортные пошлины на зерно продлён до 31 марта 2027 года: что с ценами",
+      "rubric": "novosti",
+      "angle": "постановление № 1786 от 23.12.2026, мораторий на вывозные пошлины на пшеницу, кукурузу и ячмень, фиксированные пошлины на подсолнечное масло и шрот, как это влияет на цены и аграриев",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-26T05:15:42",
+      "slot": "news",
+      "day": "2026-12-26"
+    },
+    {
+      "slug": "lgotnye-aviabilety-1-mlrd",
+      "title": "Правительство дополнительно направит 1 млрд рублей на льготные авиабилеты: кому они положены",
+      "rubric": "novosti",
+      "angle": "распоряжение № 4104-р от 24.12.2026: 1 млрд ₽ на возмещение затрат авиакомпаний по льготным билетам, категории пассажиров, маршруты, сколько билетов можно купить",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-27T05:22:34",
+      "slot": "news",
+      "day": "2026-12-27"
+    },
+    {
+      "slug": "roddom-magadan-1-4-mlrd",
+      "title": "Правительство выделило 1,4 млрд рублей на завершение строительства роддома в Магадане",
+      "rubric": "novosti",
+      "angle": "распоряжение № 4107-р от 24.12.2026: 1,4 млрд ₽ из резервного фонда на завершение оснащения и ввод роддома в Магадане, срок до 31 марта 2027 года",
+      "status": "done",
+      "tag": "news",
+      "taken_at": "2026-12-27T05:48:23",
+      "slot": "news",
+      "day": "2026-12-27"
+    }
+  ],
+  "updated": "2026-12-27T18:29:39"
+}

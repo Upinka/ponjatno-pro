@@ -1,21 +1,6 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-27T18:16:19+03:00",
- "pubid": "6b31212f3e99425530d21c89",
- "title": "Стриминг игр: что выгоднее консоли",
- "slot": "2026-12-27 18:16",
- "screenshot": "shots\\captcha-20261227-181616-6b31212f.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiI2ZE1GZzhKVTZScThJdTh2Iiwia2lkIjoiY2Y5NWNmZjItZDhhYy00ZGVkLTgyZTEtMjIwMGEyMGUxMWQ0IiwidGFnIjoianRDSFFZdjBfRkpzUk5jWFJIQlYwUSIsInppcCI6IkRFRiJ9.xPkltnonb7pdiaAcRxQjMHQMWSE3TG5yiiiEoOMIZic.dEohusoTWSjVKI1_.bcSPQ2tLpgkx8BhdekBIgsAoHgXmBcksyrAj4FyIbEV1OcpcwQedMuGXGbUZwqlejoRkWywAcEzx-Ukl11CJzL_AGaH-zD3GIyIbDxSvTfWNsml_VrxzKrx6ujx8byCMgVdj0vCsmQvNVq0EZz4F4WkcG31nJVfed_MMw4WY3oyJwVYNCanS02CPLli49ZXKzJQOkKjaszBFb_NsjWGakL4nIF3dkOcws80o_RhkDZ4hfSfmS-I8tAplphfVhBIsaTQLlbxYSWiRY8JFsPIdu_xdqMptFZR9E8zlxHRuFxKlj6baqzjSPoWOmA9rbH_CkYUc6SIQ-uYkf6KWeS9usQPcQFAEEnqeNYut50RVYkwe0YiFAfwQP4dHZQaWkN2HRGd5xLNyR2FiutxwV4Mu5YJXiuSeLFXrLYOqcnBv7NzMHbaN6nBlR9w7VR-WjiuT8lwSKba_EC-xPKrux_VE3nTr6neBePfA3eFD86qJoW1sNE-d7uNtEtZnWvCnkdisC8nqaoxw5o9DwuXELPb_Sw_d0rOZYhWhfYqLP4YAFw1Xolh3ocJladWg97cS2HIDmx1DiowoO4PMgnrbhi_f78XIVgkuTb4iuMd5aMIb8A1RPoMgv_81uJTiOfdCy-U8cL__cFIVpGzGUwax2_4n8UdbuMf-3xJo4TVPyPyglzVeDv8Jn-odcmrcABJyOio5k0qFwzkHEBsfEBlt7hXUZFtcFLd2uRGbE4GyQFOC3Ag_zkIiX40jA5GwTG4fwijyirVtpzB5W6xsHy7NFSDNGwpsZNFOhdrvou4hUGRgwrXnoSb6EHHF3B9jilJUiUA9mAZKm8psxceLJZ95gYa_pFZNZSBCwk2uFL-fmX4l2BY7Q80uX8SxnksEwv4BCRoCTO1kCbypw_ME03PZQO8gdMlddBZPr6WtO50xm7Hx5Bd4lFMYz2PUTckRyccnp38BdTGtBPMogcw46B7m_ahHms1VpHQu4uUrT8MB_HJHtz5IQfnmikvSEeR_bfHbBhfwr9FQ1_9B0khxkmhOg9hF_6XvXxALnau2V6TjpachA8SiTHasM7ghpNvdhsRxookZIyMi90iLQ7RR9xbDNei7ZMdwCTQ0S3e92sGyoPgqZd0ECy0KT6Clz72wtx6elho6bUvU9YCXf48UNdv-ye9AeITwxtBy5K3yiRelhwW9E-DMPKhjJlp3NtrEM6EW7BK1motk2_YeAEdP_RU3Lx_LYNZN5gisKHlzgsZ_aGYxA6ss2Neh_xQAzEIU1TniMmLsUrxaTZ3W6sXZqwcRsTSzGyshXTRlDvBrbuoqmEPAUau_ZZJHRzH73w.KiBW1qOq0ooa6-s81XeHOA&variant=popup&blank=1&expired_at=1798384875&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "капча в интерфейсе при ручной публикации",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "last_captcha_at": "2026-12-27T18:16:19+03:00",
- "updated_at": "2026-12-27T18:16:19+03:00"
+ "state": "clear",
+ "state_ru": "нет ожидания",
+ "cleared_at": "2026-12-28T05:16:25+03:00",
+ "reason": "published"
 }

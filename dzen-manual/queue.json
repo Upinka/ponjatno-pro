@@ -112,7 +112,11 @@
   "tags": "Новый год, дети, подарки, бюджет, игрушки",
   "cover": "podarki-detyam-2027.jpg",
   "rubric": "novyj-god",
-  "priority": 6
+  "priority": 6,
+  "status": "published",
+  "published_at": "2026-12-27T23:01:30+03:00",
+  "url": "",
+  "slot": "2026-12-27 23:01"
  },
  {
   "pubid": "6b2f7eb7ec88d2427f25b414",
@@ -125,7 +129,11 @@
   "tags": "Новый год, распродажи, скидки, права потребителя, возврат товаров",
   "cover": "skidki-posle-25-dekabrya.jpg",
   "rubric": "novyj-god",
-  "priority": 7
+  "priority": 7,
+  "status": "published",
+  "published_at": "2026-12-28T00:16:21+03:00",
+  "url": "",
+  "slot": "2026-12-28 00:16"
  },
  {
   "pubid": "6b2f8c53718f57709d43ef2f",
@@ -138,7 +146,11 @@
   "tags": "Новый год, доставка, возврат товаров, мошенники, права потребителя",
   "cover": "novogodnie-podarki-onlajn.jpg",
   "rubric": "novyj-god",
-  "priority": 8
+  "priority": 8,
+  "status": "published",
+  "published_at": "2026-12-28T01:31:19+03:00",
+  "url": "",
+  "slot": "2026-12-28 01:31"
  },
  {
   "pubid": "6b2fcc1a4704d72843f859a9",
@@ -4727,7 +4739,11 @@
   "tags": "Новый год, ёлка, штрафы, закон, лес, ёлочные базары",
   "cover": "elka-bez-shtrafa.jpg",
   "rubric": "novyj-god",
-  "priority": 9
+  "priority": 9,
+  "status": "published",
+  "published_at": "2026-12-28T04:01:25+03:00",
+  "url": "",
+  "slot": "2026-12-28 04:01"
  },
  {
   "pubid": "6b30c99712da56271d9ed729",
@@ -4770,7 +4786,11 @@
   "tags": "детские пособия, Соцфонд, единое пособие, маткапитал, выплаты, Новый год",
   "cover": "detskie-posobiya-dosrochno-dekabr-2026.jpg",
   "rubric": "novyj-god",
-  "priority": 9
+  "priority": 9,
+  "status": "published",
+  "published_at": "2026-12-28T05:16:25+03:00",
+  "url": "",
+  "slot": "2026-12-28 05:16"
  },
  {
   "pubid": "6b30e62c718f57709d7d468d",
@@ -4813,7 +4833,11 @@
   "tags": "облачный гейминг, консоли, видеоигры, подписки, экономия",
   "cover": "striming-igr-2026.jpg",
   "rubric": "igry",
-  "priority": 0
+  "priority": 0,
+  "status": "published",
+  "published_at": "2026-12-27T20:46:21+03:00",
+  "url": "",
+  "slot": "2026-12-27 20:46"
  },
  {
   "pubid": "6b31285de482826bf43718e3",
@@ -4827,5 +4851,22 @@
   "cover": "novogodniy-korporativ-buhgalteriya.jpg",
   "rubric": "novyj-god",
   "priority": 9
+ },
+ {
+  "pubid": "6b312ea512da56271d7a979b",
+  "title": "Где искать новую музыку: 7 способов кроме рекомендаций",
+  "chars": 15021,
+  "cover_id": "6b312eaf3d6df00f1326c9d3",
+  "draft_tags": [],
+  "article": "content\\muzyka\\muzyka-gde-iskat-novoe.md",
+  "slug": "muzyka-gde-iskat-novoe",
+  "tags": "музыка, поиск музыки, Bandcamp, радио, лейблы",
+  "cover": "muzyka-gde-iskat-novoe.jpg",
+  "rubric": "muzyka",
+  "priority": 3,
+  "status": "published",
+  "published_at": "2026-12-27T22:01:27+03:00",
+  "url": "",
+  "slot": "2026-12-27 22:01"
  }
 ]
