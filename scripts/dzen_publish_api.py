@@ -169,7 +169,9 @@ FETCH_JS = """(async () => {
     headers: {'x-csrf-token': window._csrfToken, 'content-type': 'application/json'},
     body: %s});
   const t = await r.text();
-  return JSON.stringify({status: r.status, body: t.slice(0, 400000)});
+  // Список публикаций v3 уже превышает 400 тыс. символов; обрезанный JSON
+  // молча превращал живой список в устаревший кеш.
+  return JSON.stringify({status: r.status, body: t.slice(0, 5000000)});
 })()"""
 
 CAPTCHA_PROBE_JS = r"""(() => {
