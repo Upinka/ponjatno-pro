@@ -505,5 +505,31 @@
   "checked_at": "2026-12-28T21:31:10+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b331e891d09c17fde9f2d01",
+  "title": "Больничные по уходу за детьми: лимит вырастет на 30 дней с 2027 года",
+  "slug": "bolnichnye-po-uhodu-za-detmi-90-dnej-2027",
+  "article": "content\\novosti\\bolnichnye-po-uhodu-za-detmi-90-dnej-2027.md",
+  "cover_file": "bolnichnye-po-uhodu-za-detmi-90-dnej-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Больничные по уходу за детьми: лимит вырастет на 30 дней с 2027 года»"
+  ],
+  "checked_at": "2026-12-29T06:46:08+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b3327082e055d32d1645583",
+  "title": "Счётчики тепла в домах с вертикальной разводкой: что меняет закон с 30 декабря",
+  "slug": "schetchiki-tepla-vertikalnaya-razvodka-2027",
+  "article": "content\\novosti\\schetchiki-tepla-vertikalnaya-razvodka-2027.md",
+  "cover_file": "schetchiki-tepla-vertikalnaya-razvodka-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Счётчики тепла в домах с вертикальной разводкой: что меняет закон с 30 декабря»"
+  ],
+  "checked_at": "2026-12-29T07:01:07+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

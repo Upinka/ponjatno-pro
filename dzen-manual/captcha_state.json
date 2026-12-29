@@ -1,21 +1,4 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-29T05:46:18+03:00",
- "pubid": "6b331e891d09c17fde9f2d01",
- "title": "Больничные по уходу за детьми: лимит вырастет на 30 дней с 2027 года",
- "slot": "2026-12-29 05:46",
- "screenshot": "shots\\captcha-20261229-054615-6b331e89.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJNaTgwdXpITmpSX3RVRHdJIiwia2lkIjoiOWM5NWY3MDUtZjM0YS00NzgyLWJiZTMtZDQzMjIwNjhjZWQxIiwidGFnIjoid2RhNTBWNmhFa0lmM2k1NnFJc2ozQSIsInppcCI6IkRFRiJ9.PFsPjyezutCBvgeTEjmgZb-acJ8-wuDVfeKtPN48Cq0.7GlcBJqHuRDhj-VB.U6u4x3YnVyTlWTX8feyW-obijDqCqLvqQdYVgZckUsBc2EKU3F9qzSVY6FOCR3ki8euaN05UdcsfeVpTjS24f2SlOokoxJXo58CQ-BmjsNwDxf1nmekza8FWBoTJYybzZ0B_ttQIJt2zjHeHHPBLHV8rha3zP4U499HYkl-fW3q0hICF6PNDabbOOiZ033g39Jf198GrYq6AU-qeL7I_XAeBMxXOI2ZLaHcNYxZcu2PT9P1YZhr2GBQ20vGyLT5kGCq5Ol77UZmgU0QA_ttUTiOqiodiYpJbLrdgcpQ2pX5Blj7lc2arZv0azdokyGVeeu9o-PVOJKKVfNhX6zbEnQyM__LCIj2LQ9FjiPjO0fWN_Z3iAvUzuNoN2ZS5eiSiy2_j33sbS739GhVjelaMKne1G5x1Y_M4DKnfPGPWGajv1zxtNc6BJhVwF2z8bUuvZ1sQoob7LdK-i_jXN3PimOMWOiwu-c5xzygGWP6q7xIDVgvzn_Y-RoeauFJf8x1d-xT4Es-oiCyUu4tBJxZpxegz0DyyVYPydoP-oa-6Dowu9BsQecs-seuxPdVJu-ylwMwTLSoLxsXEUKrr2Di54AniakguWt_Hmtrkdrygu-YGzPFFSO6-xE2WYVZ9cN297ymilq74SnYnk97VHg4Y_KnetBbWyTZPI-D-_yw0n6aVdWFzVNQY0JeVzDjZCOYin8yHZiNdO4JNSebHgNMgewi9K5TIu3HWEDlUO2t0gNEERPJDctSEJHla6T2Fq2d0lJatuBAEvfZ69hE4-V-qmXBAXnNt0iLmFx1YCu18iAoge8Vs1kclsjaIUc0T7WkyeOyPuw5hyfAYiYvgolMe4tAwOgoT0ds94wRoqbSm8LBjix3SAbarpMEL9vaxZGZzZ9lcdBYh_ZrOh8rEwPejOtMpSKlnRXEVSnL61ExLcbJ0ztRx9GRn4Wpdr7F4lZQcpLpsfUsKxfy8P5iHp7DHSs5r1s70ilfU2qoHe8QvqC3BxZ98qpdCFLjUi29WHOBFQE9Q3s_nQlOfoxAZarOlUPST1rQkIJGXT1HAK1SZV9v9gi0wgJZqrCjz6JfpfH7SFbbrfa_3XglN1TTb_tLsMTm_sWYh8UrtkxFAE7WXdU3NMwOomgEw5lEGF-E8V4UZC7wk0cABKwhN5g3HHgG8SAKzlIOWJx9_pHbxAMgUCQYOzcPLFXELq4tMm2ZpD2Lw2cueXk5WBRIstYrcEeblGepxE-rAh7vDwNrQ1uznsV_MJnYE72IOB3TgyONwokolFvWH4q2sx0egyB2l_r-qoXlLnaAlmNhRlYZh8Anmiw.s0hPjemEjj4FLjvTw7AHmQ&variant=popup&blank=1&expired_at=1798512675&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "капча в интерфейсе при ручной публикации",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "last_captcha_at": "2026-12-29T05:46:18+03:00",
- "updated_at": "2026-12-29T05:46:18+03:00"
+ "state": "idle",
+ "state_ru": "ожиданий нет"
 }
