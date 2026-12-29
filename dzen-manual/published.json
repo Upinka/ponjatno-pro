@@ -5614,5 +5614,29 @@
   "cover": true,
   "cover_id": "6b322b867a60ee4defa202e7",
   "cover_image": "pub_6b322b783d6df00f13b6bfeb_6b322b867a60ee4defa202e7"
+ },
+ "6b327f0cec88d2427fb1a45b": {
+  "pubid": "6b327f0cec88d2427fb1a45b",
+  "title": "Новый год с детьми: что успеть за три дня и где не переплатить",
+  "slug": "novyj-god-s-detmi",
+  "article": "content\\novyj-god\\novyj-god-s-detmi.md",
+  "url": "https://dzen.ru/a/azJ_DOyI0kJ_saRb",
+  "published_at": "2026-12-28T20:15:15+03:00",
+  "slot": "2026-12-28 20:14",
+  "tags": [
+   "Новый год",
+   "дети",
+   "подарки",
+   "ёлка",
+   "бюджет"
+  ],
+  "chars": 14888,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261228-201511-6b327f0c.png",
+  "source": "ui-manual",
+  "cover": true,
+  "cover_id": "6b327f1a1d09c17fde6174dc",
+  "cover_image": "pub_6b327f0cec88d2427fb1a45b_6b327f1a1d09c17fde6174dc"
  }
 }

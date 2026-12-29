@@ -5035,5 +5035,22 @@
   "cover": "imei-baza-2027-registraciya-smartfona.jpg",
   "rubric": "dom-i-byt",
   "priority": 1
+ },
+ {
+  "pubid": "6b327f0cec88d2427fb1a45b",
+  "title": "Новый год с детьми: что успеть за три дня и где не переплатить",
+  "chars": 14888,
+  "cover_id": "6b327f1a1d09c17fde6174dc",
+  "draft_tags": [],
+  "article": "content\\novyj-god\\novyj-god-s-detmi.md",
+  "slug": "novyj-god-s-detmi",
+  "tags": "Новый год, дети, подарки, ёлка, бюджет",
+  "cover": "novyj-god-s-detmi.jpg",
+  "rubric": "novyj-god",
+  "priority": 9,
+  "status": "published",
+  "published_at": "2026-12-28T20:15:15+03:00",
+  "url": "https://dzen.ru/a/azJ_DOyI0kJ_saRb",
+  "slot": "2026-12-28 20:14"
  }
 ]

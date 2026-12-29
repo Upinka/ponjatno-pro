@@ -1,21 +1,4 @@
 {
- "state": "waiting_confirmation",
- "state_ru": "ждёт подтверждения",
- "since": "2026-12-28T18:16:29+03:00",
- "pubid": "6b30d49961ec6937aa5a7685",
- "title": "Салюты на Новый год 2027: где запретили и штраф до 30 000 ₽",
- "slot": "2026-12-28 18:16",
- "screenshot": "shots\\captcha-20261228-181626-6b30d499.png",
- "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJheW5saFpnRWdyLUFIUW95Iiwia2lkIjoiZTdmYWYzYzUtOTk1Ni00YTlhLThhODItNmExNDg2MWRhN2Y1IiwidGFnIjoiNklqWExWOWZPT3d0anBKRXBmZTNIQSIsInppcCI6IkRFRiJ9.THJqfrTqFju7ZxDCXyOLgwXUENgRSAs9Ong8mxjZk5s.goZQbG-Dk4eb3S90.iSmT6XAtkDB-mmMa0T6U7aZrpU7V07jc8lKKCMcKWh2_5jyLYx55Bjs7eDZB7AvhQiOaESQY8gEDPK6F_GCD60BV9YoEOpsEx6KYuKEGmPU2l8elUPxP5kPRKmF69X2KxjkdoakH71BNkrSSX3ah6E4trfjrlISz_CLkHNaJG_6sCUfcxhz9xqTClApqTd3EW8WFwxR9RDH7gjrge2wgZMcn8kXhW5Wssb4Pjo0pKT_w4Mx4b831CAtuI9qFmWrcRYvXjb0EqxOE_vgTtBCeFNV-NvblCTMHNh2nEYX8AEbg6DC7-bezwdFgWzCDO0UhY4yvMr-rJr44Rm36gNjXaJwF-oG3YtqMIwNnVAAE-sQo0Bb-4rR9tOwt-m-sjrioW-0g6Lb_7sLqpEaKWf0_ZXjH_gcRzv4m_JLFzblXMn8XgSvAiuFZeDlbw1VNtD2vjKhN2bXQsFa0MVTx0rI_bMP6dmslfYzmdyoZBILLAXSRaQ3Xm_WeSUeap_XUsjgLK_yl8ilnXKZioRYURwLj54KXmXrTzUWHBeETJ2U4pl2zeJakpDrz94olPV9qGKx6jWZzlJTRhOESzv2DBmJVMxWyPQtCTe7c59FUZACUftoL2Xiv-D9cmOalE92d7frt2jFUsSKw-YDIMyUTIGYMfPqpOm4Iml8lm02XJbWVkBe1kMzzjKPZgbY3QqS-arzvPXs9WCBj6b5A299yTU0D2lKE7w7gyiTFLC1A6hFmFbrWDT6ANMc2yfM5yvVIk4HbcBrTzvj1APv2qFDOX3B_ij6vi4hSlrAxUtBltJwyKtlaJwGvCMXsBX8pAJbEbHR5fOfYYEK-QmXe9yJ6gOyYS7SegiZq-JJahbR7WqdOUnoUIYxyjpudHh9dQwVRUJ8snRHnd0o4Xs354OjkPBdKb3s05rZ1SP7L3xuAPpPowF6evjEfKUp9e1ZK93TovefvI90iDMhV6lW5Vl0j13FVdGQGYbwN-yGoBxuhAKxnchbNtnRaFqns2Suz7ArDWAa7kIL_p62J8U-SltAeXWEHlEh_bG04IWPnY_Zh0fVV47oRjzxJSqv1Bs2-PUOOAlHVyz86Vx5xByU6BXdxZ2p5mKleUFETbHwkuFMyT2KScVBfrVICaDLIpcUSVw12Qp8eqBIMn-Eqi0Dtb_wuSKtsUdUU0JAYKL3qjGX8jb7luQyLk84VKenbBUkga_gS1iGdZT9pq26FDm5PnehPPbbDgyXB_IyFCgoOQa8JMAQKFOW9ol1tRbHwwFkyT5K9S_SkPr8grq3EF0c9TL8MtDWEM6I0gabK1WZcqCcsLL4FSvzPtkSHe8Dp.Hrq3LAP3LZ-a5ZlSI9NG6Q&variant=popup&blank=1&expired_at=1798471286&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
- "signals": [
-  "капча в интерфейсе при ручной публикации",
-  "iframe SmartCaptcha"
- ],
- "rustdesk": {
-  "id": "328 608 845",
-  "password": "Ponjatno2026"
- },
- "resume_count": 0,
- "last_captcha_at": "2026-12-28T18:16:29+03:00",
- "updated_at": "2026-12-28T18:16:29+03:00"
+ "state": "idle",
+ "state_ru": "ожиданий нет"
 }

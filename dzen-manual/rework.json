@@ -479,5 +479,31 @@
   "checked_at": "2026-12-28T18:16:10+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b30d49961ec6937aa5a7685",
+  "title": "Салюты на Новый год 2027: где запретили и штраф до 30 000 ₽",
+  "slug": "saluty-2027-zaprety-shtrafy",
+  "article": "content\\novyj-god\\saluty-2027-zaprety-shtrafy.md",
+  "cover_file": "saluty-2027-zaprety-shtrafy.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Салюты на Новый год 2027: где запретили и штраф до 30 000 ₽»"
+  ],
+  "checked_at": "2026-12-28T18:31:04+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b31285de482826bf43718e3",
+  "title": "Новогодний корпоратив: что можно списать",
+  "slug": "novogodniy-korporativ-buhgalteriya",
+  "article": "content\\novyj-god\\novogodniy-korporativ-buhgalteriya.md",
+  "cover_file": "novogodniy-korporativ-buhgalteriya.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Новогодний корпоратив: что можно списать»"
+  ],
+  "checked_at": "2026-12-28T21:31:10+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
