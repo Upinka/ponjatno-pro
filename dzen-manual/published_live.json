@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-29T10:01:05+03:00",
+ "fetched_at": "2026-12-29T10:16:08+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b335a822d6bf56d00bfb5ee",
+   "title": "Штрафы для машин с иностранными номерами: сутки на оплату",
+   "url": "https://dzen.ru/a/azNagi1r9W0Av7Xu",
+   "status": "published",
+   "publishTime": 1798527676355
+  },
   {
    "pubid": "6b334d61ecbc9a1010fb99ed",
    "title": "Психиатра — раз в 5 лет: кого из работников коснётся новое правило с марта 2027",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayo__eIizg8htJLy",
    "status": "published",
    "publishTime": 1797931180515
-  },
-  {
-   "pubid": "6b2a390ae222ce0f21a42b78",
-   "title": "Ремонт своими руками",
-   "url": "https://dzen.ru/a/ayo5CuIizg8hpCt4",
-   "status": "published",
-   "publishTime": 1797929367225
   }
  ]
 }

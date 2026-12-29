@@ -557,5 +557,18 @@
   "checked_at": "2026-12-29T09:31:08+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b335a822d6bf56d00bfb5ee",
+  "title": "Штрафы для машин с иностранными номерами: сутки на оплату",
+  "slug": "shtrafy-inostrannye-nomera-2027",
+  "article": "content\\karta-i-put\\shtrafy-inostrannye-nomera-2027.md",
+  "cover_file": "shtrafy-inostrannye-nomera-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Штрафы для машин с иностранными номерами: сутки на оплату»"
+  ],
+  "checked_at": "2026-12-29T10:16:08+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
