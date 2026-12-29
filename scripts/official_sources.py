@@ -70,6 +70,8 @@ PLATFORMS = (
     "giga.chat", "sber.ru", "cloud.ru",
     # Международные разработчики ИИ — первоисточники по моделям, ценам и API
     "alibabacloud.com", "qwencloud.com",
+    # Справочные центры и документация OpenAI и Anthropic: тарифы, лимиты, справка
+    "openai.com", "chatgpt.com", "claude.com", "anthropic.com",
     # Производители техники — первоисточники по характеристикам
     "nvidia.com", "amd.com", "intel.com", "microsoft.com", "apple.com", "samsung.com",
 )
