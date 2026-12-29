@@ -544,5 +544,18 @@
   "checked_at": "2026-12-29T08:46:08+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b334d61ecbc9a1010fb99ed",
+  "title": "Психиатра — раз в 5 лет: кого из работников коснётся новое правило с марта 2027",
+  "slug": "psihiatricheskoe-osvidetelstvovanie-2027",
+  "article": "content\\rabota-i-dohod\\psihiatricheskoe-osvidetelstvovanie-2027.md",
+  "cover_file": "psihiatricheskoe-osvidetelstvovanie-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Психиатра — раз в 5 лет: кого из работников коснётся новое правило с марта 2027»"
+  ],
+  "checked_at": "2026-12-29T09:31:08+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

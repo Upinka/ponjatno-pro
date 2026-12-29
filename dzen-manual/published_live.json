@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-29T09:01:02+03:00",
+ "fetched_at": "2026-12-29T09:46:03+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b334d61ecbc9a1010fb99ed",
+   "title": "Психиатра — раз в 5 лет: кого из работников коснётся новое правило с марта 2027",
+   "url": "https://dzen.ru/a/azNNYey8mhAQ-5nt",
+   "status": "published",
+   "publishTime": 1798524976407
+  },
   {
    "pubid": "6b3342a42e055d32d18a3e16",
    "title": "GPT-6.2 Astra: где новая модель выигрывает в многошаговых задачах",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayo5CuIizg8hpCt4",
    "status": "published",
    "publishTime": 1797929367225
-  },
-  {
-   "pubid": "6b2a375d37dd18573f443a0f",
-   "title": "Трудовые новости 2027: что изменилось для работников",
-   "url": "https://dzen.ru/a/ayo3XTfdGFc_RDoP",
-   "status": "published",
-   "publishTime": 1797928868697
   }
  ]
 }

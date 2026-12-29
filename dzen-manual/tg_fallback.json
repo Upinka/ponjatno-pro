@@ -337,5 +337,11 @@
     "images": 1,
     "source": "pipeline",
     "message_id": 121
+  },
+  "psihiatricheskoe-osvidetelstvovanie-2027": {
+    "at": "2026-12-29T09:05:58",
+    "images": 1,
+    "source": "pipeline",
+    "message_id": 122
   }
 }

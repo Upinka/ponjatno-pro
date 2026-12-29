@@ -5091,5 +5091,18 @@
   "cover": "gpt-6-2-astra-mnogoshagovye.jpg",
   "rubric": "ii-instrumenty",
   "priority": 2
+ },
+ {
+  "pubid": "6b334d61ecbc9a1010fb99ed",
+  "title": "Психиатра — раз в 5 лет: кого из работников коснётся новое правило с марта 2027",
+  "chars": 19516,
+  "cover_id": "6b334d6cec88d2427ff21bf0",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\psihiatricheskoe-osvidetelstvovanie-2027.md",
+  "slug": "psihiatricheskoe-osvidetelstvovanie-2027",
+  "tags": "психиатрическое освидетельствование, медосмотры, охрана труда, 2027",
+  "cover": "psihiatricheskoe-osvidetelstvovanie-2027.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
