@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-29T11:46:05+03:00",
+ "fetched_at": "2026-12-29T17:16:04+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b33721fc00551318438500d",
+   "title": "Женщины на военной службе до 50 лет: что меняет закон с января 2027 года",
+   "url": "https://dzen.ru/a/azNyH8AFUTGEOFAN",
+   "status": "published",
+   "publishTime": 1798539211345
+  },
   {
    "pubid": "6b336c404e14e35d8b6b0878",
    "title": "Упёрся в лимит ИИ-подписки: как спланировать запросы на неделю",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayo8HqJx10hExdQR",
    "status": "published",
    "publishTime": 1797935480321
-  },
-  {
-   "pubid": "6b2a3878e8d880407359aa1d",
-   "title": "Новогодние каникулы 2027: как отдыхаем в январе",
-   "url": "https://dzen.ru/a/ayo4eOjYgEBzWaod",
-   "status": "published",
-   "publishTime": 1797934661237
   }
  ]
 }
