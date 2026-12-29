@@ -5104,5 +5104,18 @@
   "cover": "psihiatricheskoe-osvidetelstvovanie-2027.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b335a822d6bf56d00bfb5ee",
+  "title": "Штрафы для машин с иностранными номерами: сутки на оплату",
+  "chars": 13675,
+  "cover_id": "6b335a8c3e99425530a2fc41",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\shtrafy-inostrannye-nomera-2027.md",
+  "slug": "shtrafy-inostrannye-nomera-2027",
+  "tags": "иностранные номера, штрафы ГИБДД, задержание автомобиля, законопроект",
+  "cover": "shtrafy-inostrannye-nomera-2027.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1
  }
 ]
