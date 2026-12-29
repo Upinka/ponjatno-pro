@@ -355,5 +355,11 @@
     "images": 1,
     "source": "pipeline",
     "message_id": 128
+  },
+  "voennaya-sluzhba-zhenshchin-do-50-let-2027": {
+    "at": "2026-12-29T11:42:11",
+    "images": 1,
+    "source": "pipeline",
+    "message_id": 129
   }
 }

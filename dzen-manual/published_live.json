@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-29T11:31:05+03:00",
+ "fetched_at": "2026-12-29T11:46:05+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b336c404e14e35d8b6b0878",
+   "title": "Упёрся в лимит ИИ-подписки: как спланировать запросы на неделю",
+   "url": "https://dzen.ru/a/azNsQE4U412Lawh4",
+   "status": "published",
+   "publishTime": 1798533076143
+  },
   {
    "pubid": "6b335a822d6bf56d00bfb5ee",
    "title": "Штрафы для машин с иностранными номерами: сутки на оплату",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayo4eOjYgEBzWaod",
    "status": "published",
    "publishTime": 1797934661237
-  },
-  {
-   "pubid": "6b2a3ffde222ce0f21b492f2",
-   "title": "Kandinsky 6.5 — видео",
-   "url": "https://dzen.ru/a/ayo__eIizg8htJLy",
-   "status": "published",
-   "publishTime": 1797931180515
   }
  ]
 }

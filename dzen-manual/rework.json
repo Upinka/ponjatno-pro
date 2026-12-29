@@ -570,5 +570,18 @@
   "checked_at": "2026-12-29T10:16:08+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b336c404e14e35d8b6b0878",
+  "title": "Упёрся в лимит ИИ-подписки: как спланировать запросы на неделю",
+  "slug": "ii-kvoty-limity-2026",
+  "article": "content\\ii-instrumenty\\ii-kvoty-limity-2026.md",
+  "cover_file": "ii-kvoty-limity-2026.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Упёрся в лимит ИИ-подписки: как спланировать запросы на неделю»"
+  ],
+  "checked_at": "2026-12-29T11:46:03+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
