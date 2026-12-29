@@ -531,5 +531,18 @@
   "checked_at": "2026-12-29T07:01:07+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b3342a42e055d32d18a3e16",
+  "title": "GPT-6.2 Astra: где новая модель выигрывает в многошаговых задачах",
+  "slug": "gpt-6-2-astra-mnogoshagovye",
+  "article": "content\\ii-instrumenty\\gpt-6-2-astra-mnogoshagovye.md",
+  "cover_file": "gpt-6-2-astra-mnogoshagovye.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «GPT-6.2 Astra: где новая модель выигрывает в многошаговых задачах»"
+  ],
+  "checked_at": "2026-12-29T08:46:08+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

@@ -5078,5 +5078,18 @@
   "cover": "schetchiki-tepla-vertikalnaya-razvodka-2027.jpg",
   "rubric": "novosti",
   "priority": 9
+ },
+ {
+  "pubid": "6b3342a42e055d32d18a3e16",
+  "title": "GPT-6.2 Astra: где новая модель выигрывает в многошаговых задачах",
+  "chars": 13409,
+  "cover_id": "6b3342b07c30320a35516661",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\gpt-6-2-astra-mnogoshagovye.md",
+  "slug": "gpt-6-2-astra-mnogoshagovye",
+  "tags": "GPT-6.2 Astra, ИИ-модели, агенты, API",
+  "cover": "gpt-6-2-astra-mnogoshagovye.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]

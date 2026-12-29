@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-29T08:16:02+03:00",
+ "fetched_at": "2026-12-29T09:01:02+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b3342a42e055d32d18a3e16",
+   "title": "GPT-6.2 Astra: где новая модель выигрывает в многошаговых задачах",
+   "url": "https://dzen.ru/a/azNCpC4FXTLRij4W",
+   "status": "published",
+   "publishTime": 1798522276365
+  },
   {
    "pubid": "6b3327082e055d32d1645583",
    "title": "Счётчики тепла в домах с вертикальной разводкой: что меняет закон с 30 декабря",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayo3XTfdGFc_RDoP",
    "status": "published",
    "publishTime": 1797928868697
-  },
-  {
-   "pubid": "6b2a3508fd56aa1e20bdb6b6",
-   "title": "ИНН для банковского счёта",
-   "url": "https://dzen.ru/a/ayo1CP1Wqh4gvba2",
-   "status": "published",
-   "publishTime": 1797928528359
   }
  ]
 }
