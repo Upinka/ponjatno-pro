@@ -5117,5 +5117,18 @@
   "cover": "shtrafy-inostrannye-nomera-2027.jpg",
   "rubric": "karta-i-put",
   "priority": 1
+ },
+ {
+  "pubid": "6b336c404e14e35d8b6b0878",
+  "title": "Упёрся в лимит ИИ-подписки: как спланировать запросы на неделю",
+  "chars": 12516,
+  "cover_id": "6b336c493e99425530c9cd8f",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\ii-kvoty-limity-2026.md",
+  "slug": "ii-kvoty-limity-2026",
+  "tags": "ИИ-подписки, лимиты, ChatGPT, Claude, планирование",
+  "cover": "ii-kvoty-limity-2026.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]
