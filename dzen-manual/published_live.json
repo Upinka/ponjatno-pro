@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-30T09:01:04+03:00",
+ "fetched_at": "2026-12-30T09:46:02+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b34a09479940f3327e929d6",
+   "title": "Переговоры о зарплате: что говорить про вилку",
+   "url": "https://dzen.ru/a/azSglHmUDzMn6SnW",
+   "status": "published",
+   "publishTime": 1798611258042
+  },
   {
    "pubid": "6b3495e52d6bf56d00b1e635",
    "title": "Kimi K3.1 Pro и открытые модели: зачем они, если есть ChatGPT",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayqJnlbvZk7eZ-RG",
    "status": "published",
    "publishTime": 1797978676896
-  },
-  {
-   "pubid": "6b2a37cadf70010ccadf142c",
-   "title": "Переводы: новый контроль",
-   "url": "https://dzen.ru/a/ayo3yt9wAQzK3xQs",
-   "status": "published",
-   "publishTime": 1797975076661
   }
  ]
 }

@@ -648,5 +648,18 @@
   "checked_at": "2026-12-30T08:46:10+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b34a09479940f3327e929d6",
+  "title": "Переговоры о зарплате: что говорить про вилку",
+  "slug": "peregovory-o-zarplate",
+  "article": "content\\rabota-i-dohod\\peregovory-o-zarplate.md",
+  "cover_file": "peregovory-o-zarplate.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Переговоры о зарплате: что говорить про вилку»"
+  ],
+  "checked_at": "2026-12-30T09:16:08+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

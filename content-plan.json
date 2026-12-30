@@ -603,7 +603,7 @@
       "title": "Переговоры о зарплате: что говорить про вилку",
       "rubric": "rabota-i-dohod",
       "angle": "формулировки, пауза, отказ",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-30T08:31:30",
       "slot": "morning",
@@ -1918,8 +1918,11 @@
       "title": "ОСАГО расторгли без вас: как узнать через Госуслуги",
       "rubric": "karta-i-put",
       "angle": "уведомления о расторжении полиса страховщиком с 2027 года и что делать, если полис аннулировали",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-30T09:17:08",
+      "slot": "morning",
+      "day": "2026-12-30"
     },
     {
       "slug": "novogodnij-stol-2026-ceny",
@@ -3669,5 +3672,5 @@
       "taken_at": "2026-12-30T05:21:45"
     }
   ],
-  "updated": "2026-12-30T08:31:30"
+  "updated": "2026-12-30T09:17:08"
 }

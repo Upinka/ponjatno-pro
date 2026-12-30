@@ -5195,5 +5195,18 @@
   "cover": "otkrytye-modeli-kimi-k3.jpg",
   "rubric": "ii-instrumenty",
   "priority": 2
+ },
+ {
+  "pubid": "6b34a09479940f3327e929d6",
+  "title": "Переговоры о зарплате: что говорить про вилку",
+  "chars": 18955,
+  "cover_id": "6b34a09fecbc9a1010ed6be6",
+  "draft_tags": [],
+  "article": "content\\rabota-i-dohod\\peregovory-o-zarplate.md",
+  "slug": "peregovory-o-zarplate",
+  "tags": "переговоры о зарплате, зарплатная вилка, собеседование, оффер",
+  "cover": "peregovory-o-zarplate.jpg",
+  "rubric": "rabota-i-dohod",
+  "priority": 3
  }
 ]
