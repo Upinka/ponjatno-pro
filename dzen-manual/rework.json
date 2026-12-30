@@ -661,5 +661,31 @@
   "checked_at": "2026-12-30T09:16:08+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b34c334c005513184d1dab7",
+  "title": "ИИ-помощник на смартфоне по умолчанию: что предустановят к 2027",
+  "slug": "mincifry-ii-pomoshchniki-2027",
+  "article": "content\\ii-instrumenty\\mincifry-ii-pomoshchniki-2027.md",
+  "cover_file": "mincifry-ii-pomoshchniki-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «ИИ-помощник на смартфоне по умолчанию: что предустановят к 2027»"
+  ],
+  "checked_at": "2026-12-30T12:01:08+03:00",
+  "source": "publish",
+  "status": "rework"
+ },
+ {
+  "pubid": "6b34c88a4e14e35d8be243d7",
+  "title": "GPT-6.3 Astra: звук и видео напрямую, задачи на сутки",
+  "slug": "gpt-6-3-astra-audio-video",
+  "article": "content\\ii-instrumenty\\gpt-6-3-astra-audio-video.md",
+  "cover_file": "gpt-6-3-astra-audio-video.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «GPT-6.3 Astra: звук и видео напрямую, задачи на сутки»"
+  ],
+  "checked_at": "2026-12-30T12:31:03+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

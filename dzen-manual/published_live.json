@@ -1,7 +1,21 @@
 {
- "fetched_at": "2026-12-30T11:46:04+03:00",
+ "fetched_at": "2026-12-30T17:01:03+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b34c88a4e14e35d8be243d7",
+   "title": "GPT-6.3 Astra: звук и видео напрямую, задачи на сутки",
+   "url": "https://dzen.ru/a/azTIik4U412L4kPX",
+   "status": "published",
+   "publishTime": 1798622175472
+  },
+  {
+   "pubid": "6b34c334c005513184d1dab7",
+   "title": "ИИ-помощник на смартфоне по умолчанию: что предустановят к 2027",
+   "url": "https://dzen.ru/a/azTDNMAFUTGE0dq3",
+   "status": "published",
+   "publishTime": 1798620375151
+  },
   {
    "pubid": "6b34aa5379940f3327fc9e05",
    "title": "ОСАГО расторгли без вас: как узнать через Госуслуги",
@@ -687,20 +701,6 @@
    "url": "https://dzen.ru/a/aysvHKUNiES9fYZW",
    "status": "published",
    "publishTime": 1797996777518
-  },
-  {
-   "pubid": "6b2a8806fd56aa1e2098a033",
-   "title": "Бюджет подарков на 2027",
-   "url": "https://dzen.ru/a/ayqIBv1Wqh4gmKAz",
-   "status": "published",
-   "publishTime": 1797987676372
-  },
-  {
-   "pubid": "6b2a3cc99f3f281fa38f45b0",
-   "title": "Пособие по уходу 2027",
-   "url": "https://dzen.ru/a/ayo8yZ8_KB-jj0Ww",
-   "status": "published",
-   "publishTime": 1797983175639
   }
  ]
 }

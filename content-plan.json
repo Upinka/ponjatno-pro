@@ -1594,8 +1594,11 @@
       "title": "Игры на двоих: что выбрать в 2027",
       "rubric": "igry",
       "angle": "кооп, сложность, время",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-30T17:01:21",
+      "slot": "evening",
+      "day": "2026-12-30"
     },
     {
       "slug": "kak-ponjat-chto-igra-zajdet",
@@ -1839,7 +1842,7 @@
       "title": "GPT-6.3 Astra: звук и видео напрямую, задачи на сутки",
       "rubric": "ii-instrumenty",
       "angle": "что даёт встроенное понимание аудио и видео, режим непрерывной работы и где это пригодится в быту",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-30T11:45:19",
       "slot": "midday",
@@ -3675,5 +3678,5 @@
       "taken_at": "2026-12-30T05:21:45"
     }
   ],
-  "updated": "2026-12-30T11:45:19"
+  "updated": "2026-12-30T17:01:21"
 }

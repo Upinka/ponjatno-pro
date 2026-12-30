@@ -5238,5 +5238,18 @@
   "cover": "mincifry-ii-pomoshchniki-2027.jpg",
   "rubric": "ii-instrumenty",
   "priority": 2
+ },
+ {
+  "pubid": "6b34c88a4e14e35d8be243d7",
+  "title": "GPT-6.3 Astra: звук и видео напрямую, задачи на сутки",
+  "chars": 16593,
+  "cover_id": "6b34c897eccb8b51b75ce6b9",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\gpt-6-3-astra-audio-video.md",
+  "slug": "gpt-6-3-astra-audio-video",
+  "tags": "GPT-6.3 Astra, OpenAI, ИИ-ассистенты, аудио, видео, длинные задачи, ИИ-инструменты",
+  "cover": "gpt-6-3-astra-audio-video.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]
