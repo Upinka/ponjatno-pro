@@ -5638,5 +5638,29 @@
   "cover": true,
   "cover_id": "6b327f1a1d09c17fde6174dc",
   "cover_image": "pub_6b327f0cec88d2427fb1a45b_6b327f1a1d09c17fde6174dc"
+ },
+ "6b34aa5379940f3327fc9e05": {
+  "pubid": "6b34aa5379940f3327fc9e05",
+  "title": "ОСАГО расторгли без вас: как узнать через Госуслуги",
+  "slug": "osago-rastorzhenie-gosuslugi",
+  "article": "content\\karta-i-put\\osago-rastorzhenie-gosuslugi.md",
+  "url": "https://dzen.ru/a/azSqU3mUDzMn_J4F",
+  "published_at": "2026-12-30T10:01:48+03:00",
+  "slot": "2026-12-30 10:01",
+  "tags": [
+   "ОСАГО",
+   "расторжение договора ОСАГО",
+   "Госуслуги",
+   "НСИС",
+   "страхование"
+  ],
+  "chars": 18843,
+  "status": "published",
+  "channel_id": "6b03b148397a0d2ee6fd26d9",
+  "screenshot": "shots\\published-20261230-100143-6b34aa53.png",
+  "source": "ui-manual",
+  "cover": true,
+  "cover_id": "6b34aa5fc0055131849959d9",
+  "cover_image": "pub_6b34aa5379940f3327fc9e05_6b34aa5fc0055131849959d9"
  }
 }

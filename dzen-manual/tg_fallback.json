@@ -391,5 +391,11 @@
     "images": 1,
     "source": "pipeline",
     "message_id": 134
+  },
+  "osago-rastorzhenie-gosuslugi": {
+    "at": "2026-12-30T09:54:32",
+    "images": 1,
+    "source": "pipeline",
+    "message_id": 135
   }
 }

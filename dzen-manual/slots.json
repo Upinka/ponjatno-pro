@@ -2471,7 +2471,13 @@
    "pubid": "6b3479271d09c17fdee39ab4",
    "status": "waiting_captcha",
    "at": "2026-12-30T06:31:36+03:00"
+  },
+  "2026-12-30 10:01": {
+   "pubid": "6b34aa5379940f3327fc9e05",
+   "status": "published",
+   "at": "2026-12-30T10:01:49+03:00",
+   "url": "https://dzen.ru/a/azSqU3mUDzMn_J4F"
   }
  },
- "updated_at": "2026-12-30T06:31:36+03:00"
+ "updated_at": "2026-12-30T10:01:49+03:00"
 }

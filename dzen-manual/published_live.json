@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-30T09:46:02+03:00",
+ "fetched_at": "2026-12-30T11:31:02+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b34aa5379940f3327fc9e05",
+   "title": "ОСАГО расторгли без вас: как узнать через Госуслуги",
+   "url": "https://dzen.ru/a/azSqU3mUDzMn_J4F",
+   "status": "published",
+   "publishTime": 1798614268710
+  },
   {
    "pubid": "6b34a09479940f3327e929d6",
    "title": "Переговоры о зарплате: что говорить про вилку",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayo8yZ8_KB-jj0Ww",
    "status": "published",
    "publishTime": 1797983175639
-  },
-  {
-   "pubid": "6b2a899e56ef664ede67e446",
-   "title": "Подписки на музыку — 2027",
-   "url": "https://dzen.ru/a/ayqJnlbvZk7eZ-RG",
-   "status": "published",
-   "publishTime": 1797978676896
   }
  ]
 }

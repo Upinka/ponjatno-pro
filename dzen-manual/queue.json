@@ -5208,5 +5208,22 @@
   "cover": "peregovory-o-zarplate.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b34aa5379940f3327fc9e05",
+  "title": "ОСАГО расторгли без вас: как узнать через Госуслуги",
+  "chars": 18843,
+  "cover_id": "6b34aa5fc0055131849959d9",
+  "draft_tags": [],
+  "article": "content\\karta-i-put\\osago-rastorzhenie-gosuslugi.md",
+  "slug": "osago-rastorzhenie-gosuslugi",
+  "tags": "ОСАГО, расторжение договора ОСАГО, Госуслуги, НСИС, страхование",
+  "cover": "osago-rastorzhenie-gosuslugi.jpg",
+  "rubric": "karta-i-put",
+  "priority": 1,
+  "status": "published",
+  "published_at": "2026-12-30T10:01:48+03:00",
+  "url": "https://dzen.ru/a/azSqU3mUDzMn_J4F",
+  "slot": "2026-12-30 10:01"
  }
 ]
