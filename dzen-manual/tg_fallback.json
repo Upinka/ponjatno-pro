@@ -415,5 +415,11 @@
     "images": 1,
     "source": "pipeline",
     "message_id": 138
+  },
+  "reestr-ii-modelej-2027": {
+    "at": "2026-12-30T17:53:29",
+    "images": 1,
+    "source": "pipeline",
+    "message_id": 139
   }
 }

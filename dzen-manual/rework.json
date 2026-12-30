@@ -700,5 +700,18 @@
   "checked_at": "2026-12-30T17:16:08+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b351aa52d6bf56d00a44964",
+  "title": "Реестр российских ИИ-моделей с 1 марта 2027: что изменится",
+  "slug": "reestr-ii-modelej-2027",
+  "article": "content\\ii-instrumenty\\reestr-ii-modelej-2027.md",
+  "cover_file": "reestr-ii-modelej-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Реестр российских ИИ-моделей с 1 марта 2027: что изменится»"
+  ],
+  "checked_at": "2026-12-30T18:16:08+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

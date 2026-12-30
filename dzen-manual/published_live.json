@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-30T17:46:02+03:00",
+ "fetched_at": "2026-12-30T18:31:05+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b351aa52d6bf56d00a44964",
+   "title": "Реестр российских ИИ-моделей с 1 марта 2027: что изменится",
+   "url": "https://dzen.ru/a/azUapS1r9W0ApElk",
+   "status": "published",
+   "publishTime": 1798642875943
+  },
   {
    "pubid": "6b35116e092f3f309355300f",
    "title": "Игры на двоих: что выбрать в 2027",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/aytSyii4qzOgemJx",
    "status": "published",
    "publishTime": 1798002075177
-  },
-  {
-   "pubid": "6b2b3697ef9f3a56eaf98bcb",
-   "title": "Налог на вклады с 2027 года: банки удержат 13%, лимит — 160 000 ₽",
-   "url": "https://dzen.ru/a/ays2l--fOlbq-YvL",
-   "status": "published",
-   "publishTime": 1798001175796
   }
  ]
 }

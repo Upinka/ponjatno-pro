@@ -5264,5 +5264,18 @@
   "cover": "igry-dlja-2-igrokov.jpg",
   "rubric": "igry",
   "priority": 0
+ },
+ {
+  "pubid": "6b351aa52d6bf56d00a44964",
+  "title": "Реестр российских ИИ-моделей с 1 марта 2027: что изменится",
+  "chars": 16621,
+  "cover_id": "6b351aaf4704d72843e70b9c",
+  "draft_tags": [],
+  "article": "content\\ii-instrumenty\\reestr-ii-modelej-2027.md",
+  "slug": "reestr-ii-modelej-2027",
+  "tags": "ИИ, реестр ИИ-моделей, суверенные модели, национальные модели, 2027",
+  "cover": "reestr-ii-modelej-2027.jpg",
+  "rubric": "ii-instrumenty",
+  "priority": 2
  }
 ]
