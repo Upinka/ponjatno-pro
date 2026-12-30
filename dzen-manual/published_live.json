@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-30T17:01:03+03:00",
+ "fetched_at": "2026-12-30T17:46:02+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b35116e092f3f309355300f",
+   "title": "Игры на двоих: что выбрать в 2027",
+   "url": "https://dzen.ru/a/azURbgkvPzCTVTAP",
+   "status": "published",
+   "publishTime": 1798640066444
+  },
   {
    "pubid": "6b34c88a4e14e35d8be243d7",
    "title": "GPT-6.3 Astra: звук и видео напрямую, задачи на сутки",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ays2l--fOlbq-YvL",
    "status": "published",
    "publishTime": 1798001175796
-  },
-  {
-   "pubid": "6b2b2f1ca50d8844bd7d8656",
-   "title": "Минфин: маткапитал на накопительную пенсию — заявления до 31 декабря",
-   "url": "https://dzen.ru/a/aysvHKUNiES9fYZW",
-   "status": "published",
-   "publishTime": 1797996777518
   }
  ]
 }

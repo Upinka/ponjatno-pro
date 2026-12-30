@@ -1594,7 +1594,7 @@
       "title": "Игры на двоих: что выбрать в 2027",
       "rubric": "igry",
       "angle": "кооп, сложность, время",
-      "status": "in_progress",
+      "status": "done",
       "tag": "evergreen",
       "taken_at": "2026-12-30T17:01:21",
       "slot": "evening",
@@ -1853,8 +1853,11 @@
       "title": "Реестр российских ИИ-моделей с 1 марта 2027: что изменится",
       "rubric": "ii-instrumenty",
       "angle": "чем суверенная модель отличается от национальной, как выбрать сервис и что будет с привычными",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-30T17:18:48",
+      "slot": "evening",
+      "day": "2026-12-30"
     },
     {
       "slug": "ii-vzlomal-shifrovanie",
@@ -3678,5 +3681,5 @@
       "taken_at": "2026-12-30T05:21:45"
     }
   ],
-  "updated": "2026-12-30T17:01:21"
+  "updated": "2026-12-30T17:18:48"
 }

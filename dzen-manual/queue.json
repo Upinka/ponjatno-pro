@@ -5251,5 +5251,18 @@
   "cover": "gpt-6-3-astra-audio-video.jpg",
   "rubric": "ii-instrumenty",
   "priority": 2
+ },
+ {
+  "pubid": "6b35116e092f3f309355300f",
+  "title": "Игры на двоих: что выбрать в 2027",
+  "chars": 10937,
+  "cover_id": "6b35117a2d6bf56d007977a3",
+  "draft_tags": [],
+  "article": "content\\igry\\igry-dlja-2-igrokov.md",
+  "slug": "igry-dlja-2-igrokov",
+  "tags": "игры, кооператив, Portal 2, Stardew Valley, Split Fiction, 2027",
+  "cover": "igry-dlja-2-igrokov.jpg",
+  "rubric": "igry",
+  "priority": 0
  }
 ]

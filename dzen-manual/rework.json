@@ -687,5 +687,18 @@
   "checked_at": "2026-12-30T12:31:03+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b35116e092f3f309355300f",
+  "title": "Игры на двоих: что выбрать в 2027",
+  "slug": "igry-dlja-2-igrokov",
+  "article": "content\\igry\\igry-dlja-2-igrokov.md",
+  "cover_file": "igry-dlja-2-igrokov.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Игры на двоих: что выбрать в 2027»"
+  ],
+  "checked_at": "2026-12-30T17:16:08+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
