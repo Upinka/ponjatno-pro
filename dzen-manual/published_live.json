@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-30T08:16:04+03:00",
+ "fetched_at": "2026-12-30T09:01:04+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b3495e52d6bf56d00b1e635",
+   "title": "Kimi K3.1 Pro и открытые модели: зачем они, если есть ChatGPT",
+   "url": "https://dzen.ru/a/azSV5S1r9W0AseY1",
+   "status": "published",
+   "publishTime": 1798608678624
+  },
   {
    "pubid": "6b3479271d09c17fdee39ab4",
    "title": "Стройку у воды разрешили",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayo3yt9wAQzK3xQs",
    "status": "published",
    "publishTime": 1797975076661
-  },
-  {
-   "pubid": "6b2a875275be8813e076bac9",
-   "title": "Хранение вещей: 9 идей",
-   "url": "https://dzen.ru/a/ayqHUnW-iBPgdrrJ",
-   "status": "published",
-   "publishTime": 1797966086711
   }
  ]
 }

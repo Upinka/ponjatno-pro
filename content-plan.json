@@ -603,8 +603,11 @@
       "title": "Переговоры о зарплате: что говорить про вилку",
       "rubric": "rabota-i-dohod",
       "angle": "формулировки, пауза, отказ",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-30T08:31:30",
+      "slot": "morning",
+      "day": "2026-12-30"
     },
     {
       "slug": "podarki-kollegam-bjudzhet",
@@ -1448,7 +1451,7 @@
       "title": "Kimi K3.1 Pro и открытые модели: зачем они, если есть ChatGPT",
       "rubric": "ii-instrumenty",
       "angle": "открытые веса, локальный запуск и приватность против подписки",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-30T07:48:37",
       "slot": "morning",
@@ -3666,5 +3669,5 @@
       "taken_at": "2026-12-30T05:21:45"
     }
   ],
-  "updated": "2026-12-30T07:48:37"
+  "updated": "2026-12-30T08:31:30"
 }

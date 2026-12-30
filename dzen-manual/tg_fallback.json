@@ -379,5 +379,11 @@
     "images": 1,
     "source": "pipeline",
     "message_id": 132
+  },
+  "otkrytye-modeli-kimi-k3": {
+    "at": "2026-12-30T08:27:42",
+    "images": 1,
+    "source": "pipeline",
+    "message_id": 133
   }
 }

@@ -635,5 +635,18 @@
   "checked_at": "2026-12-30T06:46:10+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b3495e52d6bf56d00b1e635",
+  "title": "Kimi K3.1 Pro и открытые модели: зачем они, если есть ChatGPT",
+  "slug": "otkrytye-modeli-kimi-k3",
+  "article": "content\\ii-instrumenty\\otkrytye-modeli-kimi-k3.md",
+  "cover_file": "otkrytye-modeli-kimi-k3.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Kimi K3.1 Pro и открытые модели: зачем они, если есть ChatGPT»"
+  ],
+  "checked_at": "2026-12-30T08:46:10+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
