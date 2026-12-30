@@ -373,5 +373,11 @@
     "images": 1,
     "source": "pipeline",
     "message_id": 131
+  },
+  "zona-podtopleniya-stroitelstvo-2027": {
+    "at": "2026-12-30T06:24:31",
+    "images": 1,
+    "source": "pipeline",
+    "message_id": 132
   }
 }

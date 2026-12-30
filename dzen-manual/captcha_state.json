@@ -1,4 +1,21 @@
 {
- "state": "idle",
- "state_ru": "ожиданий нет"
+ "state": "waiting_confirmation",
+ "state_ru": "ждёт подтверждения",
+ "since": "2026-12-30T06:31:18+03:00",
+ "pubid": "6b3479271d09c17fdee39ab4",
+ "title": "Стройку у воды разрешили",
+ "slot": "2026-12-30 06:31",
+ "screenshot": "shots\\captcha-20261230-063116-6b347927.png",
+ "captcha_link": "https://id.vk.ru/not_robot_captcha?domain=dzen.ru&session_token=eyJhbGciOiJBMjU2R0NNS1ciLCJlbmMiOiJBMjU2R0NNIiwiaXYiOiJBYTR3d3BiWjFCTUJiUDByIiwia2lkIjoiN2JmNDE2MjItZjdiNy00MTc5LWFjNDEtYTVlMDliYjczZWQyIiwidGFnIjoicVVJdEMxTFk5SGtxSFg2dmpXSlZ0ZyIsInppcCI6IkRFRiJ9.Tqcyy2KJ1s6vYtU42sX2pNHDE95lWID7mn5WI3vF5HQ.H9rvmWSPGkhKC8ze.3GCz5voKXbwKsz4BBn5OFvEkI-eDVqzE6wIJ6iX0tFeCMVb5cCulDOgJxBWNZM3dX3J_1cjkDz02Bm8PrPZdU8BXdTxUj419C-cNlQ4TvBklHJoaisINMi1P2qaWwEYjLfkcGpsWjXOp2SSWIeUZ0EmltNDCWS6ZeB20h24AFFcJ6WXu0ION8mkkLbchTd84PzdfGmQ_-JSZWvpgOpTr8YIa9VbbCQ2RlXCumlB1tjeW9PW7aW7YQHj5sONijS8TWdoZTeoRkCMoZ8AN30p5tU-4slibhPqvcksQzyHBGFsPcd77DvNAoQDnFAvwQJCESRXQA1NUE6n-exF5UmKix-dCX6TnQh7veO8ySiXm_dJTHUDfXGdLPnKeTIFS1dnbA7ITIFL8JDFx7ag4cItHXQWf0GhU-cPnP-6XM-sdJYwzLpNu46CftaAnfDAVjG7Dh2duhOL-feKJh1WunrDlkO7vAlO8R8BtqOwAYdZCroas8zC4F1kRs0J-aXtfWtrKMUjkGn3IoBI5NayBmg2vfJrJKuySgQlpQpoBWt6aIkhGb48E357yIvu_WSdsJPVjajlKQDbXNzSM1Lf44jUwURTZstAdOSW_YsNr5yqsXUU2ECw6kFQKqYl4Uyw-meDcXwX739NB2Bqeaoh_PKKiF_c8Ugb8YotWiH-__0TYfyea_jRE8_WEip1HxGnJ4q80SKuMRbOKEBPnbCvRVN4n2ZGGsuHdU4v3VIe1JVwYxMaCQVVVUZel00GkMkixh8t1gYKbde0NM5P5c5xYLbqblN3s8Ih1nTUAmgMEMn_VuUaq-bDCsf8y3CkZLBHan94RDUnYtnDtDoXMx47Q8gjSYHFWD_5RVyxqfl2OlNmJJreNNHCPbfaY85jss3FoTEwbXgxGPwxuYfTdKModESaWynehGy5N5TFifaXyw07S1ubQP6kf3324R7jUL_PzTM3Het1L1FMfjWjIykCa0t1RGcjAHnBTjpf3O3T-t0VdBtkciY0ulrVhv56WFyU102OuECE3PgkSpYfQgBu9NcmlV4Szs_bX8IMXnCDiWxTpcDm7KZsXNoGnxXa8PLGyjakxlOFEE6H5zKmvdGvVcwn2zHJtuM1cQmqpv8MrbXJWrp2oUAi4KFfJTDVECDeNcsSxgpuAqI5onDXGeCBwcKmC_9Zpa3Nh3zyTBDtDTfkoClsRtGJzn8t_77ywRL3uCIny2WknQzILd57XeZQuQLfRplf7nkx7uNytPgjwsrQjYOXKqIyj7EC6dj8TgyeYdUeLgqC8DkEB8R-CVFY3NZ8EYUKLhlMzviSdUz0sE9tayX_5CEg8Pg.tSPHiYFr_KrMlhMkuVui8g&variant=popup&blank=1&expired_at=1798601775&lang_id=0&autofocus=0&origin=https%3A%2F%2Fdzen.ru",
+ "signals": [
+  "капча в интерфейсе при ручной публикации",
+  "iframe SmartCaptcha"
+ ],
+ "rustdesk": {
+  "id": "328 608 845",
+  "password": "Ponjatno2026"
+ },
+ "resume_count": 0,
+ "last_captcha_at": "2026-12-30T06:31:18+03:00",
+ "updated_at": "2026-12-30T06:31:18+03:00"
 }
