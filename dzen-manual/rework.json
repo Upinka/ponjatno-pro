@@ -609,5 +609,18 @@
   "checked_at": "2026-12-29T17:46:05+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b346f442d6bf56d00555bc7",
+  "title": "Пошлины на кофе вырастут",
+  "slug": "poshliny-kofe-moreprodukty-2027",
+  "article": "content\\novosti\\poshliny-kofe-moreprodukty-2027.md",
+  "cover_file": "poshliny-kofe-moreprodukty-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Пошлины на кофе вырастут»"
+  ],
+  "checked_at": "2026-12-30T06:01:02+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

@@ -367,5 +367,11 @@
     "images": 1,
     "source": "pipeline",
     "message_id": 130
+  },
+  "poshliny-kofe-moreprodukty-2027": {
+    "at": "2026-12-30T05:42:18",
+    "images": 1,
+    "source": "pipeline",
+    "message_id": 131
   }
 }

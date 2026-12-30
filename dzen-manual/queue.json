@@ -5156,5 +5156,18 @@
   "cover": "muzyka-kak-podderzhat-artista.jpg",
   "rubric": "muzyka",
   "priority": 3
+ },
+ {
+  "pubid": "6b346f442d6bf56d00555bc7",
+  "title": "Пошлины на кофе вырастут",
+  "chars": 17099,
+  "cover_id": "6b346f504e14e35d8b514d24",
+  "draft_tags": [],
+  "article": "content\\novosti\\poshliny-kofe-moreprodukty-2027.md",
+  "slug": "poshliny-kofe-moreprodukty-2027",
+  "tags": "новости, пошлины, кофе, морепродукты, импорт, 2027",
+  "cover": "poshliny-kofe-moreprodukty-2027.jpg",
+  "rubric": "novosti",
+  "priority": 9
  }
 ]

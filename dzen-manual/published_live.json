@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-30T05:31:02+03:00",
+ "fetched_at": "2026-12-30T06:16:02+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b346f442d6bf56d00555bc7",
+   "title": "Пошлины на кофе вырастут",
+   "url": "https://dzen.ru/a/azRvRC1r9W0AVVvH",
+   "status": "published",
+   "publishTime": 1798598775683
+  },
   {
    "pubid": "6b33c10163940043b59e3258",
    "title": "Как поддержать любимого артиста деньгами напрямую: Bandcamp, мерч, билеты и подписки",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayqEbcVUt1KHRyUU",
    "status": "published",
    "publishTime": 1797962102287
-  },
-  {
-   "pubid": "6b2a44ce97c28202bdf809da",
-   "title": "Куда уходит время — учёт",
-   "url": "https://dzen.ru/a/aypEzpfCggK9-Ana",
-   "status": "published",
-   "publishTime": 1797942692069
   }
  ]
 }
