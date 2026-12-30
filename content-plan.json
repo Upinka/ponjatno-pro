@@ -1437,7 +1437,7 @@
       "title": "ИИ-агент Apple: что он сможет делать вместо вас к концу 2027",
       "rubric": "ii-instrumenty",
       "angle": "переключение между приложениями, многошаговые задачи и чего ждать от Siri",
-      "status": "in_progress",
+      "status": "done",
       "tag": "trend",
       "taken_at": "2026-12-30T07:34:38",
       "slot": "morning",
@@ -1448,8 +1448,11 @@
       "title": "Kimi K3.1 Pro и открытые модели: зачем они, если есть ChatGPT",
       "rubric": "ii-instrumenty",
       "angle": "открытые веса, локальный запуск и приватность против подписки",
-      "status": "new",
-      "tag": "trend"
+      "status": "in_progress",
+      "tag": "trend",
+      "taken_at": "2026-12-30T07:48:37",
+      "slot": "morning",
+      "day": "2026-12-30"
     },
     {
       "slug": "markirovka-tovarov-doma-2027",
@@ -3663,5 +3666,5 @@
       "taken_at": "2026-12-30T05:21:45"
     }
   ],
-  "updated": "2026-12-30T07:34:38"
+  "updated": "2026-12-30T07:48:37"
 }
