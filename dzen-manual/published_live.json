@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-30T18:31:05+03:00",
+ "fetched_at": "2026-12-30T19:16:04+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b35264de0f85414a19a5ba0",
+   "title": "Подарки на Новый год 2027: 4 бюджета от 500 до 5000 ₽",
+   "url": "https://dzen.ru/a/azUmTeD4VBShmlug",
+   "status": "published",
+   "publishTime": 1798645588814
+  },
   {
    "pubid": "6b351aa52d6bf56d00a44964",
    "title": "Реестр российских ИИ-моделей с 1 марта 2027: что изменится",
@@ -650,14 +657,14 @@
    "pubid": "6b2bd5ab79497e41470b381b",
    "title": "«Ведьмак 4»: ждём 2028",
    "url": "https://dzen.ru/a/ayvVq3lJfkFHCzgb",
-   "status": "published",
+   "status": "banned",
    "publishTime": 1798037176047
   },
   {
    "pubid": "6b2b570590358b1da005fca1",
    "title": "Пособие: 10 МРОТ и счета",
    "url": "https://dzen.ru/a/aytXBZA1ix2gBfyh",
-   "status": "published",
+   "status": "banned",
    "publishTime": 1798032784440
   },
   {
@@ -685,7 +692,7 @@
    "pubid": "6b2366b3b522cf7884e82b47",
    "title": "Маткапитал с февраля 2027: больше миллиона — на что хватит",
    "url": "https://dzen.ru/a/ayNms7Uiz3iE6CtH",
-   "status": "published",
+   "status": "banned",
    "publishTime": 1798014674989
   },
   {
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/aytbZii4qzOgiJib",
    "status": "published",
    "publishTime": 1798010175570
-  },
-  {
-   "pubid": "6b2b52ca28b8ab33a07a6271",
-   "title": "Карта или рассрочка: цена",
-   "url": "https://dzen.ru/a/aytSyii4qzOgemJx",
-   "status": "published",
-   "publishTime": 1798002075177
   }
  ]
 }

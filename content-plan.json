@@ -870,8 +870,11 @@
       "title": "Музыка в дороге: что работает в дальней поездке",
       "rubric": "muzyka",
       "angle": "фон, усталость, безопасность",
-      "status": "new",
-      "tag": "evergreen"
+      "status": "in_progress",
+      "tag": "evergreen",
+      "taken_at": "2026-12-30T18:46:03",
+      "slot": "evening",
+      "day": "2026-12-30"
     },
     {
       "slug": "muzyka-dlja-sna",
@@ -3463,7 +3466,7 @@
       "title": "Подарки на Новый год 2027: 4 бюджета от 500 до 5000 ₽",
       "rubric": "novyj-god",
       "angle": "что дарить по ступеням бюджета: до 500, до 1000, до 3000, до 5000 — без стыда и переплаты",
-      "status": "in_progress",
+      "status": "done",
       "tag": "season",
       "taken_at": "2026-12-30T18:18:06",
       "slot": "evening",
@@ -3684,5 +3687,5 @@
       "taken_at": "2026-12-30T05:21:45"
     }
   ],
-  "updated": "2026-12-30T18:18:06"
+  "updated": "2026-12-30T18:46:03"
 }
