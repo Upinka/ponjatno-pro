@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-30T06:31:04+03:00",
+ "fetched_at": "2026-12-30T06:46:10+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b3479271d09c17fdee39ab4",
+   "title": "Стройку у воды разрешили",
+   "url": "https://dzen.ru/a/azR5Jx0JwX_e45q0",
+   "status": "published",
+   "publishTime": 1798601988595
+  },
   {
    "pubid": "6b346f442d6bf56d00555bc7",
    "title": "Пошлины на кофе вырастут",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/ayqHUnW-iBPgdrrJ",
    "status": "published",
    "publishTime": 1797966086711
-  },
-  {
-   "pubid": "6b2a846dc554b75287472514",
-   "title": "Steam: 5 правил покупки",
-   "url": "https://dzen.ru/a/ayqEbcVUt1KHRyUU",
-   "status": "published",
-   "publishTime": 1797962102287
   }
  ]
 }

@@ -622,5 +622,18 @@
   "checked_at": "2026-12-30T06:01:02+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b3479271d09c17fdee39ab4",
+  "title": "Стройку у воды разрешили",
+  "slug": "zona-podtopleniya-stroitelstvo-2027",
+  "article": "content\\novosti\\zona-podtopleniya-stroitelstvo-2027.md",
+  "cover_file": "zona-podtopleniya-stroitelstvo-2027.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Стройку у воды разрешили»"
+  ],
+  "checked_at": "2026-12-30T06:46:10+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]
