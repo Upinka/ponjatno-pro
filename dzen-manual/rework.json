@@ -596,5 +596,18 @@
   "checked_at": "2026-12-29T13:16:09+03:00",
   "source": "publish",
   "status": "rework"
+ },
+ {
+  "pubid": "6b33c10163940043b59e3258",
+  "title": "Как поддержать любимого артиста деньгами напрямую: Bandcamp, мерч, билеты и подписки",
+  "slug": "muzyka-kak-podderzhat-artista",
+  "article": "content\\muzyka\\muzyka-kak-podderzhat-artista.md",
+  "cover_file": "muzyka-kak-podderzhat-artista.jpg",
+  "problems": [
+   "дубль с уже опубликованным: «Как поддержать любимого артиста деньгами напрямую: Bandcamp, мерч, билеты и подп»"
+  ],
+  "checked_at": "2026-12-29T17:46:05+03:00",
+  "source": "publish",
+  "status": "rework"
  }
 ]

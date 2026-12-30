@@ -5143,5 +5143,18 @@
   "cover": "voennaya-sluzhba-zhenshchin-do-50-let-2027.jpg",
   "rubric": "rabota-i-dohod",
   "priority": 3
+ },
+ {
+  "pubid": "6b33c10163940043b59e3258",
+  "title": "Как поддержать любимого артиста деньгами напрямую: Bandcamp, мерч, билеты и подписки",
+  "chars": 17707,
+  "cover_id": "6b33c10d718f57709dc838e1",
+  "draft_tags": [],
+  "article": "content\\muzyka\\muzyka-kak-podderzhat-artista.md",
+  "slug": "muzyka-kak-podderzhat-artista",
+  "tags": "музыка, поддержка артиста, Bandcamp, мерч, подписки",
+  "cover": "muzyka-kak-podderzhat-artista.jpg",
+  "rubric": "muzyka",
+  "priority": 3
  }
 ]

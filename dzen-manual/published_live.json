@@ -1,7 +1,14 @@
 {
- "fetched_at": "2026-12-29T17:16:04+03:00",
+ "fetched_at": "2026-12-30T05:31:02+03:00",
  "count": 100,
  "items": [
+  {
+   "pubid": "6b33c10163940043b59e3258",
+   "title": "Как поддержать любимого артиста деньгами напрямую: Bandcamp, мерч, билеты и подписки",
+   "url": "https://dzen.ru/a/azPBAWOUAEO1njJY",
+   "status": "published",
+   "publishTime": 1798555832389
+  },
   {
    "pubid": "6b33721fc00551318438500d",
    "title": "Женщины на военной службе до 50 лет: что меняет закон с января 2027 года",
@@ -694,13 +701,6 @@
    "url": "https://dzen.ru/a/aypEzpfCggK9-Ana",
    "status": "published",
    "publishTime": 1797942692069
-  },
-  {
-   "pubid": "6b2a3c1ea271d74844c5d411",
-   "title": "Автокредит: скидка до 40%",
-   "url": "https://dzen.ru/a/ayo8HqJx10hExdQR",
-   "status": "published",
-   "publishTime": 1797935480321
   }
  ]
 }
